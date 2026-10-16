@@ -1,3 +1,11 @@
+#define M200CheyTac_Magazines magazines[] = {\
+	"DZE_Mag_5Rnd_408_CheyTac"\
+};
+
+#define M200CheyTac_SD_Magazines magazines[] = {\
+	"DZE_Mag_5Rnd_408_CheyTac_SD"\
+};
+
 class DZE_Wep_M200_CheyTac: m107 {
 	scope = 2;
 	displayname = "$STR_DZ_WPN_M200_CHEYTAC_NAME";
@@ -11,7 +19,7 @@ class DZE_Wep_M200_CheyTac: m107 {
 	weaponInfoType = "RscWeaponZeroing";
 	type = 1;
 	canlock	= 0;
-	magazines[] = {5Rnd_408_CheyTac};
+	M200CheyTac_Magazines
 	handAnim[] = {"OFP2_ManSkeleton","\Ca\weapons_E\Data\Anim\M107b.rtm"};
 	opticsPPEffects[] = {"OpticsCHAbera1","OpticsBlur1"};
 	opticsFlare = 1;
@@ -71,6 +79,9 @@ class DZE_Wep_M200_CheyTac_SD: DZE_Wep_M200_CheyTac {
 	descriptionShort = "$STR_DZ_WPN_M200_CHEYTAC_SD_DESC";
 	model = "\z\addons\dayz_epoch_w\m200\h4_cheytac_sd.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\icon_m200sd.paa";
-	magazines[] = {5Rnd_408_CheyTac_SD};
+	M200CheyTac_SD_Magazines
 	begin1[] = {"\dayz_epoch_c\sounds\weapons\m200sd_shot",2.51189,1,80};
 };
+
+#undef M200CheyTac_Magazines
+#undef M200CheyTac_SD_Magazines

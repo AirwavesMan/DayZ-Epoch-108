@@ -1,8 +1,12 @@
+#define Winchester1866_Magazines magazines[] = {\
+	"DZE_Mag_15Rnd_W1866_Slug"\
+};
+
 class DZE_Wep_Winchester1866_Base : Rifle {
 	scope = 2;
 	descriptionShort = "$STR_DZ_WPN_W1866_DESC";
 
-	magazines[] = {15Rnd_W1866_Slug};
+	Winchester1866_Magazines
 
 	handAnim[] = {"OFP2_ManSkeleton", "\Ca\weapons_E\Data\Anim\LeeEnfield.rtm"};
 
@@ -29,3 +33,5 @@ class DZE_Wep_Winchester1866 : DZE_Wep_Winchester1866_Base {
 	model = "\dayz_weapons\models\Winchester1866.p3d";
 	picture = "\dayz_weapons\textures\equip_winchester1866_CA.paa";
 };
+
+#undef Winchester1866_Magazines

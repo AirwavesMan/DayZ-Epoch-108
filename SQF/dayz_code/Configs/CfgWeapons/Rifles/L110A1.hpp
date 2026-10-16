@@ -1,3 +1,14 @@
+#define L110A1_Magazines magazines[] = {\
+	"DZE_Mag_200Rnd_556x45_L110A1",\
+	"DZE_Mag_200Rnd_556x45_M249",\
+	"DZE_Mag_100Rnd_556x45_M249",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
 class BAF_L110A1_Aim;
 class DZE_Wep_L110A1_CCO : BAF_L110A1_Aim {
 	displayName = "$STR_DZ_WPN_L110A1_CCO_NAME";
@@ -5,17 +16,7 @@ class DZE_Wep_L110A1_CCO : BAF_L110A1_Aim {
 	picture = "\z\addons\dayz_communityweapons\l110a1\data\w_l110a1_cco_ca.paa";
 	irDistance = 0;
 	type = 1;
-	magazines[] =
-	{
-		200Rnd_556x45_L110A1,
-		200Rnd_556x45_M249,
-		100Rnd_556x45_M249,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	L110A1_Magazines
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
@@ -58,15 +59,7 @@ class DZE_Wep_L110A1 : DZE_Wep_L110A1_CCO {
 
 class DZE_Wep_L110A1_CCO_Laser: BAF_L110A1_Aim { //Slightly different scope from DZE_Wep_L110A1_CCO, otherwise identical
 	type = 1;
-	magazines[] =
-	{
-		200Rnd_556x45_L110A1,
-		200Rnd_556x45_M249,
-		100Rnd_556x45_M249,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	L110A1_Magazines
 };
+
+#undef L110A1_Magazines

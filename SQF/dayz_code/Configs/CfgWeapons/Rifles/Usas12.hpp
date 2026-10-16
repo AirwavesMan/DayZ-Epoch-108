@@ -1,3 +1,8 @@
+#define Usas12_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_B_Usas12_74Slug",\
+	"DZE_Mag_20Rnd_B_Usas12_Pellets"\
+};
+
 class DZE_Wep_USAS12: Saiga12K {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_USAS12_NAME";
@@ -5,7 +10,7 @@ class DZE_Wep_USAS12: Saiga12K {
 	model = "\z\addons\dayz_epoch_w\usas12\h4_usas12.p3d";
 	picture	="\z\addons\dayz_epoch_w\usas12\data\w_usas_ca.paa";
 	modelOptics = "-";
-	magazines[] = {20Rnd_B_Usas12_74Slug, 20Rnd_B_Usas12_Pellets};
+	Usas12_Magazines
 	optics = 1;
 	distanceZoomMin = 50;
 	distanceZoomMax = 50;
@@ -53,3 +58,5 @@ class DZE_Wep_USAS12: Saiga12K {
 		maxRangeProbab = 0.02;
 	};
 };
+
+#undef Usas12_Magazines

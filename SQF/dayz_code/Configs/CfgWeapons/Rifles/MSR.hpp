@@ -1,3 +1,11 @@
+#define MSR_Magazines magazines[] = {\
+	"DZE_Mag_7Rnd_86x70_MSR"\
+};
+
+#define MSR_SD_Magazines magazines[] = {\
+	"DZE_Mag_7Rnd_86x70_MSR_SD"\
+};
+
 class DZE_Wep_MSR_BASE: Rifle {
 	scope = 0;
 	displayName = "XM2010";
@@ -28,7 +36,7 @@ class DZE_Wep_MSR_BASE: Rifle {
 	maxRangeProbab = 0.05;
 	initSpeed = 936;
 	dispersion = 0.00012;
-	magazines[] = {"7Rnd_86x70_MSR"};
+	MSR_Magazines
 	reloadTime = 2;
 	backgroundReload = 1;
 	value = 1000;
@@ -81,7 +89,7 @@ class DZE_Wep_MSR_SD_BASE: Rifle {
 	maxRangeProbab = 0.05;
 	dispersion = 0.00012;
 	initSpeed = 900;
-	magazines[] = {"7Rnd_86x70_MSR_SD"};
+	MSR_SD_Magazines
 	reloadTime = 2;
 	backgroundReload = 1;
 	value = 1000;
@@ -204,3 +212,6 @@ class DZE_Wep_MSR_TWS_SD: DZE_Wep_MSR_SD_BASE {
 		};
 	};
 };
+
+#undef MSR_Magazines
+#undef MSR_SD_Magazines

@@ -1,3 +1,7 @@
+#define PKM_Magazines magazines[] = {\
+	"DZE_Mag_100Rnd_762x54_PK"\
+};
+
 class PK: Rifle {
 	class manual;
 };
@@ -7,7 +11,7 @@ class DZE_Wep_PKM : PK { //Iron sight PKM
 	weaponInfoType = "RscWeaponZeroing";
 	type = 1;
 
-	magazines[] = {100Rnd_762x54_PK};
+	PKM_Magazines
 
 	discreteDistance[] = {100,200,300,400,500,600,700,800,900,1000};
 	discreteDistanceInitIndex = 2;
@@ -21,5 +25,9 @@ class DZE_Wep_PKM : PK { //Iron sight PKM
 
 class Pecheneg;
 class DZE_Wep_PKP: Pecheneg { //PKP with long range scope
+	PKM_Magazines
+
 	type = 1;
 };
+
+#undef PKM_Magazines

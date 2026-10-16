@@ -1,3 +1,7 @@
+#define Mk48_Magazines magazines[] = {\
+	"DZE_Mag_100Rnd_762x51_M240"\
+};
+
 class Mk_48;
 class DZE_Wep_Mk48_CCO : Mk_48 {
 	displayName = "$STR_DZ_WPN_MK48_CCO_NAME";
@@ -6,7 +10,7 @@ class DZE_Wep_Mk48_CCO : Mk_48 {
 
 	type = 1;
 
-	magazines[] = {100Rnd_762x51_M240};
+	Mk48_Magazines
 
 	distanceZoomMin = 300;
 	distanceZoomMax = 300;
@@ -54,6 +58,9 @@ class DZE_Wep_Mk48_Holo : DZE_Wep_Mk48_CCO {
 class Mk_48_DES_EP1;
 class DZE_Wep_Mk48_DES_CCO: Mk_48_DES_EP1 {
 	displayName = "$STR_DZ_WPN_MK48_CCO_NAME";
+	
+	Mk48_Magazines
+
 	weaponInfoType = "RscWeaponZeroing";
 	irLaserPos = "laser pos";
 	irLaserEnd = "laser dir";
@@ -62,3 +69,5 @@ class DZE_Wep_Mk48_DES_CCO: Mk_48_DES_EP1 {
 	discreteDistanceInitIndex = 0;
 	irDistance = 150;
 };
+
+#undef Mk48_Magazines

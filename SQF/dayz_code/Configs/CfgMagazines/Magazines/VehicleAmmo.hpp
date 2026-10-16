@@ -4,7 +4,7 @@ class Vehicle_ammo_base: CA_Magazine {
 	maxLeadSpeed = 100;
 	type = 256;
 };
-
+class 6Rnd_HE_M203;
 class 6Rnd_HE_M203_heli: 6Rnd_HE_M203
 {
 	displayName = $STR_DZ_MAG_6RND_M32_HELI_NAME; 

@@ -17,7 +17,7 @@ class pook_M60_side: M240_veh {
 class DZE_VehWep_Pook_M60_Side: pook_M60_side {
 	displayName = "$STR_DZ_WPN_SIDE_M60_NAME";
 	displayNameShort = "$STR_DZ_WPN_SIDE_M60_NAME";
-	magazines[] = {"pook_250Rnd_762x51","100Rnd_762x51_M240","200Rnd_762x51_M240","460Rnd_762x51_M240_ACR"};
+	magazines[] = {"pook_250Rnd_762x51","DZE_Mag_100Rnd_762x51_M240","200Rnd_762x51_M240","460Rnd_762x51_M240_ACR"};
 
 	class manual: manual {
 		displayName = "$STR_DZ_WPN_SIDE_M60_NAME";

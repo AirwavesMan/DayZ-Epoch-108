@@ -4,7 +4,7 @@ class DZE_Melee_FishingPole : DZE_Melee_Weapon_Base {
 	descriptionShort = "$STR_ITEM_DESC_FISHINGPOLE";
 	model = "\z\addons\dayz_communityassets\models\fishing_rod_weaponized.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_fishingpole_CA.paa";
-	magazines[] = {"Fishing_Swing"};
+	magazines[] = {"DZE_Mag_Melee_Fishing"};
 	
 	class ItemActions {
 		class Toolbelt {

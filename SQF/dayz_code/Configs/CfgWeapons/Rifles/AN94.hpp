@@ -1,3 +1,9 @@
+#define AN94_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_545x39_AK",\
+	"DZE_Mag_60Rnd_545x39_AK_Taped",\
+	"DZE_Mag_75Rnd_545x39_RPK"\
+};
+
 class DZE_Wep_AN94: AK_74 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_AN94_NAME";
@@ -10,12 +16,7 @@ class DZE_Wep_AN94: AK_74 {
 	optics = 1;
 	dexterity = 1.7;
 	reloadMagazineSound[] = {"\RH_aks\sound\an94_reload.wss",0.056234,1,20};
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AN94_Magazines
 	modes[] = {"Single","Burst","Fullauto"};
 	class Single: Mode_SemiAuto {
 		recoil = "AN94_Recoil";
@@ -130,3 +131,5 @@ class DZE_Wep_AN94_GL: DZE_Wep_AN94 {
 		};
 	};
 };
+
+#undef AN94_Magazines

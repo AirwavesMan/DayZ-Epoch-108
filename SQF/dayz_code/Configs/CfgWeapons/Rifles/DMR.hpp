@@ -1,5 +1,11 @@
+#define DMR_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_DMR"\
+};
+
 class DZE_Wep_DMR : DMR { // Works with NVG
 	displayName = "$STR_DZ_WPN_DMR_NAME";
+
+	DMR_Magazines
 
 	//A2OA DMR does not allow NVG after 2018-04-05 CorePatch
 	visionMode[] = {};
@@ -8,8 +14,6 @@ class DZE_Wep_DMR : DMR { // Works with NVG
 		DZE_Item_Att_Ghillie = "DZE_Wep_DMR_Gh";
 	};
 };
-
-class DZE_Wep_DMR_SKN : DZE_Wep_DMR {};
 
 class DZE_Wep_DMR_Gh : DZE_Wep_DMR {
 	displayName = "$STR_DZ_WPN_DMR_GH_NAME";
@@ -47,3 +51,5 @@ class DZE_Wep_DMR_Gh_NoNVG : DZE_Wep_DMR_Gh {
 		};
 	};
 };
+
+#undef DMR_Magazines

@@ -1,9 +1,17 @@
+#define Kriss_Magazines magazines[] = {\
+	"DZE_Mag_33Rnd_45ACP_KRISS"\
+};
+
+#define Kriss_SD_Magazines magazines[] = {\
+	"DZE_Mag_33Rnd_45ACP_KRISSSD"\
+};
+
 class DZE_Wep_Kriss: DZE_Wep_MP5 {
 	displayName = "$STR_DZ_WPN_KRISS_NAME";
 	descriptionShort = "$STR_DZ_WPN_KRISS_DESC";
 	model = "\RH_smg\RH_kriss.p3d";
 	picture = "\RH_smg\inv\kriss.paa";
-	magazines[] = {"33Rnd_45ACP_KRISS"};
+	Kriss_Magazines
 	handAnim[] = {"OFP2_ManSkeleton","\RH_smg\Anim\NORRN_RH_Kris1.rtm"};
 	reloadMagazineSound[] = {"\RH_smg\Sound\kriss_reload.wss",0.056234,1,25};
 	modes[] = {"Single","FullAuto"};
@@ -106,7 +114,7 @@ class DZE_Wep_Kriss_SD: DZE_Wep_MP5_SD {
 	picture = "\RH_smg\inv\krisssd.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_smg\Anim\NORRN_RH_Kris1.rtm"};
 	reloadMagazineSound[] = {"\RH_smg\Sound\kriss_reload.wss",0.056234,1,25};
-	magazines[] = {"33Rnd_45ACP_KRISSSD"};
+	Kriss_SD_Magazines
 	fireLightDuration = 0.0;
 	fireLightIntensity = 0.0;
 	modes[] = {"Single","FullAuto"};
@@ -211,3 +219,6 @@ class DZE_Wep_Kriss_Holo_SD: DZE_Wep_Kriss_SD {
 		};
 	};
 };
+
+#undef Kriss_Magazines
+#undef Kriss_SD_Magazines

@@ -1,3 +1,14 @@
+#define AK74_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_545x39_AK",\
+	"DZE_Mag_60Rnd_545x39_AK_Taped",\
+	"DZE_Mag_75Rnd_545x39_RPK"\
+};
+
+#define AK74_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_545x39_AKSD",\
+	"DZE_Mag_60Rnd_545x39_AKSD_Taped"\
+};
+
 /* Kobra */
 
 class DZE_Wep_AK74_Kobra : AK_74 {
@@ -6,12 +17,7 @@ class DZE_Wep_AK74_Kobra : AK_74 {
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_kobra_ca.paa";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK74_Magazines
 
 	class Attachments {
 		DZE_Item_Att_GP25 = "DZE_Wep_AK74_GL_Kobra";
@@ -32,11 +38,7 @@ class DZE_Wep_AK74_Kobra_SD : AKS_74_UN_kobra {
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_kobra_sd_ca.paa";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AKSD,
-		60Rnd_545x39_AKSD_Taped
-	};
+	AK74_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_GP25 = "DZE_Wep_AK74_GL_Kobra_SD";
@@ -469,12 +471,7 @@ class DZE_Wep_AKS74: AKS_74 {
 	displayName = "$STR_DZ_WPN_AKS74_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK74_Magazines
 	class Attachments {
 		DZE_Item_Att_Kobra = "DZE_Wep_AKS74_Kobra";
 		DZE_Item_Att_PSO1 = "DZE_Wep_AKS74_PSO1";
@@ -490,12 +487,7 @@ class DZE_Wep_AKS74_Kobra: AKS_74_kobra {
 	displayName = "$STR_DZ_WPN_AKS74_KOBRA_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK74_Magazines
 
 	class Attachments {};
 
@@ -512,12 +504,7 @@ class DZE_Wep_AKS74_PSO1: AKS_74_pso {
 	displayName = "$STR_DZ_WPN_AKS74_PSO1_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK74_Magazines
 
 	class Attachments {};
 
@@ -534,12 +521,7 @@ class DZE_Wep_AKS74_NSPU: AKS_74_NSPU {
 	displayName = "$STR_DZ_WPN_AKS74_NSPU_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK74_Magazines
 
 	class Attachments {};
 
@@ -556,12 +538,7 @@ class DZE_Wep_AKS74_TWS: AKS_74_GOSHAWK {
 	displayName = "$STR_DZ_WPN_AKS74_TWS_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK74_Magazines
 
 	class Attachments {};
 
@@ -572,3 +549,6 @@ class DZE_Wep_AKS74_TWS: AKS_74_GOSHAWK {
 		};
 	};
 };
+
+#undef AK74_Magazines
+#undef AK74_SD_Magazines

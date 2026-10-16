@@ -1,3 +1,11 @@
+#define PDR_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
 class DZE_Wep_PDR: M4A1 {
 	displayName = "$STR_DZ_WPN_PDR_NAME";
 	model = "\RH_smg\RH_pdr.p3d";
@@ -6,14 +14,7 @@ class DZE_Wep_PDR: M4A1 {
 	reloadMagazineSound[] = {"\RH_smg\sound\MP5_Reload.wss",0.056234,1,25};
 	modes[] = {"Single","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	PDR_Magazines
 
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_primary_3outof10";
@@ -85,3 +86,5 @@ class DZE_Wep_PDR_Holo: DZE_Wep_PDR {
 		};
 	};
 };
+
+#undef PDR_Magazines

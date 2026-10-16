@@ -1,3 +1,7 @@
+#define G3_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_G3"\
+};
+
 #define G3_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
 class OpticsModes {\
 	class ACOG {\
@@ -24,7 +28,7 @@ class DZE_Wep_G3: DZE_Wep_FNFAL {
 	model = "\z\addons\dayz_epoch_w\g3\h4g3.p3d";
 	picture	= "\z\addons\dayz_epoch_w\g3\data\w_g3_ca.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
-	magazines[] = {20Rnd_762x51_G3};
+	G3_Magazines
 	fireLightDuration = 0.000;
 	fireLightIntensity = 0.000;
 	drySound[] = {"Ca\sounds\Weapons\rifles\dry",db-50,1,10};
@@ -181,3 +185,5 @@ class DZE_Wep_G3_SG1_Bipod: DZE_Wep_G3_SG1 {
 };
 
 #undef G3_ACOG
+
+#undef G3_Magazines

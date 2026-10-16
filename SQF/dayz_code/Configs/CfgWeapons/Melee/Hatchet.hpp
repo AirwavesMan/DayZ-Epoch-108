@@ -5,7 +5,7 @@ class DZE_Melee_Hatchet : DZE_Melee_Weapon_Base {
 	model = "\dayz_weapons\models\Hatchet_weaponized";
 	picture = "\dayz_equip\textures\equip_hatchet_CA.paa";
 	droppeditem = "DZE_Tool_Hatchet";
-	magazines[] = {"Hatchet_Swing"};	
+	magazines[] = {"DZE_Mag_Melee_Hatchet"};
 	
 	class ItemActions {
 		class Toolbelt {
@@ -18,7 +18,7 @@ class DZE_Melee_Hatchet : DZE_Melee_Weapon_Base {
 		class Drop {
 			text = "$STR_ACTIONS_DROP";
 			script = "spawn player_dropWeapon;";
-			use[] = {"Hatchet_Swing"};	
+			use[] = {"DZE_Mag_Melee_Hatchet"};
 		};
 	};
 	

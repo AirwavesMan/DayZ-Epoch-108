@@ -1,3 +1,7 @@
+#define SVU_Magazines magazines[] = {\
+	"DZE_Mag_10Rnd_762x54_SVD"\
+};
+
 class DZE_Wep_SVU_PSO1: DZE_Wep_SVD_PSO1 {
 	displayName = "$STR_DZ_WPN_SVU_NAME";
 	model = "\RH_aks\RH_svu.p3d";
@@ -5,7 +9,7 @@ class DZE_Wep_SVU_PSO1: DZE_Wep_SVD_PSO1 {
 	handAnim[] = {"OFP2_ManSkeleton","\CA\weapons\Data\Anim\Bizon.rtm"};
 	begin1[] = {"\RH_aks\Sound\SVU.wss",1.778279,1,1200};
 	soundBegin[] = {"begin1",1};
-	magazines[] = {"10Rnd_762x54_SVD"};
+	SVU_Magazines
 	class ItemActions {};
 	class Attachments {};
 
@@ -29,3 +33,5 @@ class DZE_Wep_SVU_PSO1: DZE_Wep_SVD_PSO1 {
 		};
 	};
 };
+
+#undef SVU_Magazines

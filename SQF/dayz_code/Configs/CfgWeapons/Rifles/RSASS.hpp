@@ -1,3 +1,11 @@
+#define RSASS_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_RSASS"\
+};
+
+#define RSASS_SD_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_RSASS_SD"\
+};
+
 class DZE_Wep_RSASS_BASE: DMR {
 	scope = 0;
 	picture = "\ca\weapons_E\Data\icons\m110_tws_CA.paa";
@@ -27,7 +35,7 @@ class DZE_Wep_RSASS_BASE: DMR {
 	reloadMagazineSound[] = {"Ca\Sounds_E\Weapons_E\M110\M110_reload",1,1,100};
 	reloadTime = 2;
 	modes[] = {"Single"};
-	magazines[] = {"20Rnd_762x51_RSASS"};
+	RSASS_Magazines
 	irDistance = 100;
 	class Library {
 		libTextDesc = "Sniper Rifle<br/>Caliber 7.62x51mm NATO<br/><br/>The Remington Semi Automatic Sniper System is a gas-operated semi-automatic sniper rifle with a chambering for 7.62x51mm. It is produced by Remington Arms in cooperation with JP Enterprises.";
@@ -86,7 +94,7 @@ class DZE_Wep_RSASS_BASE: DMR {
 	};
 };
 class DZE_Wep_RSASS_SD_BASE: DZE_Wep_RSASS_BASE {
-	magazines[] = {"20Rnd_762x51_RSASS_SD"};
+	RSASS_SD_Magazines
 	class Single: Single {
 		begin1[] = {"\dayz_epoch_c\sounds\weapons\rsass_sd_shot",2.51189,1,50};
 		soundBegin[] = {"begin1",1};
@@ -222,3 +230,6 @@ class DZE_Wep_RSASS_TWS_SD: DZE_Wep_RSASS_SD_BASE {
 		};
 	};
 };
+
+#undef RSASS_Magazines
+#undef RSASS_SD_Magazines

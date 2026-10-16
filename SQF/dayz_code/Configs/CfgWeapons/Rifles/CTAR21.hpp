@@ -1,3 +1,11 @@
+#define CTAR21_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
 class DZE_Wep_CTAR21: M4A1 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_CTAR21_NAME";
@@ -7,14 +15,7 @@ class DZE_Wep_CTAR21: M4A1 {
 	reloadMagazineSound[] = {"\RH_hk416\sound\ctar21_Reload.wss",0.056234,1,20};
 	modes[] = {"Single","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	CTAR21_Magazines
 
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_primary_3outof10";
@@ -115,3 +116,5 @@ class DZE_Wep_CTAR21_ACOG: DZE_Wep_CTAR21 {
 		};
 	};
 };
+
+#undef CTAR21_Magazines

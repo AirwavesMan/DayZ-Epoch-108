@@ -1,3 +1,7 @@
+#define Mosin_Magazines magazines[] = {\
+	"DZE_Mag_5Rnd_762x54_Mosin"\
+};
+
 #define MOSIN_FLASHLIGHT class FlashLight {\
 	position = "fl_start";\
 	direction = "fl_dir";\
@@ -33,7 +37,7 @@ class DZE_Wep_Mosin_Base : Rifle {
 	distanceZoomMin = 300;
 	distanceZoomMax = 300;
 
-	magazines[] = {5Rnd_762x54_Mosin};
+	Mosin_Magazines
 
 	//recoil = "Mosin_NagantRecoil";
 	//recoilProne = "Mosin_NagantRecoilProne";
@@ -350,3 +354,5 @@ class DZE_Wep_Mosin_PU_Belt_MFL :  DZE_Wep_Mosin_PU_MFL {
 #undef MOSIN_FLASHLIGHT
 #undef MOSIN_MFLASHLIGHT
 #undef MOSIN_BELT
+
+#undef Mosin_Magazines

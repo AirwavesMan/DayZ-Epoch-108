@@ -1,3 +1,26 @@
+#define XM8_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
+#define XM8_SAW_Magazines magazines[] = {\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
+#define XM8_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_G36SD",\
+	"DZE_Mag_30Rnd_556x45_StanagSD",\
+	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
+	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+};
+
 class m8_carbine;
 class DZE_Wep_XM8: m8_carbine {
 	scope = 2;
@@ -8,14 +31,7 @@ class DZE_Wep_XM8: m8_carbine {
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
 	handAnim[] = {"OFP2_ManSkeleton","\Ca\weapons\data\Anim\AK.rtm"};
 
-	magazines[] =
-	{
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	XM8_Magazines
 
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_primary_3outof10";
@@ -90,14 +106,7 @@ class DZE_Wep_XM8_GL: m8_carbineGL {
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
 	handAnim[] = {"OFP2_ManSkeleton","\CA\weapons2\Data\Anim\XM8GL.rtm"};
 
-	magazines[] =
-	{
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	XM8_Magazines
 
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_primary_3outof10";
@@ -164,14 +173,7 @@ class DZE_Wep_XM8_Compact: m8_compact {
 	picture = "\RH_mgswp\inv\xm8c.paa";
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
 
-	magazines[] =
-	{
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	XM8_Magazines
 
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_primary_3outof10";
@@ -252,14 +254,7 @@ class DZE_Wep_XM8_Sharpsh: m8_sharpshooter {
 	picture = "\RH_mgswp\inv\xm8sh.paa";
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
 
-	magazines[] =
-	{
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	XM8_Magazines
 
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_primary_3outof10";
@@ -326,14 +321,7 @@ class DZE_Wep_XM8_SAW: m8_SAW {
 	picture = "\RH_mgswp\inv\xm8saw.paa";
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
 
-	magazines[] =
-	{
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_G36,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	XM8_SAW_Magazines
 
 	modes[] = {"FullAuto"};
 
@@ -391,13 +379,7 @@ class DZE_Wep_XM8_SD: DZE_Wep_XM8 {
 		};
 	};
 
-	magazines[] =
-	{
-		30Rnd_556x45_G36SD,
-		30Rnd_556x45_StanagSD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	XM8_SD_Magazines
 
 	class FlashLight {
 		position = "flash dir";
@@ -456,3 +438,21 @@ class DZE_Wep_XM8_SD: DZE_Wep_XM8 {
 		maxRangeProbab = 0.05;
 	};
 };
+
+class m8_tws;
+class DZE_Wep_XM8_TWS: m8_tws {
+	displayName = "$STR_DZ_WPN_XM8_TWS_NAME";
+	descriptionShort = "$STR_DZ_WPN_XM8_TWS_DESC";
+	XM8_Magazines
+};
+
+class m8_tws_sd;
+class DZE_Wep_XM8_TWS_SD: m8_tws_sd {
+	displayName = "$STR_DZ_WPN_XM8_TWS_SD_NAME";
+	descriptionShort = "$STR_DZ_WPN_XM8_TWS_SD_DESC";
+	XM8_SD_Magazines
+};
+
+#undef XM8_Magazines
+#undef XM8_SD_Magazines
+#undef XM8_SAW_Magazines

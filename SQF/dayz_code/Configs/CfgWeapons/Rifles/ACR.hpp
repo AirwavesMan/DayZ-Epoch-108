@@ -120,7 +120,7 @@ class DZE_Wep_ACR_DZ_BASE: M4A1 {
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_iron.paa";
 	model = "\fhq_remington\acr\acr_wdl_iron.p3d";
 	ACR_FLASHLIGHT;
-	magazines[] = {"ACR_30Rnd_680x43"};
+	magazines[] = {"DZE_Mag_ACR_30Rnd_680x43"};
 	class Library {
 		libTextDesc = "Remington ACR";
 	};
@@ -178,7 +178,7 @@ class DZE_Wep_ACR_SD_DZ_BASE: M4A1_AIM_SD_camo {
 	model = "\fhq_remington\acr\acr_wdl_iron_sd.p3d";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_iron_sd.paa";
 	ACR_FLASHLIGHT;
-	magazines[] = {"ACR_30Rnd_680x43_SD"};
+	magazines[] = {"DZE_Mag_ACR_30Rnd_680x43_SD"};
 	fireLightDuration = 0;
 	fireLightIntensity = 0;
 	class Library {

@@ -1,15 +1,16 @@
+#define RPK74_Magazines magazines[] = {\
+	"DZE_Mag_75Rnd_545x39_RPK",\
+	"DZE_Mag_60Rnd_545x39_AK_Taped",\
+	"DZE_Mag_30Rnd_545x39_AK"\
+};
+
 class RPK_74;
 class DZE_Wep_RPK74_Kobra : RPK_74 {
 	displayName = "$STR_DZ_WPN_RPK74_KOBRA_NAME";
 	model = "z\addons\dayz_communityweapons\rpk74\rpk74_kobra.p3d";
 	picture = "\z\addons\dayz_communityweapons\rpk74\data\w_rpk74_kobra_ca.paa";
 
-	magazines[] =
-	{
-		75Rnd_545x39_RPK,
-		60Rnd_545x39_AK_Taped,
-		30Rnd_545x39_AK
-	};
+	RPK74_Magazines
 
 	modes[] = {FullAuto,Single};
 
@@ -95,3 +96,5 @@ class DZE_Wep_RPK74_PSO1 : DZE_Wep_RPK74_Kobra {
 		};
 	};
 };
+
+#undef RPK74_Magazines

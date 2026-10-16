@@ -1,3 +1,8 @@
+#define SteyrAug_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Aug",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag"\
+};
+
 #define Steyr_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
 class OpticsModes {\
 	class ACOG {\
@@ -31,7 +36,7 @@ class DZE_Wep_SteyrAug_A3_Base: Rifle {
 	handAnim[] = {"OFP2_ManSkeleton","\MIDF_Weapons\data\anim\A3_fgrip.rtm"};
 	reloadMagazineSound[] = {"\MIDF_Weapons\sound\auga3_reload.wss",1.77828,1,20};
 	drySound[] = {"\ca\Weapons\Data\Sound\G36_dry_v1",0.01,1};
-	magazines[] = {30Rnd_556x45_Aug,100Rnd_556x45_BetaCMag};
+	SteyrAug_Magazines
 	modes[] = {"Single","FullAuto"};
 
 	class Single: Mode_SemiAuto {
@@ -356,3 +361,5 @@ class DZE_Wep_SteyrAug_A3_Holo_GL_Blue: DZE_Wep_SteyrAug_A3_Holo_GL_Green {
 };
 
 #undef Steyr_ACOG
+
+#undef SteyrAug_Magazines

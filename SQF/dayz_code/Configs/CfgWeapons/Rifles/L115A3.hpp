@@ -1,10 +1,14 @@
+#define L115A3_Magazines magazines[] = {\
+	"DZE_Mag_5Rnd_86x70_L115A1"\
+};
+
 class DZE_Wep_L115A3_Base : Rifle {
 	scope = 2;
 	descriptionShort = "$STR_DZ_WPN_L115A3_DESC";
 	modelOptics = "\ca\Weapons_baf\LRR_optic";
 	weaponInfoType = "RscWeaponZeroing";
 
-	magazines[] = {5Rnd_86x70_L115A1};
+	L115A3_Magazines
 
 	handAnim[] = {"OFP2_ManSkeleton","\Ca\weapons\data\Anim\M24.rtm"};
 
@@ -54,3 +58,5 @@ class DZE_Wep_L115A3_2 : DZE_Wep_L115A3 {
     model = "\ca\weapons_BAF\LRR_scoped_w_BAF";
 	picture = "\dayz_epoch_c\icons\weapons\L115Green.paa";
 };
+
+#undef L115A3_Magazines

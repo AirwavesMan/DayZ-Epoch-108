@@ -5,7 +5,7 @@ class DZE_Wep_DesertEagle: DZE_Wep_Colt_Python {
 	model = "\z\addons\dayz_epoch_w\deagle\h4_deagle";
 	modelOptics	= "-";
 	picture	= "\z\addons\dayz_epoch_w\deagle\data\w_deagle_CA.paa";
-	magazines[]	= {7Rnd_50AE_Deagle};
+	magazines[]	= {DZE_Mag_7Rnd_50AE_Deagle};
 	begin1[] = {"rh_de\sound\desert_eagle_shot", db0, 1, 1000};
 	begin2[] = {"rh_de\sound\desert_eagle_shot1", db0, 1, 1000};
 	soundBegin[] = {begin1,0.5, begin2,0.5};

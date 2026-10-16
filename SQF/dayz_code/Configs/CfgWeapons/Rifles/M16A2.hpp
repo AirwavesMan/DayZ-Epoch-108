@@ -1,13 +1,14 @@
+#define M16A2_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
 //no attachments on either of the M16A2s.
 class DZE_Wep_M16A2 : M16A2 {
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M16A2_Magazines
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_M16A2_GL";
 	};
@@ -15,14 +16,7 @@ class DZE_Wep_M16A2 : M16A2 {
 
 class M16A2GL;
 class DZE_Wep_M16A2_GL : M16A2GL {
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M16A2_Magazines
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -47,16 +41,10 @@ class DZE_Wep_M16A2_Rusty : M16A2 {
 		scale[] = {1, 1, 0.5};
 		brightness = 0.1;
 	};
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M16A2_Magazines
 	class Library {
 		libTextDesc = "This M16 rifle is in a very bad shape.";
 	};
 };
 
+#undef M16A2_Magazines

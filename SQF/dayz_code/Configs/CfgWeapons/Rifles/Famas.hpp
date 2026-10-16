@@ -1,3 +1,18 @@
+#define Famas_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
+#define Famas_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_StanagSD",\
+	"DZE_Mag_30Rnd_556x45_G36SD",\
+	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
+	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+};
+
 class DZE_Wep_Famas: M4A1 {
 	displayName = "$STR_DZ_WPN_FAMAS_NAME";
 	descriptionShort = "$STR_DZ_WPN_CZ_805A_DESC";
@@ -31,14 +46,7 @@ class DZE_Wep_Famas: M4A1 {
 		maxRangeProbab = 0.05;
 	};
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	Famas_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_Famas_CCO";
@@ -116,13 +124,7 @@ class DZE_Wep_Famas_SD: M4A1_AIM_SD_camo {
 		maxRangeProbab = 0.05;
 	};
 
-	magazines[] =
-	{
-		30Rnd_556x45_StanagSD,
-		30Rnd_556x45_G36SD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	Famas_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_Famas_CCO_SD";
@@ -175,3 +177,5 @@ class DZE_Wep_Famas_Holo_SD: DZE_Wep_Famas_SD {
 	};
 };
 
+#undef Famas_Magazines
+#undef Famas_SD_Magazines

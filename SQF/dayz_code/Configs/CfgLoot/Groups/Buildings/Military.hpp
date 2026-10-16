@@ -163,7 +163,7 @@ MilitaryCZ[] =
 
 	//Other
 	{Loot_MAGAZINE,		3,		DZE_Item_Food_MRE},
-	{Loot_MAGAZINE,		1,		MAAWS_HEAT}, // MAAWS added exclusively to CZ group. They should be fairly rare.
+	{Loot_MAGAZINE,		1,		DZE_Mag_L_MAAWS_HEAT}, // MAAWS added exclusively to CZ group. They should be fairly rare.
 	{Loot_PILE,			15,		AmmoCZ, 1, 4},
 	{Loot_GROUP,		6,		AttachmentsCZ},
 	{Loot_PILE,			10,		MedicalLow, 1, 2},
@@ -181,7 +181,7 @@ MilitarySmallCZ[] =
 	{Loot_GROUP,		5,		ToolsMilitary},
 	{Loot_GROUP,		3,		militaryclothes},
 	{Loot_MAGAZINE,		1,		DZE_Item_Expl_PipeBomb},
-	{Loot_MAGAZINE,		1,		MAAWS_HEAT},
+	{Loot_MAGAZINE,		1,		DZE_Mag_L_MAAWS_HEAT},
 	{Loot_GROUP,		30,		AmmoCZ},
 	{Loot_GROUP,		15,		AttachmentsCZ},
 	{Loot_GROUP,		10,		MedicalLow},

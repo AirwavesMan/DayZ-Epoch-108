@@ -9,7 +9,7 @@ class WoodenArrowF: WeaponHolderBase {
 	destrType = "DestructNo";
 
 	class eventHandlers {
-		init = "[(_this select 0),'cfgMagazines','1Rnd_Arrow_Wood'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
+		init = "[(_this select 0),'cfgMagazines','DZE_Mag_1Rnd_Arrow_Wood'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
 	};
 };
 class WeaponHolder_ItemCrowbar: WeaponHolderBase {

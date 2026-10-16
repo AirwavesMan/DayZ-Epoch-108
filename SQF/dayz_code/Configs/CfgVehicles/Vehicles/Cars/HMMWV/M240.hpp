@@ -52,7 +52,7 @@ class DZE_Veh_HMMWV_M240_Woodland: DZE_HMMWV_Base {
 		class MainTurret: MainTurret {
 			gunnerAction = "HMMWV_Gunner04";
 			weapons[] = {"M240_veh"};
-			magazines[] = {"100Rnd_762x51_M240","100Rnd_762x51_M240","100Rnd_762x51_M240","100Rnd_762x51_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 			soundServo[] = {"\ca\wheeled\Data\Sound\servo3",0.0001,1.1};
 			castGunnerShadow = 1;
 			class HitPoints: HitPoints {

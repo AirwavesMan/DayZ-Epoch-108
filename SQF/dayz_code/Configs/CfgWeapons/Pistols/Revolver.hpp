@@ -1,11 +1,11 @@
 class revolver_EP1;
 class DZE_Wep_Revolver: revolver_EP1 {
-	magazines[] = {6Rnd_45ACP};
+	magazines[] = {DZE_Mag_6Rnd_45ACP};
 };
 
 class revolver_gold_EP1;
 class DZE_Wep_Revolver_Gold: revolver_gold_EP1 {
-	magazines[] = {6Rnd_45ACP};
+	magazines[] = {DZE_Mag_6Rnd_45ACP};
 };
 
 class DZE_Wep_Colt_Anaconda: Pistol {
@@ -30,7 +30,7 @@ class DZE_Wep_Colt_Anaconda: Pistol {
 	soundBegin[] = {"begin1",1};
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_de\sound\bullreload.wss",0.1,1,20};
-	magazines[] = {"6Rnd_44Magnum"};
+	magazines[] = {"DZE_Mag_6Rnd_44Magnum"};
 	dispersion = 0.0085;
 	ffCount = 1;
 	reloadTime = 0.2;
@@ -61,7 +61,7 @@ class DZE_Wep_Colt_Python: DZE_Wep_Colt_Anaconda {
 	recoil = "ColtPython_Recoil";
 	begin1[] = {"\RH_de\sound\python.wss",0.794328,1,1000};
 	soundBegin[] = {"begin1",1};
-	magazines[] = {"6Rnd_357Magnum"};
+	magazines[] = {"DZE_Mag_6Rnd_357Magnum"};
 };
 
 class DZE_Wep_Colt_Revolver: DZE_Wep_Revolver {

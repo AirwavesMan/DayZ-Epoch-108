@@ -377,7 +377,7 @@ class DZE_Veh_SUV_Armored_PKT: DZE_Veh_SUV_Armored_M134 {
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			weapons[] = {"PKTBC"};
-			magazines[] = {"100Rnd_762x54_PK","100Rnd_762x54_PK","100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK"};
 		};
 	};
 

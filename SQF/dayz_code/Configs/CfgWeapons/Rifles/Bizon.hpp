@@ -1,3 +1,11 @@
+#define Bizon_Magazines magazines[] = {\
+	"DZE_Mag_64Rnd_9x19_Bizon"\
+};
+
+#define Bizon_SD_Magazines magazines[] = {\
+	"DZE_Mag_64Rnd_9x19_SD_Bizon"\
+};
+
 class bizon;
 class DZE_Wep_Bizon : bizon {
 	displayName = "$STR_DZ_WPN_BIZON_NAME";
@@ -5,10 +13,7 @@ class DZE_Wep_Bizon : bizon {
 	picture = "\rh_aks\inv\bizon.paa";
 	weaponInfoType = "RscWeaponZeroing";
 
-	magazines[] =
-	{
-		64Rnd_9x19_Bizon
-	};
+	Bizon_Magazines
 
 	discreteDistance[] = {50,100,150};
 	discreteDistanceInitIndex = 1;
@@ -43,10 +48,7 @@ class DZE_Wep_Bizon_SD : bizon_silenced {
 	picture = "\rh_aks\inv\bizonsd.paa";
 	weaponInfoType = "RscWeaponZeroing";
 
-	magazines[] =
-	{
-		64Rnd_9x19_SD_Bizon
-	};
+	Bizon_SD_Magazines
 
 	discreteDistance[] = {50,100,150};
 	discreteDistanceInitIndex = 1;
@@ -81,3 +83,6 @@ class DZE_Wep_Bizon_Kobra_SD : DZE_Wep_Bizon_SD {
 		};
 	};
 };
+
+#undef Bizon_Magazines
+#undef Bizon_SD_Magazines

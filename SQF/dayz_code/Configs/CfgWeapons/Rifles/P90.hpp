@@ -1,9 +1,17 @@
+#define P90_Magazines magazines[] = {\
+	"DZE_Mag_50Rnd_57x28_P90"\
+};
+
+#define P90_SD_Magazines magazines[] = {\
+	"DZE_Mag_50Rnd_57x28_P90SD"\
+};
+
 class DZE_Wep_P90: DZE_Wep_MP5 {
 	displayName = "$STR_DZ_WPN_P90_NAME";
 	descriptionShort = "$STR_DZ_WPN_P90_DESC";
 	model = "\RH_smg\RH_p90.p3d";
 	picture = "\RH_smg\inv\p90.paa";
-	magazines[] = {"50Rnd_57x28_P90"};
+	P90_Magazines
 	handAnim[] = {"OFP2_ManSkeleton","\RH_smg\Anim\NORRN_RH_p90.rtm"};
 	reloadMagazineSound[] = {"\RH_smg\sound\p90_Reload.wss",0.056234,1,25};
 	modes[] = {"Single","FullAuto"};
@@ -100,7 +108,7 @@ class DZE_Wep_P90_SD: DZE_Wep_MP5_SD {
 	picture = "\RH_smg\inv\P90sd.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_smg\Anim\NORRN_RH_p90.rtm"};
 	reloadMagazineSound[] = {"\RH_smg\sound\p90_Reload.wss",0.056234,1,25};
-	magazines[] = {"50Rnd_57x28_P90SD"};
+	P90_SD_Magazines
 	fireLightDuration = 0.0;
 	fireLightIntensity = 0.0;
 	modes[] = {"Single","FullAuto"};
@@ -199,3 +207,6 @@ class DZE_Wep_P90_Holo_SD: DZE_Wep_P90_SD {
 		};
 	};
 };
+
+#undef P90_Magazines
+#undef P90_SD_Magazines

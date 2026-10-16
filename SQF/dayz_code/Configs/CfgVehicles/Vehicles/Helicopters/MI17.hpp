@@ -30,12 +30,12 @@ class DZE_Veh_Mi17: Mi17_base	 {
 	class Turrets: Turrets  {
 		class MainTurret: MainTurret  {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 		class BackTurret: BackTurret {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 	};
@@ -93,12 +93,12 @@ class DZE_Veh_Mi17_TK: Mi17_base  {
 	class Turrets: Turrets  {
 		class MainTurret: MainTurret  {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 		class BackTurret: BackTurret {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 	};
@@ -156,12 +156,12 @@ class DZE_Veh_Mi17_UN: Mi17_base  {
 	class Turrets: Turrets  {
 		class MainTurret: MainTurret  {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 		class BackTurret: BackTurret {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 	};
@@ -219,12 +219,12 @@ class DZE_Veh_Mi17_CDF: Mi17_base {
 	class Turrets: Turrets  {
 		class MainTurret: MainTurret  {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 		class BackTurret: BackTurret {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 	};
@@ -307,7 +307,7 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 			minTurn = 20;
 			maxTurn = 155;
 			initTurn = 80;
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 
@@ -325,7 +325,7 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 			minElev = -34;
 			maxElev = 10;
 			initElev = 0;
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 		};
 
@@ -354,7 +354,7 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 			weapons[] = {PKT_3};
 			primaryGunner = 0;
 			commanding = -1;
-			magazines[] = {"100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
 
 			// endpoint of the gun

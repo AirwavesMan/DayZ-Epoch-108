@@ -48,7 +48,7 @@ class DZE_Veh_AW159_M240: AW159_Lynx_BAF {
 			discreteDistanceInitIndex = 1;
 			weapons[] = {"M240BC_veh"};
 			soundServo[] = {"\ca\sounds\vehicles\servos\turret-1",0.01,1.0,30};
-			magazines[] = {"100Rnd_762x51_M240","100Rnd_762x51_M240","100Rnd_762x51_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 			inGunnerMayFire = 1;
 			gunnerOpticsEffect[] = {};
 			class OpticsIn {

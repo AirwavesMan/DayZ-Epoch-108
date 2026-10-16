@@ -22,14 +22,6 @@ class BAF_AS50_TWS
 {
 	weight = 19;
 };
-class BAF_LRR_scoped
-{
-	weight = 6.9;
-};
-class BAF_LRR_scoped_W
-{
-	weight = 6.9;
-};
 class DZE_Wep_L115A3 {
 	weight = 6.9;
 };

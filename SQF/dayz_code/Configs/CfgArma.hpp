@@ -493,7 +493,7 @@ class CfgSurvival {
 		class Default {
 			RandomMagazines = 3;
 			//weapons[] = {"Makarov"};
-			//GuaranteedMagazines[] = {"DZE_Item_Medi_Bandage","8Rnd_9x18_Makarov","8Rnd_9x18_Makarov","DZE_Item_Flares_RoadFlare"};
+			//GuaranteedMagazines[] = {"DZE_Item_Medi_Bandage","DZE_Mag_8Rnd_9x18_Makarov","DZE_Mag_8Rnd_9x18_Makarov","DZE_Item_Flares_RoadFlare"};
 			GuaranteedMagazines[] = {"DZE_Item_Medi_Bandage","DZE_Item_Flares_RoadFlare"};
 			RandomPossibilitieMagazines[] = {"DZE_Item_Medi_Bandage","DZE_Item_Medi_Painkiller"};
 			backpackWeapon = "";

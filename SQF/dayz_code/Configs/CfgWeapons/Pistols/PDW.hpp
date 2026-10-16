@@ -28,7 +28,7 @@ class DZE_Wep_PDW : UZI_EP1 {
 		maxRangeProbab = 0.02;
 	};
 
-	magazines[] = {"30Rnd_9x19_UZI"};
+	magazines[] = {"DZE_Mag_30Rnd_9x19_UZI"};
 
 	class Attachments {
 		DZE_Item_Att_Sup9 = "DZE_Wep_PDW_SD";
@@ -65,7 +65,7 @@ class DZE_Wep_PDW_SD : UZI_SD_EP1 {
 		maxRangeProbab = 0.02;
 	};
 
-	magazines[] = {"30Rnd_9x19_UZI_SD"};
+	magazines[] = {"DZE_Mag_30Rnd_9x19_UZI_SD"};
 
 	class ItemActions {
 		class RemoveSuppressor {

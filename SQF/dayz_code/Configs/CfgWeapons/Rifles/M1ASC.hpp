@@ -1,3 +1,7 @@
+#define M1ASC_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_DMR"\
+};
+
 #define M1A_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
 class OpticsModes {\
 	class ACOG {\
@@ -37,6 +41,8 @@ class DZE_Wep_M1A_SC16_BL: M14_EP1 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_M1ASC16_NAME";
 	descriptionShort = "$STR_DZ_WPN_M1ASC16_DESC";
+	M1ASC_Magazines
+
 	model = "\RH_m14\RH_m1s.p3d";
 	picture = "\RH_m14\inv\m1s.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
@@ -180,6 +186,8 @@ class DZE_Wep_M1A_SC16_TAN: M14_EP1 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_M1ASC16_NAME";
 	descriptionShort = "$STR_DZ_WPN_M1ASC16_DESC";
+	M1ASC_Magazines
+
 	model = "\RH_m14\RH_m1st.p3d";
 	picture = "\RH_m14\inv\m1st.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
@@ -325,6 +333,8 @@ class DZE_Wep_M1A_SC2_BL: M14_EP1 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_M1ASC2_NAME";
 	descriptionShort = "$STR_DZ_WPN_M1ASC2_DESC";
+	M1ASC_Magazines
+
 	model = "\RH_m14\RH_sc2.p3d";
 	picture = "\RH_m14\inv\sc2.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
@@ -466,3 +476,5 @@ class DZE_Wep_M1A_SC2_BL_Sniper: DZE_Wep_M1A_SC2_BL {
 };
 
 #undef M1A_ACOG
+
+#undef M1ASC_Magazines

@@ -135,3 +135,5 @@ class Saiga12K;
 
 #include "Crossbow.hpp"
 #include "RedRyder.hpp"
+
+#include "GrenadeLauncher.hpp"

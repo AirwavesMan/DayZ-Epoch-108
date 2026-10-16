@@ -1,3 +1,11 @@
+#define UMP_Magazines magazines[] = {\
+	"DZE_Mag_25Rnd_45ACP_UMP"\
+};
+
+#define UMP_SD_Magazines magazines[] = {\
+	"DZE_Mag_25Rnd_45ACP_UMPSD"\
+};
+
 class DZE_Wep_UMP: MP5A5 {
 	displayName = "$STR_DZ_WPN_UMP_NAME";
 	descriptionShort = "$STR_DZ_WPN_UMP_DESC";
@@ -41,7 +49,7 @@ class DZE_Wep_UMP: MP5A5 {
 		maxRangeProbab = 0.05;
 	};
 
-	magazines[] = {"25Rnd_45ACP_UMP"};
+	UMP_Magazines
 
 	class Attachments {
 		DZE_Item_Att_Sup45 = "DZE_Wep_UMP_SD";
@@ -127,7 +135,7 @@ class DZE_Wep_UMP_SD: MP5SD {
 		maxRangeProbab = 0.05;
 	};
 
-	magazines[] = {"25Rnd_45ACP_UMPSD"};
+	UMP_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_UMP_CCO_SD";
@@ -179,3 +187,6 @@ class DZE_Wep_UMP_Holo_SD: DZE_Wep_UMP_SD {
 		};
 	};
 };
+
+#undef UMP_Magazines
+#undef UMP_SD_Magazines

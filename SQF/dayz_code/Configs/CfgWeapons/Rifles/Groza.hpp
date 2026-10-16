@@ -1,3 +1,19 @@
+#define Groza_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_9x39_Groza9"\
+};
+
+#define Groza_SD_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_9x39_Groza9SD"\
+};
+
+#define Groza1_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_762x39_Groza1"\
+};
+
+#define Groza1_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_762x39_Groza1SD"\
+};
+
 //Groza-9
 class DZE_Wep_Groza9: DZE_Wep_AKM {
 	scope = 2;
@@ -7,7 +23,7 @@ class DZE_Wep_Groza9: DZE_Wep_AKM {
 	picture = "\RH_aks\inv\oc14.paa";
 	reloadMagazineSound[] = {"\RH_aks\sound\oc14_reload.wss",0.056234,1,20};
 	modes[] = {"Single","FullAuto"};
-	magazines[] = {"20Rnd_9x39_Groza9"};
+	Groza_Magazines
 	distanceZoomMin = 110;
 	distanceZoomMax = 110;
 	handAnim[] = {"OFP2_ManSkeleton","\RH_aks\RH_oc14.rtm"};
@@ -114,7 +130,7 @@ class DZE_Wep_Groza9_SD: DZE_Wep_Groza9 {
 	fireLightIntensity = 0;
 	distanceZoomMin = 110;
 	distanceZoomMax = 110;
-	magazines[] = {"20Rnd_9x39_Groza9SD"};
+	Groza_SD_Magazines
 	handAnim[] = {"OFP2_ManSkeleton","\CA\weapons\Data\Anim\Bizon.rtm"};
 	modes[] = {"Single","FullAuto"};
 	class Single: Single {
@@ -180,7 +196,7 @@ class DZE_Wep_Groza1: DZE_Wep_AKM {
 	reloadMagazineSound[] = {"\RH_aks\sound\oc14_reload.wss",0.056234,1,20};
 	handAnim[] = {"OFP2_ManSkeleton","\CA\weapons\Data\Anim\Bizon.rtm"};
 	modes[] = {"Single","FullAuto"};
-	magazines[] = {"30Rnd_762x39_Groza1"};
+	Groza1_Magazines
 	distanceZoomMin = 322;
 	distanceZoomMax = 322;
 
@@ -265,7 +281,7 @@ class DZE_Wep_Groza1_SD: DZE_Wep_Groza1 {
 	distanceZoomMax = 110;
 	reloadMagazineSound[] = {"\RH_aks\sound\oc14_reload.wss",0.056234,1,20};
 	modes[] = {"Single","FullAuto"};
-	magazines[] = {"30Rnd_762x39_Groza1SD"};
+	Groza1_SD_Magazines
 
 	class Single: Single {
 		begin1[] = {"\RH_aks\sound\gr1sd.wss",0.562341,1,50};
@@ -336,3 +352,8 @@ class DZE_Wep_Groza1_Sniper_SD: DZE_Wep_Groza1_SD {
 
 	class ItemActions {};
 };
+
+#undef Groza_Magazines
+#undef Groza_SD_Magazines
+#undef Groza1_Magazines
+#undef Groza1_SD_Magazines

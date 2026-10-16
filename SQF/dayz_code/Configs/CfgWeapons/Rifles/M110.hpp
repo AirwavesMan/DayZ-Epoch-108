@@ -1,7 +1,14 @@
+#define M110_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_B_SCAR"\
+};
+
 class M110_NVG_EP1;
 class DZE_Wep_M110_NV: M110_NVG_EP1 {
 	displayName = "$STR_DZ_WPN_M110_NV_NAME";
 	descriptionShort = "$STR_DZ_WPN_M110_NV_DESC";
+
+	M110_Magazines
+
 	class OpticsModes {
 		class HTWS {
 			useModelOptics = "true";
@@ -25,3 +32,12 @@ class DZE_Wep_M110_NV: M110_NVG_EP1 {
 		};
 	};
 };
+
+class M110_TWS_EP1;
+class DZE_Wep_M110_TWS: M110_TWS_EP1 {
+	displayName = "$STR_DZ_WPN_M110_TWS_NAME";
+	descriptionShort = "$STR_DZ_WPN_M110_TWS_DESC";
+	M110_Magazines
+};
+
+#undef M110_Magazines

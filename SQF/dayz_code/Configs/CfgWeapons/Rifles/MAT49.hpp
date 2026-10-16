@@ -1,10 +1,14 @@
+#define MAT49_Magazines magazines[] = {\
+	"DZE_Mag_32Rnd_9x19_MAT49"\
+};
+
 class DZE_Wep_MAT49: MP5A5 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_MAT49_NAME";
 	descriptionShort = "$STR_DZ_WPN_MAT49_DESC";
 	model = "\z\addons\dayz_epoch_w\mat49\h4_mat49";
 	picture	= "\z\addons\dayz_epoch_w\mat49\data\W_mat49_CA.paa";
-	magazines[]	= {32Rnd_9x19_MAT49};
+	MAT49_Magazines
 	fireLightDuration = 0.000;
 	fireLightIntensity = 0.000;
 	drySound[] = {"Ca\sounds\Weapons\rifles\dry",db-50,1,10};
@@ -45,3 +49,5 @@ class DZE_Wep_MAT49: MP5A5 {
 		maxRangeProbab = 0.05;
 	};
 };
+
+#undef MAT49_Magazines

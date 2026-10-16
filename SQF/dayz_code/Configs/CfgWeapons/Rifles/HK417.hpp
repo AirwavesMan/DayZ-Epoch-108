@@ -1,3 +1,11 @@
+#define HK417_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_HK417"\
+};
+
+#define HK417_SD_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_HK417SD"\
+};
+
 #define HK417_M203 muzzles[] = {this, M203Muzzle};\
 handAnim[]={"OFP2_ManSkeleton","\Ca\weapons\data\Anim\M16GL.rtm"}
 
@@ -76,10 +84,7 @@ class DZE_Wep_HK417 : M14_EP1 {
 		maxRangeProbab = 0.04;
 	};
 
-	magazines[] =
-	{
-		20Rnd_762x51_HK417
-	};
+	HK417_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_HK417_CCO";
@@ -127,10 +132,7 @@ class DZE_Wep_HK417_SD : DZE_Wep_HK417 {
 		maxRangeProbab = 0.04;
 	};
 
-	magazines[] =
-	{
-		20Rnd_762x51_HK417SD
-	};
+	HK417_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_HK417_CCO_SD";
@@ -519,3 +521,6 @@ class DZE_Wep_HK417_Sniper_SD: DZE_Wep_HK417_SD {
 
 #undef HK417_M203
 #undef HK417C_ACOG
+
+#undef HK417_Magazines
+#undef HK417_SD_Magazines

@@ -5,7 +5,7 @@ class DZE_Melee_BaseBallBat : DZE_Melee_Weapon_Base {
 	model = "\z\addons\dayz_communityassets\models\baseball_bat_weaponized.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_baseball_bat_ca.paa";
 	droppeditem = "DZE_Melee_BaseBallBat";
-	magazines[] = {"Bat_Swing"};
+	magazines[] = {"DZE_Mag_Melee_Bat"};
 	
 	class Library {
 		libTextDesc = "$STR_EQUIP_DESC_BASEBALLBAT";
@@ -44,7 +44,7 @@ class DZE_Melee_BaseBallBatBarbed : DZE_Melee_Weapon_Base {
 	droppeditem = "DZE_Melee_BaseBallBatBarbed";
 
 	
-	magazines[] = {"BatBarbed_Swing"};
+	magazines[] = {"DZE_Mag_Melee_BatBarbed"};
 	
 	
 	class Library {
@@ -61,7 +61,7 @@ class DZE_Melee_BaseBallBatNails : DZE_Melee_Weapon_Base {
 	droppeditem = "DZE_Melee_BaseBallBatNails";
 
 	
-	magazines[] = {"BatNails_Swing"};
+	magazines[] = {"DZE_Mag_Melee_BatNails"};
 	
 	
 	class Library {

@@ -5,7 +5,7 @@ class DZE_Melee_Machete: DZE_Melee_Weapon_Base {
 	model = "\z\addons\dayz_communityassets\models\machete_weaponized.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_machete_CA.paa";
 	droppeditem = "DZE_Melee_Machete";
-	magazines[] = {"Machete_Swing"};
+	magazines[] = {"DZE_Mag_Melee_Machete"};
 	
 	class ItemActions {
 		class Toolbelt {
@@ -18,7 +18,7 @@ class DZE_Melee_Machete: DZE_Melee_Weapon_Base {
 		class Drop {
 			text = "$STR_ACTIONS_DROP";
 			script = "spawn player_dropWeapon;";
-			use[] = {"Machete_Swing"};
+			use[] = {"DZE_Mag_Melee_Machete"};
 		};
 	};
 	

@@ -1,3 +1,10 @@
+#define Remington870_Magazines magazines[] = {\
+	"DZE_Mag_8Rnd_12Gauge_Slug",\
+	"DZE_Mag_8Rnd_12Gauge_Buck",\
+	"DZE_Mag_2Rnd_12Gauge_Slug",\
+	"DZE_Mag_2Rnd_12Gauge_Buck"\
+};
+
 #define R870_FLASHLIGHT class FlashLight {\
 	position = "flash dir";\
 	direction = "flash";\
@@ -22,13 +29,7 @@ class DZE_Wep_Remington870_Base : Rifle {
 	scope = 2;
 	descriptionShort = "$STR_DZ_WPN_R870_DESC";
 
-	magazines[] =
-	{
-		8Rnd_12Gauge_Slug,
-		8Rnd_12Gauge_Buck,
-		2Rnd_12Gauge_Slug,
-		2Rnd_12Gauge_Buck
-	};
+	Remington870_Magazines
 
 	handAnim[] = {"OFP2_ManSkeleton", "\Ca\weapons_E\Data\Anim\LeeEnfield.rtm"};
 
@@ -95,3 +96,5 @@ class DZE_Wep_Remington870_MFL : DZE_Wep_Remington870 {
 		};
 	};
 };
+
+#undef Remington870_Magazines

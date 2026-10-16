@@ -48,7 +48,7 @@ class DZE_Veh_Ka60_PKT: Ka60_GL_PMC {
 			weapons[] = {"PKTBC"};
 			maxHorizontalRotSpeed = 1.6;
 			maxVerticalRotSpeed = 1.6;
-			magazines[] = {"100Rnd_762x54_PK","100Rnd_762x54_PK","100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK"};
 			commanding = -2;
 			primaryGunner = 1;
 

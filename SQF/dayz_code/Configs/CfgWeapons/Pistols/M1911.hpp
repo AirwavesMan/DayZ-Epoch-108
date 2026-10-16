@@ -1,7 +1,7 @@
 class DZE_Wep_M1911 : Colt1911 {
 	begin1[] = {"\RH_de\sound\m1911old.wss",0.794328,1,700};
 	soundBegin[] = {"begin1",1};
-	magazines[] = {"7Rnd_45ACP_1911"};
+	magazines[] = {"DZE_Mag_7Rnd_45ACP_1911"};
 };
 
 class DZE_Wep_M1911_2 : DZE_Wep_M1911 {
@@ -31,7 +31,7 @@ class DZE_Wep_Kimber_M1911_SD: DZE_Wep_M1911 {
 	picture = "\RH_de\inv\coltsd.paa";
 	begin1[] = {"\RH_de\sound\m1911sd.wss",0.316228,1,200};
 	soundBegin[] = {"begin1",1};
-	magazines[] = {"7Rnd_45ACP_1911SD"};
+	magazines[] = {"DZE_Mag_7Rnd_45ACP_1911SD"};
 
 	class ItemActions {
 		class RemoveSuppressor {

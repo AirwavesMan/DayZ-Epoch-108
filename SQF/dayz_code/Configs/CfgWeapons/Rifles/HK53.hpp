@@ -1,3 +1,11 @@
+#define HK53_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
 class DZE_Wep_HK53A3: M4A1 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_HK53A3_NAME";
@@ -8,14 +16,7 @@ class DZE_Wep_HK53A3: M4A1 {
 	handAnim[] = {"OFP2_ManSkeleton"};
 	modes[] = {"Single","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	HK53_Magazines
 
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_primary_3outof10";
@@ -87,3 +88,5 @@ class DZE_Wep_HK53A3_Holo: DZE_Wep_HK53A3 {
 		};
 	};
 };
+
+#undef HK53_Magazines

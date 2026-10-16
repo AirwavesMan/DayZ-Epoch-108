@@ -1,7 +1,17 @@
+#define M21_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_DMR"\
+};
+
+#define M21_SD_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_DMRSD"\
+};
+
 class DZE_Wep_M21: M14_EP1 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_M21_NAME";
 	descriptionShort = "$STR_DZ_WPN_M21_DESC";
+	M21_Magazines
+
 	model = "\RH_m14\RH_m21.p3d";
 	picture = "\RH_m14\inv\m21.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
@@ -60,10 +70,13 @@ class DZE_Wep_M21A5_SD: DZE_Wep_M21A5 {
 	descriptionShort = "$STR_DZ_WPN_M21SD_DESC";
 	model = "\RH_mgswp\RH_mk21a5sd.p3d";
 	picture = "\RH_mgswp\inv\mk21a5sd.paa";
-	magazines[] = {20Rnd_762x51_DMRSD};
+	M21_SD_Magazines
 
 	class Single: Single {
 		begin1[] = {"\RH_mgswp\sound\m14sd",1.0,1,200};
 		soundBegin[] = {"begin1",1};
 	};
 };
+
+#undef M21_SD_Magazines
+#undef M21_Magazines

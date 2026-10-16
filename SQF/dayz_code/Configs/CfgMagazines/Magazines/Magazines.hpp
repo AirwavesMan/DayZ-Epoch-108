@@ -1,8 +1,7 @@
 #include "Melee.hpp"
 
-#define COMBINE_MAG class CombineMag\
-{\
-	text = $STR_MAG_COMBINE;\
+#define COMBINE_MAG class CombineMag {\
+	text = "$STR_MAG_COMBINE";\
 	script = "spawn player_combineMag;";\
 };
 

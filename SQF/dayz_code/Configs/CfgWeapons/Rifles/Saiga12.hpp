@@ -1,4 +1,11 @@
+#define Saiga12_Magazines magazines[] = {\
+	"DZE_Mag_8Rnd_B_Saiga12_74Slug",\
+	"DZE_Mag_8Rnd_B_Saiga12_Pellets"\
+};
+
 class DZE_Wep_Saiga12K: Saiga12K {
+	Saiga12_Magazines
+
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_primary_9outof10";
 		recoilProne = "recoil_single_primary_prone_8outof10";
@@ -15,3 +22,5 @@ class DZE_Wep_Saiga12K: Saiga12K {
 		maxRangeProbab = 0.03;
 	};
 };
+
+#undef Saiga12_Magazines

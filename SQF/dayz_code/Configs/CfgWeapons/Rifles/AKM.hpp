@@ -1,10 +1,16 @@
+#define AKM_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_762x39_AK47",\
+	"DZE_Mag_30Rnd_762x39_SA58",\
+	"DZE_Mag_60Rnd_762x39_AK47_Taped"\
+};
+
 class DZE_Wep_AKM : AK_47_M {
 	displayName = "$STR_DZ_WPN_AKM_NAME";
 	model = "z\addons\dayz_communityweapons\akm\akm.p3d";
 	picture = "\z\addons\dayz_communityweapons\akm\data\w_akm_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
 
-	magazines[] = {30Rnd_762x39_AK47,30Rnd_762x39_SA58,60Rnd_762x39_AK47_Taped};
+	AKM_Magazines
 	modes[] = {"Single","FullAuto"};
 
 	class Single;
@@ -99,3 +105,5 @@ class DZE_Wep_AKM_PSO1 : DZE_Wep_AKM_Kobra {
 		};
 	};
 };
+
+#undef AKM_Magazines

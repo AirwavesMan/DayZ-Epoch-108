@@ -8,5 +8,5 @@ class DZE_Wep_P38: M9 {
 	soundBegin[] = {"begin1",1};
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_de\sound\p38_reload.wss",0.1,1,20};
-	magazines[] = {"8Rnd_9x19_P38"};
+	magazines[] = {"DZE_Mag_8Rnd_9x19_P38"};
 };

@@ -1,3 +1,8 @@
+#define VSSVintorez_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_9x39_SP5_VSS",\
+	"DZE_Mag_10Rnd_9x39_SP5_VSS"\
+};
+
 class VSS_vintorez;
 class DZE_Wep_VSS_Vintorez: VSS_vintorez {
 	modelOptics = "\ca\weapons\optika_snpiere";
@@ -68,5 +73,7 @@ class DZE_Wep_VSS_Vintorez: VSS_vintorez {
 		maxRangeProbab = 0.05;
 	};
 
-	magazines[] = {"20Rnd_9x39_SP5_VSS", "10Rnd_9x39_SP5_VSS"};
+	VSSVintorez_Magazines
 };
+
+#undef VSSVintorez_Magazines

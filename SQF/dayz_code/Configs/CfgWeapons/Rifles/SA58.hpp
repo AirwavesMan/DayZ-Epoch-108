@@ -1,3 +1,9 @@
+#define SA58_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_762x39_SA58",\
+	"DZE_Mag_30Rnd_762x39_AK47",\
+	"DZE_Mag_60Rnd_762x39_AK47_Taped"\
+};
+
 #define FLASHLIGHT class FlashLight {\
 	position = "flash dir";\
 	direction = "flash";\
@@ -26,7 +32,7 @@ class DZE_Wep_SA58 : Sa58V_EP1 {
 	weaponInfoType = "RscWeaponZeroing";
 
 	modes[] = {Single, FullAuto};
-	magazines[] = {30Rnd_762x39_SA58,30Rnd_762x39_AK47,60Rnd_762x39_AK47_Taped};
+	SA58_Magazines
 
 	discreteDistance[] = {100,200,300,400,500,600,700,800};
 	discreteDistanceInitIndex = 2;
@@ -322,13 +328,15 @@ class DZE_Wep_SA58_ACOG_MFL : DZE_Wep_SA58_ACOG {
 };
 
 class DZE_Wep_Sa58V: Sa58V_EP1 {
-	magazines[] = {30Rnd_762x39_SA58,30Rnd_762x39_AK47,60Rnd_762x39_AK47_Taped};
+	SA58_Magazines
 };
 class Sa58V_CCO_EP1;
 class DZE_Wep_Sa58V_Camo_CCO: Sa58V_CCO_EP1 {
-	magazines[] = {30Rnd_762x39_SA58,30Rnd_762x39_AK47,60Rnd_762x39_AK47_Taped};
+	SA58_Magazines
 };
 class Sa58V_RCO_EP1;
 class DZE_Wep_Sa58V_Camo_ACOG: Sa58V_RCO_EP1 {
-	magazines[] = {30Rnd_762x39_SA58,30Rnd_762x39_AK47,60Rnd_762x39_AK47_Taped};
+	SA58_Magazines
 };
+
+#undef SA58_Magazines

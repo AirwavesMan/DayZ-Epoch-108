@@ -1,3 +1,7 @@
+#define KACPDW_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_6x35_KAC"\
+};
+
 class DZE_Wep_KAC_PDW: Rifle {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_KACPDW_NAME";
@@ -7,7 +11,7 @@ class DZE_Wep_KAC_PDW: Rifle {
 	handAnim[] = {"OFP2_ManSkeleton","\RH_pdw\Anim\RH_PDW.rtm"};
 	distanceZoomMin = 100;
 	distanceZoomMax = 100;
-	magazines[] = {"30Rnd_6x35_KAC"};
+	KACPDW_Magazines
 	modes[] = {"Single","FullAuto"};
 	dexterity = 2.4;
 	drySound[] = {"Ca\sounds\Weapons\rifles\dry",0.000316228,1,10};
@@ -136,3 +140,5 @@ class DZE_Wep_KAC_PDW_ACOG: DZE_Wep_KAC_PDW {
 		};
 	};
 };
+
+#undef KACPDW_Magazines

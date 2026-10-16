@@ -1,3 +1,9 @@
+#define AKS_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_762x39_AK47",\
+	"DZE_Mag_30Rnd_762x39_SA58",\
+	"DZE_Mag_60Rnd_762x39_AK47_Taped"\
+};
+
 class DZE_Wep_AKS_Gold: DZE_Wep_AKM {
 	displayName = "$STR_DZ_WPN_AKS_GOLD_NAME";
 	model = "\RH_aks\RH_aks47g.p3d";
@@ -16,5 +22,7 @@ class AK_47_S;
 class DZE_Wep_AKS: AK_47_S {
 	displayName = "$STR_DZ_WPN_AKS_NAME";
 	modes[] = {"Single","FullAuto"};
-	magazines[] = {30Rnd_762x39_AK47,30Rnd_762x39_SA58,60Rnd_762x39_AK47_Taped};
+	AKS_Magazines
 };
+
+#undef AKS_Magazines

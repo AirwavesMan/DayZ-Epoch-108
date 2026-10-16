@@ -8,5 +8,5 @@ class DZE_Wep_BrowningHP: M9 {
 	soundBegin[] = {"begin1",1};
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_de\sound\p226_reload.wss",0.1,1,20};
-	magazines[] = {"13Rnd_9x19_BHP"};
+	magazines[] = {"DZE_Mag_13Rnd_9x19_BHP"};
 };

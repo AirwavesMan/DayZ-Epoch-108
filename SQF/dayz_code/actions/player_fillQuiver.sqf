@@ -1,8 +1,8 @@
 disableSerialization;
 call gear_ui_init;
 
-local _quiver		= "12Rnd_Quiver_Wood";						// quiver class
-local _arrow		= "1Rnd_Arrow_Wood";						// arrow class
+local _quiver		= 'DZE_Mag_12Rnd_Quiver_Wood';						// quiver class
+local _arrow		= 'DZE_Mag_1Rnd_Arrow_Wood';						// arrow class
 local _arrows		= {_x == _arrow} count magazines player;			// qty of single arrows
 local _control		= uiNamespace getVariable 'uiControl';				// get item slot
 local _qtyArrows	= gearSlotAmmoCount _control;					// ammo count of selected quiver

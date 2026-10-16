@@ -18897,6 +18897,16 @@
 			<German>Panzerbrechendes Scharfschützengewehr &lt;br/&gt;Kaliber: 12.7x99mm</German>
 			<Russian>Крупнокалиберная снайперская винтовка Баррет М107&lt;br/&gt;Калибр: 12.7x99мм НАТО</Russian>
 		</Key>
+		<Key ID="STR_DZ_WPN_M107_TWS_NAME">
+			<English>M107 TWS</English>
+			<German>M107 TWS</German>
+			<Russian>М107 TWS</Russian>
+		</Key>
+		<Key ID="STR_DZ_WPN_M107_TWS_DESC">
+			<English>Anti-materiel sniper rifle with thermal sight&lt;br/&gt;Caliber: 12.7x99mm NATO</English>
+			<German>Großkalibriges Scharfschützengewehr mit Wärmebildvisier&lt;br/&gt;Kaliber: 12.7x99mm NATO</German>
+			<Russian>Крупнокалиберная снайперская винтовка с тепловизионным прицелом&lt;br/&gt;Калибр: 12.7x99мм НАТО</Russian>
+		</Key>
 
 		<!-- CZ750 -->
 		<Key ID="STR_DZ_WPN_CZ750_NAME">
@@ -20420,6 +20430,16 @@
 			<German>Sturmgewehr &lt;br/&gt;Kaliber: 5.56x45mm</German>
 			<Russian>Штурмовая винтовка&lt;br/&gt;Калибр: 5.56x45мм</Russian>
 		</Key>
+		<Key ID="STR_DZ_WPN_MK16_GL_TWS_NAME">
+			<English>Mk16 GL TWS</English>
+			<German>Mk16 GL TWS</German>
+			<Russian>Mk16 GL TWS</Russian>
+		</Key>
+		<Key ID="STR_DZ_WPN_MK16_GL_TWS_DESC">
+			<English>Assault rifle with grenade launcher and thermal sight&lt;br/&gt;Caliber: 5.56x45mm NATO</English>
+			<German>Sturmgewehr mit Granatwerfer und Wärmebildvisier&lt;br/&gt;Kaliber: 5.56x45mm NATO</German>
+			<Russian>Автоматическая винтовка с подствольным гранатомётом и тепловизионным прицелом&lt;br/&gt;Калибр: 5.56x45мм НАТО</Russian>
+		</Key>
 		<Key ID="STR_DZ_WPN_MK16SD_DESC">
 			<English>Silenced Assault Rifle &lt;br/&gt;Caliber: 5.56x45mm SD</English>
 			<German>Schallgedämpftes Sturmgewehr &lt;br/&gt;Kaliber: 5.56x45mm SD</German>
@@ -20476,6 +20496,16 @@
 			<German>Sturmgewehr &lt;br/&gt;Kaliber: 7.62x51mm</German>
 			<Russian>Штурмовая винтовка&lt;br/&gt;Калибр: 7.62x51мм</Russian>
 		</Key>
+		<Key ID="STR_DZ_WPN_MK17_TWS_SD_NAME">
+			<English>Mk17 TWS SD</English>
+			<German>Mk17 TWS SD</German>
+			<Russian>Mk17 TWS SD</Russian>
+		</Key>
+		<Key ID="STR_DZ_WPN_MK17_TWS_SD_DESC">
+			<English>Suppressed rifle with thermal sight&lt;br/&gt;Caliber: 7.62x51mm NATO</English>
+			<German>Gewehr mit Schalldämpfer und Wärmebildvisier&lt;br/&gt;Kaliber: 7.62x51mm NATO</German>
+			<Russian>Винтовка с глушителем и тепловизионным прицелом&lt;br/&gt;Калибр: 7.62x51мм НАТО</Russian>
+		</Key>
 		<Key ID="STR_DZ_WPN_MK17SD_DESC">
 			<English>Silenced Assault Rifle &lt;br/&gt;Caliber: 7.62x51mm SD</English>
 			<German>Schallgedämpftes Sturmgewehr &lt;br/&gt;Kaliber: 7.62x51mm SD</German>
@@ -20531,6 +20561,26 @@
 			<English>XM8 Carbine SD</English>
 			<Russian>XM8 Carbine ПБС</Russian>
 		</Key>
+		<Key ID="STR_DZ_WPN_XM8_TWS_NAME">
+			<English>XM8 TWS</English>
+			<German>XM8 TWS</German>
+			<Russian>XM8 TWS</Russian>
+		</Key>
+		<Key ID="STR_DZ_WPN_XM8_TWS_DESC">
+			<English>Assault rifle with thermal sight&lt;br/&gt;Caliber: 5.56x45mm NATO</English>
+			<German>Sturmgewehr mit Wärmebildvisier&lt;br/&gt;Kaliber: 5.56x45mm NATO</German>
+			<Russian>Автоматическая винтовка с тепловизионным прицелом&lt;br/&gt;Калибр: 5.56x45мм НАТО</Russian>
+		</Key>
+		<Key ID="STR_DZ_WPN_XM8_TWS_SD_NAME">
+			<English>XM8 TWS SD</English>
+			<German>XM8 TWS SD</German>
+			<Russian>XM8 TWS SD</Russian>
+		</Key>
+		<Key ID="STR_DZ_WPN_XM8_TWS_SD_DESC">
+			<English>Suppressed assault rifle with thermal sight&lt;br/&gt;Caliber: 5.56x45mm NATO</English>
+			<German>Sturmgewehr mit Schalldämpfer und Wärmebildvisier&lt;br/&gt;Kaliber: 5.56x45mm NATO</German>
+			<Russian>Автоматическая винтовка с глушителем и тепловизионным прицелом&lt;br/&gt;Калибр: 5.56x45мм НАТО</Russian>
+		</Key>
 
 		<!-- M110 -->
 		<Key ID="STR_DZ_WPN_M110_NV_NAME">
@@ -20541,6 +20591,16 @@
 			<English>Sniper Rifle with a night vision scope. &lt;br/&gt;Caliber: 7.62x51mm</English>
 			<German>Scharfschützengewehr mit einem Nachtsichtvisier. &lt;br/&gt;Kaliber: 7.62x51mm</German>
 			<Russian>Снайперская винтовка с прибором ночного видения&lt;br/&gt;Калибр: 7.62x51мм</Russian>
+		</Key>
+		<Key ID="STR_DZ_WPN_M110_TWS_NAME">
+			<English>M110 TWS</English>
+			<German>M110 TWS</German>
+			<Russian>M110 TWS</Russian>
+		</Key>
+		<Key ID="STR_DZ_WPN_M110_TWS_DESC">
+			<English>Sniper rifle with thermal sight&lt;br/&gt;Caliber: 7.62x51mm NATO</English>
+			<German>Scharfschützengewehr mit Wärmebildvisier&lt;br/&gt;Kaliber: 7.62x51mm NATO</German>
+			<Russian>Снайперская винтовка с тепловизионным прицелом&lt;br/&gt;Калибр: 7.62x51мм НАТО</Russian>
 		</Key>
 
 		<!-- Mk43 -->
@@ -21727,19 +21787,35 @@
 			<Russian>10п. M107</Russian>
 		</Key>
 		<Key ID="STR_DZ_MAG_10RND_127x99_M107_DESC">
-			<English>Caliber: 12.7x99mm NATO&lt;br/&gt;Rounds: 10&lt;br/&gt;Used in: M107, AS50</English>
-			<French>Calibre: 12.7x99mm NATO&lt;br/&gt;Munitions : 10&lt;br/&gt;Utilisé avec: M107, AS50</French>
-			<Spanish>Calibre: 12.7x99mm NATO&lt;br/&gt;Cartuchos: 10&lt;br/&gt;Usado en: M107, AS50</Spanish>
-			<Italian>Calibro: 12.7x99mm NATO&lt;br/&gt;Munizioni: 10&lt;br/&gt;Usato in: M107, AS50</Italian>
-			<Polish>Kaliber: 12.7x99mm NATO&lt;br/&gt;Naboje: 10&lt;br/&gt;Uzywany w: M107, AS50</Polish>
-			<Russian>Калибр: 12.7x99мм НАТО&lt;br/&gt;Количество: 10&lt;br/&gt;Исп. в: M107, AS50</Russian>
-			<German>Kaliber: 12.7x99mm NATO&lt;br/&gt;Patronen: 10&lt;br/&gt;Verwendet in: M107, AS50</German>
-			<Czech>Kalibr: 12.7x99mm NATO&lt;br/&gt;Nábojů: 10&lt;br/&gt;Pro: M107, AS50</Czech>
-			<Hungarian>Kaliber: 12.7x99mm NATO&lt;br/&gt; Töltények: 10&lt;br/&gt; Hozzá tartozó fegyver: M107, AS50</Hungarian>
+			<English>Caliber: 12.7x99mm NATO&lt;br/&gt;Rounds: 10&lt;br/&gt;Used in: M107</English>
+			<French>Calibre: 12.7x99mm NATO&lt;br/&gt;Munitions : 10&lt;br/&gt;Utilisé avec: M107</French>
+			<Spanish>Calibre: 12.7x99mm NATO&lt;br/&gt;Cartuchos: 10&lt;br/&gt;Usado en: M107</Spanish>
+			<Italian>Calibro: 12.7x99mm NATO&lt;br/&gt;Munizioni: 10&lt;br/&gt;Usato in: M107</Italian>
+			<Polish>Kaliber: 12.7x99mm NATO&lt;br/&gt;Naboje: 10&lt;br/&gt;Uzywany w: M107</Polish>
+			<Russian>Калибр: 12.7x99мм НАТО&lt;br/&gt;Количество: 10&lt;br/&gt;Исп. в: M107</Russian>
+			<German>Kaliber: 12.7x99mm NATO&lt;br/&gt;Patronen: 10&lt;br/&gt;Verwendet in: M107</German>
+			<Czech>Kalibr: 12.7x99mm NATO&lt;br/&gt;Nábojů: 10&lt;br/&gt;Pro: M107</Czech>
+			<Hungarian>Kaliber: 12.7x99mm NATO&lt;br/&gt; Töltények: 10&lt;br/&gt; Hozzá tartozó fegyver: M107</Hungarian>
 		</Key>
 		<Key ID="STR_DZ_MAG_5Rnd_127x99_AS50_NAME">
 			<English>5Rnd. AS50 mag.</English>
 			<Russian>5п. AS50</Russian>
+			<German>5-Schuss-AS50-Magazin</German>
+		</Key>
+		<Key ID="STR_DZ_MAG_5RND_127x99_AS50_DESC">
+			<English>Caliber: 12.7x99mm NATO&lt;br/&gt;Rounds: 5&lt;br/&gt;Used in: AS50</English>
+			<German>Kaliber: 12.7x99mm NATO&lt;br/&gt;Patronen: 5&lt;br/&gt;Verwendet in: AS50</German>
+			<Russian>Калибр: 12.7x99мм НАТО&lt;br/&gt;Количество: 5&lt;br/&gt;Исп. в: AS50</Russian>
+		</Key>
+		<Key ID="STR_DZ_MAG_10Rnd_127x99_AS50_NAME">
+			<English>10Rnd. AS50 mag.</English>
+			<German>10-Schuss-AS50-Magazin</German>
+			<Russian>10п. AS50</Russian>
+		</Key>
+		<Key ID="STR_DZ_MAG_10RND_127x99_AS50_DESC">
+			<English>Caliber: 12.7x99mm NATO&lt;br/&gt;Rounds: 10&lt;br/&gt;Used in: AS50</English>
+			<German>Kaliber: 12.7x99mm NATO&lt;br/&gt;Patronen: 10&lt;br/&gt;Verwendet in: AS50</German>
+			<Russian>Калибр: 12.7x99мм НАТО&lt;br/&gt;Количество: 10&lt;br/&gt;Исп. в: AS50</Russian>
 		</Key>
 		<Key ID="STR_DZ_MAG_5Rnd_127x108_KSVK_NAME">
 			<English>5Rnd. KSVK mag.</English>

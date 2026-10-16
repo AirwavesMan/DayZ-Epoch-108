@@ -1,10 +1,14 @@
+#define FNFAL_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_FNFAL"\
+};
+
 class FN_FAL;
 class DZE_Wep_FNFAL : FN_FAL {
 	displayName = "$STR_DZ_WPN_FNFAL_NAME";
 	model = "z\addons\dayz_communityweapons\fnfal\fnfal.p3d";
 	picture = "\z\addons\dayz_communityweapons\fnfal\data\w_fnfal_ca.paa";
 
-	magazines[] = {20Rnd_762x51_FNFAL};
+	FNFAL_Magazines
 
 	modes[] = {Single, FullAuto};
 
@@ -48,10 +52,14 @@ class DZE_Wep_FNFAL_Holo : DZE_Wep_FNFAL_CCO {
 
 class FN_FAL_ANPVS4;
 class DZE_Wep_FNFAL_ANPVS4 : FN_FAL_ANPVS4 {
+	FNFAL_Magazines
+
 	modes[] = {Single, FullAuto};
 };
 
 class DZE_Wep_FN_FAL_ANPVS4_NVSwitch: FN_FAL_ANPVS4 {
+	FNFAL_Magazines
+
 	visionMode[] = {"Normal", "NVG"};
 	modes[] = {Single, FullAuto};
 
@@ -62,3 +70,5 @@ class DZE_Wep_FN_FAL_ANPVS4_NVSwitch: FN_FAL_ANPVS4 {
 		};
 	};
 };
+
+#undef FNFAL_Magazines

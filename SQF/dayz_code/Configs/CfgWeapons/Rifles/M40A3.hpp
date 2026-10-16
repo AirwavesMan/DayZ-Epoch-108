@@ -1,9 +1,13 @@
+#define M40A3_Magazines magazines[] = {\
+	"DZE_Mag_5Rnd_762x51_M24"\
+};
+
 class M40A3;
 class DZE_Wep_M40A3_Gh : M40A3 {
 	displayName = "$STR_DZ_WPN_M40A3_GH_NAME";
 	picture = "\z\addons\dayz_communityweapons\m40a3\data\w_m40a3_ghillie_ca.paa";
 
-	magazines[] = {5Rnd_762x51_M24};
+	M40A3_Magazines
 
 	class ItemActions {
 		class RemoveGhillie {
@@ -25,3 +29,5 @@ class DZE_Wep_M40A3 : DZE_Wep_M40A3_Gh {
 
 	class ItemActions {};
 };
+
+#undef M40A3_Magazines

@@ -7,7 +7,7 @@ class DZE_Wep_USP : Colt1911 {
 	begin1[] = {"\RH_de\sound\usp.wss",0.794328,1,800};
 	soundBegin[] = {"begin1",1};
 	reloadMagazineSound[] = {"\RH_de\sound\usp_reload.wss",0.1,1,20};
-	magazines[] = {"15Rnd_45ACP_USP"};
+	magazines[] = {"DZE_Mag_15Rnd_45ACP_USP"};
 
 	class FlashLight {
 		position = "flash dir";
@@ -32,7 +32,7 @@ class DZE_Wep_USP_SD: DZE_Wep_USP {
 	begin1[] = {"\RH_de\sound\uspsd.wss",0.316228,1,200};
 	soundBegin[] = {"begin1",1};
 	reloadMagazineSound[] = {"\RH_de\sound\usp_reload.wss",0.031623,1,20};
-	magazines[] = {"15Rnd_45ACP_USPSD"};
+	magazines[] = {"DZE_Mag_15Rnd_45ACP_USPSD"};
 
 	class ItemActions {
 		class RemoveSuppressor {

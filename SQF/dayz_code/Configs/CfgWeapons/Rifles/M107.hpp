@@ -1,12 +1,25 @@
+#define M107_Magazines magazines[] = {\
+	"DZE_Mag_10Rnd_127x99_M107"\
+};
+
 class DZE_Wep_M107: m107 {
 	scope = 2;
 	displayname = "$STR_DZ_WPN_M107_NAME";
 	descriptionShort = "$STR_DZ_WPN_M107_DESC";
 	type = 1;
-	canlock = 0;
-	magazines[] = {"10Rnd_127x99_m107"};
-	begin1[] = {"ca\sounds\weapons\rifles\m107",2.51189,1,2000};
-	soundBegin[] = {"begin1",1};
+	M107_Magazines
+	begin1[] = {"\ca\sounds\weapons\rifles\m107",2.51189,1,2000};
+	soundBegin[] = {"begin1",1};	
 };
 
-class DZE_Wep_M107_SKN : DZE_Wep_M107 {};
+class m107_TWS_EP1;
+class DZE_Wep_M107_TWS: m107_TWS_EP1 {
+	displayName = "$STR_DZ_WPN_M107_TWS_NAME";
+	descriptionShort = "$STR_DZ_WPN_M107_TWS_DESC";
+	type = 1;
+	M107_Magazines
+	begin1[] = {"\ca\sounds\weapons\rifles\m107",2.51189,1,2000};
+	soundBegin[] = {"begin1",1};	
+};
+
+#undef M107_Magazines

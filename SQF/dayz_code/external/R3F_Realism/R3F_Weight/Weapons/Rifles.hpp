@@ -112,10 +112,6 @@ class AK_47_S
 class DZE_Wep_AKS {
 	weight = 2.7;
 };
-class AKS_GOLD
-{
-	weight = 7.7;
-};
 class AKS_74
 {
 	weight = 2.7;
@@ -1840,4 +1836,16 @@ class DZE_Wep_AKS74_NSPU {
 };
 class DZE_Wep_AKS74_TWS {
 	weight = 3.5;
+};
+class DZE_Wep_MK16_GL_TWS {
+	weight = 9.16;
+};
+class DZE_Wep_MK17_TWS_SD {
+	weight = 8.556;
+};
+class DZE_Wep_XM8_TWS {
+	weight = 7.3;
+};
+class DZE_Wep_XM8_TWS_SD {
+	weight = 7.98;
 };

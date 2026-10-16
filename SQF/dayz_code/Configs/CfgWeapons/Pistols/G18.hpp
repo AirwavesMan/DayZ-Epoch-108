@@ -60,5 +60,5 @@ class DZE_Wep_G18 : glock17_EP1 {
 		maxRangeProbab = 0.2;
 	};
 
-	magazines[] = {"33Rnd_9x19_G18"};
+	magazines[] = {"DZE_Mag_33Rnd_9x19_G18"};
 };

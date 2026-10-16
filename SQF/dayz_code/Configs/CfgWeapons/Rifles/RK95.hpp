@@ -1,3 +1,11 @@
+#define RK95_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_762x39_RK95"\
+};
+
+#define RK95_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_762x39_RK95SD"\
+};
+
 #define RH95_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
 class OpticsModes {\
 	class ACOG {\
@@ -31,7 +39,7 @@ class DZE_Wep_RK95: DZE_Wep_AKM {
 	distanceZoomMin = 400;
 	distanceZoomMax = 400;
 	reloadMagazineSound[] = {"\RH_aks\sound\rk95_reload.wss",0.056234,1,20};
-	magazines[] = {"30Rnd_762x39_RK95"};
+	RK95_Magazines
 
 	modes[] = {"Single","Fullauto"};
 	class Single: Mode_SemiAuto {
@@ -108,7 +116,7 @@ class DZE_Wep_RK95_SD: DZE_Wep_RK95 {
 	fireLightDuration = 0;
 	fireLightIntensity = 0;
 	opticsDisablePeripherialVision = 1;
-	magazines[] = {"30Rnd_762x39_RK95SD"};
+	RK95_SD_Magazines
 
 	modes[] = {"Single","FullAuto"};
 	class Single: Single {
@@ -230,3 +238,6 @@ class DZE_Wep_RK95_ACOG: DZE_Wep_RK95 {
 };
 
 #undef RH95_ACOG
+
+#undef RK95_Magazines
+#undef RK95_SD_Magazines

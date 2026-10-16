@@ -199,8 +199,6 @@ class Category_3 {
 	class DZE_Wep_XM2010_NV_SD { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {6,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_XM2010_TWS { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {1,"DZE_Item_Cur_BriefcaseG_100oz"}; };
 	class DZE_Wep_XM2010_TWS_SD { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {2,"DZE_Item_Cur_BriefcaseG_100oz"}; };
-	class BAF_LRR_scoped { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {5,"DZE_Item_Cur_GoldBar10oz"}; };
-	class BAF_LRR_scoped_W { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {5,"DZE_Item_Cur_GoldBar10oz"}; };
 	//Tan Lapua // DayZ Mod version
 	class DZE_Wep_L115A3 { type = "trade_weapons"; buy[] = {1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {5,"DZE_Item_Cur_GoldBar10oz"}; };
 	//Green Lapua // DayZ Mod version
@@ -225,30 +223,30 @@ class Category_3 {
 
 //Ammunition
 class Category_4 {
-	class 30Rnd_556x45_StanagSD { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {2,"DZE_Item_Cur_SilverBar10oz"}; };
-	class 6Rnd_762x51_WA2000 { type = "trade_items"; buy[] = {1,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
-	class 20Rnd_762x51_B_SCAR { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
-	class 20Rnd_762x51_SB_SCAR { type = "trade_items"; buy[] = {1,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
-	class 20Rnd_762x51_FNFAL { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {2,"DZE_Item_Cur_SilverBar10oz"}; };
-	class 20Rnd_762x51_DMR { type = "trade_items"; buy[] = {8,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };
-	class 20Rnd_762x51_RSASS { type = "trade_items"; buy[] = {8,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };
-	class 20Rnd_762x51_RSASS_SD { type = "trade_items"; buy[] = {-8,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };
-	class 5Rnd_762x67_XM2010 { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
-	class 5Rnd_762x67_XM2010_SD { type = "trade_items"; buy[] = {-6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
-	class 5Rnd_86x70_L115A1 { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
-	class 7Rnd_86x70_MSR { type = "trade_items"; buy[] = {7,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
-	class 7Rnd_86x70_MSR_SD { type = "trade_items"; buy[] = {-7,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
-	class 10Rnd_86x70_MRAD { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };
-	class 10Rnd_127x99_m107 { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_GoldBar"}; };
-	class 3rnd_Anzio_20x102mm { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar"}; };
-	class 5Rnd_127x99_as50 { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar"}; };
-	class 5Rnd_127x99_as50_CP { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar"}; };
-	class 5Rnd_127x108_KSVK { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
-	class 5Rnd_408_CheyTac { type = "trade_items"; buy[] = {-4,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar"}; };
-	class 5Rnd_408_CheyTac_SD { type = "trade_items"; buy[] = {-4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar10oz"}; };
-	class 200Rnd_556x45_M249 { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
-	class 100Rnd_762x51_M240 { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
-	class 100Rnd_762x54_PK { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_30Rnd_556x45_StanagSD { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {2,"DZE_Item_Cur_SilverBar10oz"}; };
+	class DZE_Mag_6Rnd_762x51_WA2000 { type = "trade_items"; buy[] = {1,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
+	class DZE_Mag_20Rnd_762x51_B_SCAR { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_20Rnd_762x51_SB_SCAR { type = "trade_items"; buy[] = {1,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
+	class DZE_Mag_20Rnd_762x51_FNFAL { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {2,"DZE_Item_Cur_SilverBar10oz"}; };
+	class DZE_Mag_20Rnd_762x51_DMR { type = "trade_items"; buy[] = {8,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_20Rnd_762x51_RSASS { type = "trade_items"; buy[] = {8,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_20Rnd_762x51_RSASS_SD { type = "trade_items"; buy[] = {-8,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_5Rnd_762x67_XM2010 { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_5Rnd_762x67_XM2010_SD { type = "trade_items"; buy[] = {-6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_5Rnd_86x70_L115A1 { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_7Rnd_86x70_MSR { type = "trade_items"; buy[] = {7,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_7Rnd_86x70_MSR_SD { type = "trade_items"; buy[] = {-7,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_10Rnd_86x70_MRAD { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_10Rnd_127x99_M107 { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_3Rnd_Anzio_20x102mm { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_5Rnd_127x99_AS50 { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_10Rnd_127x99_AS50 { type = "trade_items"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_5Rnd_127x108_KSVK { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_5Rnd_408_CheyTac { type = "trade_items"; buy[] = {-4,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_5Rnd_408_CheyTac_SD { type = "trade_items"; buy[] = {-4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Mag_200Rnd_556x45_M249 { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_100Rnd_762x51_M240 { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Mag_100Rnd_762x54_PK { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
 };
 
 //Clothes

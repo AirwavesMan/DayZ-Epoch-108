@@ -198,8 +198,6 @@ class Category_3 {
 	class DZE_Wep_XM2010_NV_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {6000,"worth"}; };
 	class DZE_Wep_XM2010_TWS { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {10000,"worth"}; };
 	class DZE_Wep_XM2010_TWS_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {20000,"worth"}; };
-	class BAF_LRR_scoped { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {5000,"worth"}; };
-	class BAF_LRR_scoped_W { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {5000,"worth"}; };
 	//Tan Lapua // DayZ Mod version
 	class DZE_Wep_L115A3 { type = "trade_weapons"; buy[] = {10000,"worth"}; sell[] = {5000,"worth"}; };
 	//Green Lapua // DayZ Mod version
@@ -224,30 +222,30 @@ class Category_3 {
 
 //Ammunition
 class Category_4 {
-	class 30Rnd_556x45_StanagSD { type = "trade_items"; buy[] = {40,"worth"}; sell[] = {20,"worth"}; };
-	class 6Rnd_762x51_WA2000 { type = "trade_items"; buy[] = {100,"worth"}; sell[] = {50,"worth"}; };
-	class 20Rnd_762x51_B_SCAR { type = "trade_items"; buy[] = {600,"worth"}; sell[] = {300,"worth"}; };
-	class 20Rnd_762x51_SB_SCAR { type = "trade_items"; buy[] = {100,"worth"}; sell[] = {50,"worth"}; };
-	class 20Rnd_762x51_FNFAL { type = "trade_items"; buy[] = {40,"worth"}; sell[] = {20,"worth"}; };
-	class 20Rnd_762x51_DMR { type = "trade_items"; buy[] = {800,"worth"}; sell[] = {400,"worth"}; };
-	class 20Rnd_762x51_RSASS { type = "trade_items"; buy[] = {800,"worth"}; sell[] = {400,"worth"}; };
-	class 20Rnd_762x51_RSASS_SD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {400,"worth"}; };
-	class 5Rnd_762x67_XM2010 { type = "trade_items"; buy[] = {600,"worth"}; sell[] = {300,"worth"}; };
-	class 5Rnd_762x67_XM2010_SD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {300,"worth"}; };
-	class 5Rnd_86x70_L115A1 { type = "trade_items"; buy[] = {600,"worth"}; sell[] = {200,"worth"}; };
-	class 7Rnd_86x70_MSR { type = "trade_items"; buy[] = {700,"worth"}; sell[] = {300,"worth"}; };
-	class 7Rnd_86x70_MSR_SD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {300,"worth"}; };
-	class 10Rnd_86x70_MRAD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {400,"worth"}; };
-	class 10Rnd_127x99_m107 { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {500,"worth"}; };
-	class 3rnd_Anzio_20x102mm { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {800,"worth"}; };
-	class 5Rnd_127x99_as50 { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {800,"worth"}; };
-	class 5Rnd_127x99_as50_CP { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {800,"worth"}; };
-	class 5Rnd_127x108_KSVK { type = "trade_items"; buy[] = {400,"worth"}; sell[] = {200,"worth"}; };
-	class 5Rnd_408_CheyTac { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {800,"worth"}; };
-	class 5Rnd_408_CheyTac_SD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {1000,"worth"}; };
-	class 200Rnd_556x45_M249 { type = "trade_items"; buy[] = {400,"worth"}; sell[] = {200,"worth"}; };
-	class 100Rnd_762x51_M240 { type = "trade_items"; buy[] = {200,"worth"}; sell[] = {100,"worth"}; };
-	class 100Rnd_762x54_PK { type = "trade_items"; buy[] = {200,"worth"}; sell[] = {100,"worth"}; };
+	class DZE_Mag_30Rnd_556x45_StanagSD { type = "trade_items"; buy[] = {40,"worth"}; sell[] = {20,"worth"}; };
+	class DZE_Mag_6Rnd_762x51_WA2000 { type = "trade_items"; buy[] = {100,"worth"}; sell[] = {50,"worth"}; };
+	class DZE_Mag_20Rnd_762x51_B_SCAR { type = "trade_items"; buy[] = {600,"worth"}; sell[] = {300,"worth"}; };
+	class DZE_Mag_20Rnd_762x51_SB_SCAR { type = "trade_items"; buy[] = {100,"worth"}; sell[] = {50,"worth"}; };
+	class DZE_Mag_20Rnd_762x51_FNFAL { type = "trade_items"; buy[] = {40,"worth"}; sell[] = {20,"worth"}; };
+	class DZE_Mag_20Rnd_762x51_DMR { type = "trade_items"; buy[] = {800,"worth"}; sell[] = {400,"worth"}; };
+	class DZE_Mag_20Rnd_762x51_RSASS { type = "trade_items"; buy[] = {800,"worth"}; sell[] = {400,"worth"}; };
+	class DZE_Mag_20Rnd_762x51_RSASS_SD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {400,"worth"}; };
+	class DZE_Mag_5Rnd_762x67_XM2010 { type = "trade_items"; buy[] = {600,"worth"}; sell[] = {300,"worth"}; };
+	class DZE_Mag_5Rnd_762x67_XM2010_SD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {300,"worth"}; };
+	class DZE_Mag_5Rnd_86x70_L115A1 { type = "trade_items"; buy[] = {600,"worth"}; sell[] = {200,"worth"}; };
+	class DZE_Mag_7Rnd_86x70_MSR { type = "trade_items"; buy[] = {700,"worth"}; sell[] = {300,"worth"}; };
+	class DZE_Mag_7Rnd_86x70_MSR_SD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {300,"worth"}; };
+	class DZE_Mag_10Rnd_86x70_MRAD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {400,"worth"}; };
+	class DZE_Mag_10Rnd_127x99_M107 { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {500,"worth"}; };
+	class DZE_Mag_3Rnd_Anzio_20x102mm { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {800,"worth"}; };
+	class DZE_Mag_5Rnd_127x99_AS50 { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {800,"worth"}; };
+	class DZE_Mag_10Rnd_127x99_AS50 { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {800,"worth"}; };
+	class DZE_Mag_5Rnd_127x108_KSVK { type = "trade_items"; buy[] = {400,"worth"}; sell[] = {200,"worth"}; };
+	class DZE_Mag_5Rnd_408_CheyTac { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {800,"worth"}; };
+	class DZE_Mag_5Rnd_408_CheyTac_SD { type = "trade_items"; buy[] = {-1,"worth"}; sell[] = {1000,"worth"}; };
+	class DZE_Mag_200Rnd_556x45_M249 { type = "trade_items"; buy[] = {400,"worth"}; sell[] = {200,"worth"}; };
+	class DZE_Mag_100Rnd_762x51_M240 { type = "trade_items"; buy[] = {200,"worth"}; sell[] = {100,"worth"}; };
+	class DZE_Mag_100Rnd_762x54_PK { type = "trade_items"; buy[] = {200,"worth"}; sell[] = {100,"worth"}; };
 };
 
 //Clothes

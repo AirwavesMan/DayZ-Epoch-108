@@ -1,3 +1,7 @@
+#define M14_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_DMR"\
+};
+
 /* Iron sight */
 
 class DZE_Wep_M14 : M14_EP1 {
@@ -5,7 +9,7 @@ class DZE_Wep_M14 : M14_EP1 {
 	model = "z\addons\dayz_communityweapons\m14\m14.p3d";
 	picture = "\z\addons\dayz_communityweapons\m14\data\w_m14_ca.paa";
 
-	magazines[] = {20Rnd_762x51_DMR};
+	M14_Magazines
 
 	//distanceZoomMin = 300;
 	//distanceZoomMax = 300;
@@ -112,3 +116,5 @@ class DZE_Wep_M14_Holo_Gh : DZE_Wep_M14_Holo {
 		};
 	};
 };
+
+#undef M14_Magazines

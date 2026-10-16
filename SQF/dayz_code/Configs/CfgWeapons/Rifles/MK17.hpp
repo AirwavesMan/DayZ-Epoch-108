@@ -1,3 +1,11 @@
+#define MK17_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_B_SCAR"\
+};
+
+#define MK17_SD_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_SB_SCAR"\
+};
+
 #define MK17_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
 class OpticsModes {\
 	class ACOG {\
@@ -98,7 +106,7 @@ class DZE_Wep_MK17 : M4A1 {
 		maxRangeProbab = 0.02;
 	};
 
-	magazines[] = {20Rnd_762x51_B_SCAR};
+	MK17_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_MK17_CCO";
@@ -275,7 +283,7 @@ class DZE_Wep_MK17_CCO_SD : DZE_Wep_MK17 {
 		soundBegin[] = {"begin1",1};
 	};
 
-	magazines[] = {20Rnd_762x51_SB_SCAR};
+	MK17_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_MK17_GL_CCO_SD";
@@ -375,11 +383,14 @@ class DZE_Wep_MK17_BL_GL_Holo_SD : DZE_Wep_MK17_GL_Holo_SD {
 class SCAR_H_LNG_Sniper;
 class DZE_Wep_MK17_Sniper: SCAR_H_LNG_Sniper {
 	descriptionShort = "$STR_DZ_WPN_MK17_SNIPER_DESC";
+	MK17_Magazines
 };
 
 class SCAR_H_LNG_Sniper_SD;
 class DZE_Wep_MK17_Sniper_SD: SCAR_H_LNG_Sniper_SD {
 	descriptionShort = "$STR_DZ_WPN_MK17SD_SNIPER_DESC";
+	MK17_SD_Magazines
+
 	modelOptics = "\Ca\weapons_E\SCAR\TacMil_optic_8x.p3d";
 	weaponInfoType = "RscWeaponZeroing";
 	opticsPPEffects[] = {"OpticsCHAbera1", "OpticsBlur1"};
@@ -437,6 +448,16 @@ class DZE_Wep_MK17_Sniper_SD: SCAR_H_LNG_Sniper_SD {
 	opticsZoomMin = 0.03125;
 };
 
+class SCAR_H_STD_TWS_SD;
+class DZE_Wep_MK17_TWS_SD: SCAR_H_STD_TWS_SD {
+	displayName = "$STR_DZ_WPN_MK17_TWS_SD_NAME";
+	descriptionShort = "$STR_DZ_WPN_MK17_TWS_SD_DESC";
+	MK17_SD_Magazines
+};
+
 #undef MK17_ACOG
 #undef MK17_Laser
 #undef MK17_M203
+
+#undef MK17_Magazines
+#undef MK17_SD_Magazines

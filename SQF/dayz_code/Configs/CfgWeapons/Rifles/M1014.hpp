@@ -1,3 +1,10 @@
+#define M1014_Magazines magazines[] = {\
+	"DZE_Mag_8Rnd_12Gauge_Slug",\
+	"DZE_Mag_8Rnd_12Gauge_Buck",\
+	"DZE_Mag_2Rnd_12Gauge_Slug",\
+	"DZE_Mag_2Rnd_12Gauge_Buck"\
+};
+
 class M1014: Rifle {
 	class Single;
 };
@@ -6,13 +13,7 @@ class DZE_Wep_M1014 : M1014 {
 	model = "z\addons\dayz_communityweapons\m1014\m1014.p3d";
 	picture = "\z\addons\dayz_communityweapons\m1014\data\w_m1014_ca.paa";
 
-	magazines[] =
-	{
-		8Rnd_12Gauge_Slug,
-		8Rnd_12Gauge_Buck,
-		2Rnd_12Gauge_Slug,
-		2Rnd_12Gauge_Buck
-	};
+	M1014_Magazines
 
 	class Single : Single {
 		reloadTime = 0.27;
@@ -57,3 +58,5 @@ class DZE_Wep_M1014_Holo : DZE_Wep_M1014_CCO {
 		};
 	};
 };
+
+#undef M1014_Magazines

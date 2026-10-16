@@ -177,7 +177,7 @@ class DZE_Item_Wood_Pile: CA_Magazine {
 			script = ";['Crafting1','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {};
 			requiretools[] = {"DZE_Tool_Knife"};
-			output[] = {{"1Rnd_Arrow_Wood",5}};
+			output[] = {{"DZE_Mag_1Rnd_Arrow_Wood",5}};
 			input[] = {{"DZE_Item_Wood_Pile",1},{"DZE_Item_Hide_Feathers",2}};
 		};
 		class Crafting2 {

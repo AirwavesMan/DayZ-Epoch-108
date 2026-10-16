@@ -110,7 +110,7 @@ class DZE_T810_Base: Truck {
 			discreteDistance[] = {100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500};
 			discreteDistanceInitIndex = 2;
 			weapons[] = {"PKTBC"};
-			magazines[] = {"100Rnd_762x54_PK","100Rnd_762x54_PK","100Rnd_762x54_PK"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK"};
 			viewGunnerInExternal = 1;
 			minElev = -15;
 			maxElev = 35;

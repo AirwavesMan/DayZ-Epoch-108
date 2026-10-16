@@ -5,7 +5,7 @@ class DZE_Melee_Crowbar : DZE_Melee_Weapon_Base {
 	model = "\dayz_weapons\models\crowbar_weaponized";
 	picture = "\dayz_weapons\textures\equip_crowbar_CA.paa";
 	droppeditem = "DZE_Tool_Crowbar";
-	magazines[] = {"Crowbar_Swing"};	
+	magazines[] = {"DZE_Mag_Melee_Crowbar"};
 	
 	class ItemActions {
 		class Toolbelt {
@@ -18,7 +18,7 @@ class DZE_Melee_Crowbar : DZE_Melee_Weapon_Base {
 		class Drop {
 			text = "$STR_ACTIONS_DROP";
 			script = "spawn player_dropWeapon;";
-			use[] = {"Crowbar_Swing"};
+			use[] = {"DZE_Mag_Melee_Crowbar"};
 		};
 	};
 	

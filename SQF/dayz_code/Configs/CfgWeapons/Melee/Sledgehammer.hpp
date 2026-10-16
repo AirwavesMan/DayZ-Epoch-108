@@ -5,7 +5,7 @@ class DZE_Melee_Sledge: DZE_Melee_Weapon_Base {
 	model = "\z\addons\dayz_epoch\models\sledge_weaponized";
 	picture = "\z\addons\dayz_epoch\pictures\equip_sledge_CA.paa"; // todo icon
 	droppeditem = "DZE_Tool_Sledge";
-	magazines[] = {"Sledge_Swing"};	
+	magazines[] = {"DZE_Mag_Melee_Sledge"};
 	
 	class ItemActions {
 		class Toolbelt {
@@ -18,7 +18,7 @@ class DZE_Melee_Sledge: DZE_Melee_Weapon_Base {
 		class Drop {
 			text = "$STR_ACTIONS_DROP";
 			script = "spawn player_dropWeapon;";
-			use[] = {"Sledge_Swing"};
+			use[] = {"DZE_Mag_Melee_Sledge"};
 		};
 	};
 	class Library {

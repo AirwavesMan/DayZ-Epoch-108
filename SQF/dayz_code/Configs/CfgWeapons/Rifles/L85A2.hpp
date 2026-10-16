@@ -1,3 +1,18 @@
+#define L85A2_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
+#define L85A2_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_StanagSD",\
+	"DZE_Mag_30Rnd_556x45_G36SD",\
+	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
+	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+};
+
 #define L85A2_FLASHLIGHT class FlashLight {\
 	position = "flash dir";\
 	direction = "flash";\
@@ -63,14 +78,7 @@ class DZE_Wep_L85A2 : BAF_L85A2_RIS_Holo {
 
 	irDistance = 0;
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	L85A2_Magazines
 	class Single;
 	class FullAuto;
 
@@ -129,13 +137,7 @@ class DZE_Wep_L85A2_MFL : DZE_Wep_L85A2 {
 };
 
 class DZE_Wep_L85A2_SD_Base : DZE_Wep_L85A2 {
-	magazines[] =
-	{
-		30Rnd_556x45_StanagSD,
-		30Rnd_556x45_G36SD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	L85A2_SD_Magazines
 	fireLightDuration = 0;
 	fireLightIntensity = 0;
 	modes[] = {"Single","FullAuto"};
@@ -639,12 +641,8 @@ class DZE_Wep_BAF_L85A2_RIS_TWS : BAF_L85A2_RIS_CWS {
 	discreteDistance[] = {100,200,300,400,500,600,700,800};
 	discreteDistanceInitIndex = 2;
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	L85A2_Magazines
 };
+
+#undef L85A2_Magazines
+#undef L85A2_SD_Magazines

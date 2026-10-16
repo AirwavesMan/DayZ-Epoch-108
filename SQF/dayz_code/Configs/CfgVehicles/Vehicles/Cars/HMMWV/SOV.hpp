@@ -184,7 +184,7 @@ class DZE_Veh_HMMWV_SOV_Desert: DZE_HMMWV_Base {
 			animationSourceBody = "SideTurret";
 			animationSourceGun = "SideGun";
 			weapons[] = {"M240_veh"};
-			magazines[] = {"100Rnd_762x51_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240"};
 			soundServo[] = {"\ca\wheeled\Data\Sound\servo3",0.0001,1.1};
 			commanding = 1;
 			primaryGunner = 1;

@@ -10,7 +10,7 @@ class DZE_Wep_APS: Makarov {
 	distanceZoomMax = 56;
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_aks\sound\aps_reload.wss",0.1,1,20};
-	magazines[] = {"20Rnd_9x18_APS"};
+	magazines[] = {"DZE_Mag_20Rnd_9x18_APS"};
 
 	modes[] = {"Single","FullAuto"};
 	class Single: Mode_SemiAuto {
@@ -87,7 +87,7 @@ class DZE_Wep_APS_SD: MakarovSD {
 	distanceZoomMax = 56;
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_aks\sound\aps_reload.wss",0.1,1,20};
-	magazines[] = {"20Rnd_9x18_APSSD"};
+	magazines[] = {"DZE_Mag_20Rnd_9x18_APSSD"};
 
 	modes[] = {"Single","FullAuto"};
 	class Single: Mode_SemiAuto {

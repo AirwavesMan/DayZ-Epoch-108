@@ -1,3 +1,7 @@
+#define Sten_Magazines magazines[] = {\
+	"DZE_Mag_32Rnd_9x19_STEN"\
+};
+
 class DZE_Wep_Sten_MK: MP5A5 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_STEN_MK_NAME";
@@ -5,7 +9,7 @@ class DZE_Wep_Sten_MK: MP5A5 {
 	model = "z\addons\dayz_epoch_w\sten\h4_sten.p3d";
 	picture	= "\z\addons\dayz_epoch_w\sten\data\W_sten_CA.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
-	magazines[]	= {32Rnd_9x19_STEN};
+	Sten_Magazines
 	fireLightDuration = 0.000;
 	fireLightIntensity = 0.000;
 	drySound[] = {"Ca\sounds\Weapons\rifles\dry",db-50,1,10};
@@ -35,3 +39,5 @@ class DZE_Wep_Sten_MK: MP5A5 {
 		maxRangeProbab = 0.05;
 	};
 };
+
+#undef Sten_Magazines

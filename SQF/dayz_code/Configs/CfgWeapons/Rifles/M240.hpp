@@ -1,3 +1,7 @@
+#define M240_Magazines magazines[] = {\
+	"DZE_Mag_100Rnd_762x51_M240"\
+};
+
 class M240;
 class DZE_Wep_M240 : M240 {
 	displayName = "$STR_DZ_WPN_M240_NAME";
@@ -5,7 +9,7 @@ class DZE_Wep_M240 : M240 {
 
 	type = 1;
 
-	magazines[] = {100Rnd_762x51_M240};
+	M240_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = DZE_Wep_M240_CCO;
@@ -44,6 +48,10 @@ class DZE_Wep_M240_Holo : DZE_Wep_M240_CCO {
 };
 
 class m240_scoped_EP1;
-class DZE_Wep_M240_M145:m240_scoped_EP1 { //has m145 scope
+class DZE_Wep_M240_M145: m240_scoped_EP1 { //has m145 scope
+	M240_Magazines
+
 	type = 1;
 };
+
+#undef M240_Magazines

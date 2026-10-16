@@ -1,3 +1,18 @@
+#define MK16_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
+#define MK16_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_StanagSD",\
+	"DZE_Mag_30Rnd_556x45_G36SD",\
+	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
+	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+};
+
 #define MK16_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
 class OpticsModes {\
 	class ACOG {\
@@ -98,14 +113,7 @@ class DZE_Wep_MK16 : M4A1 {
 		maxRangeProbab = 0.02;
 	};
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	MK16_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_MK16_CCO";
@@ -282,13 +290,7 @@ class DZE_Wep_MK16_CCO_SD : DZE_Wep_MK16 {
 		soundBegin[] = {"begin1",1};
 	};
 
-	magazines[] =
-	{
-		30Rnd_556x45_StanagSD,
-		30Rnd_556x45_G36SD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	MK16_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_MK16_GL_CCO_SD";
@@ -404,6 +406,16 @@ class DZE_Wep_MK16_BL_GL_CCO_SD : DZE_Wep_MK16_GL_CCO_SD {
 	class ItemActions {};
 };
 
+class SCAR_L_STD_EGLM_TWS;
+class DZE_Wep_MK16_GL_TWS: SCAR_L_STD_EGLM_TWS {
+	displayName = "$STR_DZ_WPN_MK16_GL_TWS_NAME";
+	descriptionShort = "$STR_DZ_WPN_MK16_GL_TWS_DESC";
+
+	MK16_Magazines
+};
+
 #undef MK16_ACOG
 #undef MK16_Laser
 #undef MK16_M203
+#undef MK16_Magazines
+#undef MK16_SD_Magazines

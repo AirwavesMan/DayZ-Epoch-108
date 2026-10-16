@@ -1,3 +1,7 @@
+#define SVD_Magazines magazines[] = {\
+	"DZE_Mag_10Rnd_762x54_SVD"\
+};
+
 class SVD: Rifle {
 	class OpticsModes {
 		class Scope;
@@ -12,7 +16,7 @@ class DZE_Wep_SVD_PSO1 : SVD {
 	begin1[] = {"\dayz_epoch_c\sounds\weapons\svd_shot",20,1,2000};
 	soundBegin[] = {"begin1",1};
 
-	magazines[] = {10Rnd_762x54_SVD};
+	SVD_Magazines
 
 	class OpticsModes : OpticsModes {
 		class Scope : Scope {};
@@ -175,3 +179,5 @@ class DZE_Wep_SVD_Gold : DZE_Wep_SVD_PSO1 {
 	class ItemActions {};
 	class Attachments {};
 };
+
+#undef SVD_Magazines

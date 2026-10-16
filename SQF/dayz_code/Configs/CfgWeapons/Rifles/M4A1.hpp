@@ -1,3 +1,18 @@
+#define M4A1_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
+#define M4A1_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_StanagSD",\
+	"DZE_Mag_30Rnd_556x45_G36SD",\
+	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
+	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+};
+
 #define M4A1_FLASHLIGHT class FlashLight {\
 	position = "flash dir";\
 	direction = "flash";\
@@ -65,14 +80,7 @@ class DZE_Wep_M4A1 : M4A1 {
 
 	handAnim[]={"OFP2_ManSkeleton","\Ca\weapons_E\SCAR\Data\Anim\SCAR.rtm"};
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M4A1_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_M4A1_CCO";
@@ -150,13 +158,7 @@ class DZE_Wep_M4A1_SD : M4A1_AIM_SD_camo {
 
 	handAnim[]={"OFP2_ManSkeleton","\Ca\weapons_E\SCAR\Data\Anim\SCAR.rtm"};
 
-	magazines[] =
-	{
-		30Rnd_556x45_StanagSD,
-		30Rnd_556x45_G36SD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	M4A1_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_M4A1_CCO_SD";
@@ -1306,14 +1308,7 @@ class DZE_Wep_M4A1_Rusty : M4A1 {
 	selectionFireAnim = "zasleh";
 	M4A1_FLASHLIGHT;
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M4A1_Magazines
 	class Library {
 		libTextDesc = "This M4 rifle is in a very bad shape.";
 	};
@@ -1321,14 +1316,7 @@ class DZE_Wep_M4A1_Rusty : M4A1 {
 
 class M4A1_AIM_camo;
 class DZE_Wep_M4A1_Camo_CCO: M4A1_AIM_camo {
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M4A1_Magazines
 
 	class Attachments {
 		DZE_Item_Att_Sup556 = "DZE_Wep_M4A1_Camo_CCO_SD";
@@ -1336,13 +1324,7 @@ class DZE_Wep_M4A1_Camo_CCO: M4A1_AIM_camo {
 };
 
 class DZE_Wep_M4A1_Camo_CCO_SD: M4A1_AIM_SD_camo {
-	magazines[] =
-	{
-		30Rnd_556x45_StanagSD,
-		30Rnd_556x45_G36SD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	M4A1_SD_Magazines
 
 	class Attachments {};
 	class ItemActions {
@@ -1356,14 +1338,7 @@ class DZE_Wep_M4A1_Camo_CCO_SD: M4A1_AIM_SD_camo {
 class M4A1_HWS_GL_camo;
 class DZE_Wep_M4A1_Camo_Holo_GL: M4A1_HWS_GL_camo {
 	displayName = "$STR_DZ_WPN_M4A1_GL_HOLO_NAME";
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M4A1_Magazines
 
 	class Attachments {
 		DZE_Item_Att_Sup556 = "DZE_Wep_M4A1_Camo_Holo_GL_SD";
@@ -1373,13 +1348,7 @@ class DZE_Wep_M4A1_Camo_Holo_GL: M4A1_HWS_GL_camo {
 class M4A1_HWS_GL_SD_Camo;
 class DZE_Wep_M4A1_Camo_Holo_GL_SD: M4A1_HWS_GL_SD_Camo {
 	displayName = "$STR_DZ_WPN_M4A1_GL_HOLO_SD_NAME";
-	magazines[] =
-	{
-		30Rnd_556x45_StanagSD,
-		30Rnd_556x45_G36SD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	M4A1_SD_Magazines
 
 	class Attachments {};
 	class ItemActions {
@@ -1394,3 +1363,6 @@ class DZE_Wep_M4A1_Camo_Holo_GL_SD: M4A1_HWS_GL_SD_Camo {
 #undef M4A1_MFLASHLIGHT
 #undef M4A1_M203
 #undef M4A1_ACOG
+
+#undef M4A1_Magazines
+#undef M4A1_SD_Magazines

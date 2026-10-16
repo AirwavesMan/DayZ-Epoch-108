@@ -29,7 +29,7 @@ canPickup = false;
 
 player playActionNow "PutDown";
 
-_broken = ((_classname == "1Rnd_Arrow_Wood") && {[0.15] call fn_chance}); // Adding random chance of arrow is re-usable on pickup
+_broken = ((_classname == 'DZE_Mag_1Rnd_Arrow_Wood') && {[0.15] call fn_chance}); // Adding random chance of arrow is re-usable on pickup
 if (_broken) exitWith { deleteVehicle _holder; localize "str_broken_arrow" call DZE_fnc_rollingMessages; };
 
 _claimedBy = _holder getVariable["claimed","0"];

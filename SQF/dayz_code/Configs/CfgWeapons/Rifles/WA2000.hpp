@@ -1,3 +1,7 @@
+#define WA2000_Magazines magazines[] = {\
+	"DZE_Mag_6Rnd_762x51_WA2000"\
+};
+
 class DZE_Wep_WA2000: m107 {
 	scope = 2;
 	displayname = "$STR_DZ_WPN_WA2000_NAME";
@@ -11,7 +15,7 @@ class DZE_Wep_WA2000: m107 {
 	weaponInfoType = "RscWeaponZeroing";
 	type = 1;
 	canlock	= 0;
-	magazines[] = {6Rnd_762x51_WA2000};
+	WA2000_Magazines
 	handAnim[] = {"OFP2_ManSkeleton","\Ca\weapons\data\Anim\M24.rtm"};
 	opticsPPEffects[] = {"OpticsCHAbera1","OpticsBlur1"};
 	opticsFlare = 1;
@@ -63,3 +67,5 @@ class DZE_Wep_WA2000: m107 {
 		};
 	};
 };
+
+#undef WA2000_Magazines

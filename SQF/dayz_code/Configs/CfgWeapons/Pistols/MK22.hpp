@@ -8,7 +8,7 @@ class DZE_Wep_MK22: M9 {
 	soundBegin[] = {"begin1",1};
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_de\sound\mk22_reload.wss",0.031623,1,20};
-	magazines[] = {"8Rnd_9x19_MK22"};
+	magazines[] = {"DZE_Mag_8Rnd_9x19_MK22"};
 
 	class Attachments {
 		DZE_Item_Att_Sup9 = "DZE_Wep_MK22_SD";
@@ -34,7 +34,7 @@ class DZE_Wep_MK22_SD: M9SD {
 	soundBegin[] = {"begin1",1};
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_de\sound\mk22_reload.wss",0.031623,1,20};
-	magazines[] = {"8Rnd_9x19_MK22SD"};
+	magazines[] = {"DZE_Mag_8Rnd_9x19_MK22SD"};
 
 	class ItemActions {
 		class RemoveSuppressor {

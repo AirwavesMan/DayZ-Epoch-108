@@ -1,12 +1,13 @@
+#define MR43_Magazines magazines[] = {\
+	"DZE_Mag_2Rnd_12Gauge_Buck",\
+	"DZE_Mag_2Rnd_12Gauge_Slug"\
+};
+
 class DZE_Wep_MR43_Base : Rifle {
 	scope = 2;
 	descriptionShort = "$STR_DZ_WPN_MR43_DESC";
 
-	magazines[] =
-	{
-		2Rnd_12Gauge_Buck,
-		2Rnd_12Gauge_Slug
-	};
+	MR43_Magazines
 
 	handAnim[] = {"OFP2_ManSkeleton", "\Ca\weapons_E\Data\Anim\LeeEnfield.rtm"};
 
@@ -46,3 +47,5 @@ class DZE_Wep_MR43 : DZE_Wep_MR43_Base {
 	model = "\dayz_weapons\models\mr43.p3d";
 	picture = "\dayz_weapons\textures\equip_mr43_CA.paa";
 };
+
+#undef MR43_Magazines

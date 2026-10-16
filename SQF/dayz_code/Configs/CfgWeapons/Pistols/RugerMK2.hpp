@@ -8,5 +8,5 @@ class DZE_Wep_Ruger_MK2: Makarov {
 	soundBegin[] = {"begin1",1};
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_de\sound\mk2_reload.wss",0.031623,1,20};
-	magazines[] = {"10Rnd_22lfB_RUGERMK2"};
+	magazines[] = {"DZE_Mag_10Rnd_22lfB_RUGERMK2"};
 };

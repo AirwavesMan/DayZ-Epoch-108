@@ -1,7 +1,11 @@
+#define UK59_Magazines magazines[] = {\
+	"DZE_Mag_50Rnd_762x54_UK59"\
+};
+
 class DZE_Wep_UK59_Base : DZE_Wep_PKM {
 	descriptionShort = "$STR_DZ_WPN_UK59_DESC";
 
-	magazines[] = {50Rnd_762x54_UK59};
+	UK59_Magazines
 
 	class FullAuto : FullAuto {
 		reloadTime = 0.10;
@@ -17,3 +21,5 @@ class DZE_Wep_UK59 : DZE_Wep_UK59_Base {
 
 	discreteDistance[] = {100,200,300,400,500,600,700,800};
 };
+
+#undef UK59_Magazines

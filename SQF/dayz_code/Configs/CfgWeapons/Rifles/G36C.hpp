@@ -1,3 +1,18 @@
+#define G36C_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
+#define G36C_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_G36SD",\
+	"DZE_Mag_30Rnd_556x45_StanagSD",\
+	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
+	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+};
+
 #define G36C_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
 class OpticsModes {\
 	class ACOG {\
@@ -37,14 +52,7 @@ class DZE_Wep_G36C : G36C {
 	displayName = "$STR_DZ_WPN_G36C_NAME";
 	model = "z\addons\dayz_communityweapons\g36c\g36c.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_ca.paa";
-	magazines[] =
-	{
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	G36C_Magazines
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_G36C_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_G36C_Holo";
@@ -58,13 +66,7 @@ class DZE_Wep_G36C_SD : G36_C_SD_eotech {
 	model = "z\addons\dayz_communityweapons\g36c\g36c_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_sd_ca.paa";
 
-	magazines[] =
-	{
-		30Rnd_556x45_G36SD,
-		30Rnd_556x45_StanagSD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	G36C_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_G36C_CCO_SD";
@@ -196,27 +198,17 @@ class G36C_camo;
 class DZE_Wep_G36C_Camo : G36C_camo {
 	displayName = "$STR_DZ_WPN_G36C_CAMO_NAME";
 
-	magazines[] =
-	{
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	G36C_Magazines
 };
 
 class G36_C_SD_camo;
 class DZE_Wep_G36C_Camo_Holo_SD : G36_C_SD_camo {
 	displayName = "$STR_DZ_WPN_G36C_CAMO_HOLO_SD_NAME";
 
-	magazines[] =
-	{
-		30Rnd_556x45_G36SD,
-		30Rnd_556x45_StanagSD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	G36C_SD_Magazines
 };
 
 #undef G36C_ACOG
+
+#undef G36C_Magazines
+#undef G36C_SD_Magazines

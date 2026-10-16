@@ -1,3 +1,11 @@
+#define TMP_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_9x19_TMP"\
+};
+
+#define TMP_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_9x19_TMPSD"\
+};
+
 class DZE_Wep_TMP: MP5A5 {
 	displayName = "$STR_DZ_WPN_TMP_NAME";
 	model = "\RH_smg\RH_tmp.p3d";
@@ -40,7 +48,7 @@ class DZE_Wep_TMP: MP5A5 {
 		maxRangeProbab = 0.05;
 	};
 
-	magazines[] = {"30Rnd_9x19_TMP"};
+	TMP_Magazines
 
 	class Attachments {
 		DZE_Item_Att_Sup9 = "DZE_Wep_TMP_SD";
@@ -125,7 +133,7 @@ class DZE_Wep_TMP_SD: MP5SD {
 		maxRangeProbab = 0.05;
 	};
 
-	magazines[] = {"30Rnd_9x19_TMPSD"};
+	TMP_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_TMP_CCO_SD";
@@ -177,3 +185,6 @@ class DZE_Wep_TMP_Holo_SD: DZE_Wep_TMP_SD {
 		};
 	};
 };
+
+#undef TMP_Magazines
+#undef TMP_SD_Magazines

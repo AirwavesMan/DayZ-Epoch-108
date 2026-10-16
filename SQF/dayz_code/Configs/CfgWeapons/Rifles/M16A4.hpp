@@ -1,3 +1,11 @@
+#define M16A4_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
 #define M16A4_FLASHLIGHT class FlashLight {\
 	position = "flash dir";\
 	direction = "flash";\
@@ -59,14 +67,7 @@ class DZE_Wep_M16A4 : M16A2 {
 	model = "z\addons\dayz_communityweapons\m16a4\m16a4.p3d";
 	picture = "\z\addons\dayz_communityweapons\m16a4\data\w_m16a4_ca.paa";
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M16A4_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_M16A4_CCO";
@@ -598,3 +599,5 @@ class DZE_Wep_M16A4_GL_ACOG_MFL : DZE_Wep_M16A4_GL_MFL {
 		};
 	};
 };
+
+#undef M16A4_Magazines

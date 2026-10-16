@@ -33,12 +33,12 @@ class DZE_Veh_UH1H_Green: UH1H_base {
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x51_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240"};
 
 		};
 		class LeftDoorGun: LeftDoorGun {
 			gunnerCompartments = "compartment3";
-			magazines[] = {"100Rnd_762x51_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240"};
 
 		};
 	};

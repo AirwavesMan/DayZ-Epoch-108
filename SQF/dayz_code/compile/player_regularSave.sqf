@@ -13,7 +13,7 @@
         Nothing
 */
 
-local _magazineArray = (magazines player) - ['DZE_Mag_CSGAS',"Hatchet_Swing","Crowbar_Swing","Machete_Swing","Bat_Swing","BatBarbed_Swing","BatNails_Swing","Fishing_Swing","Sledge_Swing"];
+local _magazineArray = (magazines player) - ['DZE_Mag_CSGAS','DZE_Mag_Melee_Hatchet','DZE_Mag_Melee_Crowbar','DZE_Mag_Melee_Machete','DZE_Mag_Melee_Bat','DZE_Mag_Melee_BatBarbed','DZE_Mag_Melee_BatNails','DZE_Mag_Melee_Fishing','DZE_Mag_Melee_Sledge'];
 
 PVDZ_plr_Save = [player,_magazineArray];
 publicVariableServer "PVDZ_plr_Save";

@@ -3,7 +3,7 @@ class DZE_Wep_M9: M9 {
 
 	begin1[] = {"\RH_de\Sound\m93r.wss",0.794328,1,700};
 	soundBegin[] = {"begin1",1};
-	magazines[] = {"15Rnd_9x19_M9"};
+	magazines[] = {"DZE_Mag_15Rnd_9x19_M9"};
 
 	class Attachments {
 		DZE_Item_Att_Sup9 = "DZE_Wep_M9_SD";
@@ -17,7 +17,7 @@ class DZE_Wep_M9_SD: M9SD {
 
 	begin1[] = {"\RH_de\Sound\m9sd.wss",0.316228,1,200};
 	soundBegin[] = {"begin1",1};
-	magazines[] = {"15Rnd_9x19_M9SD"};
+	magazines[] = {"DZE_Mag_15Rnd_9x19_M9SD"};
 
 	class ItemActions {
 		class RemoveSuppressor {
@@ -56,7 +56,7 @@ class DZE_Wep_M93R: M9 {
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
 	modes[] = {"Single","Burst"};
 
-	magazines[] = {"20Rnd_9x19_M93R","15Rnd_9x19_M9"};
+	magazines[] = {"DZE_Mag_20Rnd_9x19_M93R","DZE_Mag_15Rnd_9x19_M9"};
 
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_pistol_3outof3";

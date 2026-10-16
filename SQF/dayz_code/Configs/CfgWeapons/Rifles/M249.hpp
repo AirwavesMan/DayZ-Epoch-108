@@ -1,22 +1,22 @@
+#define M249_Magazines magazines[] = {\
+	"DZE_Mag_200Rnd_556x45_M249",\
+	"DZE_Mag_200Rnd_556x45_L110A1",\
+	"DZE_Mag_100Rnd_556x45_M249",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
 class M249;
 class DZE_Wep_M249_SAW_CCO : M249 {
 	displayName = "$STR_DZ_WPN_M249_CCO_NAME";
 	model = "z\addons\dayz_communityweapons\m249\m249_cco.p3d";
 	picture = "\z\addons\dayz_communityweapons\m249\data\w_m249_cco_ca.paa";
-
 	type = 1;
 
-	magazines[] =
-	{
-		200Rnd_556x45_M249,
-		200Rnd_556x45_L110A1,
-		100Rnd_556x45_M249,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M249_Magazines
 
 	class ItemActions {
 		class RemoveCCO {
@@ -62,32 +62,21 @@ class M249_EP1;
 class DZE_Wep_M249: M249_EP1 { //Iron sight with shorter stock (slightly different look from DZE_Wep_M249_SAW) can also fire MG36 mags
 	type = 1;
 
-	magazines[] =
-	{
-		200Rnd_556x45_M249,
-		200Rnd_556x45_L110A1,
-		100Rnd_556x45_M249,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M249_Magazines
 };
 
 class M249_m145_EP1;
 class DZE_Wep_M249_M145: M249_m145_EP1 {
 	type = 1;
 
-	magazines[] =
-	{
-		200Rnd_556x45_M249,
-		200Rnd_556x45_L110A1,
-		100Rnd_556x45_M249,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	M249_Magazines
 };
+
+class M249_TWS_EP1;
+class DZE_Wep_M249_TWS: M249_TWS_EP1 {
+	type = 1;
+
+	M249_Magazines
+};
+
+#undef M249_Magazines

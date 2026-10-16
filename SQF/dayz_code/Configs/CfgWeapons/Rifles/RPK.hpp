@@ -1,3 +1,10 @@
+#define RPK_Magazines magazines[] = {\
+	"DZE_Mag_75Rnd_762x39_RPK",\
+	"DZE_Mag_30Rnd_762x39_AK47",\
+	"DZE_Mag_30Rnd_762x39_SA58",\
+	"DZE_Mag_60Rnd_762x39_AK47_Taped"\
+};
+
 //TODO: configure recoil, rate of fire etc (different from akm)
 
 class DZE_Wep_RPK : AK_47_M {
@@ -7,13 +14,7 @@ class DZE_Wep_RPK : AK_47_M {
 	picture = "\z\addons\dayz_communityweapons\rpk\data\w_rpk_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
 
-	magazines[] =
-	{
-		75Rnd_762x39_RPK,
-		30Rnd_762x39_AK47,
-		30Rnd_762x39_SA58,
-		60Rnd_762x39_AK47_Taped
-	};
+	RPK_Magazines
 
 	modes[] = {FullAuto,Single};
 
@@ -110,3 +111,5 @@ class DZE_Wep_RPK_PSO1 : DZE_Wep_RPK_Kobra {
 		};
 	};
 };
+
+#undef RPK_Magazines

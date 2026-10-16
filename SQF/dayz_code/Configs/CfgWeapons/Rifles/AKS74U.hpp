@@ -1,3 +1,14 @@
+#define AKS74U_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_545x39_AK",\
+	"DZE_Mag_60Rnd_545x39_AK_Taped",\
+	"DZE_Mag_75Rnd_545x39_RPK"\
+};
+
+#define AKS74U_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_545x39_AKSD",\
+	"DZE_Mag_60Rnd_545x39_AKSD_Taped"\
+};
+
 class AKS_74_U;
 class DZE_Wep_AKS74U_Kobra : AKS_74_U {
 	displayName = "$STR_DZ_WPN_AKS74U_KOBRA_NAME";
@@ -5,12 +16,7 @@ class DZE_Wep_AKS74U_Kobra : AKS_74_U {
 	picture = "\z\addons\dayz_communityweapons\aks74u\data\w_aks74u_kobra_ca.paa";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AKS74U_Magazines
 
 	class Attachments {
 		DZE_Item_Att_Sup545 = "DZE_Wep_AKS74U_Kobra_SD";
@@ -30,11 +36,7 @@ class DZE_Wep_AKS74U_Kobra_SD : AKS_74_UN_kobra {
 	picture = "\z\addons\dayz_communityweapons\aks74u\data\w_aks74u_kobra_sd_ca.paa";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AKSD,
-		60Rnd_545x39_AKSD_Taped
-	};
+	AKS74U_SD_Magazines
 
 	class ItemActions {
 		class RemoveKobra {
@@ -86,3 +88,6 @@ class DZE_Wep_AKS74U_SD : DZE_Wep_AKS74U_Kobra_SD {
 		};
 	};
 };
+
+#undef AKS74U_Magazines
+#undef AKS74U_SD_Magazines

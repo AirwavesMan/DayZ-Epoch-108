@@ -61,7 +61,7 @@ class DZE_Dingo_Base: Car {
 			gunnerOpticsModel = "\ca\Weapons\2Dscope_RWS";
 			hasGunner = 1;
 			weapons[] = {"M240_veh"};
-			magazines[] = {"100Rnd_762x51_M240","100Rnd_762x51_M240","100Rnd_762x51_M240","100Rnd_762x51_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 			minElev = -25;
 			maxElev = 60;
 			viewGunnerInExternal = 0;

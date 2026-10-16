@@ -1,3 +1,11 @@
+#define MP7_Magazines magazines[] = {\
+	"DZE_Mag_40Rnd_46x30_MP7"\
+};
+
+#define MP7_SD_Magazines magazines[] = {\
+	"DZE_Mag_40Rnd_46x30_SD_MP7"\
+};
+
 #define MP7_FLASHLIGHT class FlashLight {\
 	position = "flash dir";\
 	direction = "flash";\
@@ -101,7 +109,7 @@ class DZE_Wep_MP7_Base: MP5A5 {
 	};
 	reloadMagazineSound[] = {"\C1987_Mp7\sound\mp7_reload.wss",1,1,20};
 	drySound[] = {"\C1987_Mp7\sound\mp7_dry.wss",1,1,20};
-	magazines[] = {"40Rnd_46x30_mp7"};
+	MP7_Magazines
 	class Library {
 		libTextDesc = "The MP7 is a German Submachine Gun Manufactured by Heckler and Koch (HK) and Chambered for the HK 4.6�30mm Cartridge. It was Designed with the new Cartridge to Meet NATO Requirements Published in 1989, as these Requirements call for a Personal Defense Weapon (PDW) Class Firearm, with a greater ability to defeat body armor than current Weapons limited to conventional Pistol Cartridges. The MP7 went into Production in 2001. It is a direct Rival to the FN P90, also Developed in Response to NATO's Requirement. The Weapon has been revised since its Introduction and the current Production Version is the MP7A1.";
 	};
@@ -401,7 +409,7 @@ class DZE_Wep_MP7_SD: DZE_Wep_MP7_Base {
 	};
 	fireLightDuration = 0.0;
 	fireLightIntensity = 0.0;
-	magazines[] = {"40Rnd_46x30_sd_mp7"};
+	MP7_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_MP7_CCO_SD";
@@ -698,3 +706,6 @@ class DZE_Wep_MP7_ACOG_SD_MFL: DZE_Wep_MP7_SD {
 #undef MP7_FLASHLIGHT
 #undef MP7_MFLASHLIGHT
 #undef MP7_ACOG
+
+#undef MP7_Magazines
+#undef MP7_SD_Magazines

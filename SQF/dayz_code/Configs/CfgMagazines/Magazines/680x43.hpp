@@ -1,25 +1,21 @@
-class ACR_30Rnd_680x43: CA_Magazine
-{
+class DZE_Mag_ACR_30Rnd_680x43: CA_Magazine {
 	scope = 2;
-	displayName = $STR_DZ_MAG_30RND_ACR_NAME;
-	descriptionShort = $STR_DZ_MAG_30RND_ACR_DESC;
+	displayName = "$STR_DZ_MAG_30RND_ACR_NAME";
+	descriptionShort = "$STR_DZ_MAG_30RND_ACR_DESC";
 	picture = "\FHQ_Remington\ammo\ui\i_30rndpmag.paa";
 	ammo = "B_680x43_Ball";
+	model = "\FHQ_Remington\acr\magazine.p3d";
 	initSpeed = 700;
 	tracersEvery = 0;
-	model = "\FHQ_Remington\acr\magazine.p3d";	
 	count = 30;
-	
-	class ItemActions
-	{
+	class ItemActions {
 		COMBINE_MAG
 	};
 };
-class ACR_30Rnd_680x43_SD: ACR_30Rnd_680x43
-{
-	displayName = $STR_DZ_MAG_30RND_ACRSD_NAME;
-	descriptionShort = $STR_DZ_MAG_30RND_ACRSD_DESC;
+class DZE_Mag_ACR_30Rnd_680x43_SD: DZE_Mag_ACR_30Rnd_680x43 {
+	displayName = "$STR_DZ_MAG_30RND_ACRSD_NAME";
+	descriptionShort = "$STR_DZ_MAG_30RND_ACRSD_DESC";
 	picture = "\FHQ_Remington\ammo\ui\i_30rndpmag_sd.paa";
 	ammo = "B_680x43_SD";
-	initSpeed = 420;	
+	initSpeed = 420;
 };

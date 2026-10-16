@@ -1,8 +1,12 @@
+#define CZ550_Magazines magazines[] = {\
+	"DZE_Mag_5Rnd_17HMR"\
+};
+
 class huntingrifle: M24 {};
 class DZE_Wep_CZ550 : Huntingrifle {
 	//model = "z\addons\dayz_communityweapons\CZ550\CZ550.p3d"; // has currently a shadow problem
 	model = "\ca\weapons2\huntingrifle\huntingrifle";
-	magazines[] = {5Rnd_17HMR};
+	CZ550_Magazines
 
 	/* The normal version of the CZ550 has no correct iron sight
 	//CZ550_SCOPE
@@ -30,3 +34,5 @@ class DZE_Wep_CZ550 : Huntingrifle {
 	//CZ550_SCOPE end
 	*/
 };
+
+#undef CZ550_Magazines

@@ -1,3 +1,7 @@
+#define BarrettMRAD_Magazines magazines[] = {\
+	"DZE_Mag_10Rnd_86x70_MRAD"\
+};
+
 class DZE_Wep_Barrett_MRAD_Iron: m107 {
 	scope = 2;
 	displayname = "$STR_DZ_WPN_BARETT_MRAD_IRON_NAME";
@@ -10,7 +14,7 @@ class DZE_Wep_Barrett_MRAD_Iron: m107 {
 	autoFire = 0;
 	handAnim[] = {"OFP2_ManSkeleton","\Ca\weapons_E\Data\Anim\M107b.rtm"};
 	begin1[] = {"\z\addons\anzio\fire7",2.5118864,1,1200};
-	magazines[] = {10Rnd_86x70_MRAD};
+	BarrettMRAD_Magazines
 	optics = false;
 
 	class OpticsModes {
@@ -57,6 +61,8 @@ class DZE_Wep_Barrett_MRAD_Sniper: m107 {
 	type = 1;
 	canlock	= 0;
 	autoFire = 0;
-	magazines[] = {10Rnd_86x70_MRAD};
+	BarrettMRAD_Magazines
 	begin1[] = {"\z\addons\anzio\fire7",2.5118864,1,1200};
 };
+
+#undef BarrettMRAD_Magazines

@@ -1,16 +1,24 @@
+#define G36_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
+#define G36_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_G36SD",\
+	"DZE_Mag_30Rnd_556x45_StanagSD",\
+	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
+	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+};
+
 class DZE_Wep_G36K_Camo : G36C {
 	displayName = "$STR_DZ_WPN_G36K_CAMO_NAME";
 	model = "z\addons\dayz_communityweapons\g36\g36k_camo.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36\data\w_g36k_camo_ca.paa";
 	modelOptics = "z\addons\dayz_communityweapons\g36\2dscope_g36.p3d";
-	magazines[] =
-	{
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		30Rnd_556x45_Stanag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	G36_Magazines
 	//G36 Optic
 	optics = true;
 	opticsDisablePeripherialVision = true;
@@ -78,13 +86,7 @@ class DZE_Wep_G36K_Camo_SD : G36_C_SD_eotech {
 	picture = "\z\addons\dayz_communityweapons\g36\data\w_g36k_camo_sd_ca.paa";
 	modelOptics = "z\addons\dayz_communityweapons\g36\2dscope_g36_noflash.p3d";
 
-	magazines[] =
-	{
-		30Rnd_556x45_G36SD,
-		30Rnd_556x45_StanagSD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	G36_SD_Magazines
 
 	//G36 Optic
 	optics = true;
@@ -200,3 +202,6 @@ class DZE_Wep_G36A : DZE_Wep_G36A_Camo {
     picture = "\ca\weapons\G36\Data\Equip\w_g36_ca.paa";
 	class Attachments {};
 };
+
+#undef G36_Magazines
+#undef G36_SD_Magazines

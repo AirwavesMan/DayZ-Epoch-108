@@ -425,7 +425,7 @@ class DZE_Rbs70_Launcher_Static : Rbs70_ACR {
 };
 class Igla_AA_pod_East;
 class DZE_Igla_AntiAir_Launcher_Static : Igla_AA_pod_East {
-	// AA IGLA Pod
+	// AA DZE_Mag_L_Igla Pod
 	side = 1;
 	faction = "USMC";
 	DZE_offset[] = {0,3,0};

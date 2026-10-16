@@ -2,7 +2,7 @@ class DZE_Wep_G17 : glock17_EP1 {
 	displayName = "$STR_DZ_WPN_G17_NAME";
 	model = "z\addons\dayz_communityweapons\g17\g17.p3d";
 	picture = "\z\addons\dayz_communityweapons\g17\data\w_g17_ca.paa";
-	magazines[] = {"17Rnd_9x19_glock17"};
+	magazines[] = {"DZE_Mag_17Rnd_9x19_Glock17"};
 
 	delete FlashLight;
 
@@ -74,7 +74,7 @@ class DZE_Wep_G17_SD : M9SD {
 	picture = "\z\addons\dayz_communityweapons\g17\data\w_g17_sd_ca.paa";
 	recoil =          "recoil_single_pistol_2outof3";
 	recoilProne =     "recoil_single_pistol_prone_2outof3";
-	magazines[] = {"17Rnd_9x19_glock17SD"};
+	magazines[] = {"DZE_Mag_17Rnd_9x19_Glock17SD"};
 
 	reloadMagazineSound[]={"Ca\Sounds_E\Weapons_E\Glock17\reload1",db0,1, 20};
 

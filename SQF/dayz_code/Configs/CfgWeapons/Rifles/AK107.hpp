@@ -1,14 +1,15 @@
+#define AK107_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_545x39_AK",\
+	"DZE_Mag_60Rnd_545x39_AK_Taped",\
+	"DZE_Mag_75Rnd_545x39_RPK"\
+};
+
 class AK_107_kobra;
 class DZE_Wep_AK107_Kobra : AK_107_kobra {
 	displayName = "$STR_DZ_WPN_AK107_KOBRA_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK107_Magazines
 
 	class Attachments {
 		DZE_Item_Att_GP25 = "DZE_Wep_AK107_GL_Kobra";
@@ -27,12 +28,7 @@ class DZE_Wep_AK107 : AK_107_CP {
 	displayName = "$STR_DZ_WPN_AK107_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK107_Magazines
 
 	class Attachments {
 		DZE_Item_Att_Kobra = "DZE_Wep_AK107_Kobra";
@@ -48,12 +44,7 @@ class DZE_Wep_AK107_GL : AK_107_GL_CP {
 	displayName = "$STR_DZ_WPN_AK107_GL_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK107_Magazines
 
 	class Attachments {
 		DZE_Item_Att_Kobra = "DZE_Wep_AK107_GL_Kobra";
@@ -72,12 +63,7 @@ class DZE_Wep_AK107_PSO : AK_107_pso {
 	displayName = "$STR_DZ_WPN_AK107_PSO1_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK107_Magazines
 
 	class Attachments {
 		DZE_Item_Att_GP25 = "DZE_Wep_AK107_GL_PSO";
@@ -95,12 +81,7 @@ class DZE_Wep_AK107_GL_PSO : AK_107_GL_pso {
 	displayName = "$STR_DZ_WPN_AK107_GL_PSO1_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK107_Magazines
 
 	class Attachments {};
 	class ItemActions {
@@ -120,12 +101,7 @@ class DZE_Wep_AK107_GL_Kobra : AK_107_GL_kobra {
 	displayName = "$STR_DZ_WPN_AK107_GL_KOBRA_NAME";
 	modes[] = {"Single","Burst","FullAuto"};
 
-	magazines[] =
-	{
-		30Rnd_545x39_AK,
-		60Rnd_545x39_AK_Taped,
-		75Rnd_545x39_RPK
-	};
+	AK107_Magazines
 
 	class Attachments {};
 	class ItemActions {
@@ -139,3 +115,5 @@ class DZE_Wep_AK107_GL_Kobra : AK_107_GL_kobra {
 		};
 	};
 };
+
+#undef AK107_Magazines

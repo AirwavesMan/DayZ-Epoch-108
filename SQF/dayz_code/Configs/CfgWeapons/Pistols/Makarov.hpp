@@ -1,6 +1,6 @@
 class DZE_Wep_Makarov : Makarov {
 	displayName = "$STR_DZ_WPN_PM_NAME";
-	magazines[] = {"8Rnd_9x18_Makarov"};
+	magazines[] = {"DZE_Mag_8Rnd_9x18_Makarov"};
 
 	class Attachments {
 		DZE_Item_Att_Sup9 = "DZE_Wep_Makarov_SD";
@@ -10,7 +10,7 @@ class DZE_Wep_Makarov : Makarov {
 
 class DZE_Wep_Makarov_SD : MakarovSD {
 	displayName = "$STR_DZ_WPN_PM_SD_NAME";
-	magazines[] = {"8Rnd_9x18_MakarovSD"};
+	magazines[] = {"DZE_Mag_8Rnd_9x18_MakarovSD"};
 
 	class ItemActions {
 		class RemoveSuppressor {

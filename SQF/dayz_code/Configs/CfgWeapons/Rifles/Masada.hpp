@@ -1,3 +1,18 @@
+#define Masada_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_Stanag",\
+	"DZE_Mag_30Rnd_556x45_G36",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag",\
+	"DZE_Mag_20Rnd_556x45_Stanag",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped"\
+};
+
+#define Masada_SD_Magazines magazines[] = {\
+	"DZE_Mag_30Rnd_556x45_StanagSD",\
+	"DZE_Mag_30Rnd_556x45_G36SD",\
+	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
+	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+};
+
 #define MasadaC_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
 class OpticsModes {\
 	class ACOG {\
@@ -69,14 +84,7 @@ class DZE_Wep_Masada : M4A1 {
 		maxRangeProbab = 0.05;
 	};
 
-	magazines[] =
-	{
-		30Rnd_556x45_Stanag,
-		30Rnd_556x45_G36,
-		100Rnd_556x45_BetaCMag,
-		20Rnd_556x45_Stanag,
-		60Rnd_556x45_Stanag_Taped
-	};
+	Masada_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_Masada_CCO";
@@ -124,13 +132,7 @@ class DZE_Wep_Masada_SD : M4A1_AIM_SD_camo {
 		maxRangeProbab = 0.05;
 	};
 
-	magazines[] =
-	{
-		30Rnd_556x45_StanagSD,
-		30Rnd_556x45_G36SD,
-		60Rnd_556x45_StanagSD_Taped,
-		100Rnd_556x45_BetaCMagSD
-	};
+	Masada_SD_Magazines
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_Masada_CCO_SD";
@@ -409,3 +411,6 @@ class DZE_Wep_Masada_BL_ACOG_SD : DZE_Wep_Masada_BL_SD {
 };
 
 #undef MasadaC_ACOG
+
+#undef Masada_Magazines
+#undef Masada_SD_Magazines

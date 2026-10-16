@@ -45,7 +45,7 @@ CrashSiteRUPile[] =
 	{Loot_GROUP,		5,		ToolsMilitary},
 	{Loot_MAGAZINE,		10,		DZE_Item_Food_MRE},
 	{Loot_GROUP,		15,		AmmoRU},
-	{Loot_MAGAZINE,		3,		3rnd_Anzio_20x102mm},
+	{Loot_MAGAZINE,		3,		DZE_Mag_3Rnd_Anzio_20x102mm},
 	{Loot_GROUP,		10,		MedicalLow}
 };
 
@@ -88,8 +88,8 @@ CrashSiteUSPile[] =
 	{Loot_GROUP,		5,		ToolsMilitary},
 	{Loot_MAGAZINE,		10,		DZE_Item_Food_MRE},
 	{Loot_GROUP,		15,		AmmoUS},
-	{Loot_MAGAZINE,		3,		10Rnd_127x99_m107},
-	{Loot_MAGAZINE,		3,		5Rnd_408_CheyTac},
+	{Loot_MAGAZINE,		3,		DZE_Mag_10Rnd_127x99_M107},
+	{Loot_MAGAZINE,		3,		DZE_Mag_5Rnd_408_CheyTac},
 	{Loot_GROUP,		10,		MedicalLow}
 };
 
@@ -130,8 +130,8 @@ CrashSiteEUPile[] =
 	{Loot_GROUP,		5,		ToolsMilitary},
 	{Loot_MAGAZINE,		10,		DZE_Item_Food_MRE},
 	{Loot_GROUP,		15,		AmmoEU},
-	{Loot_MAGAZINE,		3,		5Rnd_127x99_as50},
-	{Loot_MAGAZINE,		3,		6Rnd_762x51_WA2000},
+	{Loot_MAGAZINE,		3,		DZE_Mag_5Rnd_127x99_AS50},
+	{Loot_MAGAZINE,		3,		DZE_Mag_6Rnd_762x51_WA2000},
 	{Loot_GROUP,		10,		MedicalLow}
 };
 
@@ -139,7 +139,7 @@ CrashSiteCZ[] =
 {
 	//Weapons
 	{Loot_GROUP,		30,		weaponsCZ},
-	{Loot_WEAPON,		1,		MAAWS}, // High value weapon
+	{Loot_WEAPON,		1,		DZE_Wep_RL_MAAWS}, // High value weapon
 
 	//Tools
 	{Loot_GROUP,		3,		ToolsMilitary},
@@ -172,6 +172,6 @@ CrashSiteCZPile[] =
 	{Loot_GROUP,		5,		ToolsMilitary},
 	{Loot_MAGAZINE,		10,		DZE_Item_Food_MRE},
 	{Loot_GROUP,		15,		AmmoCZ},
-	{Loot_MAGAZINE,		3,		MAAWS_HEAT},
+	{Loot_MAGAZINE,		3,		DZE_Mag_L_MAAWS_HEAT},
 	{Loot_GROUP,		10,		MedicalHigh}
 };

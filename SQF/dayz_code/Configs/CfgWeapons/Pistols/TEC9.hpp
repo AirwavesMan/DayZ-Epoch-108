@@ -60,5 +60,5 @@ class DZE_Wep_TEC9 : glock17_EP1 {
 		maxRangeProbab = 0.2;
 	};
 
-	magazines[] = {"32Rnd_9x19_TEC9"};
+	magazines[] = {"DZE_Mag_32Rnd_9x19_TEC9"};
 };

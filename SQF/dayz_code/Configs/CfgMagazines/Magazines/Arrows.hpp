@@ -1,67 +1,56 @@
-class 1Rnd_Arrow_Wood : CA_Magazine
-{
+class DZE_Mag_1Rnd_Arrow_Wood : CA_Magazine {
 	scope = 2;
-	type = 256;
+	displayName = "$STR_ITEMWOODENARROW_CODE_NAME";
+	descriptionShort = "$STR_ITEMWOODENARROW_CODE_DESC";
 	model = "\dayz_weapons\models\bolt_gear";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_warrow_ca.paa";
-	displayName = $STR_ITEMWOODENARROW_CODE_NAME;
-	descriptionShort = $STR_ITEMWOODENARROW_CODE_DESC;
-	
+	ammo = "WoodenArrow";
+	type = 256;
 	count = 1;
 	initSpeed = 150;
-	ammo = "WoodenArrow";
-	
-	class ItemActions
-	{
-		class CreateQuiver
-		{
-			text = $STR_ACTION_CREATEQUIVER;
+	class ItemActions {
+		class CreateQuiver {
+			text = "$STR_ACTION_CREATEQUIVER";
 			script = "spawn player_createquiver";
 		};
 	};
 };
 
-class 12Rnd_Quiver_Wood : 1Rnd_Arrow_Wood
-{
-	type = 256;	
+class DZE_Mag_12Rnd_Quiver_Wood : DZE_Mag_1Rnd_Arrow_Wood {
+	displayName = "$STR_ITEMQUIVER_CODE_NAME";
+	descriptionShort = "$STR_ITEMQUIVER_CODE_DESC";
 	model = "\z\addons\dayz_communityassets\models\quiver";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_quiver_ca.paa";
-	descriptionShort = $STR_ITEMQUIVER_CODE_DESC;
-	displayName = $STR_ITEMQUIVER_CODE_NAME;	
+	type = 256;
 	count = 12;
-	
-	class ItemActions
-	{
+	class ItemActions {
 		COMBINE_MAG
-		
-		class FillQuiver
-		{
-			text = $STR_ACTION_FILLQUIVER;
+
+		class FillQuiver {
+			text = "$STR_ACTION_FILLQUIVER";
 			script = "spawn player_fillquiver;";
 		};
 	};
 };
 
-class 1Rnd_Bolt_Tranquilizer : CA_Magazine
-{
+class DZE_Mag_1Rnd_Bolt_Tranquilizer : CA_Magazine {
 	scope = 2;
-	type = 256;
-	count = 1;	
+	displayName = "$STR_DZ_MAG_BOLT_TRQ_NAME";
+	descriptionShort = "$STR_DZ_MAG_BOLT_TRQ_DESC";
 	model = "z\addons\community_crossbow\models\ammo.p3d";
 	picture = "\z\addons\community_crossbow\textures\bolt_tranq.paa";
-	displayName = $STR_DZ_MAG_BOLT_TRQ_NAME;
-	descriptionShort = $STR_DZ_MAG_BOLT_TRQ_DESC;	
 	ammo = "tranquiliser_bolt";
+	type = 256;
+	count = 1;
 };
 
-class 1Rnd_Bolt_Explosive : CA_Magazine
-{
+class DZE_Mag_1Rnd_Bolt_Explosive : CA_Magazine {
 	scope = 2;
-	type = 256;
-	count = 1;	
+	displayName = "$STR_DZ_MAG_BOLT_EXP_NAME";
+	descriptionShort = "$STR_DZ_MAG_BOLT_EXP_DESC";
 	picture = "\z\addons\community_crossbow\textures\bolt_expl.paa";
 	model = "z\addons\community_crossbow\models\ammo.p3d";
-	displayName = $STR_DZ_MAG_BOLT_EXP_NAME;
-	descriptionShort = $STR_DZ_MAG_BOLT_EXP_DESC;	
 	ammo = "explosive_bolt";
+	type = 256;
+	count = 1;
 };

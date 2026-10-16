@@ -1,3 +1,10 @@
+#define Crossbow_Magazines magazines[] = {\
+	"DZE_Mag_12Rnd_Quiver_Wood",\
+	"DZE_Mag_1Rnd_Arrow_Wood",\
+	"DZE_Mag_1Rnd_Bolt_Explosive",\
+	"DZE_Mag_1Rnd_Bolt_Tranquilizer"\
+};
+
 #define CROSSBOW_FLASHLIGHT class FlashLight {\
 	position = "fl_start";\
 	direction = "fl_dir";\
@@ -19,13 +26,7 @@
 };
 
 class DZE_Wep_Crossbow_Base : Rifle {
-	magazines[] =
-	{
-		12Rnd_Quiver_Wood,
-		1Rnd_Arrow_Wood,
-		1Rnd_Bolt_Explosive,
-		1Rnd_Bolt_Tranquilizer
-	};
+	Crossbow_Magazines
 
 	dexterity = 1.6;
 	magazineReloadTime = 0;
@@ -240,3 +241,5 @@ class DZE_Wep_Crossbow_Scope_MFL : DZE_Wep_Crossbow_Scope {
 #undef CROSSBOW_FLASHLIGHT
 
 #undef CROSSBOW_MFLASHLIGHT
+
+#undef Crossbow_Magazines

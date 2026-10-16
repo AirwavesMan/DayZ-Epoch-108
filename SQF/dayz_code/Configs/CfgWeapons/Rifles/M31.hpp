@@ -1,10 +1,14 @@
+#define M31_Magazines magazines[] = {\
+	"DZE_Mag_70Rnd_9x19_M31"\
+};
+
 class DZE_Wep_M31: MP5A5 {
 	scope = 2;
 	displayName = "$STR_DZ_WPN_M31_NAME";
 	descriptionShort = "$STR_DZ_WPN_M31_DESC";
 	model = "z\addons\dayz_epoch_w\suomi\suomikp31.p3d";
 	picture	= "\z\addons\dayz_epoch_w\suomi\data\W_suomi_CA.paa";
-	magazines[]	={70Rnd_9x19_M31};
+	M31_Magazines
 	fireLightDuration = 0.000;
 	fireLightIntensity = 0.000;
 	drySound[] = {"Ca\sounds\Weapons\rifles\dry",db-50,1,10};
@@ -47,3 +51,5 @@ class DZE_Wep_M31: MP5A5 {
 		maxRangeProbab = 0.05;
 	};
 };
+
+#undef M31_Magazines

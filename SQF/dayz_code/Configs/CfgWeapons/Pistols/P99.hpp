@@ -6,7 +6,7 @@ class DZE_Wep_P99_Black: M9 {
 	soundBegin[] = {"begin1",1};
 	begin1[] = {"\C1987_P99\sound\p99.wss",1.0,1};
 	reloadMagazineSound[] = {"\C1987_P99\sound\p99_reload.wss",0.1,1,20};
-	magazines[] = {"15Rnd_10x22_p99"};
+	magazines[] = {"DZE_Mag_15Rnd_10x22_P99"};
 
 	class Attachments {
 		DZE_Item_Att_Sup10 = "DZE_Wep_P99_Black_SD";
@@ -23,7 +23,7 @@ class DZE_Wep_P99_Black_SD: M9SD {
 	fireLightIntensity = 0.0;
 	begin1[] = {"\C1987_P99\sound\p99_sd.wss",1.0,1};
 	reloadMagazineSound[] = {"\C1987_P99\sound\p99_reload.wss",0.1,1,20};
-	magazines[] = {"15Rnd_10x22_p99_sd"};
+	magazines[] = {"DZE_Mag_15Rnd_10x22_P99_SD"};
 
 	class ItemActions {
 		class RemoveSuppressor {

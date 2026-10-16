@@ -8,5 +8,5 @@ class DZE_Wep_Tokarew_TT33: Makarov {
 	soundBegin[] = {"begin1",1};
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_de\sound\tt33_reload.wss",0.1,1,20};
-	magazines[] = {"8Rnd_762x25_TT33"};
+	magazines[] = {"DZE_Mag_8Rnd_762x25_TT33"};
 };

@@ -1,3 +1,11 @@
+#define MK14_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_DMR"\
+};
+
+#define MK14_SD_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_762x51_DMRSD"\
+};
+
 #define MK14_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
 class OpticsModes {\
 	class ACOG {\
@@ -37,7 +45,7 @@ class DZE_Wep_MK14: M14_EP1 {
 	displayName = "$STR_DZ_WPN_MK14_NAME";
 	model = "\RH_mgswp\RH_mk14.p3d";
 	picture = "\RH_mgswp\inv\mk14.paa";
-	magazines[] = {20Rnd_762x51_DMR};
+	MK14_Magazines
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M14ebr.rtm"};
 	modes[] = {"Single","FullAuto"};
 
@@ -173,7 +181,7 @@ class DZE_Wep_MK14_SD: M14_EP1 {
 	descriptionShort = "$STR_DZ_WPN_MK14SD_DESC";
 	model = "\RH_mgswp\RH_mk14sd.p3d";
 	picture = "\RH_mgswp\inv\mk14sd.paa";
-	magazines[] = {20Rnd_762x51_DMRSD};
+	MK14_SD_Magazines
 	modes[] = {"Single","FullAuto"};
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M14ebr.rtm"};
 
@@ -321,3 +329,6 @@ class DZE_Wep_MK14_Sniper_SD: DZE_Wep_MK14_SD {
 };
 
 #undef MK14_ACOG
+
+#undef MK14_Magazines
+#undef MK14_SD_Magazines

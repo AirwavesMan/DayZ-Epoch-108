@@ -175,11 +175,11 @@ class DZE_Veh_UH1Y_M240: DZE_Veh_UH1Y_M134 {
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			weapons[] = {"M240BC_veh"};
-			magazines[] = {"100Rnd_762x51_M240","100Rnd_762x51_M240","100Rnd_762x51_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 		};
 		class RightDoorGun: RightDoorGun {
 			weapons[] = {"M240BC_veh"};
-			magazines[] = {"100Rnd_762x51_M240","100Rnd_762x51_M240","100Rnd_762x51_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 		};
 	};
 

@@ -1,9 +1,14 @@
+#define VAL_Magazines magazines[] = {\
+	"DZE_Mag_20Rnd_9x39_SP5_VSS",\
+	"DZE_Mag_10Rnd_9x39_SP5_VSS"\
+};
+
 class DZE_Wep_VAL: DZE_Wep_Groza9 {
 	displayname = "$STR_DZ_WPN_ASVAL_NAME";
 	descriptionShort = "$STR_DZ_WPN_ASVAL_DESC";
 	model = "\RH_aks\RH_asval.p3d";
 	picture = "\RH_aks\inv\asval.paa";
-	magazines[] = {"20Rnd_9x39_SP5_VSS","10Rnd_9x39_SP5_VSS"};
+	VAL_Magazines
 	handAnim[] = {"OFP2_ManSkeleton","\Ca\weapons\Data\Anim\AK.rtm"};
 	fireLightDuration = 0.0;
 	fireLightIntensity = 0.0;
@@ -89,3 +94,5 @@ class DZE_Wep_VAL_PSO1: DZE_Wep_VAL {
 		};
 	};
 };
+
+#undef VAL_Magazines
