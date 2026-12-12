@@ -5,7 +5,8 @@ class MLRS: Tank {
 };
 class DZE_Veh_M270_MLRS_Woodland: MLRS {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M270_MLRS_WOODLAND";
+	displayName = "$STR_DZE_VEH_M270_MLRS_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_M270_MLRS_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Artillery";
 
 
@@ -30,7 +31,7 @@ class DZE_Veh_M270_MLRS_Woodland: MLRS {
 };
 
 class DZE_Veh_M270_MLRS_Woodland_1: DZE_Veh_M270_MLRS_Woodland {
-	displayName = "$STR_VEH_NAME_M270_MLRS_WOODLAND+";
+	displayName = "$STR_DZE_VEH_M270_MLRS_WOODLAND_1_NAME";
 	original = "DZE_Veh_M270_MLRS_Woodland";
 	maxSpeed = 100; // base 72
 	turnCoef = 2.0;  // base 1
@@ -41,7 +42,7 @@ class DZE_Veh_M270_MLRS_Woodland_1: DZE_Veh_M270_MLRS_Woodland {
 };
 
 class DZE_Veh_M270_MLRS_Woodland_2: DZE_Veh_M270_MLRS_Woodland_1 {
-	displayName = "$STR_VEH_NAME_M270_MLRS_WOODLAND++";
+	displayName = "$STR_DZE_VEH_M270_MLRS_WOODLAND_2_NAME";
 	armor = 205; // base 160
 	damageResistance = 0.04973; // base 0.02552
 
@@ -51,7 +52,7 @@ class DZE_Veh_M270_MLRS_Woodland_2: DZE_Veh_M270_MLRS_Woodland_1 {
 };
 
 class DZE_Veh_M270_MLRS_Woodland_3: DZE_Veh_M270_MLRS_Woodland_2 {
-	displayName = "$STR_VEH_NAME_M270_MLRS_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_M270_MLRS_WOODLAND_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 16;
@@ -62,8 +63,10 @@ class DZE_Veh_M270_MLRS_Woodland_3: DZE_Veh_M270_MLRS_Woodland_2 {
 };
 
 class DZE_Veh_M270_MLRS_Woodland_4: DZE_Veh_M270_MLRS_Woodland_3 {
-	displayName = "$STR_VEH_NAME_M270_MLRS_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_M270_MLRS_WOODLAND_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class MLRS_base: MLRS {
@@ -76,7 +79,8 @@ class MLRS_DES_EP1: MLRS_base {
 };
 class DZE_Veh_M270_MLRS_Desert: MLRS_DES_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M270_MLRS_DESERT";
+	displayName = "$STR_DZE_VEH_M270_MLRS_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_M270_MLRS_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Artillery";
 
 
@@ -101,7 +105,7 @@ class DZE_Veh_M270_MLRS_Desert: MLRS_DES_EP1 {
 };
 
 class DZE_Veh_M270_MLRS_Desert_1: DZE_Veh_M270_MLRS_Desert {
-	displayName = "$STR_VEH_NAME_M270_MLRS_DESERT+";
+	displayName = "$STR_DZE_VEH_M270_MLRS_DESERT_1_NAME";
 	original = "DZE_Veh_M270_MLRS_Desert";
 	maxSpeed = 100; // base 72
 	turnCoef = 2.0;  // base 1
@@ -112,7 +116,7 @@ class DZE_Veh_M270_MLRS_Desert_1: DZE_Veh_M270_MLRS_Desert {
 };
 
 class DZE_Veh_M270_MLRS_Desert_2: DZE_Veh_M270_MLRS_Desert_1 {
-	displayName = "$STR_VEH_NAME_M270_MLRS_DESERT++";
+	displayName = "$STR_DZE_VEH_M270_MLRS_DESERT_2_NAME";
 	armor = 205; // base 160
 	damageResistance = 0.04973; // base 0.02552
 
@@ -122,7 +126,7 @@ class DZE_Veh_M270_MLRS_Desert_2: DZE_Veh_M270_MLRS_Desert_1 {
 };
 
 class DZE_Veh_M270_MLRS_Desert_3: DZE_Veh_M270_MLRS_Desert_2 {
-	displayName = "$STR_VEH_NAME_M270_MLRS_DESERT+++";
+	displayName = "$STR_DZE_VEH_M270_MLRS_DESERT_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 16;
@@ -133,6 +137,8 @@ class DZE_Veh_M270_MLRS_Desert_3: DZE_Veh_M270_MLRS_Desert_2 {
 };
 
 class DZE_Veh_M270_MLRS_Desert_4: DZE_Veh_M270_MLRS_Desert_3 {
-	displayName = "$STR_VEH_NAME_M270_MLRS_DESERT++++";
+	displayName = "$STR_DZE_VEH_M270_MLRS_DESERT_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };

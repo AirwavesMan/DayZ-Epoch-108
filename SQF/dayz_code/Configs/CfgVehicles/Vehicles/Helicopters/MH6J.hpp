@@ -1,6 +1,7 @@
 class MH6J_EP1;
 class DZE_Veh_MH6J: MH6J_EP1 {
-	displayName = "$STR_VEH_NAME_MH6J";
+	displayName = "$STR_DZE_VEH_MH6J_NAME";
+	descriptionShort = "$STR_DZE_VEH_MH6J_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -24,7 +25,7 @@ class DZE_Veh_MH6J: MH6J_EP1 {
 };
 
 class DZE_Veh_MH6J_1: DZE_Veh_MH6J {
-	displayName = "$STR_VEH_NAME_MH6J+";
+	displayName = "$STR_DZE_VEH_MH6J_1_NAME";
 	original = "DZE_Veh_MH6J";
 	armor = 70;
 	damageResistance = 0.02078;
@@ -35,7 +36,7 @@ class DZE_Veh_MH6J_1: DZE_Veh_MH6J {
 };
 
 class DZE_Veh_MH6J_2: DZE_Veh_MH6J_1 {
-	displayName = "$STR_VEH_NAME_MH6J++";
+	displayName = "$STR_DZE_VEH_MH6J_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -46,6 +47,8 @@ class DZE_Veh_MH6J_2: DZE_Veh_MH6J_1 {
 };
 
 class DZE_Veh_MH6J_3: DZE_Veh_MH6J_2 {
-	displayName = "$STR_VEH_NAME_MH6J+++";
+	displayName = "$STR_DZE_VEH_MH6J_3_NAME";
 	fuelCapacity = 500;
+
+	class Upgrades {};
 };

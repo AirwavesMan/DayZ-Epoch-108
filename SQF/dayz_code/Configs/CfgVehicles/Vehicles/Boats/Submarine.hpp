@@ -5,7 +5,7 @@ class Submarine: Ship {
 };
 
 class DZE_Veh_Submarine_Base: Submarine {
-	displayName	= "Submarine";
+	displayName = "Submarine";
 	model = "\z\addons\dayz_epoch_v\vehicles\sub\epoch_sub_01.p3d";
 	picture	= "\ca\water\data\ico\pbx_CA.paa";
 	Icon = "\Ca\water\Data\map_ico\icomap_rubber_CA.paa";
@@ -206,7 +206,8 @@ class DZE_Veh_Submarine_Base: Submarine {
 
 class DZE_Veh_Submarine: DZE_Veh_Submarine_Base {
 	scope = 2;
-	displayName	= "$STR_VEH_NAME_SUBMARINE";
+	displayName = "$STR_DZE_VEH_SUBMARINE_NAME";
+	descriptionShort = "$STR_DZE_VEH_SUBMARINE_DESC";
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Submarine_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1},{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -218,7 +219,7 @@ class DZE_Veh_Submarine: DZE_Veh_Submarine_Base {
 };
 
 class DZE_Veh_Submarine_1: DZE_Veh_Submarine {
-	displayName = "$STR_VEH_NAME_SUBMARINE+";
+	displayName = "$STR_DZE_VEH_SUBMARINE_1_NAME";
 	original = "DZE_Veh_Submarine";
 	armor = 80;
 	damageResistance = 0.00636;
@@ -229,7 +230,7 @@ class DZE_Veh_Submarine_1: DZE_Veh_Submarine {
 };
 
 class DZE_Veh_Submarine_2: DZE_Veh_Submarine_1 {
-	displayName = "$STR_VEH_NAME_SUBMARINE++";
+	displayName = "$STR_DZE_VEH_SUBMARINE_2_NAME";
 	transportMaxWeapons = 160;
 	transportMaxMagazines = 720;
 	transportMaxBackpacks = 40;
@@ -240,7 +241,7 @@ class DZE_Veh_Submarine_2: DZE_Veh_Submarine_1 {
 };
 
 class DZE_Veh_Submarine_3: DZE_Veh_Submarine_2 {
-	displayName = "$STR_VEH_NAME_SUBMARINE+++";
+	displayName = "$STR_DZE_VEH_SUBMARINE_3_NAME";
 	fuelCapacity = 300;
 
 	class Upgrades {};

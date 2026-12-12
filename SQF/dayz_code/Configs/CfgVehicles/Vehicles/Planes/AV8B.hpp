@@ -1,7 +1,8 @@
 class AV8B;
 class DZE_Veh_AV8B_LGB: AV8B {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_AV8B_LGB";
+	displayName = "$STR_DZE_VEH_AV8B_LGB_NAME";
+	descriptionShort = "$STR_DZE_VEH_AV8B_LGB_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -20,7 +21,8 @@ class DZE_Veh_AV8B_LGB: AV8B {
 class AV8B2;
 class DZE_Veh_AV8B: AV8B2 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_AV8B";
+	displayName = "$STR_DZE_VEH_AV8B_NAME";
+	descriptionShort = "$STR_DZE_VEH_AV8B_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -37,7 +39,7 @@ class DZE_Veh_AV8B: AV8B2 {
 };
 
 class DZE_Veh_AV8B_LGB_1: DZE_Veh_AV8B_LGB {
-	displayName = "$STR_VEH_NAME_AV8B_LGB+";
+	displayName = "$STR_DZE_VEH_AV8B_LGB_1_NAME";
 	original = "DZE_Veh_AV8B_LGB";
 	armor = 80;
 	damageResistance = 0.02492;
@@ -48,7 +50,7 @@ class DZE_Veh_AV8B_LGB_1: DZE_Veh_AV8B_LGB {
 };
 
 class DZE_Veh_AV8B_LGB_2: DZE_Veh_AV8B_LGB_1 {
-	displayName = "$STR_VEH_NAME_AV8B_LGB++";
+	displayName = "$STR_DZE_VEH_AV8B_LGB_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -58,14 +60,14 @@ class DZE_Veh_AV8B_LGB_2: DZE_Veh_AV8B_LGB_1 {
 };
 
 class DZE_Veh_AV8B_LGB_3: DZE_Veh_AV8B_LGB_2 {
-	displayName = "$STR_VEH_NAME_AV8B_LGB+++";
+	displayName = "$STR_DZE_VEH_AV8B_LGB_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_AV8B_1: DZE_Veh_AV8B {
-	displayName = "$STR_VEH_NAME_AV8B+";
+	displayName = "$STR_DZE_VEH_AV8B_1_NAME";
 	original = "DZE_Veh_AV8B";
 	armor = 80;
 	damageResistance = 0.02492;
@@ -76,7 +78,7 @@ class DZE_Veh_AV8B_1: DZE_Veh_AV8B {
 };
 
 class DZE_Veh_AV8B_2: DZE_Veh_AV8B_1 {
-	displayName = "$STR_VEH_NAME_AV8B++";
+	displayName = "$STR_DZE_VEH_AV8B_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -86,7 +88,7 @@ class DZE_Veh_AV8B_2: DZE_Veh_AV8B_1 {
 };
 
 class DZE_Veh_AV8B_3: DZE_Veh_AV8B_2 {
-	displayName = "$STR_VEH_NAME_AV8B+++";
+	displayName = "$STR_DZE_VEH_AV8B_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};

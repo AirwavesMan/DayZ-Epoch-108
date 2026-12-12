@@ -15,7 +15,8 @@ class M2A2_EP1: M2A2_Base {
 };
 class DZE_Veh_M2A2: M2A2_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M2A2";
+	displayName = "$STR_DZE_VEH_M2A2_NAME";
+	descriptionShort = "$STR_DZE_VEH_M2A2_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -52,7 +53,7 @@ class DZE_Veh_M2A2: M2A2_EP1 {
 };
 
 class DZE_Veh_M2A2_1: DZE_Veh_M2A2 {
-	displayName = "$STR_VEH_NAME_M2A2+";
+	displayName = "$STR_DZE_VEH_M2A2_1_NAME";
 	original = "DZE_Veh_M2A2";
 	maxSpeed = 85; // base 61
 	turnCoef = 2.0;  // base 1
@@ -63,7 +64,7 @@ class DZE_Veh_M2A2_1: DZE_Veh_M2A2 {
 };
 
 class DZE_Veh_M2A2_2: DZE_Veh_M2A2_1 {
-	displayName = "$STR_VEH_NAME_M2A2++";
+	displayName = "$STR_DZE_VEH_M2A2_2_NAME";
 	armor = 385; // base 300
 	damageResistance = 0.02317; // base 0.01189
 
@@ -73,7 +74,7 @@ class DZE_Veh_M2A2_2: DZE_Veh_M2A2_1 {
 };
 
 class DZE_Veh_M2A2_3: DZE_Veh_M2A2_2 {
-	displayName = "$STR_VEH_NAME_M2A2+++";
+	displayName = "$STR_DZE_VEH_M2A2_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -84,8 +85,10 @@ class DZE_Veh_M2A2_3: DZE_Veh_M2A2_2 {
 };
 
 class DZE_Veh_M2A2_4: DZE_Veh_M2A2_3 {
-	displayName = "$STR_VEH_NAME_M2A2++++";
+	displayName = "$STR_DZE_VEH_M2A2_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class M2A3_EP1: M2A2_EP1 {
@@ -100,7 +103,8 @@ class M2A3_EP1: M2A2_EP1 {
 };
 class DZE_Veh_M2A3: M2A3_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M2A3";
+	displayName = "$STR_DZE_VEH_M2A3_NAME";
+	descriptionShort = "$STR_DZE_VEH_M2A3_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -137,7 +141,7 @@ class DZE_Veh_M2A3: M2A3_EP1 {
 };
 
 class DZE_Veh_M2A3_1: DZE_Veh_M2A3 {
-	displayName = "$STR_VEH_NAME_M2A3+";
+	displayName = "$STR_DZE_VEH_M2A3_1_NAME";
 	original = "DZE_Veh_M2A3";
 	maxSpeed = 85; // base 61
 	turnCoef = 2.0;  // base 1
@@ -148,7 +152,7 @@ class DZE_Veh_M2A3_1: DZE_Veh_M2A3 {
 };
 
 class DZE_Veh_M2A3_2: DZE_Veh_M2A3_1 {
-	displayName = "$STR_VEH_NAME_M2A3++";
+	displayName = "$STR_DZE_VEH_M2A3_2_NAME";
 	armor = 515; // base 400
 	damageResistance = 0.02146; // base 0.01101
 
@@ -158,7 +162,7 @@ class DZE_Veh_M2A3_2: DZE_Veh_M2A3_1 {
 };
 
 class DZE_Veh_M2A3_3: DZE_Veh_M2A3_2 {
-	displayName = "$STR_VEH_NAME_M2A3+++";
+	displayName = "$STR_DZE_VEH_M2A3_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -169,8 +173,10 @@ class DZE_Veh_M2A3_3: DZE_Veh_M2A3_2 {
 };
 
 class DZE_Veh_M2A3_4: DZE_Veh_M2A3_3 {
-	displayName = "$STR_VEH_NAME_M2A3++++";
+	displayName = "$STR_DZE_VEH_M2A3_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class M6_EP1: M2A2_Base {
@@ -185,7 +191,8 @@ class M6_EP1: M2A2_Base {
 };
 class DZE_Veh_M6: M6_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M6";
+	displayName = "$STR_DZE_VEH_M6_NAME";
+	descriptionShort = "$STR_DZE_VEH_M6_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -222,7 +229,7 @@ class DZE_Veh_M6: M6_EP1 {
 };
 
 class DZE_Veh_M6_1: DZE_Veh_M6 {
-	displayName = "$STR_VEH_NAME_M6+";
+	displayName = "$STR_DZE_VEH_M6_1_NAME";
 	original = "DZE_Veh_M6";
 	maxSpeed = 85; // base 61
 	turnCoef = 2.0;  // base 1
@@ -233,7 +240,7 @@ class DZE_Veh_M6_1: DZE_Veh_M6 {
 };
 
 class DZE_Veh_M6_2: DZE_Veh_M6_1 {
-	displayName = "$STR_VEH_NAME_M6++";
+	displayName = "$STR_DZE_VEH_M6_2_NAME";
 	armor = 385; // base 300
 	damageResistance = 0.02146; // base 0.01101
 
@@ -243,7 +250,7 @@ class DZE_Veh_M6_2: DZE_Veh_M6_1 {
 };
 
 class DZE_Veh_M6_3: DZE_Veh_M6_2 {
-	displayName = "$STR_VEH_NAME_M6+++";
+	displayName = "$STR_DZE_VEH_M6_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -254,6 +261,8 @@ class DZE_Veh_M6_3: DZE_Veh_M6_2 {
 };
 
 class DZE_Veh_M6_4: DZE_Veh_M6_3 {
-	displayName = "$STR_VEH_NAME_M6++++";
+	displayName = "$STR_DZE_VEH_M6_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };

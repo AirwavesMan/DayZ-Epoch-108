@@ -1,6 +1,7 @@
 class Ikarus;
 class DZE_Veh_Bus_Blue: Ikarus {
-	displayname = "$STR_VEH_NAME_IKARUS_BLUE";
+	displayName = "$STR_DZE_VEH_BUS_BLUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_BUS_BLUE_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	class Upgrades {
@@ -17,7 +18,8 @@ class DZE_Veh_Bus_Blue: Ikarus {
 
 class Ikarus_TK_CIV_EP1;
 class DZE_Veh_Bus_Red: Ikarus_TK_CIV_EP1 {
-	displayname = "$STR_VEH_NAME_IKARUS_RED";
+	displayName = "$STR_DZE_VEH_BUS_RED_NAME";
+	descriptionShort = "$STR_DZE_VEH_BUS_RED_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	class Upgrades {
@@ -33,7 +35,8 @@ class DZE_Veh_Bus_Red: Ikarus_TK_CIV_EP1 {
 };
 
 class DZE_Veh_Bus_White: DZE_Veh_Bus_Blue {
-	displayname = "$STR_VEH_NAME_IKARUS_WHITE";
+	displayName = "$STR_DZE_VEH_BUS_WHITE_NAME";
+	descriptionShort = "$STR_DZE_VEH_BUS_WHITE_DESC";
 	model = "\sra_civilian\wheeled\bus\bus_city.p3d";
 	driverAction = "CityBus_Driver";
 	nameSound = "bus";
@@ -219,9 +222,10 @@ class DZE_Veh_Bus_White: DZE_Veh_Bus_Blue {
 	};
 };
 
-class DZE_Veh_Bus_Armored: DZE_Car_Base {
+class DZE_Veh_Bus_Armored: DZE_Veh_Car_Base {
 	scope = 2;
-	displayName	= "$STR_VEH_NAME_IKARUS_ARMORED";
+	displayName = "$STR_DZE_VEH_BUS_ARMORED_NAME";
+	descriptionShort = "$STR_DZE_VEH_BUS_ARMORED_DESC";
 	model = "z\addons\dayz_epoch_v\vehicles\citybus\dze_citybus";
 	picture = "\dayz_epoch_c\icons\vehicles\ArmoredBus.paa";
 
@@ -421,7 +425,7 @@ class DZE_Veh_Bus_Armored: DZE_Car_Base {
 };
 
 class DZE_Veh_Bus_Blue_1: DZE_Veh_Bus_Blue {
-	displayName = "$STR_VEH_NAME_IKARUS_BLUE+";
+	displayName = "$STR_DZE_VEH_BUS_BLUE_1_NAME";
 	original = "DZE_Veh_Bus_Blue";
 	maxSpeed = 96;
 	terrainCoef = 3.5;
@@ -432,7 +436,7 @@ class DZE_Veh_Bus_Blue_1: DZE_Veh_Bus_Blue {
 };
 
 class DZE_Veh_Bus_Blue_2: DZE_Veh_Bus_Blue_1 {
-	displayName = "$STR_VEH_NAME_IKARUS_BLUE++";
+	displayName = "$STR_DZE_VEH_BUS_BLUE_2_NAME";
 	armor = 40;
 	damageResistance = 0.00524;
 
@@ -442,7 +446,7 @@ class DZE_Veh_Bus_Blue_2: DZE_Veh_Bus_Blue_1 {
 };
 
 class DZE_Veh_Bus_Blue_3: DZE_Veh_Bus_Blue_2 {
-	displayName = "$STR_VEH_NAME_IKARUS_BLUE+++";
+	displayName = "$STR_DZE_VEH_BUS_BLUE_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 4;
@@ -453,14 +457,14 @@ class DZE_Veh_Bus_Blue_3: DZE_Veh_Bus_Blue_2 {
 };
 
 class DZE_Veh_Bus_Blue_4: DZE_Veh_Bus_Blue_3 {
-	displayName = "$STR_VEH_NAME_IKARUS_BLUE++++";
+	displayName = "$STR_DZE_VEH_BUS_BLUE_4_NAME";
 	fuelCapacity = 200;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_Bus_Red_1: DZE_Veh_Bus_Red {
-	displayName = "$STR_VEH_NAME_IKARUS_RED+";
+	displayName = "$STR_DZE_VEH_BUS_RED_1_NAME";
 	original = "DZE_Veh_Bus_Red";
 	maxSpeed = 96;
 	terrainCoef = 3.5;
@@ -471,7 +475,7 @@ class DZE_Veh_Bus_Red_1: DZE_Veh_Bus_Red {
 };
 
 class DZE_Veh_Bus_Red_2: DZE_Veh_Bus_Red_1 {
-	displayName = "$STR_VEH_NAME_IKARUS_RED++";
+	displayName = "$STR_DZE_VEH_BUS_RED_2_NAME";
 	armor = 40;
 	damageResistance = 0.00524;
 
@@ -481,7 +485,7 @@ class DZE_Veh_Bus_Red_2: DZE_Veh_Bus_Red_1 {
 };
 
 class DZE_Veh_Bus_Red_3: DZE_Veh_Bus_Red_2 {
-	displayName = "$STR_VEH_NAME_IKARUS_RED+++";
+	displayName = "$STR_DZE_VEH_BUS_RED_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 4;
@@ -492,14 +496,14 @@ class DZE_Veh_Bus_Red_3: DZE_Veh_Bus_Red_2 {
 };
 
 class DZE_Veh_Bus_Red_4: DZE_Veh_Bus_Red_3 {
-	displayName = "$STR_VEH_NAME_IKARUS_RED++++";
+	displayName = "$STR_DZE_VEH_BUS_RED_4_NAME";
 	fuelCapacity = 200;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_Bus_White_1: DZE_Veh_Bus_White {
-	displayName = "$STR_VEH_NAME_IKARUS_WHITE+";
+	displayName = "$STR_DZE_VEH_BUS_WHITE_1_NAME";
 	original = "DZE_Veh_Bus_White";
 	maxSpeed = 96;
 	terrainCoef = 3.5;
@@ -510,7 +514,7 @@ class DZE_Veh_Bus_White_1: DZE_Veh_Bus_White {
 };
 
 class DZE_Veh_Bus_White_2: DZE_Veh_Bus_White_1 {
-	displayName = "$STR_VEH_NAME_IKARUS_WHITE++";
+	displayName = "$STR_DZE_VEH_BUS_WHITE_2_NAME";
 	armor = 40;
 	damageResistance = 0.00524;
 
@@ -520,7 +524,7 @@ class DZE_Veh_Bus_White_2: DZE_Veh_Bus_White_1 {
 };
 
 class DZE_Veh_Bus_White_3: DZE_Veh_Bus_White_2 {
-	displayName = "$STR_VEH_NAME_IKARUS_WHITE+++";
+	displayName = "$STR_DZE_VEH_BUS_WHITE_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 4;
@@ -531,14 +535,14 @@ class DZE_Veh_Bus_White_3: DZE_Veh_Bus_White_2 {
 };
 
 class DZE_Veh_Bus_White_4: DZE_Veh_Bus_White_3 {
-	displayName = "$STR_VEH_NAME_IKARUS_WHITE++++";
+	displayName = "$STR_DZE_VEH_BUS_WHITE_4_NAME";
 	fuelCapacity = 200;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_Bus_Armored_1: DZE_Veh_Bus_Armored {
-	displayName = "$STR_VEH_NAME_IKARUS_ARMORED+";
+	displayName = "$STR_DZE_VEH_BUS_ARMORED_1_NAME";
 	original = "DZE_Veh_Bus_Armored";
 	maxSpeed = 102;
 	terrainCoef = 1.4;
@@ -549,7 +553,7 @@ class DZE_Veh_Bus_Armored_1: DZE_Veh_Bus_Armored {
 };
 
 class DZE_Veh_Bus_Armored_2: DZE_Veh_Bus_Armored_1 {
-	displayName = "$STR_VEH_NAME_IKARUS_ARMORED++";
+	displayName = "$STR_DZE_VEH_BUS_ARMORED_2_NAME";
 	armor = 200;
 
 	class Upgrades {
@@ -558,7 +562,7 @@ class DZE_Veh_Bus_Armored_2: DZE_Veh_Bus_Armored_1 {
 };
 
 class DZE_Veh_Bus_Armored_3: DZE_Veh_Bus_Armored_2 {
-	displayName = "$STR_VEH_NAME_IKARUS_ARMORED+++";
+	displayName = "$STR_DZE_VEH_BUS_ARMORED_3_NAME";
 	transportMaxWeapons = 50;
 	transportMaxMagazines = 240;
 	transportMaxBackpacks = 20;
@@ -569,7 +573,7 @@ class DZE_Veh_Bus_Armored_3: DZE_Veh_Bus_Armored_2 {
 };
 
 class DZE_Veh_Bus_Armored_4: DZE_Veh_Bus_Armored_3 {
-	displayName = "$STR_VEH_NAME_IKARUS_ARMORED++++";
+	displayName = "$STR_DZE_VEH_BUS_ARMORED_4_NAME";
 	fuelCapacity = 200;
 
 	class Upgrades {};

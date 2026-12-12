@@ -30,7 +30,7 @@ class Car: LandVehicle {
 	};
 };
 
-class DZE_Car_Base: Car {
+class DZE_Veh_Car_Base: Car {
 	vehicleClass = "DZE Vehicles Cars";
 	selectionBackLights = "brzdove svetlo";
 	selectionBrakeLights = "zadni svetlo";

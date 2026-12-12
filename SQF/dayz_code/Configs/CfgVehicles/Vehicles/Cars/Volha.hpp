@@ -1,6 +1,7 @@
 class VolhaLimo_TK_CIV_EP1;
 class DZE_Veh_Volha_Black: VolhaLimo_TK_CIV_EP1 {
-	displayname = "$STR_VEH_NAME_GAZ_BLACK";
+	displayName = "$STR_DZE_VEH_VOLHA_BLACK_NAME";
+	descriptionShort = "$STR_DZE_VEH_VOLHA_BLACK_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	DZE_MACRO_VEHICLE_CANSEE_NORMAL
 
@@ -25,7 +26,7 @@ class DZE_Veh_Volha_Black: VolhaLimo_TK_CIV_EP1 {
 };
 
 class DZE_Veh_Volha_Black_1: DZE_Veh_Volha_Black {
-	displayname = "$STR_VEH_NAME_GAZ_BLUE+";
+	displayName = "$STR_DZE_VEH_VOLHA_BLACK_1_NAME";
 	original = "DZE_Veh_Volha_Black";
 	// Inherited maxSpeed is 150. Observed engine limit: 125-130.
 	terrainCoef = 2.5;
@@ -36,7 +37,7 @@ class DZE_Veh_Volha_Black_1: DZE_Veh_Volha_Black {
 };
 
 class DZE_Veh_Volha_Black_2: DZE_Veh_Volha_Black_1 {
-	displayname = "$STR_VEH_NAME_GAZ_BLUE++";
+	displayName = "$STR_DZE_VEH_VOLHA_BLACK_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -78,7 +79,7 @@ class DZE_Veh_Volha_Black_2: DZE_Veh_Volha_Black_1 {
 };
 
 class DZE_Veh_Volha_Black_3: DZE_Veh_Volha_Black_2 {
-	displayname = "$STR_VEH_NAME_GAZ_BLUE+++";
+	displayName = "$STR_DZE_VEH_VOLHA_BLACK_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -89,13 +90,16 @@ class DZE_Veh_Volha_Black_3: DZE_Veh_Volha_Black_2 {
 };
 
 class DZE_Veh_Volha_Black_4: DZE_Veh_Volha_Black_3 {
-	displayname = "$STR_VEH_NAME_GAZ_BLUE++++";
+	displayName = "$STR_DZE_VEH_VOLHA_BLACK_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class Volha_1_TK_CIV_EP1;
 class DZE_Veh_Volha_Blue: Volha_1_TK_CIV_EP1 {
-	displayname = "$STR_VEH_NAME_GAZ_BLUE";
+	displayName = "$STR_DZE_VEH_VOLHA_BLUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_VOLHA_BLUE_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	DZE_MACRO_VEHICLE_CANSEE_NORMAL
 
@@ -120,7 +124,7 @@ class DZE_Veh_Volha_Blue: Volha_1_TK_CIV_EP1 {
 };
 
 class DZE_Veh_Volha_Blue_1: DZE_Veh_Volha_Blue {
-	displayname = "$STR_VEH_NAME_GAZ_GREY+";
+	displayName = "$STR_DZE_VEH_VOLHA_BLUE_1_NAME";
 	original = "DZE_Veh_Volha_Blue";
 	// Inherits maxSpeed = 150 from Volha_TK_CIV_Base_EP1.
 	terrainCoef = 2.5;
@@ -131,7 +135,7 @@ class DZE_Veh_Volha_Blue_1: DZE_Veh_Volha_Blue {
 };
 
 class DZE_Veh_Volha_Blue_2: DZE_Veh_Volha_Blue_1 {
-	displayname = "$STR_VEH_NAME_GAZ_GREY++";
+	displayName = "$STR_DZE_VEH_VOLHA_BLUE_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -173,7 +177,7 @@ class DZE_Veh_Volha_Blue_2: DZE_Veh_Volha_Blue_1 {
 };
 
 class DZE_Veh_Volha_Blue_3: DZE_Veh_Volha_Blue_2 {
-	displayname = "$STR_VEH_NAME_GAZ_GREY+++";
+	displayName = "$STR_DZE_VEH_VOLHA_BLUE_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -184,13 +188,16 @@ class DZE_Veh_Volha_Blue_3: DZE_Veh_Volha_Blue_2 {
 };
 
 class DZE_Veh_Volha_Blue_4: DZE_Veh_Volha_Blue_3 {
-	displayname = "$STR_VEH_NAME_GAZ_GREY++++";
+	displayName = "$STR_DZE_VEH_VOLHA_BLUE_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class Volha_2_TK_CIV_EP1;
 class DZE_Veh_Volha_Grey: Volha_2_TK_CIV_EP1 {
-	displayname = "$STR_VEH_NAME_GAZ_GREY";
+	displayName = "$STR_DZE_VEH_VOLHA_GREY_NAME";
+	descriptionShort = "$STR_DZE_VEH_VOLHA_GREY_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	DZE_MACRO_VEHICLE_CANSEE_NORMAL
 
@@ -215,7 +222,7 @@ class DZE_Veh_Volha_Grey: Volha_2_TK_CIV_EP1 {
 };
 
 class DZE_Veh_Volha_Grey_1: DZE_Veh_Volha_Grey {
-	displayname = "$STR_VEH_NAME_GAZ_BLACK+";
+	displayName = "$STR_DZE_VEH_VOLHA_GREY_1_NAME";
 	original = "DZE_Veh_Volha_Grey";
 	// Inherits maxSpeed = 150 from Volha_TK_CIV_Base_EP1.
 	terrainCoef = 2.5;
@@ -226,7 +233,7 @@ class DZE_Veh_Volha_Grey_1: DZE_Veh_Volha_Grey {
 };
 
 class DZE_Veh_Volha_Grey_2: DZE_Veh_Volha_Grey_1 {
-	displayname = "$STR_VEH_NAME_GAZ_BLACK++";
+	displayName = "$STR_DZE_VEH_VOLHA_GREY_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -268,7 +275,7 @@ class DZE_Veh_Volha_Grey_2: DZE_Veh_Volha_Grey_1 {
 };
 
 class DZE_Veh_Volha_Grey_3: DZE_Veh_Volha_Grey_2 {
-	displayname = "$STR_VEH_NAME_GAZ_BLACK+++";
+	displayName = "$STR_DZE_VEH_VOLHA_GREY_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -279,6 +286,8 @@ class DZE_Veh_Volha_Grey_3: DZE_Veh_Volha_Grey_2 {
 };
 
 class DZE_Veh_Volha_Grey_4: DZE_Veh_Volha_Grey_3 {
-	displayname = "$STR_VEH_NAME_GAZ_BLACK++++";
+	displayName = "$STR_DZE_VEH_VOLHA_GREY_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };

@@ -1,5 +1,6 @@
-class DZE_HMMWV_Base: Car {
+class DZE_Veh_HMMWV_Base: Car {
 	scope = 0;
+	displayName = "HMMWV";
 	DZE_MACRO_VEHICLE_CANSEE_NORMAL
 
 	vehicleClass = "DZE Vehicles Cars";
@@ -10,7 +11,6 @@ class DZE_HMMWV_Base: Car {
 	Picture = "\Ca\wheeled\data\ico\HMMWV50_CA.paa";
 	Icon = "\Ca\wheeled\data\map_ico\icomap_hmwv50_CA.paa";
 	mapSize = 5;
-	displayName = "HMMWV";
 	crew = "";
 	typicalCargo[] = {};
 	damperSize = 0.2;

@@ -1,6 +1,7 @@
 class car_hatchback;
 class DZE_Veh_Hatchback_Yellow: car_hatchback {
-	displayname = "$STR_VEH_NAME_HATCHBACK_YELLOW";
+	displayName = "$STR_DZE_VEH_HATCHBACK_YELLOW_NAME";
+	descriptionShort = "$STR_DZE_VEH_HATCHBACK_YELLOW_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	crew = "";
 	DZE_MACRO_VEHICLE_CANSEE_NORMAL
@@ -21,7 +22,7 @@ class DZE_Veh_Hatchback_Yellow: car_hatchback {
 
 // Performance 1
 class DZE_Veh_Hatchback_Yellow_1: DZE_Veh_Hatchback_Yellow {
-	displayname = "$STR_VEH_NAME_HATCHBACK_YELLOW+";
+	displayName = "$STR_DZE_VEH_HATCHBACK_YELLOW_1_NAME";
 	original = "DZE_Veh_Hatchback_Yellow";
 	maxSpeed = 150; // max engine limit 125-130
 	terrainCoef = 2.5;
@@ -46,7 +47,7 @@ class DZE_Veh_Hatchback_Yellow_1: DZE_Veh_Hatchback_Yellow {
 
 // Armor 2
 class DZE_Veh_Hatchback_Yellow_2: DZE_Veh_Hatchback_Yellow_1 {
-	displayname = "$STR_VEH_NAME_HATCHBACK_YELLOW++";
+	displayName = "$STR_DZE_VEH_HATCHBACK_YELLOW_2_NAME";
 	armor = 50; // car 20
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -88,7 +89,7 @@ class DZE_Veh_Hatchback_Yellow_2: DZE_Veh_Hatchback_Yellow_1 {
 
 // Cargo 3
 class DZE_Veh_Hatchback_Yellow_3: DZE_Veh_Hatchback_Yellow_2 {
-	displayname = "$STR_VEH_NAME_HATCHBACK_YELLOW+++";
+	displayName = "$STR_DZE_VEH_HATCHBACK_YELLOW_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -100,12 +101,15 @@ class DZE_Veh_Hatchback_Yellow_3: DZE_Veh_Hatchback_Yellow_2 {
 
 // Fuel 4
 class DZE_Veh_Hatchback_Yellow_4: DZE_Veh_Hatchback_Yellow_3 {
-	displayname = "$STR_VEH_NAME_HATCHBACK_YELLOW++++";
+	displayName = "$STR_DZE_VEH_HATCHBACK_YELLOW_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Hatchback_Red: DZE_Veh_Hatchback_Yellow {
-	displayname = "$STR_VEH_NAME_HATCHBACK_RED";
+	displayName = "$STR_DZE_VEH_HATCHBACK_RED_NAME";
+	descriptionShort = "$STR_DZE_VEH_HATCHBACK_RED_DESC";
 	hiddenSelections[] = {"Camo1"};
 	hiddenSelectionsTextures[] = {"\sra_civilian\wheeled\data\hatchback_co.paa"};
 	class HitPoints;
@@ -117,7 +121,7 @@ class DZE_Veh_Hatchback_Red: DZE_Veh_Hatchback_Yellow {
 
 // Performance 1
 class DZE_Veh_Hatchback_Red_1: DZE_Veh_Hatchback_Red {
-	displayname = "$STR_VEH_NAME_HATCHBACK_RED+";
+	displayName = "$STR_DZE_VEH_HATCHBACK_RED_1_NAME";
 	original = "DZE_Veh_Hatchback_Red";
 	maxSpeed = 150; // max engine limit 125-130
 	terrainCoef = 2.5;
@@ -142,7 +146,7 @@ class DZE_Veh_Hatchback_Red_1: DZE_Veh_Hatchback_Red {
 
 // Armor 2
 class DZE_Veh_Hatchback_Red_2: DZE_Veh_Hatchback_Red_1 {
-	displayname = "$STR_VEH_NAME_HATCHBACK_RED++";
+	displayName = "$STR_DZE_VEH_HATCHBACK_RED_2_NAME";
 	armor = 50; // car 20
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -184,7 +188,7 @@ class DZE_Veh_Hatchback_Red_2: DZE_Veh_Hatchback_Red_1 {
 
 // Cargo 3
 class DZE_Veh_Hatchback_Red_3: DZE_Veh_Hatchback_Red_2 {
-	displayname = "$STR_VEH_NAME_HATCHBACK_RED+++";
+	displayName = "$STR_DZE_VEH_HATCHBACK_RED_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -196,6 +200,8 @@ class DZE_Veh_Hatchback_Red_3: DZE_Veh_Hatchback_Red_2 {
 
 // Fuel 4
 class DZE_Veh_Hatchback_Red_4: DZE_Veh_Hatchback_Red_3 {
-	displayname = "$STR_VEH_NAME_HATCHBACK_RED++++";
+	displayName = "$STR_DZE_VEH_HATCHBACK_RED_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };

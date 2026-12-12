@@ -11,7 +11,8 @@ class M1A2_TUSK_MG: M1A1 {
 };
 class DZE_Veh_M1A2_TUSK_Woodland: M1A2_TUSK_MG {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_WOODLAND";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_M1A2_TUSK_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -76,7 +77,7 @@ class DZE_Veh_M1A2_TUSK_Woodland: M1A2_TUSK_MG {
 };
 
 class DZE_Veh_M1A2_TUSK_Woodland_1: DZE_Veh_M1A2_TUSK_Woodland {
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_WOODLAND+";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_WOODLAND_1_NAME";
 	original = "DZE_Veh_M1A2_TUSK_Woodland";
 	maxSpeed = 100; // base 72
 	turnCoef = 2.0;  // base 1
@@ -87,7 +88,7 @@ class DZE_Veh_M1A2_TUSK_Woodland_1: DZE_Veh_M1A2_TUSK_Woodland {
 };
 
 class DZE_Veh_M1A2_TUSK_Woodland_2: DZE_Veh_M1A2_TUSK_Woodland_1 {
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_WOODLAND++";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_WOODLAND_2_NAME";
 	armor = 1155; // base 900
 	damageResistance = 0.01006; // base 0.00516
 
@@ -97,7 +98,7 @@ class DZE_Veh_M1A2_TUSK_Woodland_2: DZE_Veh_M1A2_TUSK_Woodland_1 {
 };
 
 class DZE_Veh_M1A2_TUSK_Woodland_3: DZE_Veh_M1A2_TUSK_Woodland_2 {
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_WOODLAND_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -108,8 +109,10 @@ class DZE_Veh_M1A2_TUSK_Woodland_3: DZE_Veh_M1A2_TUSK_Woodland_2 {
 };
 
 class DZE_Veh_M1A2_TUSK_Woodland_4: DZE_Veh_M1A2_TUSK_Woodland_3 {
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_WOODLAND_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class M1A2_TUSK_MG_base: M1A2_TUSK_MG {
@@ -130,7 +133,8 @@ class M1A2_US_TUSK_MG_EP1: M1A2_TUSK_MG_base {
 };
 class DZE_Veh_M1A2_TUSK_Desert: M1A2_US_TUSK_MG_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_DESERT";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_M1A2_TUSK_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -195,7 +199,7 @@ class DZE_Veh_M1A2_TUSK_Desert: M1A2_US_TUSK_MG_EP1 {
 };
 
 class DZE_Veh_M1A2_TUSK_Desert_1: DZE_Veh_M1A2_TUSK_Desert {
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_DESERT+";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_DESERT_1_NAME";
 	original = "DZE_Veh_M1A2_TUSK_Desert";
 	maxSpeed = 100; // base 72
 	turnCoef = 2.0;  // base 1
@@ -206,7 +210,7 @@ class DZE_Veh_M1A2_TUSK_Desert_1: DZE_Veh_M1A2_TUSK_Desert {
 };
 
 class DZE_Veh_M1A2_TUSK_Desert_2: DZE_Veh_M1A2_TUSK_Desert_1 {
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_DESERT++";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_DESERT_2_NAME";
 	armor = 1155; // base 900
 	damageResistance = 0.01006; // base 0.00516
 
@@ -216,7 +220,7 @@ class DZE_Veh_M1A2_TUSK_Desert_2: DZE_Veh_M1A2_TUSK_Desert_1 {
 };
 
 class DZE_Veh_M1A2_TUSK_Desert_3: DZE_Veh_M1A2_TUSK_Desert_2 {
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_DESERT+++";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_DESERT_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -227,6 +231,8 @@ class DZE_Veh_M1A2_TUSK_Desert_3: DZE_Veh_M1A2_TUSK_Desert_2 {
 };
 
 class DZE_Veh_M1A2_TUSK_Desert_4: DZE_Veh_M1A2_TUSK_Desert_3 {
-	displayName = "$STR_VEH_NAME_M1A2_TUSK_DESERT++++";
+	displayName = "$STR_DZE_VEH_M1A2_TUSK_DESERT_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };

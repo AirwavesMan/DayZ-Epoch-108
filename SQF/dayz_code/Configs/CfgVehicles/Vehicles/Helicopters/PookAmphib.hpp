@@ -1,5 +1,5 @@
 class pook_H13_amphib;
-class DZE_Bell47_Amphib_Base: pook_H13_amphib {
+class DZE_Veh_Bell47_Amphib_Base: pook_H13_amphib {
 	scope = 0;
 	vehicleClass = "DZE Vehicles Helicopters";
 
@@ -24,9 +24,10 @@ class DZE_Bell47_Amphib_Base: pook_H13_amphib {
 	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
-class DZE_Veh_Bell47_Amphib_Olive: DZE_Bell47_Amphib_Base {
+class DZE_Veh_Bell47_Amphib_Olive: DZE_Veh_Bell47_Amphib_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_OLIVE";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_OLIVE_NAME";
+	descriptionShort = "$STR_DZE_VEH_BELL47_AMPHIB_OLIVE_DESC";
 	hiddenSelectionsTextures[] = {"pook_h13\data\mi17_body_co.paa", "ca\air\data\clear_empty.paa", "\pook_h13\data\logo\csar.paa"};
 
 	class Upgrades {
@@ -37,7 +38,7 @@ class DZE_Veh_Bell47_Amphib_Olive: DZE_Bell47_Amphib_Base {
 };
 
 class DZE_Veh_Bell47_Amphib_Olive_1: DZE_Veh_Bell47_Amphib_Olive {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_OLIVE+";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_OLIVE_1_NAME";
 	original = "DZE_Veh_Bell47_Amphib_Olive";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -48,7 +49,7 @@ class DZE_Veh_Bell47_Amphib_Olive_1: DZE_Veh_Bell47_Amphib_Olive {
 };
 
 class DZE_Veh_Bell47_Amphib_Olive_2: DZE_Veh_Bell47_Amphib_Olive_1 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_OLIVE++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_OLIVE_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -59,13 +60,16 @@ class DZE_Veh_Bell47_Amphib_Olive_2: DZE_Veh_Bell47_Amphib_Olive_1 {
 };
 
 class DZE_Veh_Bell47_Amphib_Olive_3: DZE_Veh_Bell47_Amphib_Olive_2 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_OLIVE+++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_OLIVE_3_NAME";
 	fuelCapacity = 1000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Bell47_Amphib_CDF: DZE_Bell47_Amphib_Base {
+class DZE_Veh_Bell47_Amphib_CDF: DZE_Veh_Bell47_Amphib_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CDF";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_BELL47_AMPHIB_CDF_DESC";
 	hiddenSelectionsTextures[] = {"\CA\air\Data\mi8_body_g_cdf_co.paa", "ca\air\data\clear_empty.paa", "\pook_h13\data\logo\patrolczech.paa"};
 
 	class Upgrades {
@@ -76,7 +80,7 @@ class DZE_Veh_Bell47_Amphib_CDF: DZE_Bell47_Amphib_Base {
 };
 
 class DZE_Veh_Bell47_Amphib_CDF_1: DZE_Veh_Bell47_Amphib_CDF {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CDF+";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CDF_1_NAME";
 	original = "DZE_Veh_Bell47_Amphib_CDF";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -87,7 +91,7 @@ class DZE_Veh_Bell47_Amphib_CDF_1: DZE_Veh_Bell47_Amphib_CDF {
 };
 
 class DZE_Veh_Bell47_Amphib_CDF_2: DZE_Veh_Bell47_Amphib_CDF_1 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CDF++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CDF_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -98,13 +102,16 @@ class DZE_Veh_Bell47_Amphib_CDF_2: DZE_Veh_Bell47_Amphib_CDF_1 {
 };
 
 class DZE_Veh_Bell47_Amphib_CDF_3: DZE_Veh_Bell47_Amphib_CDF_2 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CDF+++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CDF_3_NAME";
 	fuelCapacity = 1000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Bell47_Amphib_TK: DZE_Bell47_Amphib_Base {
+class DZE_Veh_Bell47_Amphib_TK: DZE_Veh_Bell47_Amphib_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_TK";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_BELL47_AMPHIB_TK_DESC";
 	hiddenSelectionsTextures[] = {"\CA\air_e\Data\mi17_body_ind_co.paa", "ca\air\data\clear_empty.paa", "\pook_h13\data\logo\patrolrussian.paa"};
 
 	class Upgrades {
@@ -115,7 +122,7 @@ class DZE_Veh_Bell47_Amphib_TK: DZE_Bell47_Amphib_Base {
 };
 
 class DZE_Veh_Bell47_Amphib_TK_1: DZE_Veh_Bell47_Amphib_TK {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_TK+";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_TK_1_NAME";
 	original = "DZE_Veh_Bell47_Amphib_TK";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -126,7 +133,7 @@ class DZE_Veh_Bell47_Amphib_TK_1: DZE_Veh_Bell47_Amphib_TK {
 };
 
 class DZE_Veh_Bell47_Amphib_TK_2: DZE_Veh_Bell47_Amphib_TK_1 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_TK++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_TK_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -137,13 +144,16 @@ class DZE_Veh_Bell47_Amphib_TK_2: DZE_Veh_Bell47_Amphib_TK_1 {
 };
 
 class DZE_Veh_Bell47_Amphib_TK_3: DZE_Veh_Bell47_Amphib_TK_2 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_TK+++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_TK_3_NAME";
 	fuelCapacity = 1000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Bell47_Amphib_INS: DZE_Bell47_Amphib_Base {
+class DZE_Veh_Bell47_Amphib_INS: DZE_Veh_Bell47_Amphib_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_INS";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_INS_NAME";
+	descriptionShort = "$STR_DZE_VEH_BELL47_AMPHIB_INS_DESC";
 	hiddenSelectionsTextures[] = {"CA\air\Data\mi8_body_g_vsr_co.paa", "ca\air\data\clear_empty.paa", "ca\air\data\clear_empty.paa"};
 
 	class Upgrades {
@@ -154,7 +164,7 @@ class DZE_Veh_Bell47_Amphib_INS: DZE_Bell47_Amphib_Base {
 };
 
 class DZE_Veh_Bell47_Amphib_INS_1: DZE_Veh_Bell47_Amphib_INS {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_INS+";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_INS_1_NAME";
 	original = "DZE_Veh_Bell47_Amphib_INS";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -165,7 +175,7 @@ class DZE_Veh_Bell47_Amphib_INS_1: DZE_Veh_Bell47_Amphib_INS {
 };
 
 class DZE_Veh_Bell47_Amphib_INS_2: DZE_Veh_Bell47_Amphib_INS_1 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_INS++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_INS_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -176,13 +186,16 @@ class DZE_Veh_Bell47_Amphib_INS_2: DZE_Veh_Bell47_Amphib_INS_1 {
 };
 
 class DZE_Veh_Bell47_Amphib_INS_3: DZE_Veh_Bell47_Amphib_INS_2 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_INS+++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_INS_3_NAME";
 	fuelCapacity = 1000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Bell47_Amphib_UN: DZE_Bell47_Amphib_Base {
+class DZE_Veh_Bell47_Amphib_UN: DZE_Veh_Bell47_Amphib_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_UN";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_UN_NAME";
+	descriptionShort = "$STR_DZE_VEH_BELL47_AMPHIB_UN_DESC";
 	hiddenSelectionsTextures[] = {"\CA\air_e\Data\mi17_body_un_co.paa", "ca\air\data\clear_empty.paa", "\pook_h13\data\logo\marinepatrol.paa"};
 
 	class Upgrades {
@@ -193,7 +206,7 @@ class DZE_Veh_Bell47_Amphib_UN: DZE_Bell47_Amphib_Base {
 };
 
 class DZE_Veh_Bell47_Amphib_UN_1: DZE_Veh_Bell47_Amphib_UN {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_UN+";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_UN_1_NAME";
 	original = "DZE_Veh_Bell47_Amphib_UN";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -204,7 +217,7 @@ class DZE_Veh_Bell47_Amphib_UN_1: DZE_Veh_Bell47_Amphib_UN {
 };
 
 class DZE_Veh_Bell47_Amphib_UN_2: DZE_Veh_Bell47_Amphib_UN_1 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_UN++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_UN_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -215,13 +228,16 @@ class DZE_Veh_Bell47_Amphib_UN_2: DZE_Veh_Bell47_Amphib_UN_1 {
 };
 
 class DZE_Veh_Bell47_Amphib_UN_3: DZE_Veh_Bell47_Amphib_UN_2 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_UN+++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_UN_3_NAME";
 	fuelCapacity = 1000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Bell47_Amphib_PMC: DZE_Bell47_Amphib_Base {
+class DZE_Veh_Bell47_Amphib_PMC: DZE_Veh_Bell47_Amphib_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_PMC";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_PMC_NAME";
+	descriptionShort = "$STR_DZE_VEH_BELL47_AMPHIB_PMC_DESC";
 	hiddenSelectionsTextures[] = {"CA\air\Data\mi8_body_g_vsr_co.paa", "ca\air\data\clear_empty.paa", "\pook_h13\data\logo\CSAR.paa"};
 
 	class Upgrades {
@@ -232,7 +248,7 @@ class DZE_Veh_Bell47_Amphib_PMC: DZE_Bell47_Amphib_Base {
 };
 
 class DZE_Veh_Bell47_Amphib_PMC_1: DZE_Veh_Bell47_Amphib_PMC {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_PMC+";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_PMC_1_NAME";
 	original = "DZE_Veh_Bell47_Amphib_PMC";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -243,7 +259,7 @@ class DZE_Veh_Bell47_Amphib_PMC_1: DZE_Veh_Bell47_Amphib_PMC {
 };
 
 class DZE_Veh_Bell47_Amphib_PMC_2: DZE_Veh_Bell47_Amphib_PMC_1 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_PMC++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_PMC_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -254,13 +270,16 @@ class DZE_Veh_Bell47_Amphib_PMC_2: DZE_Veh_Bell47_Amphib_PMC_1 {
 };
 
 class DZE_Veh_Bell47_Amphib_PMC_3: DZE_Veh_Bell47_Amphib_PMC_2 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_PMC+++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_PMC_3_NAME";
 	fuelCapacity = 1000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Bell47_Amphib_GUE: DZE_Bell47_Amphib_Base {
+class DZE_Veh_Bell47_Amphib_GUE: DZE_Veh_Bell47_Amphib_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_GUE";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_GUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_BELL47_AMPHIB_GUE_DESC";
 	hiddenSelectionsTextures[] = {"CA\air\Data\mi8_body_g_vsr_co.paa", "ca\air\data\clear_empty.paa", "ca\air\data\clear_empty.paa"};
 
 	class Upgrades {
@@ -271,7 +290,7 @@ class DZE_Veh_Bell47_Amphib_GUE: DZE_Bell47_Amphib_Base {
 };
 
 class DZE_Veh_Bell47_Amphib_GUE_1: DZE_Veh_Bell47_Amphib_GUE {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_GUE+";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_GUE_1_NAME";
 	original = "DZE_Veh_Bell47_Amphib_GUE";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -282,7 +301,7 @@ class DZE_Veh_Bell47_Amphib_GUE_1: DZE_Veh_Bell47_Amphib_GUE {
 };
 
 class DZE_Veh_Bell47_Amphib_GUE_2: DZE_Veh_Bell47_Amphib_GUE_1 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_GUE++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_GUE_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -293,13 +312,16 @@ class DZE_Veh_Bell47_Amphib_GUE_2: DZE_Veh_Bell47_Amphib_GUE_1 {
 };
 
 class DZE_Veh_Bell47_Amphib_GUE_3: DZE_Veh_Bell47_Amphib_GUE_2 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_GUE+++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_GUE_3_NAME";
 	fuelCapacity = 1000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Bell47_Amphib_CIV: DZE_Bell47_Amphib_Base {
+class DZE_Veh_Bell47_Amphib_CIV: DZE_Veh_Bell47_Amphib_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_NAME";
+	descriptionShort = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_DESC";
 	hiddenSelectionsTextures[] = {"\CA\air2\Chukar\Data\chukar_co.paa", "ca\air\data\clear_empty.paa", "\pook_h13\data\logo\cdfcg.paa"};
 
 
@@ -309,7 +331,7 @@ class DZE_Veh_Bell47_Amphib_CIV: DZE_Bell47_Amphib_Base {
 };
 
 class DZE_Veh_Bell47_Amphib_CIV_1: DZE_Veh_Bell47_Amphib_CIV {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV+";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_1_NAME";
 	original = "DZE_Veh_Bell47_Amphib_CIV";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -320,7 +342,7 @@ class DZE_Veh_Bell47_Amphib_CIV_1: DZE_Veh_Bell47_Amphib_CIV {
 };
 
 class DZE_Veh_Bell47_Amphib_CIV_2: DZE_Veh_Bell47_Amphib_CIV_1 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -331,13 +353,16 @@ class DZE_Veh_Bell47_Amphib_CIV_2: DZE_Veh_Bell47_Amphib_CIV_1 {
 };
 
 class DZE_Veh_Bell47_Amphib_CIV_3: DZE_Veh_Bell47_Amphib_CIV_2 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV+++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_3_NAME";
 	fuelCapacity = 1000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Bell47_Amphib_CIV_RU: DZE_Bell47_Amphib_Base {
+class DZE_Veh_Bell47_Amphib_CIV_RU: DZE_Veh_Bell47_Amphib_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV_RU";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_RU_NAME";
+	descriptionShort = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_RU_DESC";
 	hiddenSelectionsTextures[] = {"\CA\air2\Chukar\Data\chukar_co.paa", "ca\air\data\clear_empty.paa", "\pook_h13\data\logo\patrolrussian.paa"};
 
 
@@ -347,7 +372,7 @@ class DZE_Veh_Bell47_Amphib_CIV_RU: DZE_Bell47_Amphib_Base {
 };
 
 class DZE_Veh_Bell47_Amphib_CIV_RU_1: DZE_Veh_Bell47_Amphib_CIV_RU {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV_RU+";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_RU_1_NAME";
 	original = "DZE_Veh_Bell47_Amphib_CIV_RU";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -358,7 +383,7 @@ class DZE_Veh_Bell47_Amphib_CIV_RU_1: DZE_Veh_Bell47_Amphib_CIV_RU {
 };
 
 class DZE_Veh_Bell47_Amphib_CIV_RU_2: DZE_Veh_Bell47_Amphib_CIV_RU_1 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV_RU++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_RU_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -369,6 +394,8 @@ class DZE_Veh_Bell47_Amphib_CIV_RU_2: DZE_Veh_Bell47_Amphib_CIV_RU_1 {
 };
 
 class DZE_Veh_Bell47_Amphib_CIV_RU_3: DZE_Veh_Bell47_Amphib_CIV_RU_2 {
-	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV_RU+++";
+	displayName = "$STR_DZE_VEH_BELL47_AMPHIB_CIV_RU_3_NAME";
 	fuelCapacity = 1000;
+
+	class Upgrades {};
 };

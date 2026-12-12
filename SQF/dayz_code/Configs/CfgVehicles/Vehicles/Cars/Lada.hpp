@@ -1,6 +1,7 @@
 class Lada1;
 class DZE_Veh_Lada_White: Lada1 {
-	displayname = "$STR_VEH_NAME_LADA_WHITE";
+	displayName = "$STR_DZE_VEH_LADA_WHITE_NAME";
+	descriptionShort = "$STR_DZE_VEH_LADA_WHITE_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -29,7 +30,7 @@ class DZE_Veh_Lada_White: Lada1 {
 };
 
 class DZE_Veh_Lada_White_1: DZE_Veh_Lada_White {
-	displayname = "$STR_VEH_NAME_LADA_WHITE+";
+	displayName = "$STR_DZE_VEH_LADA_WHITE_1_NAME";
 	original = "DZE_Veh_Lada_White";
 	maxSpeed = 150; // max engine limit 125-130
 	terrainCoef = 2.5;
@@ -40,7 +41,7 @@ class DZE_Veh_Lada_White_1: DZE_Veh_Lada_White {
 };
 
 class DZE_Veh_Lada_White_2: DZE_Veh_Lada_White_1 {
-	displayname = "$STR_VEH_NAME_LADA_WHITE++";
+	displayName = "$STR_DZE_VEH_LADA_WHITE_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -82,7 +83,7 @@ class DZE_Veh_Lada_White_2: DZE_Veh_Lada_White_1 {
 };
 
 class DZE_Veh_Lada_White_3: DZE_Veh_Lada_White_2 {
-	displayname = "$STR_VEH_NAME_LADA_WHITE+++";
+	displayName = "$STR_DZE_VEH_LADA_WHITE_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -93,13 +94,16 @@ class DZE_Veh_Lada_White_3: DZE_Veh_Lada_White_2 {
 };
 
 class DZE_Veh_Lada_White_4: DZE_Veh_Lada_White_3 {
-	displayname = "$STR_VEH_NAME_LADA_WHITE";
+	displayName = "$STR_DZE_VEH_LADA_WHITE_4_NAME";
 	fuelCapacity = 150; // car 50
+
+	class Upgrades {};
 };
 
 class Lada2;
 class DZE_Veh_Lada_Red: Lada2 {
-	displayname = "$STR_VEH_NAME_LADA_RED";
+	displayName = "$STR_DZE_VEH_LADA_RED_NAME";
+	descriptionShort = "$STR_DZE_VEH_LADA_RED_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -128,7 +132,7 @@ class DZE_Veh_Lada_Red: Lada2 {
 };
 
 class DZE_Veh_Lada_Red_1: DZE_Veh_Lada_Red {
-	displayname = "$STR_VEH_NAME_LADA_RED+";
+	displayName = "$STR_DZE_VEH_LADA_RED_1_NAME";
 	original = "DZE_Veh_Lada_Red";
 	maxSpeed = 150; // car 100
 	terrainCoef = 2.5;
@@ -139,7 +143,7 @@ class DZE_Veh_Lada_Red_1: DZE_Veh_Lada_Red {
 };
 
 class DZE_Veh_Lada_Red_2: DZE_Veh_Lada_Red_1 {
-	displayname = "$STR_VEH_NAME_LADA_RED++";
+	displayName = "$STR_DZE_VEH_LADA_RED_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -181,7 +185,7 @@ class DZE_Veh_Lada_Red_2: DZE_Veh_Lada_Red_1 {
 };
 
 class DZE_Veh_Lada_Red_3: DZE_Veh_Lada_Red_2 {
-	displayname = "$STR_VEH_NAME_LADA_RED+++";
+	displayName = "$STR_DZE_VEH_LADA_RED_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -192,13 +196,16 @@ class DZE_Veh_Lada_Red_3: DZE_Veh_Lada_Red_2 {
 };
 
 class DZE_Veh_Lada_Red_4: DZE_Veh_Lada_Red_3 {
-	displayname = "$STR_VEH_NAME_LADA_RED++++";
+	displayName = "$STR_DZE_VEH_LADA_RED_4_NAME";
 	fuelCapacity = 150; // car 50
+
+	class Upgrades {};
 };
 
 class LadaLM;
 class DZE_Veh_Lada_Police: LadaLM {
-	displayname = "$STR_VEH_NAME_LADA_POLICE";
+	displayName = "$STR_DZE_VEH_LADA_POLICE_NAME";
+	descriptionShort = "$STR_DZE_VEH_LADA_POLICE_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -227,7 +234,7 @@ class DZE_Veh_Lada_Police: LadaLM {
 };
 
 class DZE_Veh_Lada_Police_1: DZE_Veh_Lada_Police {
-	displayname = "$STR_VEH_NAME_LADA_POLICE+";
+	displayName = "$STR_DZE_VEH_LADA_POLICE_1_NAME";
 	original = "DZE_Veh_Lada_Police";
 	maxSpeed = 150; // car 100
 	terrainCoef = 2.5;
@@ -238,7 +245,7 @@ class DZE_Veh_Lada_Police_1: DZE_Veh_Lada_Police {
 };
 
 class DZE_Veh_Lada_Police_2: DZE_Veh_Lada_Police_1 {
-	displayname = "$STR_VEH_NAME_LADA_POLICE++";
+	displayName = "$STR_DZE_VEH_LADA_POLICE_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -280,7 +287,7 @@ class DZE_Veh_Lada_Police_2: DZE_Veh_Lada_Police_1 {
 };
 
 class DZE_Veh_Lada_Police_3: DZE_Veh_Lada_Police_2 {
-	displayname = "$STR_VEH_NAME_LADA_POLICE+++";
+	displayName = "$STR_DZE_VEH_LADA_POLICE_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -291,13 +298,16 @@ class DZE_Veh_Lada_Police_3: DZE_Veh_Lada_Police_2 {
 };
 
 class DZE_Veh_Lada_Police_4: DZE_Veh_Lada_Police_3 {
-	displayname = "$STR_VEH_NAME_LADA_POLICE++++";
+	displayName = "$STR_DZE_VEH_LADA_POLICE_4_NAME";
 	fuelCapacity = 150; // car 50
+
+	class Upgrades {};
 };
 
 class Lada1_TK_CIV_EP1;
 class DZE_Veh_Lada_Green: Lada1_TK_CIV_EP1 {
-	displayname = "$STR_VEH_NAME_LADA_GREEN";
+	displayName = "$STR_DZE_VEH_LADA_GREEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_LADA_GREEN_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -326,7 +336,7 @@ class DZE_Veh_Lada_Green: Lada1_TK_CIV_EP1 {
 };
 
 class DZE_Veh_Lada_Green_1: DZE_Veh_Lada_Green {
-	displayname = "$STR_VEH_NAME_LADA_GREEN+";
+	displayName = "$STR_DZE_VEH_LADA_GREEN_1_NAME";
 	original = "DZE_Veh_Lada_Green";
 	maxSpeed = 150; // car 100
 	terrainCoef = 2.5;
@@ -337,7 +347,7 @@ class DZE_Veh_Lada_Green_1: DZE_Veh_Lada_Green {
 };
 
 class DZE_Veh_Lada_Green_2: DZE_Veh_Lada_Green_1 {
-	displayname = "$STR_VEH_NAME_LADA_GREEN++";
+	displayName = "$STR_DZE_VEH_LADA_GREEN_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -379,7 +389,7 @@ class DZE_Veh_Lada_Green_2: DZE_Veh_Lada_Green_1 {
 };
 
 class DZE_Veh_Lada_Green_3: DZE_Veh_Lada_Green_2 {
-	displayname = "$STR_VEH_NAME_LADA_GREEN+++";
+	displayName = "$STR_DZE_VEH_LADA_GREEN_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -390,13 +400,16 @@ class DZE_Veh_Lada_Green_3: DZE_Veh_Lada_Green_2 {
 };
 
 class DZE_Veh_Lada_Green_4: DZE_Veh_Lada_Green_3 {
-	displayname = "$STR_VEH_NAME_LADA_GREEN++++";
+	displayName = "$STR_DZE_VEH_LADA_GREEN_4_NAME";
 	fuelCapacity = 150; // car 50
+
+	class Upgrades {};
 };
 
 class Lada2_TK_CIV_EP1;
 class DZE_Veh_Lada_Hippy: Lada2_TK_CIV_EP1 {
-	displayname = "$STR_VEH_NAME_LADA_HIPPY";
+	displayName = "$STR_DZE_VEH_LADA_HIPPY_NAME";
+	descriptionShort = "$STR_DZE_VEH_LADA_HIPPY_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -425,7 +438,7 @@ class DZE_Veh_Lada_Hippy: Lada2_TK_CIV_EP1 {
 };
 
 class DZE_Veh_Lada_Hippy_1: DZE_Veh_Lada_Hippy {
-	displayname = "$STR_VEH_NAME_LADA_HIPPY+";
+	displayName = "$STR_DZE_VEH_LADA_HIPPY_1_NAME";
 	original = "DZE_Veh_Lada_Hippy";
 	maxSpeed = 150; // car 100
 	terrainCoef = 2.5;
@@ -436,7 +449,7 @@ class DZE_Veh_Lada_Hippy_1: DZE_Veh_Lada_Hippy {
 };
 
 class DZE_Veh_Lada_Hippy_2: DZE_Veh_Lada_Hippy_1 {
-	displayname = "$STR_VEH_NAME_LADA_HIPPY++";
+	displayName = "$STR_DZE_VEH_LADA_HIPPY_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -478,7 +491,7 @@ class DZE_Veh_Lada_Hippy_2: DZE_Veh_Lada_Hippy_1 {
 };
 
 class DZE_Veh_Lada_Hippy_3: DZE_Veh_Lada_Hippy_2 {
-	displayname = "$STR_VEH_NAME_LADA_HIPPY+++";
+	displayName = "$STR_DZE_VEH_LADA_HIPPY_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -489,13 +502,16 @@ class DZE_Veh_Lada_Hippy_3: DZE_Veh_Lada_Hippy_2 {
 };
 
 class DZE_Veh_Lada_Hippy_4: DZE_Veh_Lada_Hippy_3 {
-	displayname = "$STR_VEH_NAME_LADA_HIPPY++++";
+	displayName = "$STR_DZE_VEH_LADA_HIPPY_4_NAME";
 	fuelCapacity = 150; // car 50
+
+	class Upgrades {};
 };
 
 class GLT_M300_LT;
 class DZE_Veh_Lada_Yellow: GLT_M300_LT {
-	displayname = "$STR_VEH_NAME_LADA_YELLOW";
+	displayName = "$STR_DZE_VEH_LADA_YELLOW_NAME";
+	descriptionShort = "$STR_DZE_VEH_LADA_YELLOW_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -524,7 +540,7 @@ class DZE_Veh_Lada_Yellow: GLT_M300_LT {
 };
 
 class DZE_Veh_Lada_Yellow_1: DZE_Veh_Lada_Yellow {
-	displayname = "$STR_VEH_NAME_LADA_YELLOW+";
+	displayName = "$STR_DZE_VEH_LADA_YELLOW_1_NAME";
 	original = "DZE_Veh_Lada_Yellow";
 	maxSpeed = 150; // car 100
 	terrainCoef = 2.5;
@@ -535,7 +551,7 @@ class DZE_Veh_Lada_Yellow_1: DZE_Veh_Lada_Yellow {
 };
 
 class DZE_Veh_Lada_Yellow_2: DZE_Veh_Lada_Yellow_1 {
-	displayname = "$STR_VEH_NAME_LADA_YELLOW++";
+	displayName = "$STR_DZE_VEH_LADA_YELLOW_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -577,7 +593,7 @@ class DZE_Veh_Lada_Yellow_2: DZE_Veh_Lada_Yellow_1 {
 };
 
 class DZE_Veh_Lada_Yellow_3: DZE_Veh_Lada_Yellow_2 {
-	displayname = "$STR_VEH_NAME_LADA_YELLOW+++";
+	displayName = "$STR_DZE_VEH_LADA_YELLOW_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -588,6 +604,8 @@ class DZE_Veh_Lada_Yellow_3: DZE_Veh_Lada_Yellow_2 {
 };
 
 class DZE_Veh_Lada_Yellow_4: DZE_Veh_Lada_Yellow_3 {
-	displayname = "$STR_VEH_NAME_LADA_YELLOW++++";
+	displayName = "$STR_DZE_VEH_LADA_YELLOW_4_NAME";
 	fuelCapacity = 150; // car 50
+
+	class Upgrades {};
 };

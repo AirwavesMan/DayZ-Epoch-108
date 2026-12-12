@@ -5,7 +5,8 @@ class 2S6M_Tunguska: Tank {
 };
 class DZE_Veh_2S6M_Tunguska: 2S6M_Tunguska {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_2S6M_TUNGUSKA";
+	displayName = "$STR_DZE_VEH_2S6M_TUNGUSKA_NAME";
+	descriptionShort = "$STR_DZE_VEH_2S6M_TUNGUSKA_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -30,7 +31,7 @@ class DZE_Veh_2S6M_Tunguska: 2S6M_Tunguska {
 };
 
 class DZE_Veh_2S6M_Tunguska_1: DZE_Veh_2S6M_Tunguska {
-	displayName = "$STR_VEH_NAME_2S6M_TUNGUSKA+";
+	displayName = "$STR_DZE_VEH_2S6M_TUNGUSKA_1_NAME";
 	original = "DZE_Veh_2S6M_Tunguska";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -41,7 +42,7 @@ class DZE_Veh_2S6M_Tunguska_1: DZE_Veh_2S6M_Tunguska {
 };
 
 class DZE_Veh_2S6M_Tunguska_2: DZE_Veh_2S6M_Tunguska_1 {
-	displayName = "$STR_VEH_NAME_2S6M_TUNGUSKA++";
+	displayName = "$STR_DZE_VEH_2S6M_TUNGUSKA_2_NAME";
 	armor = 205; // base 160
 	damageResistance = 0.05283; // base 0.02711
 
@@ -51,7 +52,7 @@ class DZE_Veh_2S6M_Tunguska_2: DZE_Veh_2S6M_Tunguska_1 {
 };
 
 class DZE_Veh_2S6M_Tunguska_3: DZE_Veh_2S6M_Tunguska_2 {
-	displayName = "$STR_VEH_NAME_2S6M_TUNGUSKA+++";
+	displayName = "$STR_DZE_VEH_2S6M_TUNGUSKA_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -62,6 +63,8 @@ class DZE_Veh_2S6M_Tunguska_3: DZE_Veh_2S6M_Tunguska_2 {
 };
 
 class DZE_Veh_2S6M_Tunguska_4: DZE_Veh_2S6M_Tunguska_3 {
-	displayName = "$STR_VEH_NAME_2S6M_TUNGUSKA++++";
+	displayName = "$STR_DZE_VEH_2S6M_TUNGUSKA_4_NAME";
 	fuelCapacity = 857; // base 500
+
+	class Upgrades {};
 };

@@ -9,7 +9,8 @@ class Pandur2_ACR: Pandur2_Base {
 };
 class DZE_Veh_Pandur2: Pandur2_ACR {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_PANDUR2";
+	displayName = "$STR_DZE_VEH_PANDUR2_NAME";
+	descriptionShort = "$STR_DZE_VEH_PANDUR2_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 
 
@@ -55,7 +56,7 @@ class DZE_Veh_Pandur2: Pandur2_ACR {
 };
 
 class DZE_Veh_Pandur2_1: DZE_Veh_Pandur2 {
-	displayName = "$STR_VEH_NAME_PANDUR2+";
+	displayName = "$STR_DZE_VEH_PANDUR2_1_NAME";
 	original = "DZE_Veh_Pandur2";
 	maxSpeed = 120; // base 95
 	terrainCoef = 0.5;
@@ -67,7 +68,7 @@ class DZE_Veh_Pandur2_1: DZE_Veh_Pandur2 {
 };
 
 class DZE_Veh_Pandur2_2: DZE_Veh_Pandur2_1 {
-	displayName = "$STR_VEH_NAME_PANDUR2++";
+	displayName = "$STR_DZE_VEH_PANDUR2_2_NAME";
 	armor = 220; // base 150
 	damageResistance = 0.048; // base 0.01199
 
@@ -77,7 +78,7 @@ class DZE_Veh_Pandur2_2: DZE_Veh_Pandur2_1 {
 };
 
 class DZE_Veh_Pandur2_3: DZE_Veh_Pandur2_2 {
-	displayName = "$STR_VEH_NAME_PANDUR2+++";
+	displayName = "$STR_DZE_VEH_PANDUR2_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -88,6 +89,8 @@ class DZE_Veh_Pandur2_3: DZE_Veh_Pandur2_2 {
 };
 
 class DZE_Veh_Pandur2_4: DZE_Veh_Pandur2_3 {
-	displayName = "$STR_VEH_NAME_PANDUR2++++";
+	displayName = "$STR_DZE_VEH_PANDUR2_4_NAME";
 	fuelCapacity = 550; // base 246
+
+	class Upgrades {};
 };

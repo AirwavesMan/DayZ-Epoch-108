@@ -1,7 +1,8 @@
 class L159_ACR;
 class DZE_Veh_L159_ALCA: L159_ACR {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_L159_ALCA";
+	displayName = "$STR_DZE_VEH_L159_ALCA_NAME";
+	descriptionShort = "$STR_DZE_VEH_L159_ALCA_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -18,7 +19,7 @@ class DZE_Veh_L159_ALCA: L159_ACR {
 };
 
 class DZE_Veh_L159_ALCA_1: DZE_Veh_L159_ALCA {
-	displayName = "$STR_VEH_NAME_L159_ALCA+";
+	displayName = "$STR_DZE_VEH_L159_ALCA_1_NAME";
 	original = "DZE_Veh_L159_ALCA";
 	armor = 120;
 	damageResistance = 0.008;
@@ -29,7 +30,7 @@ class DZE_Veh_L159_ALCA_1: DZE_Veh_L159_ALCA {
 };
 
 class DZE_Veh_L159_ALCA_2: DZE_Veh_L159_ALCA_1 {
-	displayName = "$STR_VEH_NAME_L159_ALCA++";
+	displayName = "$STR_DZE_VEH_L159_ALCA_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -39,7 +40,7 @@ class DZE_Veh_L159_ALCA_2: DZE_Veh_L159_ALCA_1 {
 };
 
 class DZE_Veh_L159_ALCA_3: DZE_Veh_L159_ALCA_2 {
-	displayName = "$STR_VEH_NAME_L159_ALCA+++";
+	displayName = "$STR_DZE_VEH_L159_ALCA_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};

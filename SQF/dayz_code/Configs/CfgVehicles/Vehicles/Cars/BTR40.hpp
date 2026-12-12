@@ -9,7 +9,8 @@ class BTR40_MG_base_EP1: Wheeled_APC {
 };
 class DZE_Veh_BTR40_DShKM_Green: BTR40_MG_base_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_GREEN";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_GREEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_BTR40_DSHKM_GREEN_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -52,7 +53,7 @@ class DZE_Veh_BTR40_DShKM_Green: BTR40_MG_base_EP1 {
 };
 
 class DZE_Veh_BTR40_DShKM_Green_1: DZE_Veh_BTR40_DShKM_Green {
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_GREEN+";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_GREEN_1_NAME";
 	original = "DZE_Veh_BTR40_DShKM_Green";
 	maxSpeed = 110; //base 90
 	terrainCoef = 1.5; //base 2.5
@@ -63,7 +64,7 @@ class DZE_Veh_BTR40_DShKM_Green_1: DZE_Veh_BTR40_DShKM_Green {
 };
 
 class DZE_Veh_BTR40_DShKM_Green_2: DZE_Veh_BTR40_DShKM_Green_1 {
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_GREEN++";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_GREEN_2_NAME";
 	armor = 65; // base 40
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -91,7 +92,7 @@ class DZE_Veh_BTR40_DShKM_Green_2: DZE_Veh_BTR40_DShKM_Green_1 {
 };
 
 class DZE_Veh_BTR40_DShKM_Green_3: DZE_Veh_BTR40_DShKM_Green_2 {
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_GREEN+++";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_GREEN_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 10;
@@ -102,13 +103,16 @@ class DZE_Veh_BTR40_DShKM_Green_3: DZE_Veh_BTR40_DShKM_Green_2 {
 };
 
 class DZE_Veh_BTR40_DShKM_Green_4: DZE_Veh_BTR40_DShKM_Green_3 {
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_GREEN++++";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_GREEN_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_BTR40_DShKM_Woodland: DZE_Veh_BTR40_DShKM_Green {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_WOOD";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_BTR40_DSHKM_WOODLAND_DESC";
 	hiddenSelectionsTextures[] = {"\ca\wheeled_e\btr40\data\btr40extcamo_co.paa"};
 
 	class Upgrades {
@@ -123,7 +127,7 @@ class DZE_Veh_BTR40_DShKM_Woodland: DZE_Veh_BTR40_DShKM_Green {
 };
 
 class DZE_Veh_BTR40_DShKM_Woodland_1: DZE_Veh_BTR40_DShKM_Woodland {
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_WOOD+";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_WOODLAND_1_NAME";
 	original = "DZE_Veh_BTR40_DShKM_Woodland";
 	maxSpeed = 110; //base 90
 	terrainCoef = 1.5; //base 2.5
@@ -134,7 +138,7 @@ class DZE_Veh_BTR40_DShKM_Woodland_1: DZE_Veh_BTR40_DShKM_Woodland {
 };
 
 class DZE_Veh_BTR40_DShKM_Woodland_2: DZE_Veh_BTR40_DShKM_Woodland_1 {
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_WOOD++";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_WOODLAND_2_NAME";
 	armor = 65; // base 40
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -162,7 +166,7 @@ class DZE_Veh_BTR40_DShKM_Woodland_2: DZE_Veh_BTR40_DShKM_Woodland_1 {
 };
 
 class DZE_Veh_BTR40_DShKM_Woodland_3: DZE_Veh_BTR40_DShKM_Woodland_2 {
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_WOOD+++";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_WOODLAND_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 10;
@@ -173,15 +177,18 @@ class DZE_Veh_BTR40_DShKM_Woodland_3: DZE_Veh_BTR40_DShKM_Woodland_2 {
 };
 
 class DZE_Veh_BTR40_DShKM_Woodland_4: DZE_Veh_BTR40_DShKM_Woodland_3 {
-	displayName = "$STR_VEH_NAME_BTR40_DSHKM_WOOD++++";
+	displayName = "$STR_DZE_VEH_BTR40_DSHKM_WOODLAND_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 
 class BTR40_base_EP1;
 class DZE_Veh_BTR40_Green: BTR40_base_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BTR40_GREEN";
+	displayName = "$STR_DZE_VEH_BTR40_GREEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_BTR40_GREEN_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -286,7 +293,7 @@ class DZE_Veh_BTR40_Green: BTR40_base_EP1 {
 };
 
 class DZE_Veh_BTR40_Green_1: DZE_Veh_BTR40_Green {
-	displayName = "$STR_VEH_NAME_BTR40_GREEN+";
+	displayName = "$STR_DZE_VEH_BTR40_GREEN_1_NAME";
 	original = "DZE_Veh_BTR40_Green";
 	maxSpeed = 110; //base 90
 	terrainCoef = 1.5; //base 2.5
@@ -297,7 +304,7 @@ class DZE_Veh_BTR40_Green_1: DZE_Veh_BTR40_Green {
 };
 
 class DZE_Veh_BTR40_Green_2: DZE_Veh_BTR40_Green_1 {
-	displayName = "$STR_VEH_NAME_BTR40_GREEN++";
+	displayName = "$STR_DZE_VEH_BTR40_GREEN_2_NAME";
 	armor = 65; // base 40
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -325,7 +332,7 @@ class DZE_Veh_BTR40_Green_2: DZE_Veh_BTR40_Green_1 {
 };
 
 class DZE_Veh_BTR40_Green_3: DZE_Veh_BTR40_Green_2 {
-	displayName = "$STR_VEH_NAME_BTR40_GREEN+++";
+	displayName = "$STR_DZE_VEH_BTR40_GREEN_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 10;
@@ -336,12 +343,15 @@ class DZE_Veh_BTR40_Green_3: DZE_Veh_BTR40_Green_2 {
 };
 
 class DZE_Veh_BTR40_Green_4: DZE_Veh_BTR40_Green_3 {
-	displayName = "$STR_VEH_NAME_BTR40_GREEN++++";
+	displayName = "$STR_DZE_VEH_BTR40_GREEN_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_BTR40_Woodland: DZE_Veh_BTR40_Green {
-	displayName = "$STR_VEH_NAME_BTR40_WOOD";
+	displayName = "$STR_DZE_VEH_BTR40_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_BTR40_WOODLAND_DESC";
 	hiddenSelectionsTextures[] = {"\ca\wheeled_e\btr40\data\btr40extcamo_co.paa"};
 
 	class Upgrades {
@@ -350,7 +360,7 @@ class DZE_Veh_BTR40_Woodland: DZE_Veh_BTR40_Green {
 };
 
 class DZE_Veh_BTR40_Woodland_1: DZE_Veh_BTR40_Woodland {
-	displayName = "$STR_VEH_NAME_BTR40_WOOD+";
+	displayName = "$STR_DZE_VEH_BTR40_WOODLAND_1_NAME";
 	original = "DZE_Veh_BTR40_Woodland";
 	maxSpeed = 110; //base 90
 	terrainCoef = 1.5; //base 2.5
@@ -361,7 +371,7 @@ class DZE_Veh_BTR40_Woodland_1: DZE_Veh_BTR40_Woodland {
 };
 
 class DZE_Veh_BTR40_Woodland_2: DZE_Veh_BTR40_Woodland_1 {
-	displayName = "$STR_VEH_NAME_BTR40_WOOD++";
+	displayName = "$STR_DZE_VEH_BTR40_WOODLAND_2_NAME";
 	armor = 65; // base 40
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -389,7 +399,7 @@ class DZE_Veh_BTR40_Woodland_2: DZE_Veh_BTR40_Woodland_1 {
 };
 
 class DZE_Veh_BTR40_Woodland_3: DZE_Veh_BTR40_Woodland_2 {
-	displayName = "$STR_VEH_NAME_BTR40_WOOD+++";
+	displayName = "$STR_DZE_VEH_BTR40_WOODLAND_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 10;
@@ -400,6 +410,8 @@ class DZE_Veh_BTR40_Woodland_3: DZE_Veh_BTR40_Woodland_2 {
 };
 
 class DZE_Veh_BTR40_Woodland_4: DZE_Veh_BTR40_Woodland_3 {
-	displayName = "$STR_VEH_NAME_BTR40_WOOD++++";
+	displayName = "$STR_DZE_VEH_BTR40_WOODLAND_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };

@@ -1,6 +1,7 @@
 class DZE_Veh_Octavia_White: Car {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_OCTAVIA_WHITE";
+	displayName = "$STR_DZE_VEH_OCTAVIA_WHITE_NAME";
+	descriptionShort = "$STR_DZE_VEH_OCTAVIA_WHITE_DESC";
 	model = "\Corepatch\CorePatch_Vehicles\models\Octavia_ACR";
 	icon = "\Ca\Wheeled_ACR\Data\UI\Icon_Octavia_CA.paa";
 	picture = "\Ca\Wheeled_ACR\Data\UI\Picture_Octavia_CA.paa";
@@ -200,7 +201,7 @@ class DZE_Veh_Octavia_White: Car {
 };
 
 class DZE_Veh_Octavia_White_1: DZE_Veh_Octavia_White {
-	displayName = "$STR_VEH_NAME_OCTAVIA_WHITE+";
+	displayName = "$STR_DZE_VEH_OCTAVIA_WHITE_1_NAME";
 	original = "DZE_Veh_Octavia_White";
 	maxSpeed = 220;
 	terrainCoef = 2.5;
@@ -211,7 +212,7 @@ class DZE_Veh_Octavia_White_1: DZE_Veh_Octavia_White {
 };
 
 class DZE_Veh_Octavia_White_2: DZE_Veh_Octavia_White_1 {
-	displayName = "$STR_VEH_NAME_OCTAVIA_WHITE++";
+	displayName = "$STR_DZE_VEH_OCTAVIA_WHITE_2_NAME";
 	armor = 50;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -252,7 +253,7 @@ class DZE_Veh_Octavia_White_2: DZE_Veh_Octavia_White_1 {
 };
 
 class DZE_Veh_Octavia_White_3: DZE_Veh_Octavia_White_2 {
-	displayName = "$STR_VEH_NAME_OCTAVIA_WHITE+++";
+	displayName = "$STR_DZE_VEH_OCTAVIA_WHITE_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 4;
@@ -263,6 +264,8 @@ class DZE_Veh_Octavia_White_3: DZE_Veh_Octavia_White_2 {
 };
 
 class DZE_Veh_Octavia_White_4: DZE_Veh_Octavia_White_3 {
-	displayName = "$STR_VEH_NAME_OCTAVIA_WHITE++++";
+	displayName = "$STR_DZE_VEH_OCTAVIA_WHITE_4_NAME";
 	fuelCapacity = 210;
+
+	class Upgrades {};
 };

@@ -5,7 +5,8 @@ class AW159_Lynx_BAF: Helicopter {
 	};
 };
 class DZE_Veh_AW159_M240: AW159_Lynx_BAF {
-	displayName = "$STR_VEH_NAME_AW159";
+	displayName = "$STR_DZE_VEH_AW159_M240_NAME";
+	descriptionShort = "$STR_DZE_VEH_AW159_M240_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
 	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
@@ -118,7 +119,7 @@ class DZE_Veh_AW159_M240: AW159_Lynx_BAF {
 };
 
 class DZE_Veh_AW159_M240_1: DZE_Veh_AW159_M240 {
-	displayName = "$STR_VEH_NAME_AW159+";
+	displayName = "$STR_DZE_VEH_AW159_M240_1_NAME";
 	original = "DZE_Veh_AW159_M240";
 	armor = 80;
 	damageResistance = 0.02078;
@@ -129,7 +130,7 @@ class DZE_Veh_AW159_M240_1: DZE_Veh_AW159_M240 {
 };
 
 class DZE_Veh_AW159_M240_2: DZE_Veh_AW159_M240_1 {
-	displayName = "$STR_VEH_NAME_AW159++";
+	displayName = "$STR_DZE_VEH_AW159_M240_2_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 240;
 	transportMaxBackpacks = 12;
@@ -140,13 +141,16 @@ class DZE_Veh_AW159_M240_2: DZE_Veh_AW159_M240_1 {
 };
 
 class DZE_Veh_AW159_M240_3: DZE_Veh_AW159_M240_2 {
-	displayName = "$STR_VEH_NAME_AW159+++";
+	displayName = "$STR_DZE_VEH_AW159_M240_3_NAME";
 	fuelCapacity = 4500;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_AW159_CRV7: AW159_Lynx_BAF {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_AW159_CRV7";
+	displayName = "$STR_DZE_VEH_AW159_CRV7_NAME";
+	descriptionShort = "$STR_DZE_VEH_AW159_CRV7_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -179,7 +183,7 @@ class DZE_Veh_AW159_CRV7: AW159_Lynx_BAF {
 };
 
 class DZE_Veh_AW159_CRV7_1: DZE_Veh_AW159_CRV7 {
-	displayName = "$STR_VEH_NAME_AW159_CRV7+";
+	displayName = "$STR_DZE_VEH_AW159_CRV7_1_NAME";
 	original = "DZE_Veh_AW159_CRV7";
 	armor = 120; // base 60
 	damageResistance = 0.0111; // base 0.00555
@@ -190,7 +194,7 @@ class DZE_Veh_AW159_CRV7_1: DZE_Veh_AW159_CRV7 {
 };
 
 class DZE_Veh_AW159_CRV7_2: DZE_Veh_AW159_CRV7_1 {
-	displayName = "$STR_VEH_NAME_AW159_CRV7++";
+	displayName = "$STR_DZE_VEH_AW159_CRV7_2_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 240;
 	transportMaxBackpacks = 12;
@@ -201,6 +205,8 @@ class DZE_Veh_AW159_CRV7_2: DZE_Veh_AW159_CRV7_1 {
 };
 
 class DZE_Veh_AW159_CRV7_3: DZE_Veh_AW159_CRV7_2 {
-	displayName = "$STR_VEH_NAME_AW159_CRV7+++";
+	displayName = "$STR_DZE_VEH_AW159_CRV7_3_NAME";
 	fuelCapacity = 4500;
+
+	class Upgrades {};
 };

@@ -1,6 +1,7 @@
-class DZE_Veh_HMMWV_M240_Woodland: DZE_HMMWV_Base {
+class DZE_Veh_HMMWV_M240_Woodland: DZE_Veh_HMMWV_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED";
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_HMMWV_M240_WOODLAND_DESC";
 	model = "\ca\wheeled2\HMMWV\M1114_Armored\M1114_Armored.p3d";
 	picture = "\Ca\wheeled\data\ico\HMMWVmk19_CA.paa";
 	Icon = "\Ca\wheeled\data\map_ico\icomap_hmwvmk19_CA.paa";
@@ -75,8 +76,8 @@ class DZE_Veh_HMMWV_M240_Woodland: DZE_HMMWV_Base {
 	};
 };
 
-class DZE_Veh_HMMWV_M240_Woodland_1: DZE_Veh_HMMWV_M240_Woodland  {
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED+";
+class DZE_Veh_HMMWV_M240_Woodland_1: DZE_Veh_HMMWV_M240_Woodland {
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WOODLAND_1_NAME";
 	original = "DZE_Veh_HMMWV_M240_Woodland";
 	maxSpeed = 115; // base 100
 	turnCoef = 3; // base 2
@@ -88,7 +89,7 @@ class DZE_Veh_HMMWV_M240_Woodland_1: DZE_Veh_HMMWV_M240_Woodland  {
 };
 
 class DZE_Veh_HMMWV_M240_Woodland_2: DZE_Veh_HMMWV_M240_Woodland_1 {
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED++";
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WOODLAND_2_NAME";
 	armor = 110; // base 80
 	damageResistance = 0.06; // base 0.03099
 
@@ -131,7 +132,7 @@ class DZE_Veh_HMMWV_M240_Woodland_2: DZE_Veh_HMMWV_M240_Woodland_1 {
 };
 
 class DZE_Veh_HMMWV_M240_Woodland_3: DZE_Veh_HMMWV_M240_Woodland_2 {
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED+++";
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WOODLAND_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -142,12 +143,15 @@ class DZE_Veh_HMMWV_M240_Woodland_3: DZE_Veh_HMMWV_M240_Woodland_2 {
 };
 
 class DZE_Veh_HMMWV_M240_Woodland_4: DZE_Veh_HMMWV_M240_Woodland_3 {
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED++++";
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WOODLAND_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_HMMWV_M240_Winter: DZE_Veh_HMMWV_M240_Woodland {
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED_WINTER";
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_HMMWV_M240_WINTER_DESC";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\hmmwv\hmmwv_body_winter_co.paa","\dayz_epoch_c\skins\hmmwv\hmmwv_parts_1_winter_ca.paa"};
 
 	class Upgrades {
@@ -161,8 +165,8 @@ class DZE_Veh_HMMWV_M240_Winter: DZE_Veh_HMMWV_M240_Woodland {
 	};
 };
 
-class DZE_Veh_HMMWV_M240_Winter_1: DZE_Veh_HMMWV_M240_Winter  {
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED_WINTER+";
+class DZE_Veh_HMMWV_M240_Winter_1: DZE_Veh_HMMWV_M240_Winter {
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WINTER_1_NAME";
 	original = "DZE_Veh_HMMWV_M240_Winter";
 	maxSpeed = 115; // base 100
 	turnCoef = 3; // base 2
@@ -174,7 +178,7 @@ class DZE_Veh_HMMWV_M240_Winter_1: DZE_Veh_HMMWV_M240_Winter  {
 };
 
 class DZE_Veh_HMMWV_M240_Winter_2: DZE_Veh_HMMWV_M240_Winter_1 {
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED_WINTER++";
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WINTER_2_NAME";
 	armor = 110; // base 80
 	damageResistance = 0.06; // base 0.03099
 
@@ -217,7 +221,7 @@ class DZE_Veh_HMMWV_M240_Winter_2: DZE_Veh_HMMWV_M240_Winter_1 {
 };
 
 class DZE_Veh_HMMWV_M240_Winter_3: DZE_Veh_HMMWV_M240_Winter_2 {
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED_WINTER+++";
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WINTER_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -228,6 +232,8 @@ class DZE_Veh_HMMWV_M240_Winter_3: DZE_Veh_HMMWV_M240_Winter_2 {
 };
 
 class DZE_Veh_HMMWV_M240_Winter_4: DZE_Veh_HMMWV_M240_Winter_3 {
-	displayName = "$STR_VEH_NAME_HMMWV_ARMORED_WINTER++++";
+	displayName = "$STR_DZE_VEH_HMMWV_M240_WINTER_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };

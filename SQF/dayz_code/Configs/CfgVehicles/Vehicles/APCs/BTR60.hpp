@@ -6,7 +6,8 @@ class BTR60_TK_EP1: BRDM2_Base {
 };
 class DZE_Veh_BTR60_Woodland: BTR60_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BTR60_WOOD";
+	displayName = "$STR_DZE_VEH_BTR60_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_BTR60_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 
 
@@ -39,7 +40,7 @@ class DZE_Veh_BTR60_Woodland: BTR60_TK_EP1 {
 };
 
 class DZE_Veh_BTR60_Woodland_1: DZE_Veh_BTR60_Woodland {
-	displayName = "$STR_VEH_NAME_BTR60_WOOD+";
+	displayName = "$STR_DZE_VEH_BTR60_WOODLAND_1_NAME";
 	original = "DZE_Veh_BTR60_Woodland";
 	maxSpeed = 120; // base 100
 	terrainCoef = 1; // base 2
@@ -51,7 +52,7 @@ class DZE_Veh_BTR60_Woodland_1: DZE_Veh_BTR60_Woodland {
 };
 
 class DZE_Veh_BTR60_Woodland_2: DZE_Veh_BTR60_Woodland_1 {
-	displayName = "$STR_VEH_NAME_BTR60_WOOD++";
+	displayName = "$STR_DZE_VEH_BTR60_WOODLAND_2_NAME";
 	armor = 200; // base 120
 	damageResistance = 0.037; // base 0.01849
 
@@ -61,7 +62,7 @@ class DZE_Veh_BTR60_Woodland_2: DZE_Veh_BTR60_Woodland_1 {
 };
 
 class DZE_Veh_BTR60_Woodland_3: DZE_Veh_BTR60_Woodland_2 {
-	displayName = "$STR_VEH_NAME_BTR60_WOOD+++";
+	displayName = "$STR_DZE_VEH_BTR60_WOODLAND_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -72,12 +73,15 @@ class DZE_Veh_BTR60_Woodland_3: DZE_Veh_BTR60_Woodland_2 {
 };
 
 class DZE_Veh_BTR60_Woodland_4: DZE_Veh_BTR60_Woodland_3 {
-	displayName = "$STR_VEH_NAME_BTR60_WOOD++++";
+	displayName = "$STR_DZE_VEH_BTR60_WOODLAND_4_NAME";
 	fuelCapacity = 200; // base 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_BTR60_Green: DZE_Veh_BTR60_Woodland {
-	displayName = "$STR_VEH_NAME_BTR60_GREEN";
+	displayName = "$STR_DZE_VEH_BTR60_GREEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_BTR60_GREEN_DESC";
 	hiddenSelectionsTextures[] = {"\CorePatch\CorePatch_Vehicles\textures\btr60_body_gue_co.paa","\CorePatch\CorePatch_Vehicles\textures\btr60_details_gue_co.paa"};
 
 	class Upgrades {
@@ -92,7 +96,7 @@ class DZE_Veh_BTR60_Green: DZE_Veh_BTR60_Woodland {
 };
 
 class DZE_Veh_BTR60_Green_1: DZE_Veh_BTR60_Green {
-	displayName = "$STR_VEH_NAME_BTR60_GREEN+";
+	displayName = "$STR_DZE_VEH_BTR60_GREEN_1_NAME";
 	original = "DZE_Veh_BTR60_Green";
 	maxSpeed = 120; // base 100
 	terrainCoef = 1; // base 2
@@ -104,7 +108,7 @@ class DZE_Veh_BTR60_Green_1: DZE_Veh_BTR60_Green {
 };
 
 class DZE_Veh_BTR60_Green_2: DZE_Veh_BTR60_Green_1 {
-	displayName = "$STR_VEH_NAME_BTR60_GREEN++";
+	displayName = "$STR_DZE_VEH_BTR60_GREEN_2_NAME";
 	armor = 200; // base 120
 	damageResistance = 0.037; // base 0.01849
 
@@ -114,7 +118,7 @@ class DZE_Veh_BTR60_Green_2: DZE_Veh_BTR60_Green_1 {
 };
 
 class DZE_Veh_BTR60_Green_3: DZE_Veh_BTR60_Green_2 {
-	displayName = "$STR_VEH_NAME_BTR60_GREEN+++";
+	displayName = "$STR_DZE_VEH_BTR60_GREEN_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -125,6 +129,8 @@ class DZE_Veh_BTR60_Green_3: DZE_Veh_BTR60_Green_2 {
 };
 
 class DZE_Veh_BTR60_Green_4: DZE_Veh_BTR60_Green_3 {
-	displayName = "$STR_VEH_NAME_BTR60_GREEN++++";
+	displayName = "$STR_DZE_VEH_BTR60_GREEN_4_NAME";
 	fuelCapacity = 200; // base 100
+
+	class Upgrades {};
 };

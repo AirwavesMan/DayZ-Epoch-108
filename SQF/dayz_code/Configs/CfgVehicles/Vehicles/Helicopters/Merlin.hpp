@@ -1,6 +1,7 @@
 class BAF_Merlin_HC3_D;
 class DZE_Veh_AW101: BAF_Merlin_HC3_D {
-	displayName = "$STR_VEH_NAME_AW101";
+	displayName = "$STR_DZE_VEH_AW101_NAME";
+	descriptionShort = "$STR_DZE_VEH_AW101_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 
@@ -22,7 +23,7 @@ class DZE_Veh_AW101: BAF_Merlin_HC3_D {
 };
 
 class DZE_Veh_AW101_1: DZE_Veh_AW101 {
-	displayName = "$STR_VEH_NAME_AW101+";
+	displayName = "$STR_DZE_VEH_AW101_1_NAME";
 	original = "DZE_Veh_AW101";
 	armor = 120;
 	damageResistance = 0.02078;
@@ -33,7 +34,7 @@ class DZE_Veh_AW101_1: DZE_Veh_AW101 {
 };
 
 class DZE_Veh_AW101_2: DZE_Veh_AW101_1 {
-	displayName = "$STR_VEH_NAME_AW101++";
+	displayName = "$STR_DZE_VEH_AW101_2_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 320;
 	transportMaxBackpacks = 12;
@@ -44,6 +45,8 @@ class DZE_Veh_AW101_2: DZE_Veh_AW101_1 {
 };
 
 class DZE_Veh_AW101_3: DZE_Veh_AW101_2 {
-	displayName = "$STR_VEH_NAME_AW101+++";
+	displayName = "$STR_DZE_VEH_AW101_3_NAME";
 	fuelCapacity = 6500;
+
+	class Upgrades {};
 };

@@ -8,7 +8,8 @@ class UAZ_SPG9_INS: UAZ_SPG9_Base {
 	};
 };
 class DZE_Veh_UAZ_SPG9_INS: UAZ_SPG9_INS {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_INS";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_INS_NAME";
+	descriptionShort = "$STR_DZE_VEH_UAZ_SPG9_INS_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -46,7 +47,7 @@ class DZE_Veh_UAZ_SPG9_INS: UAZ_SPG9_INS {
 };
 
 class DZE_Veh_UAZ_SPG9_INS_1: DZE_Veh_UAZ_SPG9_INS {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_INS+";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_INS_1_NAME";
 	original = "DZE_Veh_UAZ_SPG9_INS";
 	maxSpeed = 190;
 	terrainCoef = 1;
@@ -57,7 +58,7 @@ class DZE_Veh_UAZ_SPG9_INS_1: DZE_Veh_UAZ_SPG9_INS {
 };
 
 class DZE_Veh_UAZ_SPG9_INS_2: DZE_Veh_UAZ_SPG9_INS_1 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_INS++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_INS_2_NAME";
 	armor = 75; // UAZ 40
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -99,7 +100,7 @@ class DZE_Veh_UAZ_SPG9_INS_2: DZE_Veh_UAZ_SPG9_INS_1 {
 };
 
 class DZE_Veh_UAZ_SPG9_INS_3: DZE_Veh_UAZ_SPG9_INS_2 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_INS+++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_INS_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
 	transportMaxBackpacks = 9; // car 2, UAZ 7
@@ -110,12 +111,15 @@ class DZE_Veh_UAZ_SPG9_INS_3: DZE_Veh_UAZ_SPG9_INS_2 {
 };
 
 class DZE_Veh_UAZ_SPG9_INS_4: DZE_Veh_UAZ_SPG9_INS_3 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_INS++++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_INS_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_UAZ_SPG9_CDF: UAZ_SPG9_INS {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_CDF";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_UAZ_SPG9_CDF_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	hiddenSelectionsTextures[] = {"\ca\wheeled\data\Uaz_main_002_CO.paa","\ca\wheeled\data\uaz_mount_002_co.paa"};
 
@@ -154,7 +158,7 @@ class DZE_Veh_UAZ_SPG9_CDF: UAZ_SPG9_INS {
 };
 
 class DZE_Veh_UAZ_SPG9_CDF_1: DZE_Veh_UAZ_SPG9_CDF {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_CDF+";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_CDF_1_NAME";
 	original = "DZE_Veh_UAZ_SPG9_CDF";
 	maxSpeed = 190;
 	terrainCoef = 1;
@@ -165,7 +169,7 @@ class DZE_Veh_UAZ_SPG9_CDF_1: DZE_Veh_UAZ_SPG9_CDF {
 };
 
 class DZE_Veh_UAZ_SPG9_CDF_2: DZE_Veh_UAZ_SPG9_CDF_1 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_CDF++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_CDF_2_NAME";
 	armor = 75; // UAZ 40
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -207,7 +211,7 @@ class DZE_Veh_UAZ_SPG9_CDF_2: DZE_Veh_UAZ_SPG9_CDF_1 {
 };
 
 class DZE_Veh_UAZ_SPG9_CDF_3: DZE_Veh_UAZ_SPG9_CDF_2 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_CDF+++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_CDF_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
 	transportMaxBackpacks = 9; // car 2, UAZ 7
@@ -218,12 +222,15 @@ class DZE_Veh_UAZ_SPG9_CDF_3: DZE_Veh_UAZ_SPG9_CDF_2 {
 };
 
 class DZE_Veh_UAZ_SPG9_CDF_4: DZE_Veh_UAZ_SPG9_CDF_3 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_CDF++++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_CDF_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_UAZ_SPG9_TK: UAZ_SPG9_INS {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_TK";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_UAZ_SPG9_TK_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	hiddenSelectionsTextures[] = {"\CA\wheeled_E\UAZ\Data\Uaz_main_IND_CO.paa","\ca\wheeled\data\uaz_mount_001_co.paa"};
 
@@ -262,7 +269,7 @@ class DZE_Veh_UAZ_SPG9_TK: UAZ_SPG9_INS {
 };
 
 class DZE_Veh_UAZ_SPG9_TK_1: DZE_Veh_UAZ_SPG9_TK {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_TK+";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_TK_1_NAME";
 	original = "DZE_Veh_UAZ_SPG9_TK";
 	maxSpeed = 190;
 	terrainCoef = 1;
@@ -273,7 +280,7 @@ class DZE_Veh_UAZ_SPG9_TK_1: DZE_Veh_UAZ_SPG9_TK {
 };
 
 class DZE_Veh_UAZ_SPG9_TK_2: DZE_Veh_UAZ_SPG9_TK_1 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_TK++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_TK_2_NAME";
 	armor = 75; // UAZ 40
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -315,7 +322,7 @@ class DZE_Veh_UAZ_SPG9_TK_2: DZE_Veh_UAZ_SPG9_TK_1 {
 };
 
 class DZE_Veh_UAZ_SPG9_TK_3: DZE_Veh_UAZ_SPG9_TK_2 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_TK+++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_TK_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
 	transportMaxBackpacks = 9; // car 2, UAZ 7
@@ -326,12 +333,15 @@ class DZE_Veh_UAZ_SPG9_TK_3: DZE_Veh_UAZ_SPG9_TK_2 {
 };
 
 class DZE_Veh_UAZ_SPG9_TK_4: DZE_Veh_UAZ_SPG9_TK_3 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_TK++++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_TK_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_UAZ_SPG9_Rusty: UAZ_SPG9_INS {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_RUST";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_RUSTY_NAME";
+	descriptionShort = "$STR_DZE_VEH_UAZ_SPG9_RUSTY_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\uaz\uaz_main_wrecked_co.paa","\ca\wheeled\data\uaz_mount_002_co.paa"};
 
@@ -370,7 +380,7 @@ class DZE_Veh_UAZ_SPG9_Rusty: UAZ_SPG9_INS {
 };
 
 class DZE_Veh_UAZ_SPG9_Rusty_1: DZE_Veh_UAZ_SPG9_Rusty {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_RUST+";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_RUSTY_1_NAME";
 	original = "DZE_Veh_UAZ_SPG9_Rusty";
 	maxSpeed = 190;
 	terrainCoef = 1;
@@ -381,7 +391,7 @@ class DZE_Veh_UAZ_SPG9_Rusty_1: DZE_Veh_UAZ_SPG9_Rusty {
 };
 
 class DZE_Veh_UAZ_SPG9_Rusty_2: DZE_Veh_UAZ_SPG9_Rusty_1 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_RUST++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_RUSTY_2_NAME";
 	armor = 75; // UAZ 40
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -423,7 +433,7 @@ class DZE_Veh_UAZ_SPG9_Rusty_2: DZE_Veh_UAZ_SPG9_Rusty_1 {
 };
 
 class DZE_Veh_UAZ_SPG9_Rusty_3: DZE_Veh_UAZ_SPG9_Rusty_2 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_RUST+++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_RUSTY_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
 	transportMaxBackpacks = 9; // car 2, UAZ 7
@@ -434,12 +444,15 @@ class DZE_Veh_UAZ_SPG9_Rusty_3: DZE_Veh_UAZ_SPG9_Rusty_2 {
 };
 
 class DZE_Veh_UAZ_SPG9_Rusty_4: DZE_Veh_UAZ_SPG9_Rusty_3 {
-	displayName = "$STR_VEH_NAME_UAZ_SPG_RUST++++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_RUSTY_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_UAZ_SPG9_Winter: UAZ_SPG9_INS {
-	displayName = "$STR_VEH_NAME_UAZ_WINTER_SPG";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_UAZ_SPG9_WINTER_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\uaz\uaz_winter.paa","\ca\wheeled\data\uaz_mount_002_co.paa"};
 
@@ -478,7 +491,7 @@ class DZE_Veh_UAZ_SPG9_Winter: UAZ_SPG9_INS {
 };
 
 class DZE_Veh_UAZ_SPG9_Winter_1: DZE_Veh_UAZ_SPG9_Winter {
-	displayName = "$STR_VEH_NAME_UAZ_WINTER_SPG+";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_WINTER_1_NAME";
 	original = "DZE_Veh_UAZ_SPG9_Winter";
 	maxSpeed = 190;
 	terrainCoef = 1;
@@ -489,7 +502,7 @@ class DZE_Veh_UAZ_SPG9_Winter_1: DZE_Veh_UAZ_SPG9_Winter {
 };
 
 class DZE_Veh_UAZ_SPG9_Winter_2: DZE_Veh_UAZ_SPG9_Winter_1 {
-	displayName = "$STR_VEH_NAME_UAZ_WINTER_SPG++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_WINTER_2_NAME";
 	armor = 75; // UAZ 40
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -531,7 +544,7 @@ class DZE_Veh_UAZ_SPG9_Winter_2: DZE_Veh_UAZ_SPG9_Winter_1 {
 };
 
 class DZE_Veh_UAZ_SPG9_Winter_3: DZE_Veh_UAZ_SPG9_Winter_2 {
-	displayName = "$STR_VEH_NAME_UAZ_WINTER_SPG+++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_WINTER_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
 	transportMaxBackpacks = 9; // car 2, UAZ 7
@@ -542,6 +555,8 @@ class DZE_Veh_UAZ_SPG9_Winter_3: DZE_Veh_UAZ_SPG9_Winter_2 {
 };
 
 class DZE_Veh_UAZ_SPG9_Winter_4: DZE_Veh_UAZ_SPG9_Winter_3 {
-	displayName = "$STR_VEH_NAME_UAZ_WINTER_SPG++++";
+	displayName = "$STR_DZE_VEH_UAZ_SPG9_WINTER_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };

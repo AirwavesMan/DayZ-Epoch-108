@@ -8,7 +8,8 @@ class CH_47F_EP1: CH47_base_EP1 {
 	};
 };
 class DZE_Veh_CH47F_Green: CH_47F_EP1 {
-	displayName = "$STR_VEH_NAME_CH47_GREEN";
+	displayName = "$STR_DZE_VEH_CH47F_GREEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_CH47F_GREEN_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -152,7 +153,7 @@ class DZE_Veh_CH47F_Green: CH_47F_EP1 {
 };
 
 class DZE_Veh_CH47F_Green_1: DZE_Veh_CH47F_Green {
-	displayName = "$STR_VEH_NAME_CH47_GREEN+";
+	displayName = "$STR_DZE_VEH_CH47F_GREEN_1_NAME";
 	original = "DZE_Veh_CH47F_Green";
 	armor = 80;
 	damageResistance = 0.02078;
@@ -163,7 +164,7 @@ class DZE_Veh_CH47F_Green_1: DZE_Veh_CH47F_Green {
 };
 
 class DZE_Veh_CH47F_Green_2: DZE_Veh_CH47F_Green_1 {
-	displayName = "$STR_VEH_NAME_CH47_GREEN++";
+	displayName = "$STR_DZE_VEH_CH47F_GREEN_2_NAME";
 	transportMaxWeapons = 80;
 	transportMaxMagazines = 600;
 	transportMaxBackpacks = 20;
@@ -174,12 +175,15 @@ class DZE_Veh_CH47F_Green_2: DZE_Veh_CH47F_Green_1 {
 };
 
 class DZE_Veh_CH47F_Green_3: DZE_Veh_CH47F_Green_2 {
-	displayName = "$STR_VEH_NAME_CH47_GREEN+++";
+	displayName = "$STR_DZE_VEH_CH47F_GREEN_3_NAME";
 	fuelCapacity = 8300;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_CH47F_Black: DZE_Veh_CH47F_Green {
-	displayName = "$STR_VEH_NAME_CH47_BLACK";
+	displayName = "$STR_DZE_VEH_CH47F_BLACK_NAME";
+	descriptionShort = "$STR_DZE_VEH_CH47F_BLACK_DESC";
 	model = "C1987_ch47\ca\air_e\CH47\CH_47F.p3d";
 
 	class Upgrades {
@@ -204,7 +208,7 @@ class DZE_Veh_CH47F_Black: DZE_Veh_CH47F_Green {
 };
 
 class DZE_Veh_CH47F_Black_1: DZE_Veh_CH47F_Black {
-	displayName = "$STR_VEH_NAME_CH47_BLACK+";
+	displayName = "$STR_DZE_VEH_CH47F_BLACK_1_NAME";
 	original = "DZE_Veh_CH47F_Black";
 	armor = 80;
 	damageResistance = 0.02078;
@@ -215,7 +219,7 @@ class DZE_Veh_CH47F_Black_1: DZE_Veh_CH47F_Black {
 };
 
 class DZE_Veh_CH47F_Black_2: DZE_Veh_CH47F_Black_1 {
-	displayName = "$STR_VEH_NAME_CH47_BLACK++";
+	displayName = "$STR_DZE_VEH_CH47F_BLACK_2_NAME";
 	transportMaxWeapons = 80;
 	transportMaxMagazines = 600;
 	transportMaxBackpacks = 20;
@@ -226,12 +230,15 @@ class DZE_Veh_CH47F_Black_2: DZE_Veh_CH47F_Black_1 {
 };
 
 class DZE_Veh_CH47F_Black_3: DZE_Veh_CH47F_Black_2 {
-	displayName = "$STR_VEH_NAME_CH47_BLACK+++";
+	displayName = "$STR_DZE_VEH_CH47F_BLACK_3_NAME";
 	fuelCapacity = 8300;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_CH47F_Grey: DZE_Veh_CH47F_Green {
-	displayName = "$STR_VEH_NAME_CH47_GREY";
+	displayName = "$STR_DZE_VEH_CH47F_GREY_NAME";
+	descriptionShort = "$STR_DZE_VEH_CH47F_GREY_DESC";
 	model = "C1987_ch47\ca\air_e\CH47\CH_47F2.p3d";
 
 	class Upgrades {
@@ -256,7 +263,7 @@ class DZE_Veh_CH47F_Grey: DZE_Veh_CH47F_Green {
 };
 
 class DZE_Veh_CH47F_Grey_1: DZE_Veh_CH47F_Grey {
-	displayName = "$STR_VEH_NAME_CH47_GREY+";
+	displayName = "$STR_DZE_VEH_CH47F_GREY_1_NAME";
 	original = "DZE_Veh_CH47F_Grey";
 	armor = 80;
 	damageResistance = 0.02078;
@@ -267,7 +274,7 @@ class DZE_Veh_CH47F_Grey_1: DZE_Veh_CH47F_Grey {
 };
 
 class DZE_Veh_CH47F_Grey_2: DZE_Veh_CH47F_Grey_1 {
-	displayName = "$STR_VEH_NAME_CH47_GREY++";
+	displayName = "$STR_DZE_VEH_CH47F_GREY_2_NAME";
 	transportMaxWeapons = 80;
 	transportMaxMagazines = 600;
 	transportMaxBackpacks = 20;
@@ -278,12 +285,15 @@ class DZE_Veh_CH47F_Grey_2: DZE_Veh_CH47F_Grey_1 {
 };
 
 class DZE_Veh_CH47F_Grey_3: DZE_Veh_CH47F_Grey_2 {
-	displayName = "$STR_VEH_NAME_CH47_GREY+++";
+	displayName = "$STR_DZE_VEH_CH47F_GREY_3_NAME";
 	fuelCapacity = 8300;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_CH47F_Desert: DZE_Veh_CH47F_Green {
-	displayName = "$STR_VEH_NAME_CH47_DESERT";
+	displayName = "$STR_DZE_VEH_CH47F_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_CH47F_DESERT_DESC";
 	model = "C1987_ch47\ca\air_e\CH47\CH_47F3.p3d";
 
 	class Upgrades {
@@ -308,7 +318,7 @@ class DZE_Veh_CH47F_Desert: DZE_Veh_CH47F_Green {
 };
 
 class DZE_Veh_CH47F_Desert_1: DZE_Veh_CH47F_Desert {
-	displayName = "$STR_VEH_NAME_CH47_DESERT+";
+	displayName = "$STR_DZE_VEH_CH47F_DESERT_1_NAME";
 	original = "DZE_Veh_CH47F_Desert";
 	armor = 80;
 	damageResistance = 0.02078;
@@ -319,7 +329,7 @@ class DZE_Veh_CH47F_Desert_1: DZE_Veh_CH47F_Desert {
 };
 
 class DZE_Veh_CH47F_Desert_2: DZE_Veh_CH47F_Desert_1 {
-	displayName = "$STR_VEH_NAME_CH47_DESERT++";
+	displayName = "$STR_DZE_VEH_CH47F_DESERT_2_NAME";
 	transportMaxWeapons = 80;
 	transportMaxMagazines = 600;
 	transportMaxBackpacks = 20;
@@ -330,6 +340,8 @@ class DZE_Veh_CH47F_Desert_2: DZE_Veh_CH47F_Desert_1 {
 };
 
 class DZE_Veh_CH47F_Desert_3: DZE_Veh_CH47F_Desert_2 {
-	displayName = "$STR_VEH_NAME_CH47_DESERT+++";
+	displayName = "$STR_DZE_VEH_CH47F_DESERT_3_NAME";
 	fuelCapacity = 8300;
+
+	class Upgrades {};
 };

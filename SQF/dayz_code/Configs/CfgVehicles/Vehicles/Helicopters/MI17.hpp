@@ -12,9 +12,10 @@ class Mi17_base: Helicopter  {
 	};
 };
 
-class DZE_Veh_Mi17: Mi17_base	 {
+class DZE_Veh_Mi17: Mi17_base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI17";
+	displayName = "$STR_DZE_VEH_MI17_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -79,7 +80,7 @@ class DZE_Veh_Mi17: Mi17_base	 {
 };
 
 class DZE_Veh_Mi17_1: DZE_Veh_Mi17 {
-	displayName = "$STR_VEH_NAME_MI17+";
+	displayName = "$STR_DZE_VEH_MI17_1_NAME";
 	original = "DZE_Veh_Mi17";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -90,7 +91,7 @@ class DZE_Veh_Mi17_1: DZE_Veh_Mi17 {
 };
 
 class DZE_Veh_Mi17_2: DZE_Veh_Mi17_1 {
-	displayName = "$STR_VEH_NAME_MI17++";
+	displayName = "$STR_DZE_VEH_MI17_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -101,13 +102,16 @@ class DZE_Veh_Mi17_2: DZE_Veh_Mi17_1 {
 };
 
 class DZE_Veh_Mi17_3: DZE_Veh_Mi17_2 {
-	displayName = "$STR_VEH_NAME_MI17+++";
+	displayName = "$STR_DZE_VEH_MI17_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Mi17_TK: Mi17_base  {
+class DZE_Veh_Mi17_TK: Mi17_base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI17_TK";
+	displayName = "$STR_DZE_VEH_MI17_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_TK_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -172,7 +176,7 @@ class DZE_Veh_Mi17_TK: Mi17_base  {
 };
 
 class DZE_Veh_Mi17_TK_1: DZE_Veh_Mi17_TK {
-	displayName = "$STR_VEH_NAME_MI17_TK+";
+	displayName = "$STR_DZE_VEH_MI17_TK_1_NAME";
 	original = "DZE_Veh_Mi17_TK";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -183,7 +187,7 @@ class DZE_Veh_Mi17_TK_1: DZE_Veh_Mi17_TK {
 };
 
 class DZE_Veh_Mi17_TK_2: DZE_Veh_Mi17_TK_1 {
-	displayName = "$STR_VEH_NAME_MI17_TK++";
+	displayName = "$STR_DZE_VEH_MI17_TK_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -194,13 +198,16 @@ class DZE_Veh_Mi17_TK_2: DZE_Veh_Mi17_TK_1 {
 };
 
 class DZE_Veh_Mi17_TK_3: DZE_Veh_Mi17_TK_2 {
-	displayName = "$STR_VEH_NAME_MI17_TK+++";
+	displayName = "$STR_DZE_VEH_MI17_TK_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Mi17_UN: Mi17_base  {
+class DZE_Veh_Mi17_UN: Mi17_base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI17_UN";
+	displayName = "$STR_DZE_VEH_MI17_UN_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_UN_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -265,7 +272,7 @@ class DZE_Veh_Mi17_UN: Mi17_base  {
 };
 
 class DZE_Veh_Mi17_UN_1: DZE_Veh_Mi17_UN {
-	displayName = "$STR_VEH_NAME_MI17_UN+";
+	displayName = "$STR_DZE_VEH_MI17_UN_1_NAME";
 	original = "DZE_Veh_Mi17_UN";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -276,7 +283,7 @@ class DZE_Veh_Mi17_UN_1: DZE_Veh_Mi17_UN {
 };
 
 class DZE_Veh_Mi17_UN_2: DZE_Veh_Mi17_UN_1 {
-	displayName = "$STR_VEH_NAME_MI17_UN++";
+	displayName = "$STR_DZE_VEH_MI17_UN_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -287,13 +294,16 @@ class DZE_Veh_Mi17_UN_2: DZE_Veh_Mi17_UN_1 {
 };
 
 class DZE_Veh_Mi17_UN_3: DZE_Veh_Mi17_UN_2 {
-	displayName = "$STR_VEH_NAME_MI17_UN+++";
+	displayName = "$STR_DZE_VEH_MI17_UN_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Mi17_CDF: Mi17_base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI17_CDF";
+	displayName = "$STR_DZE_VEH_MI17_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_CDF_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -358,7 +368,7 @@ class DZE_Veh_Mi17_CDF: Mi17_base {
 };
 
 class DZE_Veh_Mi17_CDF_1: DZE_Veh_Mi17_CDF {
-	displayName = "$STR_VEH_NAME_MI17_CDF+";
+	displayName = "$STR_DZE_VEH_MI17_CDF_1_NAME";
 	original = "DZE_Veh_Mi17_CDF";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -369,7 +379,7 @@ class DZE_Veh_Mi17_CDF_1: DZE_Veh_Mi17_CDF {
 };
 
 class DZE_Veh_Mi17_CDF_2: DZE_Veh_Mi17_CDF_1 {
-	displayName = "$STR_VEH_NAME_MI17_CDF++";
+	displayName = "$STR_DZE_VEH_MI17_CDF_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -380,13 +390,16 @@ class DZE_Veh_Mi17_CDF_2: DZE_Veh_Mi17_CDF_1 {
 };
 
 class DZE_Veh_Mi17_CDF_3: DZE_Veh_Mi17_CDF_2 {
-	displayName = "$STR_VEH_NAME_MI17_CDF+++";
+	displayName = "$STR_DZE_VEH_MI17_CDF_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Mi171Sh: Mi17_base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI17_SH";
+	displayName = "$STR_DZE_VEH_MI171SH_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI171SH_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 	model = "\CorePatch\CorePatch_Mi8\models\Mi_171";
 	picture = "\ca\air\data\ico\mi17_HIP_CA.paa";
@@ -586,7 +599,7 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 };
 
 class DZE_Veh_Mi171Sh_1: DZE_Veh_Mi171Sh {
-	displayName = "$STR_VEH_NAME_MI17_SH+";
+	displayName = "$STR_DZE_VEH_MI171SH_1_NAME";
 	original = "DZE_Veh_Mi171Sh";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -597,7 +610,7 @@ class DZE_Veh_Mi171Sh_1: DZE_Veh_Mi171Sh {
 };
 
 class DZE_Veh_Mi171Sh_2: DZE_Veh_Mi171Sh_1 {
-	displayName = "$STR_VEH_NAME_MI17_SH++";
+	displayName = "$STR_DZE_VEH_MI171SH_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -608,12 +621,15 @@ class DZE_Veh_Mi171Sh_2: DZE_Veh_Mi171Sh_1 {
 };
 
 class DZE_Veh_Mi171Sh_3: DZE_Veh_Mi171Sh_2 {
-	displayName = "$STR_VEH_NAME_MI17_SH+++";
+	displayName = "$STR_DZE_VEH_MI171SH_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Mi17_Desert: DZE_Veh_Mi17 {
-	displayName = "$STR_VEH_NAME_MI17_DESERT";
+	displayName = "$STR_DZE_VEH_MI17_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_DESERT_DESC";
 	hiddenSelections[] = {"Camo1","Camo2"};
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\mi17\mi17_body5_co.paa","\dayz_epoch_c\skins\mi17\mi17_det2_co.paa"};
 
@@ -635,7 +651,7 @@ class DZE_Veh_Mi17_Desert: DZE_Veh_Mi17 {
 };
 
 class DZE_Veh_Mi17_Desert_1: DZE_Veh_Mi17_Desert {
-	displayName = "$STR_VEH_NAME_MI17_DESERT+";
+	displayName = "$STR_DZE_VEH_MI17_DESERT_1_NAME";
 	original = "DZE_Veh_Mi17_Desert";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -646,7 +662,7 @@ class DZE_Veh_Mi17_Desert_1: DZE_Veh_Mi17_Desert {
 };
 
 class DZE_Veh_Mi17_Desert_2: DZE_Veh_Mi17_Desert_1 {
-	displayName = "$STR_VEH_NAME_MI17_DESERT++";
+	displayName = "$STR_DZE_VEH_MI17_DESERT_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -657,12 +673,15 @@ class DZE_Veh_Mi17_Desert_2: DZE_Veh_Mi17_Desert_1 {
 };
 
 class DZE_Veh_Mi17_Desert_3: DZE_Veh_Mi17_Desert_2 {
-	displayName = "$STR_VEH_NAME_MI17_DESERT+++";
+	displayName = "$STR_DZE_VEH_MI17_DESERT_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Mi17_Green: DZE_Veh_Mi17 {
-	displayName = "$STR_VEH_NAME_MI17_GREEN";
+	displayName = "$STR_DZE_VEH_MI17_GREEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_GREEN_DESC";
 	hiddenSelections[] = {"Camo1","Camo2"};
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\mi17\mi17_body2_co.paa","\dayz_epoch_c\skins\mi17\mi17_det_co.paa"};
 
@@ -684,7 +703,7 @@ class DZE_Veh_Mi17_Green: DZE_Veh_Mi17 {
 };
 
 class DZE_Veh_Mi17_Green_1: DZE_Veh_Mi17_Green {
-	displayName = "$STR_VEH_NAME_MI17_GREEN+";
+	displayName = "$STR_DZE_VEH_MI17_GREEN_1_NAME";
 	original = "DZE_Veh_Mi17_Green";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -695,7 +714,7 @@ class DZE_Veh_Mi17_Green_1: DZE_Veh_Mi17_Green {
 };
 
 class DZE_Veh_Mi17_Green_2: DZE_Veh_Mi17_Green_1 {
-	displayName = "$STR_VEH_NAME_MI17_GREEN++";
+	displayName = "$STR_DZE_VEH_MI17_GREEN_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -706,12 +725,15 @@ class DZE_Veh_Mi17_Green_2: DZE_Veh_Mi17_Green_1 {
 };
 
 class DZE_Veh_Mi17_Green_3: DZE_Veh_Mi17_Green_2 {
-	displayName = "$STR_VEH_NAME_MI17_GREEN+++";
+	displayName = "$STR_DZE_VEH_MI17_GREEN_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Mi17_Blue: DZE_Veh_Mi17 {
-	displayName = "$STR_VEH_NAME_MI17_BLUE";
+	displayName = "$STR_DZE_VEH_MI17_BLUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_BLUE_DESC";
 	hiddenSelections[] = {"Camo1","Camo2"};
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\mi17\mi17_body3_co.paa","\dayz_epoch_c\skins\mi17\mi17_det_co.paa"};
 
@@ -733,7 +755,7 @@ class DZE_Veh_Mi17_Blue: DZE_Veh_Mi17 {
 };
 
 class DZE_Veh_Mi17_Blue_1: DZE_Veh_Mi17_Blue {
-	displayName = "$STR_VEH_NAME_MI17_BLUE+";
+	displayName = "$STR_DZE_VEH_MI17_BLUE_1_NAME";
 	original = "DZE_Veh_Mi17_Blue";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -744,7 +766,7 @@ class DZE_Veh_Mi17_Blue_1: DZE_Veh_Mi17_Blue {
 };
 
 class DZE_Veh_Mi17_Blue_2: DZE_Veh_Mi17_Blue_1 {
-	displayName = "$STR_VEH_NAME_MI17_BLUE++";
+	displayName = "$STR_DZE_VEH_MI17_BLUE_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -755,12 +777,15 @@ class DZE_Veh_Mi17_Blue_2: DZE_Veh_Mi17_Blue_1 {
 };
 
 class DZE_Veh_Mi17_Blue_3: DZE_Veh_Mi17_Blue_2 {
-	displayName = "$STR_VEH_NAME_MI17_BLUE+++";
+	displayName = "$STR_DZE_VEH_MI17_BLUE_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Mi17_Black: DZE_Veh_Mi17 {
-	displayName = "$STR_VEH_NAME_MI17_BLACK";
+	displayName = "$STR_DZE_VEH_MI17_BLACK_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_BLACK_DESC";
 	hiddenSelections[] = {"Camo1","Camo2"};
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\mi17\mi17_body4_co.paa","\dayz_epoch_c\skins\mi17\mi17_det_co.paa"};
 
@@ -782,7 +807,7 @@ class DZE_Veh_Mi17_Black: DZE_Veh_Mi17 {
 };
 
 class DZE_Veh_Mi17_Black_1: DZE_Veh_Mi17_Black {
-	displayName = "$STR_VEH_NAME_MI17_BLACK+";
+	displayName = "$STR_DZE_VEH_MI17_BLACK_1_NAME";
 	original = "DZE_Veh_Mi17_Black";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -793,7 +818,7 @@ class DZE_Veh_Mi17_Black_1: DZE_Veh_Mi17_Black {
 };
 
 class DZE_Veh_Mi17_Black_2: DZE_Veh_Mi17_Black_1 {
-	displayName = "$STR_VEH_NAME_MI17_BLACK++";
+	displayName = "$STR_DZE_VEH_MI17_BLACK_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -804,12 +829,15 @@ class DZE_Veh_Mi17_Black_2: DZE_Veh_Mi17_Black_1 {
 };
 
 class DZE_Veh_Mi17_Black_3: DZE_Veh_Mi17_Black_2 {
-	displayName = "$STR_VEH_NAME_MI17_BLACK+++";
+	displayName = "$STR_DZE_VEH_MI17_BLACK_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Mi17_Rusty: DZE_Veh_Mi17_CDF {
-	displayName = "$STR_VEH_NAME_MI17_RUST";
+	displayName = "$STR_DZE_VEH_MI17_RUSTY_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_RUSTY_DESC";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\mi17\mi8_body_crash_co.paa","ca\air\data\mi8_det_g_co.paa","ca\air\data\clear_empty.paa","ca\air\data\mi8_decals_ca.paa"};
 
 	class Upgrades {
@@ -830,7 +858,7 @@ class DZE_Veh_Mi17_Rusty: DZE_Veh_Mi17_CDF {
 };
 
 class DZE_Veh_Mi17_Rusty_1: DZE_Veh_Mi17_Rusty {
-	displayName = "$STR_VEH_NAME_MI17_RUST+";
+	displayName = "$STR_DZE_VEH_MI17_RUSTY_1_NAME";
 	original = "DZE_Veh_Mi17_Rusty";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -841,7 +869,7 @@ class DZE_Veh_Mi17_Rusty_1: DZE_Veh_Mi17_Rusty {
 };
 
 class DZE_Veh_Mi17_Rusty_2: DZE_Veh_Mi17_Rusty_1 {
-	displayName = "$STR_VEH_NAME_MI17_RUST++";
+	displayName = "$STR_DZE_VEH_MI17_RUSTY_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -852,12 +880,15 @@ class DZE_Veh_Mi17_Rusty_2: DZE_Veh_Mi17_Rusty_1 {
 };
 
 class DZE_Veh_Mi17_Rusty_3: DZE_Veh_Mi17_Rusty_2 {
-	displayName = "$STR_VEH_NAME_MI17_RUST+++";
+	displayName = "$STR_DZE_VEH_MI17_RUSTY_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Mi17_Winter: DZE_Veh_Mi17_TK {
-	displayName = "$STR_VEH_NAME_MI17_WINTER";
+	displayName = "$STR_DZE_VEH_MI17_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_WINTER_DESC";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\mi17\mi17_body_winter.paa", "\dayz_epoch_c\skins\mi17\mi17_det_winter.paa", "\ca\air\data\clear_empty.paa", "\ca\air\data\mi8_decals_ca.paa"};
 
 	class Upgrades {
@@ -878,7 +909,7 @@ class DZE_Veh_Mi17_Winter: DZE_Veh_Mi17_TK {
 };
 
 class DZE_Veh_Mi17_Winter_1: DZE_Veh_Mi17_Winter {
-	displayName = "$STR_VEH_NAME_MI17_WINTER+";
+	displayName = "$STR_DZE_VEH_MI17_WINTER_1_NAME";
 	original = "DZE_Veh_Mi17_Winter";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -889,7 +920,7 @@ class DZE_Veh_Mi17_Winter_1: DZE_Veh_Mi17_Winter {
 };
 
 class DZE_Veh_Mi17_Winter_2: DZE_Veh_Mi17_Winter_1 {
-	displayName = "$STR_VEH_NAME_MI17_WINTER++";
+	displayName = "$STR_DZE_VEH_MI17_WINTER_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -900,14 +931,17 @@ class DZE_Veh_Mi17_Winter_2: DZE_Veh_Mi17_Winter_1 {
 };
 
 class DZE_Veh_Mi17_Winter_3: DZE_Veh_Mi17_Winter_2 {
-	displayName = "$STR_VEH_NAME_MI17_WINTER+++";
+	displayName = "$STR_DZE_VEH_MI17_WINTER_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 //Unarmed
 class Mi17_Civilian;
 class DZE_Veh_Mi17_Civilian: Mi17_Civilian {
-	displayName = "$STR_VEH_NAME_MI17_CIVIL";
+	displayName = "$STR_DZE_VEH_MI17_CIVILIAN_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_CIVILIAN_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -990,7 +1024,7 @@ class DZE_Veh_Mi17_Civilian: Mi17_Civilian {
 };
 
 class DZE_Veh_Mi17_Civilian_1: DZE_Veh_Mi17_Civilian {
-	displayName = "$STR_VEH_NAME_MI17_CIVIL+";
+	displayName = "$STR_DZE_VEH_MI17_CIVILIAN_1_NAME";
 	original = "DZE_Veh_Mi17_Civilian";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -1001,7 +1035,7 @@ class DZE_Veh_Mi17_Civilian_1: DZE_Veh_Mi17_Civilian {
 };
 
 class DZE_Veh_Mi17_Civilian_2: DZE_Veh_Mi17_Civilian_1 {
-	displayName = "$STR_VEH_NAME_MI17_CIVIL++";
+	displayName = "$STR_DZE_VEH_MI17_CIVILIAN_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -1012,13 +1046,16 @@ class DZE_Veh_Mi17_Civilian_2: DZE_Veh_Mi17_Civilian_1 {
 };
 
 class DZE_Veh_Mi17_Civilian_3: DZE_Veh_Mi17_Civilian_2 {
-	displayName = "$STR_VEH_NAME_MI17_CIVIL+++";
+	displayName = "$STR_DZE_VEH_MI17_CIVILIAN_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class Mi17_medevac_CDF;
 class DZE_Veh_Mi17_MedEvac_CDF: Mi17_medevac_CDF {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_CDF";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_MEDEVAC_CDF_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -1102,7 +1139,7 @@ class DZE_Veh_Mi17_MedEvac_CDF: Mi17_medevac_CDF {
 };
 
 class DZE_Veh_Mi17_MedEvac_CDF_1: DZE_Veh_Mi17_MedEvac_CDF {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_CDF+";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_CDF_1_NAME";
 	original = "DZE_Veh_Mi17_MedEvac_CDF";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -1113,7 +1150,7 @@ class DZE_Veh_Mi17_MedEvac_CDF_1: DZE_Veh_Mi17_MedEvac_CDF {
 };
 
 class DZE_Veh_Mi17_MedEvac_CDF_2: DZE_Veh_Mi17_MedEvac_CDF_1 {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_CDF++";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_CDF_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -1124,13 +1161,16 @@ class DZE_Veh_Mi17_MedEvac_CDF_2: DZE_Veh_Mi17_MedEvac_CDF_1 {
 };
 
 class DZE_Veh_Mi17_MedEvac_CDF_3: DZE_Veh_Mi17_MedEvac_CDF_2 {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_CDF+++";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_CDF_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class Mi17_medevac_Ins;
 class DZE_Veh_Mi17_MedEvac_INS: Mi17_medevac_Ins {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_INS";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_INS_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_MEDEVAC_INS_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -1214,7 +1254,7 @@ class DZE_Veh_Mi17_MedEvac_INS: Mi17_medevac_Ins {
 };
 
 class DZE_Veh_Mi17_MedEvac_INS_1: DZE_Veh_Mi17_MedEvac_INS {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_INS+";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_INS_1_NAME";
 	original = "DZE_Veh_Mi17_MedEvac_INS";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -1225,7 +1265,7 @@ class DZE_Veh_Mi17_MedEvac_INS_1: DZE_Veh_Mi17_MedEvac_INS {
 };
 
 class DZE_Veh_Mi17_MedEvac_INS_2: DZE_Veh_Mi17_MedEvac_INS_1 {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_INS++";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_INS_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -1236,13 +1276,16 @@ class DZE_Veh_Mi17_MedEvac_INS_2: DZE_Veh_Mi17_MedEvac_INS_1 {
 };
 
 class DZE_Veh_Mi17_MedEvac_INS_3: DZE_Veh_Mi17_MedEvac_INS_2 {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_INS+++";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_INS_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class Mi17_medevac_RU;
 class DZE_Veh_Mi17_MedEvac_RU: Mi17_medevac_RU {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_RU";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_RU_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI17_MEDEVAC_RU_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -1326,7 +1369,7 @@ class DZE_Veh_Mi17_MedEvac_RU: Mi17_medevac_RU {
 };
 
 class DZE_Veh_Mi17_MedEvac_RU_1: DZE_Veh_Mi17_MedEvac_RU {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_RU+";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_RU_1_NAME";
 	original = "DZE_Veh_Mi17_MedEvac_RU";
 	armor = 60;
 	damageResistance = 0.02078;
@@ -1337,7 +1380,7 @@ class DZE_Veh_Mi17_MedEvac_RU_1: DZE_Veh_Mi17_MedEvac_RU {
 };
 
 class DZE_Veh_Mi17_MedEvac_RU_2: DZE_Veh_Mi17_MedEvac_RU_1 {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_RU++";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_RU_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 16;
@@ -1348,8 +1391,10 @@ class DZE_Veh_Mi17_MedEvac_RU_2: DZE_Veh_Mi17_MedEvac_RU_1 {
 };
 
 class DZE_Veh_Mi17_MedEvac_RU_3: DZE_Veh_Mi17_MedEvac_RU_2 {
-	displayName = "$STR_VEH_NAME_MI17_MEDEVAC_RU+++";
+	displayName = "$STR_DZE_VEH_MI17_MEDEVAC_RU_3_NAME";
 	fuelCapacity = 4000;
+
+	class Upgrades {};
 };
 
 class Mi17_base_RU: Mi17_base {
@@ -1365,7 +1410,8 @@ class Mi17_rockets_RU: Mi17_base_RU {
 };
 class DZE_Veh_Mi8MTV3_RU: Mi17_rockets_RU {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI8MTV3_RU";
+	displayName = "$STR_DZE_VEH_MI8MTV3_RU_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI8MTV3_RU_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -1436,7 +1482,7 @@ class DZE_Veh_Mi8MTV3_RU: Mi17_rockets_RU {
 };
 
 class DZE_Veh_Mi8MTV3_RU_1: DZE_Veh_Mi8MTV3_RU {
-	displayName = "$STR_VEH_NAME_MI8MTV3_RU+";
+	displayName = "$STR_DZE_VEH_MI8MTV3_RU_1_NAME";
 	original = "DZE_Veh_Mi8MTV3_RU";
 	armor = 64; // base 32
 	damageResistance = 0.00344; // base 0.00172
@@ -1447,7 +1493,7 @@ class DZE_Veh_Mi8MTV3_RU_1: DZE_Veh_Mi8MTV3_RU {
 };
 
 class DZE_Veh_Mi8MTV3_RU_2: DZE_Veh_Mi8MTV3_RU_1 {
-	displayName = "$STR_VEH_NAME_MI8MTV3_RU++";
+	displayName = "$STR_DZE_VEH_MI8MTV3_RU_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 20;
@@ -1458,8 +1504,10 @@ class DZE_Veh_Mi8MTV3_RU_2: DZE_Veh_Mi8MTV3_RU_1 {
 };
 
 class DZE_Veh_Mi8MTV3_RU_3: DZE_Veh_Mi8MTV3_RU_2 {
-	displayName = "$STR_VEH_NAME_MI8MTV3_RU+++";
+	displayName = "$STR_DZE_VEH_MI8MTV3_RU_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };
 
 class Mi17_base_CZ_EP1;
@@ -1476,7 +1524,8 @@ class Mi171Sh_rockets_CZ_EP1: Mi171Sh_Base_EP1 {
 };
 class DZE_Veh_Mi171Sh_Rockets: Mi171Sh_rockets_CZ_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI171SH_ROCKETS";
+	displayName = "$STR_DZE_VEH_MI171SH_ROCKETS_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI171SH_ROCKETS_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -1547,7 +1596,7 @@ class DZE_Veh_Mi171Sh_Rockets: Mi171Sh_rockets_CZ_EP1 {
 };
 
 class DZE_Veh_Mi171Sh_Rockets_1: DZE_Veh_Mi171Sh_Rockets {
-	displayName = "$STR_VEH_NAME_MI171SH_ROCKETS+";
+	displayName = "$STR_DZE_VEH_MI171SH_ROCKETS_1_NAME";
 	original = "DZE_Veh_Mi171Sh_Rockets";
 	armor = 64; // base 32
 	damageResistance = 0.00344; // base 0.00172
@@ -1558,7 +1607,7 @@ class DZE_Veh_Mi171Sh_Rockets_1: DZE_Veh_Mi171Sh_Rockets {
 };
 
 class DZE_Veh_Mi171Sh_Rockets_2: DZE_Veh_Mi171Sh_Rockets_1 {
-	displayName = "$STR_VEH_NAME_MI171SH_ROCKETS++";
+	displayName = "$STR_DZE_VEH_MI171SH_ROCKETS_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 20;
@@ -1569,6 +1618,8 @@ class DZE_Veh_Mi171Sh_Rockets_2: DZE_Veh_Mi171Sh_Rockets_1 {
 };
 
 class DZE_Veh_Mi171Sh_Rockets_3: DZE_Veh_Mi171Sh_Rockets_2 {
-	displayName = "$STR_VEH_NAME_MI171SH_ROCKETS+++";
+	displayName = "$STR_DZE_VEH_MI171SH_ROCKETS_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };

@@ -1,6 +1,7 @@
 class VWGolf;
 class DZE_Veh_VWGolf_Red: VWGolf {
-	displayname = "$STR_VEH_NAME_VWGOLF_RED";
+	displayName = "$STR_DZE_VEH_VWGOLF_RED_NAME";
+	descriptionShort = "$STR_DZE_VEH_VWGOLF_RED_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -28,7 +29,7 @@ class DZE_Veh_VWGolf_Red: VWGolf {
 
 // Performance 1
 class DZE_Veh_VWGolf_Red_1: DZE_Veh_VWGolf_Red {
-	displayname = "$STR_VEH_NAME_VWGOLF_RED+";
+	displayName = "$STR_DZE_VEH_VWGOLF_RED_1_NAME";
 	original = "DZE_Veh_VWGolf_Red";
 	maxSpeed = 260; // VW maxspeed from above =241
 	terrainCoef = 2.5;
@@ -40,7 +41,7 @@ class DZE_Veh_VWGolf_Red_1: DZE_Veh_VWGolf_Red {
 
 // Armor 2
 class DZE_Veh_VWGolf_Red_2: DZE_Veh_VWGolf_Red_1 {
-	displayname = "$STR_VEH_NAME_VWGOLF_RED++";
+	displayName = "$STR_DZE_VEH_VWGOLF_RED_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -83,7 +84,7 @@ class DZE_Veh_VWGolf_Red_2: DZE_Veh_VWGolf_Red_1 {
 
 // Cargo 3
 class DZE_Veh_VWGolf_Red_3: DZE_Veh_VWGolf_Red_2 {
-	displayname = "$STR_VEH_NAME_VWGOLF_RED+++";
+	displayName = "$STR_DZE_VEH_VWGOLF_RED_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -95,6 +96,8 @@ class DZE_Veh_VWGolf_Red_3: DZE_Veh_VWGolf_Red_2 {
 
 // Fuel 4
 class DZE_Veh_VWGolf_Red_4: DZE_Veh_VWGolf_Red_3 {
-	displayname = "$STR_VEH_NAME_VWGOLF_RED++++";
+	displayName = "$STR_DZE_VEH_VWGOLF_RED_4_NAME";
 	fuelCapacity = 150; // car 100
+
+	class Upgrades {};
 };

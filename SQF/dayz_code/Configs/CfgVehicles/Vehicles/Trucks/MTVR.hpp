@@ -1,6 +1,7 @@
 class MTVR;
 class DZE_Veh_MTVR_Woodland: MTVR {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND";
+	displayName = "$STR_DZE_VEH_MTVR_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_MTVR_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -15,7 +16,7 @@ class DZE_Veh_MTVR_Woodland: MTVR {
 };
 
 class DZE_Veh_MTVR_Woodland_1: DZE_Veh_MTVR_Woodland {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND+";
+	displayName = "$STR_DZE_VEH_MTVR_WOODLAND_1_NAME";
 	original = "DZE_Veh_MTVR_Woodland";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -27,7 +28,7 @@ class DZE_Veh_MTVR_Woodland_1: DZE_Veh_MTVR_Woodland {
 };
 
 class DZE_Veh_MTVR_Woodland_2: DZE_Veh_MTVR_Woodland_1 {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND++";
+	displayName = "$STR_DZE_VEH_MTVR_WOODLAND_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -37,7 +38,7 @@ class DZE_Veh_MTVR_Woodland_2: DZE_Veh_MTVR_Woodland_1 {
 };
 
 class DZE_Veh_MTVR_Woodland_3: DZE_Veh_MTVR_Woodland_2 {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_MTVR_WOODLAND_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -48,13 +49,16 @@ class DZE_Veh_MTVR_Woodland_3: DZE_Veh_MTVR_Woodland_2 {
 };
 
 class DZE_Veh_MTVR_Woodland_4: DZE_Veh_MTVR_Woodland_3 {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_MTVR_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class MTVR_DES_EP1;
 class DZE_Veh_MTVR_Desert: MTVR_DES_EP1 {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT";
+	displayName = "$STR_DZE_VEH_MTVR_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_MTVR_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -69,7 +73,7 @@ class DZE_Veh_MTVR_Desert: MTVR_DES_EP1 {
 };
 
 class DZE_Veh_MTVR_Desert_1: DZE_Veh_MTVR_Desert {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT+";
+	displayName = "$STR_DZE_VEH_MTVR_DESERT_1_NAME";
 	original = "DZE_Veh_MTVR_Desert";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -81,7 +85,7 @@ class DZE_Veh_MTVR_Desert_1: DZE_Veh_MTVR_Desert {
 };
 
 class DZE_Veh_MTVR_Desert_2: DZE_Veh_MTVR_Desert_1 {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT++";
+	displayName = "$STR_DZE_VEH_MTVR_DESERT_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -91,7 +95,7 @@ class DZE_Veh_MTVR_Desert_2: DZE_Veh_MTVR_Desert_1 {
 };
 
 class DZE_Veh_MTVR_Desert_3: DZE_Veh_MTVR_Desert_2 {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT+++";
+	displayName = "$STR_DZE_VEH_MTVR_DESERT_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -102,13 +106,16 @@ class DZE_Veh_MTVR_Desert_3: DZE_Veh_MTVR_Desert_2 {
 };
 
 class DZE_Veh_MTVR_Desert_4: DZE_Veh_MTVR_Desert_3 {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT++++";
+	displayName = "$STR_DZE_VEH_MTVR_DESERT_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class MtvrRefuel_DES_EP1;
 class DZE_Veh_MTVR_Fuel_Desert: MtvrRefuel_DES_EP1 {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT_REFUEL";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_MTVR_FUEL_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -127,7 +134,7 @@ class DZE_Veh_MTVR_Fuel_Desert: MtvrRefuel_DES_EP1 {
 	};
 };
 class DZE_Veh_MTVR_Fuel_Desert_1: DZE_Veh_MTVR_Fuel_Desert {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT_REFUEL+";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_DESERT_1_NAME";
 	original = "DZE_Veh_MTVR_Fuel_Desert";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -138,7 +145,7 @@ class DZE_Veh_MTVR_Fuel_Desert_1: DZE_Veh_MTVR_Fuel_Desert {
 	};
 };
 class DZE_Veh_MTVR_Fuel_Desert_2: DZE_Veh_MTVR_Fuel_Desert_1 {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT_REFUEL++";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_DESERT_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -147,7 +154,7 @@ class DZE_Veh_MTVR_Fuel_Desert_2: DZE_Veh_MTVR_Fuel_Desert_1 {
 	};
 };
 class DZE_Veh_MTVR_Fuel_Desert_3: DZE_Veh_MTVR_Fuel_Desert_2 {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT_REFUEL+++";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_DESERT_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 10;
@@ -157,13 +164,16 @@ class DZE_Veh_MTVR_Fuel_Desert_3: DZE_Veh_MTVR_Fuel_Desert_2 {
 	};
 };
 class DZE_Veh_MTVR_Fuel_Desert_4: DZE_Veh_MTVR_Fuel_Desert_3 {
-	displayName = "$STR_VEH_NAME_MTVR_DESERT_REFUEL++++";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_DESERT_4_NAME";
 	fuelCapacity = 20000;
+
+	class Upgrades {};
 };
 
 class MtvrRefuel;
 class DZE_Veh_MTVR_Fuel_Woodland: MtvrRefuel {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_REFUEL";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_MTVR_FUEL_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -182,7 +192,7 @@ class DZE_Veh_MTVR_Fuel_Woodland: MtvrRefuel {
 	};
 };
 class DZE_Veh_MTVR_Fuel_Woodland_1: DZE_Veh_MTVR_Fuel_Woodland {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_REFUEL+";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_WOODLAND_1_NAME";
 	original = "DZE_Veh_MTVR_Fuel_Woodland";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -193,7 +203,7 @@ class DZE_Veh_MTVR_Fuel_Woodland_1: DZE_Veh_MTVR_Fuel_Woodland {
 	};
 };
 class DZE_Veh_MTVR_Fuel_Woodland_2: DZE_Veh_MTVR_Fuel_Woodland_1 {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_REFUEL++";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_WOODLAND_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -202,7 +212,7 @@ class DZE_Veh_MTVR_Fuel_Woodland_2: DZE_Veh_MTVR_Fuel_Woodland_1 {
 	};
 };
 class DZE_Veh_MTVR_Fuel_Woodland_3: DZE_Veh_MTVR_Fuel_Woodland_2 {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_REFUEL+++";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_WOODLAND_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 10;
@@ -212,13 +222,16 @@ class DZE_Veh_MTVR_Fuel_Woodland_3: DZE_Veh_MTVR_Fuel_Woodland_2 {
 	};
 };
 class DZE_Veh_MTVR_Fuel_Woodland_4: DZE_Veh_MTVR_Fuel_Woodland_3 {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_REFUEL++++";
+	displayName = "$STR_DZE_VEH_MTVR_FUEL_WOODLAND_4_NAME";
 	fuelCapacity = 20000;
+
+	class Upgrades {};
 };
 
 class MtvrRepair;
 class DZE_Veh_MTVR_MaterialTransport_Woodland: MtvrRepair {
-	displayName = "$STR_VEH_NAME_MTVR_AMMO";
+	displayName = "$STR_DZE_VEH_MTVR_MATERIALTRANSPORT_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_MTVR_MATERIALTRANSPORT_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -237,7 +250,7 @@ class DZE_Veh_MTVR_MaterialTransport_Woodland: MtvrRepair {
 };
 
 class DZE_Veh_MTVR_MaterialTransport_Woodland_1: DZE_Veh_MTVR_MaterialTransport_Woodland {
-	displayName = "$STR_VEH_NAME_MTVR_AMMO+";
+	displayName = "$STR_DZE_VEH_MTVR_MATERIALTRANSPORT_WOODLAND_1_NAME";
 	original = "DZE_Veh_MTVR_MaterialTransport_Woodland";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
@@ -249,7 +262,7 @@ class DZE_Veh_MTVR_MaterialTransport_Woodland_1: DZE_Veh_MTVR_MaterialTransport_
 };
 
 class DZE_Veh_MTVR_MaterialTransport_Woodland_2: DZE_Veh_MTVR_MaterialTransport_Woodland_1 {
-	displayName = "$STR_VEH_NAME_MTVR_AMMO++";
+	displayName = "$STR_DZE_VEH_MTVR_MATERIALTRANSPORT_WOODLAND_2_NAME";
 	armor = 70;
 	damageResistance = 0.0255;
 
@@ -259,7 +272,7 @@ class DZE_Veh_MTVR_MaterialTransport_Woodland_2: DZE_Veh_MTVR_MaterialTransport_
 };
 
 class DZE_Veh_MTVR_MaterialTransport_Woodland_3: DZE_Veh_MTVR_MaterialTransport_Woodland_2 {
-	displayName = "$STR_VEH_NAME_MTVR_AMMO+++";
+	displayName = "$STR_DZE_VEH_MTVR_MATERIALTRANSPORT_WOODLAND_3_NAME";
 	transportMaxWeapons = 50;
 	transportMaxMagazines = 600;
 	transportMaxBackpacks = 16;
@@ -270,13 +283,16 @@ class DZE_Veh_MTVR_MaterialTransport_Woodland_3: DZE_Veh_MTVR_MaterialTransport_
 };
 
 class DZE_Veh_MTVR_MaterialTransport_Woodland_4: DZE_Veh_MTVR_MaterialTransport_Woodland_3 {
-	displayName = "$STR_VEH_NAME_MTVR_AMMO++++";
+	displayName = "$STR_DZE_VEH_MTVR_MATERIALTRANSPORT_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class MtvrReammo;
 class DZE_Veh_MTVR_WeaponTransport_Woodland: MtvrReammo {
-	displayName = "$STR_VEH_NAME_MTVR_WEAPONS";
+	displayName = "$STR_DZE_VEH_MTVR_WEAPONTRANSPORT_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_MTVR_WEAPONTRANSPORT_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -295,7 +311,7 @@ class DZE_Veh_MTVR_WeaponTransport_Woodland: MtvrReammo {
 };
 
 class DZE_Veh_MTVR_WeaponTransport_Woodland_1: DZE_Veh_MTVR_WeaponTransport_Woodland {
-	displayName = "$STR_VEH_NAME_MTVR_WEAPONS+";
+	displayName = "$STR_DZE_VEH_MTVR_WEAPONTRANSPORT_WOODLAND_1_NAME";
 	original = "DZE_Veh_MTVR_WeaponTransport_Woodland";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
@@ -307,7 +323,7 @@ class DZE_Veh_MTVR_WeaponTransport_Woodland_1: DZE_Veh_MTVR_WeaponTransport_Wood
 };
 
 class DZE_Veh_MTVR_WeaponTransport_Woodland_2: DZE_Veh_MTVR_WeaponTransport_Woodland_1 {
-	displayName = "$STR_VEH_NAME_MTVR_WEAPONS++";
+	displayName = "$STR_DZE_VEH_MTVR_WEAPONTRANSPORT_WOODLAND_2_NAME";
 	armor = 70;
 	damageResistance = 0.0255;
 
@@ -317,7 +333,7 @@ class DZE_Veh_MTVR_WeaponTransport_Woodland_2: DZE_Veh_MTVR_WeaponTransport_Wood
 };
 
 class DZE_Veh_MTVR_WeaponTransport_Woodland_3: DZE_Veh_MTVR_WeaponTransport_Woodland_2 {
-	displayName = "$STR_VEH_NAME_MTVR_WEAPONS+++";
+	displayName = "$STR_DZE_VEH_MTVR_WEAPONTRANSPORT_WOODLAND_3_NAME";
 	transportMaxWeapons = 150;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 16;
@@ -328,12 +344,15 @@ class DZE_Veh_MTVR_WeaponTransport_Woodland_3: DZE_Veh_MTVR_WeaponTransport_Wood
 };
 
 class DZE_Veh_MTVR_WeaponTransport_Woodland_4: DZE_Veh_MTVR_WeaponTransport_Woodland_3 {
-	displayName = "$STR_VEH_NAME_MTVR_WEAPONS++++";
+	displayName = "$STR_DZE_VEH_MTVR_WEAPONTRANSPORT_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_MTVR_Open_Woodland: MTVR {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_OPEN";
+	displayName = "$STR_DZE_VEH_MTVR_OPEN_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_MTVR_OPEN_WOODLAND_DESC";
 	model = "\z\addons\dayz_epoch_v\vehicles\mtvr\dze_mtvr";
 	picture = "\Ca\wheeled2\data\UI\Picture_MTVR_repair_CA.paa";
 	vehicleClass = "DZE Vehicles Trucks";
@@ -351,7 +370,7 @@ class DZE_Veh_MTVR_Open_Woodland: MTVR {
 };
 
 class DZE_Veh_MTVR_Open_Woodland_1: DZE_Veh_MTVR_Open_Woodland {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_OPEN+";
+	displayName = "$STR_DZE_VEH_MTVR_OPEN_WOODLAND_1_NAME";
 	original = "DZE_Veh_MTVR_Open_Woodland";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -363,7 +382,7 @@ class DZE_Veh_MTVR_Open_Woodland_1: DZE_Veh_MTVR_Open_Woodland {
 };
 
 class DZE_Veh_MTVR_Open_Woodland_2: DZE_Veh_MTVR_Open_Woodland_1 {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_OPEN++";
+	displayName = "$STR_DZE_VEH_MTVR_OPEN_WOODLAND_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -373,7 +392,7 @@ class DZE_Veh_MTVR_Open_Woodland_2: DZE_Veh_MTVR_Open_Woodland_1 {
 };
 
 class DZE_Veh_MTVR_Open_Woodland_3: DZE_Veh_MTVR_Open_Woodland_2 {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_OPEN+++";
+	displayName = "$STR_DZE_VEH_MTVR_OPEN_WOODLAND_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -384,6 +403,8 @@ class DZE_Veh_MTVR_Open_Woodland_3: DZE_Veh_MTVR_Open_Woodland_2 {
 };
 
 class DZE_Veh_MTVR_Open_Woodland_4: DZE_Veh_MTVR_Open_Woodland_3 {
-	displayName = "$STR_VEH_NAME_MTVR_WOODLAND_OPEN++++";
+	displayName = "$STR_DZE_VEH_MTVR_OPEN_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };

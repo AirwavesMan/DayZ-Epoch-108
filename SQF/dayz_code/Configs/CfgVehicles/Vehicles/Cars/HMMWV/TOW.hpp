@@ -17,7 +17,8 @@ class HMMWV_TOW: HMMWV_Base {
 };
 class DZE_Veh_HMMWV_TOW_Woodland: HMMWV_TOW {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_WDL";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_HMMWV_TOW_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -47,7 +48,7 @@ class DZE_Veh_HMMWV_TOW_Woodland: HMMWV_TOW {
 };
 
 class DZE_Veh_HMMWV_TOW_Woodland_1: DZE_Veh_HMMWV_TOW_Woodland {
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_WDL+";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_WOODLAND_1_NAME";
 	original = "DZE_Veh_HMMWV_TOW_Woodland";
 	maxSpeed = 115; // base 100
 	turnCoef = 3; // base 2
@@ -59,7 +60,7 @@ class DZE_Veh_HMMWV_TOW_Woodland_1: DZE_Veh_HMMWV_TOW_Woodland {
 };
 
 class DZE_Veh_HMMWV_TOW_Woodland_2: DZE_Veh_HMMWV_TOW_Woodland_1 {
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_WDL++";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_WOODLAND_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.015; // base 0.00581
 
@@ -102,7 +103,7 @@ class DZE_Veh_HMMWV_TOW_Woodland_2: DZE_Veh_HMMWV_TOW_Woodland_1 {
 };
 
 class DZE_Veh_HMMWV_TOW_Woodland_3: DZE_Veh_HMMWV_TOW_Woodland_2 {
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_WDL+++";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_WOODLAND_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -113,8 +114,10 @@ class DZE_Veh_HMMWV_TOW_Woodland_3: DZE_Veh_HMMWV_TOW_Woodland_2 {
 };
 
 class DZE_Veh_HMMWV_TOW_Woodland_4: DZE_Veh_HMMWV_TOW_Woodland_3 {
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_WDL++++";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_WOODLAND_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class HMMWV_TOW_DES_EP1: HMMWV_TOW {
@@ -136,7 +139,8 @@ class HMMWV_TOW_DES_EP1: HMMWV_TOW {
 };
 class DZE_Veh_HMMWV_TOW_Desert: HMMWV_TOW_DES_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_DES";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_HMMWV_TOW_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -166,7 +170,7 @@ class DZE_Veh_HMMWV_TOW_Desert: HMMWV_TOW_DES_EP1 {
 };
 
 class DZE_Veh_HMMWV_TOW_Desert_1: DZE_Veh_HMMWV_TOW_Desert {
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_DES+";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_DESERT_1_NAME";
 	original = "DZE_Veh_HMMWV_TOW_Desert";
 	maxSpeed = 115; // base 100
 	turnCoef = 3; // base 2
@@ -178,7 +182,7 @@ class DZE_Veh_HMMWV_TOW_Desert_1: DZE_Veh_HMMWV_TOW_Desert {
 };
 
 class DZE_Veh_HMMWV_TOW_Desert_2: DZE_Veh_HMMWV_TOW_Desert_1 {
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_DES++";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_DESERT_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.015; // base 0.00581
 
@@ -221,7 +225,7 @@ class DZE_Veh_HMMWV_TOW_Desert_2: DZE_Veh_HMMWV_TOW_Desert_1 {
 };
 
 class DZE_Veh_HMMWV_TOW_Desert_3: DZE_Veh_HMMWV_TOW_Desert_2 {
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_DES+++";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_DESERT_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -232,6 +236,8 @@ class DZE_Veh_HMMWV_TOW_Desert_3: DZE_Veh_HMMWV_TOW_Desert_2 {
 };
 
 class DZE_Veh_HMMWV_TOW_Desert_4: DZE_Veh_HMMWV_TOW_Desert_3 {
-	displayName = "$STR_VEH_NAME_HMMWV_TOW_DES++++";
+	displayName = "$STR_DZE_VEH_HMMWV_TOW_DESERT_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };

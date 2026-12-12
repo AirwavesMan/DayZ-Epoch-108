@@ -1,4 +1,4 @@
-class DZE_Camel_Base: Plane {
+class DZE_Veh_Camel_Base: Plane {
 	scope = 0;
 	displayName = "Camel";
 	vehicleClass = "DZE Vehicles Planes";
@@ -181,9 +181,10 @@ class DZE_Camel_Base: Plane {
 	};
 };
 
-class DZE_Veh_Camel_West: DZE_Camel_Base {
+class DZE_Veh_Camel_West: DZE_Veh_Camel_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_CAMEL_WEST";
+	displayName = "$STR_DZE_VEH_CAMEL_WEST_NAME";
+	descriptionShort = "$STR_DZE_VEH_CAMEL_WEST_DESC";
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Camel_West_1",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
@@ -193,9 +194,10 @@ class DZE_Veh_Camel_West: DZE_Camel_Base {
 	magazines[] = {"DZE_Mag_500Rnd_TwinVickers", "DZE_Mag_Pook_12Rnd_Grenade_Camel"};
 };
 
-class DZE_Veh_Camel_East: DZE_Camel_Base {
+class DZE_Veh_Camel_East: DZE_Veh_Camel_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_CAMEL_EAST";
+	displayName = "$STR_DZE_VEH_CAMEL_EAST_NAME";
+	descriptionShort = "$STR_DZE_VEH_CAMEL_EAST_DESC";
 	picture = "CYBP\CYBP_Camels\data\ico\BIScamel2_CA.paa";
 
 	class Upgrades {
@@ -212,9 +214,10 @@ class DZE_Veh_Camel_East: DZE_Camel_Base {
 	magazines[] = {"DZE_Mag_500Rnd_TwinVickers", "DZE_Mag_Pook_12Rnd_Grenade_Camel"};
 };
 
-class DZE_Veh_Camel_Civil: DZE_Camel_Base {
+class DZE_Veh_Camel_Civil: DZE_Veh_Camel_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_CAMEL_CIVIL";
+	displayName = "$STR_DZE_VEH_CAMEL_CIVIL_NAME";
+	descriptionShort = "$STR_DZE_VEH_CAMEL_CIVIL_DESC";
 	weapons[] = {};
 	magazines[] = {};
 	driverCompartments = "Compartment1";
@@ -246,7 +249,7 @@ class DZE_Veh_Camel_Civil: DZE_Camel_Base {
 };
 
 class DZE_Veh_Camel_West_1: DZE_Veh_Camel_West {
-	displayName = "$STR_VEH_NAME_CAMEL_WEST+";
+	displayName = "$STR_DZE_VEH_CAMEL_WEST_1_NAME";
 	original = "DZE_Veh_Camel_West";
 	armor = 30;
 	damageResistance = 0.00906;
@@ -257,7 +260,7 @@ class DZE_Veh_Camel_West_1: DZE_Veh_Camel_West {
 };
 
 class DZE_Veh_Camel_West_2: DZE_Veh_Camel_West_1 {
-	displayName = "$STR_VEH_NAME_CAMEL_WEST++";
+	displayName = "$STR_DZE_VEH_CAMEL_WEST_2_NAME";
 	transportMaxWeapons = 14;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 6;
@@ -268,14 +271,14 @@ class DZE_Veh_Camel_West_2: DZE_Veh_Camel_West_1 {
 };
 
 class DZE_Veh_Camel_West_3: DZE_Veh_Camel_West_2 {
-	displayName = "$STR_VEH_NAME_CAMEL_WEST+++";
+	displayName = "$STR_DZE_VEH_CAMEL_WEST_3_NAME";
 	fuelCapacity = 1300;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_Camel_East_1: DZE_Veh_Camel_East {
-	displayName = "$STR_VEH_NAME_CAMEL_EAST+";
+	displayName = "$STR_DZE_VEH_CAMEL_EAST_1_NAME";
 	original = "DZE_Veh_Camel_East";
 	armor = 30;
 	damageResistance = 0.00906;
@@ -286,7 +289,7 @@ class DZE_Veh_Camel_East_1: DZE_Veh_Camel_East {
 };
 
 class DZE_Veh_Camel_East_2: DZE_Veh_Camel_East_1 {
-	displayName = "$STR_VEH_NAME_CAMEL_EAST++";
+	displayName = "$STR_DZE_VEH_CAMEL_EAST_2_NAME";
 	transportMaxWeapons = 14;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 6;
@@ -297,14 +300,14 @@ class DZE_Veh_Camel_East_2: DZE_Veh_Camel_East_1 {
 };
 
 class DZE_Veh_Camel_East_3: DZE_Veh_Camel_East_2 {
-	displayName = "$STR_VEH_NAME_CAMEL_EAST+++";
+	displayName = "$STR_DZE_VEH_CAMEL_EAST_3_NAME";
 	fuelCapacity = 1300;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_Camel_Civil_1: DZE_Veh_Camel_Civil {
-	displayName = "$STR_VEH_NAME_CAMEL_CIVIL+";
+	displayName = "$STR_DZE_VEH_CAMEL_CIVIL_1_NAME";
 	original = "DZE_Veh_Camel_Civil";
 	armor = 30;
 	damageResistance = 0.00906;
@@ -315,7 +318,7 @@ class DZE_Veh_Camel_Civil_1: DZE_Veh_Camel_Civil {
 };
 
 class DZE_Veh_Camel_Civil_2: DZE_Veh_Camel_Civil_1 {
-	displayName = "$STR_VEH_NAME_CAMEL_CIVIL++";
+	displayName = "$STR_DZE_VEH_CAMEL_CIVIL_2_NAME";
 	transportMaxWeapons = 14;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 6;
@@ -326,7 +329,7 @@ class DZE_Veh_Camel_Civil_2: DZE_Veh_Camel_Civil_1 {
 };
 
 class DZE_Veh_Camel_Civil_3: DZE_Veh_Camel_Civil_2 {
-	displayName = "$STR_VEH_NAME_CAMEL_CIVIL+++";
+	displayName = "$STR_DZE_VEH_CAMEL_CIVIL_3_NAME";
 	fuelCapacity = 1300;
 
 	class Upgrades {};

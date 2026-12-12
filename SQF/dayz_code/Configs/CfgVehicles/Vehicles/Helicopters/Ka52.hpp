@@ -8,7 +8,8 @@ class Ka52: Kamov_Base {
 };
 class DZE_Veh_Ka52: Ka52 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_KA52";
+	displayName = "$STR_DZE_VEH_KA52_NAME";
+	descriptionShort = "$STR_DZE_VEH_KA52_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -31,7 +32,7 @@ class DZE_Veh_Ka52: Ka52 {
 };
 
 class DZE_Veh_Ka52_1: DZE_Veh_Ka52 {
-	displayName = "$STR_VEH_NAME_KA52+";
+	displayName = "$STR_DZE_VEH_KA52_1_NAME";
 	original = "DZE_Veh_Ka52";
 	armor = 130; // base 65
 	damageResistance = 0.008; // base 0.004
@@ -42,7 +43,7 @@ class DZE_Veh_Ka52_1: DZE_Veh_Ka52 {
 };
 
 class DZE_Veh_Ka52_2: DZE_Veh_Ka52_1 {
-	displayName = "$STR_VEH_NAME_KA52++";
+	displayName = "$STR_DZE_VEH_KA52_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 2;
@@ -53,8 +54,10 @@ class DZE_Veh_Ka52_2: DZE_Veh_Ka52_1 {
 };
 
 class DZE_Veh_Ka52_3: DZE_Veh_Ka52_2 {
-	displayName = "$STR_VEH_NAME_KA52+++";
+	displayName = "$STR_DZE_VEH_KA52_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };
 
 class Ka52Black: Ka52 {
@@ -64,7 +67,8 @@ class Ka52Black: Ka52 {
 };
 class DZE_Veh_Ka52_Black: Ka52Black {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_KA52_BLACK";
+	displayName = "$STR_DZE_VEH_KA52_BLACK_NAME";
+	descriptionShort = "$STR_DZE_VEH_KA52_BLACK_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -87,7 +91,7 @@ class DZE_Veh_Ka52_Black: Ka52Black {
 };
 
 class DZE_Veh_Ka52_Black_1: DZE_Veh_Ka52_Black {
-	displayName = "$STR_VEH_NAME_KA52_BLACK+";
+	displayName = "$STR_DZE_VEH_KA52_BLACK_1_NAME";
 	original = "DZE_Veh_Ka52_Black";
 	armor = 130; // base 65
 	damageResistance = 0.008; // base 0.004
@@ -98,7 +102,7 @@ class DZE_Veh_Ka52_Black_1: DZE_Veh_Ka52_Black {
 };
 
 class DZE_Veh_Ka52_Black_2: DZE_Veh_Ka52_Black_1 {
-	displayName = "$STR_VEH_NAME_KA52_BLACK++";
+	displayName = "$STR_DZE_VEH_KA52_BLACK_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 2;
@@ -109,6 +113,8 @@ class DZE_Veh_Ka52_Black_2: DZE_Veh_Ka52_Black_1 {
 };
 
 class DZE_Veh_Ka52_Black_3: DZE_Veh_Ka52_Black_2 {
-	displayName = "$STR_VEH_NAME_KA52_BLACK+++";
+	displayName = "$STR_DZE_VEH_KA52_BLACK_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };

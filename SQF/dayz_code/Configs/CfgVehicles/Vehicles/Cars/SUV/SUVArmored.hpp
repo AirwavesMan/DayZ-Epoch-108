@@ -1,4 +1,4 @@
-class DZE_SUV_Armored_Base: Car {
+class DZE_Veh_SUV_Armored_Base: Car {
 	scope = 0;
 	displayName = "SUV (Armored)";
 	vehicleClass = "DZE Vehicles Cars";
@@ -242,9 +242,10 @@ class DZE_SUV_Armored_Base: Car {
 	};
 };
 
-class DZE_Veh_SUV_Armored_M134: DZE_SUV_Armored_Base {
+class DZE_Veh_SUV_Armored_M134: DZE_Veh_SUV_Armored_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_SUV_ARMORED";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_M134_NAME";
+	descriptionShort = "$STR_DZE_VEH_SUV_ARMORED_M134_DESC";
 
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	armor = 80;
@@ -303,7 +304,7 @@ class DZE_Veh_SUV_Armored_M134: DZE_SUV_Armored_Base {
 };
 
 class DZE_Veh_SUV_Armored_M134_1: DZE_Veh_SUV_Armored_M134 {
-	displayName = "$STR_VEH_NAME_SUV_ARMORED+";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_M134_1_NAME";
 	original = "DZE_Veh_SUV_Armored_M134";
 	maxSpeed = 270; //increased speed slightly since original is 230
 	brakeDistance = 14;
@@ -315,7 +316,7 @@ class DZE_Veh_SUV_Armored_M134_1: DZE_Veh_SUV_Armored_M134 {
 };
 
 class DZE_Veh_SUV_Armored_M134_2: DZE_Veh_SUV_Armored_M134_1 {
-	displayName = "$STR_VEH_NAME_SUV_ARMORED++";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_M134_2_NAME";
 	armor = 200;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -355,7 +356,7 @@ class DZE_Veh_SUV_Armored_M134_2: DZE_Veh_SUV_Armored_M134_1 {
 };
 
 class DZE_Veh_SUV_Armored_M134_3: DZE_Veh_SUV_Armored_M134_2 {
-	displayName = "$STR_VEH_NAME_SUV_ARMORED+++";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_M134_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 15;
@@ -366,13 +367,16 @@ class DZE_Veh_SUV_Armored_M134_3: DZE_Veh_SUV_Armored_M134_2 {
 };
 
 class DZE_Veh_SUV_Armored_M134_4: DZE_Veh_SUV_Armored_M134_3 {
-	displayName = "$STR_VEH_NAME_SUV_ARMORED++++";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_M134_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 
 class DZE_Veh_SUV_Armored_PKT: DZE_Veh_SUV_Armored_M134 {
-	displayName = "$STR_VEH_NAME_SUV_PKT_ARMORED";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_PKT_NAME";
+	descriptionShort = "$STR_DZE_VEH_SUV_ARMORED_PKT_DESC";
 	class AnimationSources: AnimationSources {
 		class Revolving {
 			source = "revolving";
@@ -392,7 +396,7 @@ class DZE_Veh_SUV_Armored_PKT: DZE_Veh_SUV_Armored_M134 {
 };
 
 class DZE_Veh_SUV_Armored_PKT_1: DZE_Veh_SUV_Armored_PKT {
-	displayName = "$STR_VEH_NAME_SUV_PKT_ARMORED+";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_PKT_1_NAME";
 	original = "DZE_Veh_SUV_Armored_PKT";
 	maxSpeed = 270; //increased speed slightly since original is 230
 	brakeDistance = 14;
@@ -404,7 +408,7 @@ class DZE_Veh_SUV_Armored_PKT_1: DZE_Veh_SUV_Armored_PKT {
 };
 
 class DZE_Veh_SUV_Armored_PKT_2: DZE_Veh_SUV_Armored_PKT_1 {
-	displayName = "$STR_VEH_NAME_SUV_PKT_ARMORED++";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_PKT_2_NAME";
 	armor = 200;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -444,7 +448,7 @@ class DZE_Veh_SUV_Armored_PKT_2: DZE_Veh_SUV_Armored_PKT_1 {
 };
 
 class DZE_Veh_SUV_Armored_PKT_3: DZE_Veh_SUV_Armored_PKT_2 {
-	displayName = "$STR_VEH_NAME_SUV_PKT_ARMORED+++";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_PKT_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 15;
@@ -455,6 +459,8 @@ class DZE_Veh_SUV_Armored_PKT_3: DZE_Veh_SUV_Armored_PKT_2 {
 };
 
 class DZE_Veh_SUV_Armored_PKT_4: DZE_Veh_SUV_Armored_PKT_3 {
-	displayName = "$STR_VEH_NAME_SUV_PKT_ARMORED++++";
+	displayName = "$STR_DZE_VEH_SUV_ARMORED_PKT_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };

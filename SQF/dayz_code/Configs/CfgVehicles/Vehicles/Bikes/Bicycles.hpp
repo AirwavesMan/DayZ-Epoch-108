@@ -16,7 +16,8 @@ class Old_bike_base_EP1: Bicycle {
 
 class Old_bike_TK_CIV_EP1;
 class DZE_Veh_OldBike: Old_bike_TK_CIV_EP1 {
-	displayName = "$STR_VEH_NAME_BIKE_OLD";
+	displayName = "$STR_DZE_VEH_OLDBIKE_NAME";
+	descriptionShort = "$STR_DZE_VEH_OLDBIKE_DESC";
 	vehicleClass = "DZE Vehicles Bicycles";
 
 	class Upgrades {
@@ -33,7 +34,8 @@ class DZE_Veh_OldBike: Old_bike_TK_CIV_EP1 {
 
 class MMT_Civ;
 class DZE_Veh_MountainBike: MMT_Civ {
-	displayName = "$STR_VEH_NAME_BIKE_MOUNTAINBIKE";
+	displayName = "$STR_DZE_VEH_MOUNTAINBIKE_NAME";
+	descriptionShort = "$STR_DZE_VEH_MOUNTAINBIKE_DESC";
 	vehicleClass = "DZE Vehicles Bicycles";
 
 	class Upgrades {
@@ -49,7 +51,7 @@ class DZE_Veh_MountainBike: MMT_Civ {
 };
 
 class DZE_Veh_OldBike_1: DZE_Veh_OldBike {
-	displayName = "$STR_VEH_NAME_BIKE_OLD+";
+	displayName = "$STR_DZE_VEH_OLDBIKE_1_NAME";
 	original = "DZE_Veh_OldBike";
 	maxSpeed = 42;
 	terrainCoef = 2.1;
@@ -60,14 +62,14 @@ class DZE_Veh_OldBike_1: DZE_Veh_OldBike {
 };
 
 class DZE_Veh_OldBike_2: DZE_Veh_OldBike_1 {
-	displayName = "$STR_VEH_NAME_BIKE_OLD++";
+	displayName = "$STR_DZE_VEH_OLDBIKE_2_NAME";
 	armor = 10;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_MountainBike_1: DZE_Veh_MountainBike {
-	displayName = "$STR_VEH_NAME_BIKE_MOUNTAINBIKE+";
+	displayName = "$STR_DZE_VEH_MOUNTAINBIKE_1_NAME";
 	original = "DZE_Veh_MountainBike";
 	maxSpeed = 42;
 	terrainCoef = 2.1;
@@ -78,7 +80,7 @@ class DZE_Veh_MountainBike_1: DZE_Veh_MountainBike {
 };
 
 class DZE_Veh_MountainBike_2: DZE_Veh_MountainBike_1 {
-	displayName = "$STR_VEH_NAME_BIKE_MOUNTAINBIKE++";
+	displayName = "$STR_DZE_VEH_MOUNTAINBIKE_2_NAME";
 	armor = 10;
 
 	class Upgrades {};

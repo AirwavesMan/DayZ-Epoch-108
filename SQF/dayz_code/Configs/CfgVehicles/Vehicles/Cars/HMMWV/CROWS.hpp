@@ -1,6 +1,7 @@
-class DZE_Veh_HMMWV_CROWS_MK19: DZE_HMMWV_Base {
+class DZE_Veh_HMMWV_CROWS_MK19: DZE_Veh_HMMWV_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_MK19";
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_MK19_NAME";
+	descriptionShort = "$STR_DZE_VEH_HMMWV_CROWS_MK19_DESC";
 	model = "\ca\wheeled_e\HMMWV\M998_crows_Mk19";
 	picture = "\CA\wheeled_e\Data\UI\Picture_hmmwv_crows_CA.paa";
 	icon = "\CA\wheeled_e\Data\UI\Icon_hmmwv_crows_CA.paa";
@@ -65,8 +66,8 @@ class DZE_Veh_HMMWV_CROWS_MK19: DZE_HMMWV_Base {
 	};
 };
 
-class DZE_Veh_HMMWV_CROWS_MK19_1: DZE_Veh_HMMWV_CROWS_MK19  {
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_MK19+";
+class DZE_Veh_HMMWV_CROWS_MK19_1: DZE_Veh_HMMWV_CROWS_MK19 {
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_MK19_1_NAME";
 	original = "DZE_Veh_HMMWV_CROWS_MK19";
 	maxSpeed = 115; // base 100
 	turnCoef = 3; // base 2
@@ -78,7 +79,7 @@ class DZE_Veh_HMMWV_CROWS_MK19_1: DZE_Veh_HMMWV_CROWS_MK19  {
 };
 
 class DZE_Veh_HMMWV_CROWS_MK19_2: DZE_Veh_HMMWV_CROWS_MK19_1 {
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_MK19++";
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_MK19_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.015; // base 0.00581
 
@@ -121,7 +122,7 @@ class DZE_Veh_HMMWV_CROWS_MK19_2: DZE_Veh_HMMWV_CROWS_MK19_1 {
 };
 
 class DZE_Veh_HMMWV_CROWS_MK19_3: DZE_Veh_HMMWV_CROWS_MK19_2 {
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_MK19+++";
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_MK19_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -132,13 +133,16 @@ class DZE_Veh_HMMWV_CROWS_MK19_3: DZE_Veh_HMMWV_CROWS_MK19_2 {
 };
 
 class DZE_Veh_HMMWV_CROWS_MK19_4: DZE_Veh_HMMWV_CROWS_MK19_3 {
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_MK19++++";
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_MK19_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
-class DZE_Veh_HMMWV_CROWS_M2: DZE_HMMWV_Base {
+class DZE_Veh_HMMWV_CROWS_M2: DZE_Veh_HMMWV_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_M2";
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_M2_NAME";
+	descriptionShort = "$STR_DZE_VEH_HMMWV_CROWS_M2_DESC";
 	model = "\ca\wheeled_e\HMMWV\M998_crows";
 	picture = "\CA\wheeled_e\Data\UI\Picture_hmmwv_crows_CA.paa";
 	icon = "\CA\wheeled_e\Data\UI\Icon_hmmwv_crows_CA.paa";
@@ -214,8 +218,8 @@ class DZE_Veh_HMMWV_CROWS_M2: DZE_HMMWV_Base {
 	};
 };
 
-class DZE_Veh_HMMWV_CROWS_M2_1: DZE_Veh_HMMWV_CROWS_M2  {
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_M2+";
+class DZE_Veh_HMMWV_CROWS_M2_1: DZE_Veh_HMMWV_CROWS_M2 {
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_M2_1_NAME";
 	original = "DZE_Veh_HMMWV_CROWS_M2";
 	maxSpeed = 115; // base 100
 	turnCoef = 3; // base 2
@@ -227,7 +231,7 @@ class DZE_Veh_HMMWV_CROWS_M2_1: DZE_Veh_HMMWV_CROWS_M2  {
 };
 
 class DZE_Veh_HMMWV_CROWS_M2_2: DZE_Veh_HMMWV_CROWS_M2_1 {
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_M2++";
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_M2_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.015; // base 0.00581
 
@@ -270,7 +274,7 @@ class DZE_Veh_HMMWV_CROWS_M2_2: DZE_Veh_HMMWV_CROWS_M2_1 {
 };
 
 class DZE_Veh_HMMWV_CROWS_M2_3: DZE_Veh_HMMWV_CROWS_M2_2 {
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_M2+++";
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_M2_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -281,6 +285,8 @@ class DZE_Veh_HMMWV_CROWS_M2_3: DZE_Veh_HMMWV_CROWS_M2_2 {
 };
 
 class DZE_Veh_HMMWV_CROWS_M2_4: DZE_Veh_HMMWV_CROWS_M2_3 {
-	displayName = "$STR_VEH_NAME_HMMWV_CROWS_M2++++";
+	displayName = "$STR_DZE_VEH_HMMWV_CROWS_M2_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };

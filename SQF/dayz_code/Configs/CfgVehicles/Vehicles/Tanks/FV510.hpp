@@ -10,7 +10,8 @@ class BAF_FV510_D: Tank {
 };
 class DZE_Veh_FV510_Desert: BAF_FV510_D {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_FV510_DESERT";
+	displayName = "$STR_DZE_VEH_FV510_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_FV510_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -47,7 +48,7 @@ class DZE_Veh_FV510_Desert: BAF_FV510_D {
 };
 
 class DZE_Veh_FV510_Desert_1: DZE_Veh_FV510_Desert {
-	displayName = "$STR_VEH_NAME_FV510_DESERT+";
+	displayName = "$STR_DZE_VEH_FV510_DESERT_1_NAME";
 	original = "DZE_Veh_FV510_Desert";
 	maxSpeed = 105; // base 75
 	turnCoef = 2.0;  // base 1
@@ -58,7 +59,7 @@ class DZE_Veh_FV510_Desert_1: DZE_Veh_FV510_Desert {
 };
 
 class DZE_Veh_FV510_Desert_2: DZE_Veh_FV510_Desert_1 {
-	displayName = "$STR_VEH_NAME_FV510_DESERT++";
+	displayName = "$STR_DZE_VEH_FV510_DESERT_2_NAME";
 	armor = 1090; // base 850
 	damageResistance = 0.01066; // base 0.00547
 
@@ -68,7 +69,7 @@ class DZE_Veh_FV510_Desert_2: DZE_Veh_FV510_Desert_1 {
 };
 
 class DZE_Veh_FV510_Desert_3: DZE_Veh_FV510_Desert_2 {
-	displayName = "$STR_VEH_NAME_FV510_DESERT+++";
+	displayName = "$STR_DZE_VEH_FV510_DESERT_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -79,8 +80,10 @@ class DZE_Veh_FV510_Desert_3: DZE_Veh_FV510_Desert_2 {
 };
 
 class DZE_Veh_FV510_Desert_4: DZE_Veh_FV510_Desert_3 {
-	displayName = "$STR_VEH_NAME_FV510_DESERT++++";
+	displayName = "$STR_DZE_VEH_FV510_DESERT_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BAF_FV510_W: BAF_FV510_D {
@@ -95,7 +98,8 @@ class BAF_FV510_W: BAF_FV510_D {
 };
 class DZE_Veh_FV510_Woodland: BAF_FV510_W {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_FV510_WOODLAND";
+	displayName = "$STR_DZE_VEH_FV510_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_FV510_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -132,7 +136,7 @@ class DZE_Veh_FV510_Woodland: BAF_FV510_W {
 };
 
 class DZE_Veh_FV510_Woodland_1: DZE_Veh_FV510_Woodland {
-	displayName = "$STR_VEH_NAME_FV510_WOODLAND+";
+	displayName = "$STR_DZE_VEH_FV510_WOODLAND_1_NAME";
 	original = "DZE_Veh_FV510_Woodland";
 	maxSpeed = 105; // base 75
 	turnCoef = 2.0;  // base 1
@@ -143,7 +147,7 @@ class DZE_Veh_FV510_Woodland_1: DZE_Veh_FV510_Woodland {
 };
 
 class DZE_Veh_FV510_Woodland_2: DZE_Veh_FV510_Woodland_1 {
-	displayName = "$STR_VEH_NAME_FV510_WOODLAND++";
+	displayName = "$STR_DZE_VEH_FV510_WOODLAND_2_NAME";
 	armor = 1090; // base 850
 	damageResistance = 0.01066; // base 0.00547
 
@@ -153,7 +157,7 @@ class DZE_Veh_FV510_Woodland_2: DZE_Veh_FV510_Woodland_1 {
 };
 
 class DZE_Veh_FV510_Woodland_3: DZE_Veh_FV510_Woodland_2 {
-	displayName = "$STR_VEH_NAME_FV510_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_FV510_WOODLAND_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -164,6 +168,8 @@ class DZE_Veh_FV510_Woodland_3: DZE_Veh_FV510_Woodland_2 {
 };
 
 class DZE_Veh_FV510_Woodland_4: DZE_Veh_FV510_Woodland_3 {
-	displayName = "$STR_VEH_NAME_FV510_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_FV510_WOODLAND_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };

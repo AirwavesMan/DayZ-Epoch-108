@@ -1,6 +1,7 @@
 class M113Ambul_UN_EP1;
 class DZE_Veh_M113_Ambulance_UN: M113Ambul_UN_EP1 {
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_UN";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_UN_NAME";
+	descriptionShort = "$STR_DZE_VEH_M113_AMBULANCE_UN_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -38,7 +39,7 @@ class DZE_Veh_M113_Ambulance_UN: M113Ambul_UN_EP1 {
 };
 
 class DZE_Veh_M113_Ambulance_UN_1: DZE_Veh_M113_Ambulance_UN {
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_UN+";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_UN_1_NAME";
 	original = "DZE_Veh_M113_Ambulance_UN";
 	maxSpeed = 90; // base 66
 	turnCoef = 2.5;  // base 1
@@ -49,7 +50,7 @@ class DZE_Veh_M113_Ambulance_UN_1: DZE_Veh_M113_Ambulance_UN {
 };
 
 class DZE_Veh_M113_Ambulance_UN_2: DZE_Veh_M113_Ambulance_UN_1 {
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_UN++";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_UN_2_NAME";
 	armor = 180; // base 105
 	damageResistance = 0.064; // base 0.03249
 
@@ -59,7 +60,7 @@ class DZE_Veh_M113_Ambulance_UN_2: DZE_Veh_M113_Ambulance_UN_1 {
 };
 
 class DZE_Veh_M113_Ambulance_UN_3: DZE_Veh_M113_Ambulance_UN_2 {
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_UN+++";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_UN_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -70,13 +71,16 @@ class DZE_Veh_M113_Ambulance_UN_3: DZE_Veh_M113_Ambulance_UN_2 {
 };
 
 class DZE_Veh_M113_Ambulance_UN_4: DZE_Veh_M113_Ambulance_UN_3 {
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_UN++++";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_UN_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class DZE_Veh_M113_Ambulance_TK: DZE_Veh_M113_Ambulance_UN {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_TK";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_M113_AMBULANCE_TK_DESC";
 	hiddenSelectionsTextures[] = {"\ca\Tracked_E\M113\Data\m113a3_01_TK_co.paa"};
 
 	class Upgrades {
@@ -87,7 +91,7 @@ class DZE_Veh_M113_Ambulance_TK: DZE_Veh_M113_Ambulance_UN {
 };
 
 class DZE_Veh_M113_Ambulance_TK_1: DZE_Veh_M113_Ambulance_TK {
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_TK+";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_TK_1_NAME";
 	original = "DZE_Veh_M113_Ambulance_TK";
 	maxSpeed = 90; // base 66
 	turnCoef = 2.5;  // base 1
@@ -98,7 +102,7 @@ class DZE_Veh_M113_Ambulance_TK_1: DZE_Veh_M113_Ambulance_TK {
 };
 
 class DZE_Veh_M113_Ambulance_TK_2: DZE_Veh_M113_Ambulance_TK_1 {
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_TK++";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_TK_2_NAME";
 	armor = 180; // base 105
 	damageResistance = 0.064; // base 0.03249
 
@@ -108,7 +112,7 @@ class DZE_Veh_M113_Ambulance_TK_2: DZE_Veh_M113_Ambulance_TK_1 {
 };
 
 class DZE_Veh_M113_Ambulance_TK_3: DZE_Veh_M113_Ambulance_TK_2 {
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_TK+++";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_TK_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -119,8 +123,10 @@ class DZE_Veh_M113_Ambulance_TK_3: DZE_Veh_M113_Ambulance_TK_2 {
 };
 
 class DZE_Veh_M113_Ambulance_TK_4: DZE_Veh_M113_Ambulance_TK_3 {
-	displayName = "$STR_VEH_NAME_M113_AMBULANCE_TK++++";
+	displayName = "$STR_DZE_VEH_M113_AMBULANCE_TK_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class M113_Base: Tank {
@@ -133,7 +139,8 @@ class M113_UN_EP1: M113_Base {
 	};
 };
 class DZE_Veh_M113_UN: M113_UN_EP1 {
-	displayName = "$STR_VEH_NAME_M113_UN";
+	displayName = "$STR_DZE_VEH_M113_UN_NAME";
+	descriptionShort = "$STR_DZE_VEH_M113_UN_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -173,7 +180,7 @@ class DZE_Veh_M113_UN: M113_UN_EP1 {
 };
 
 class DZE_Veh_M113_UN_1: DZE_Veh_M113_UN {
-	displayName = "$STR_VEH_NAME_M113_UN+";
+	displayName = "$STR_DZE_VEH_M113_UN_1_NAME";
 	original = "DZE_Veh_M113_UN";
 	maxSpeed = 90; // base 66
 	turnCoef = 2.5;  // base 1
@@ -184,7 +191,7 @@ class DZE_Veh_M113_UN_1: DZE_Veh_M113_UN {
 };
 
 class DZE_Veh_M113_UN_2: DZE_Veh_M113_UN_1 {
-	displayName = "$STR_VEH_NAME_M113_UN++";
+	displayName = "$STR_DZE_VEH_M113_UN_2_NAME";
 	armor = 180; // base 105
 	damageResistance = 0.064; // base 0.03249
 
@@ -194,7 +201,7 @@ class DZE_Veh_M113_UN_2: DZE_Veh_M113_UN_1 {
 };
 
 class DZE_Veh_M113_UN_3: DZE_Veh_M113_UN_2 {
-	displayName = "$STR_VEH_NAME_M113_UN+++";
+	displayName = "$STR_DZE_VEH_M113_UN_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -205,13 +212,16 @@ class DZE_Veh_M113_UN_3: DZE_Veh_M113_UN_2 {
 };
 
 class DZE_Veh_M113_UN_4: DZE_Veh_M113_UN_3 {
-	displayName = "$STR_VEH_NAME_M113_UN++++";
+	displayName = "$STR_DZE_VEH_M113_UN_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class DZE_Veh_M113_TK: DZE_Veh_M113_UN {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M113_TK";
+	displayName = "$STR_DZE_VEH_M113_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_M113_TK_DESC";
 	hiddenSelectionsTextures[] = {"\ca\Tracked_E\M113\Data\m113a3_01_TK_co.paa"};
 
 	class Upgrades {
@@ -228,7 +238,7 @@ class DZE_Veh_M113_TK: DZE_Veh_M113_UN {
 };
 
 class DZE_Veh_M113_TK_1: DZE_Veh_M113_TK {
-	displayName = "$STR_VEH_NAME_M113_TK+";
+	displayName = "$STR_DZE_VEH_M113_TK_1_NAME";
 	original = "DZE_Veh_M113_TK";
 	maxSpeed = 90; // base 66
 	turnCoef = 2.5;  // base 1
@@ -239,7 +249,7 @@ class DZE_Veh_M113_TK_1: DZE_Veh_M113_TK {
 };
 
 class DZE_Veh_M113_TK_2: DZE_Veh_M113_TK_1 {
-	displayName = "$STR_VEH_NAME_M113_TK++";
+	displayName = "$STR_DZE_VEH_M113_TK_2_NAME";
 	armor = 180; // base 105
 	damageResistance = 0.064; // base 0.03249
 
@@ -249,7 +259,7 @@ class DZE_Veh_M113_TK_2: DZE_Veh_M113_TK_1 {
 };
 
 class DZE_Veh_M113_TK_3: DZE_Veh_M113_TK_2 {
-	displayName = "$STR_VEH_NAME_M113_TK+++";
+	displayName = "$STR_DZE_VEH_M113_TK_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -260,6 +270,8 @@ class DZE_Veh_M113_TK_3: DZE_Veh_M113_TK_2 {
 };
 
 class DZE_Veh_M113_TK_4: DZE_Veh_M113_TK_3 {
-	displayName = "$STR_VEH_NAME_M113_TK++++";
+	displayName = "$STR_DZE_VEH_M113_TK_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };

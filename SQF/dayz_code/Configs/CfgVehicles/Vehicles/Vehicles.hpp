@@ -19,10 +19,8 @@ class LandVehicle: Land {
 	class ViewPilot;
 	class AnimationSources;
 	class EventHandlers;
-	class Reflectors
-	{
-		class Left
-		{
+	class Reflectors {
+		class Left {
 			angle = 120;
 			color[] = {0.9,0.8,0.8,1};
 			ambient[] = {0.1,0.1,0.1,1};
@@ -33,8 +31,7 @@ class LandVehicle: Land {
 			size = 0.5;
 			brightness = 0.5;
 		};
-		class Right
-		{
+		class Right {
 			angle = 120;
 			color[] = {0.9,0.8,0.8,1};
 			ambient[] = {0.1,0.1,0.1,1};

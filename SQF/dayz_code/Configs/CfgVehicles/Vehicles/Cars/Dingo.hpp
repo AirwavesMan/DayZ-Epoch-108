@@ -1,4 +1,4 @@
-class DZE_Dingo_Base: Car {
+class DZE_Veh_Dingo_Base: Car {
 	scope = 0;
 	displayName = "$STR_ACR_DN_DINGO_MG";
 	model = "\CA\Wheeled_ACR\Dingo\AMT_Dingo2a2_MG";
@@ -284,9 +284,10 @@ class DZE_Dingo_Base: Car {
 	};
 };
 
-class DZE_Veh_Dingo_M240_Woodland: DZE_Dingo_Base {
+class DZE_Veh_Dingo_M240_Woodland: DZE_Veh_Dingo_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_DINGO_M240_WOODLAND";
+	displayName = "$STR_DZE_VEH_DINGO_M240_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_DINGO_M240_WOODLAND_DESC";
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
@@ -314,7 +315,7 @@ class DZE_Veh_Dingo_M240_Woodland: DZE_Dingo_Base {
 };
 
 class DZE_Veh_Dingo_M240_Woodland_1: DZE_Veh_Dingo_M240_Woodland {
-	displayName = "$STR_VEH_NAME_DINGO_M240_WOODLAND+";
+	displayName = "$STR_DZE_VEH_DINGO_M240_WOODLAND_1_NAME";
 	original = "DZE_Veh_Dingo_M240_Woodland";
 	maxSpeed = 115; // base 100
 	turnCoef = 5;  // base 4
@@ -326,7 +327,7 @@ class DZE_Veh_Dingo_M240_Woodland_1: DZE_Veh_Dingo_M240_Woodland {
 };
 
 class DZE_Veh_Dingo_M240_Woodland_2: DZE_Veh_Dingo_M240_Woodland_1 {
-	displayName = "$STR_VEH_NAME_DINGO_M240_WOODLAND++";
+	displayName = "$STR_DZE_VEH_DINGO_M240_WOODLAND_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.013; // base 0.00562
 
@@ -336,7 +337,7 @@ class DZE_Veh_Dingo_M240_Woodland_2: DZE_Veh_Dingo_M240_Woodland_1 {
 };
 
 class DZE_Veh_Dingo_M240_Woodland_3: DZE_Veh_Dingo_M240_Woodland_2 {
-	displayName = "$STR_VEH_NAME_DINGO_M240_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_DINGO_M240_WOODLAND_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 12;
@@ -347,12 +348,15 @@ class DZE_Veh_Dingo_M240_Woodland_3: DZE_Veh_Dingo_M240_Woodland_2 {
 };
 
 class DZE_Veh_Dingo_M240_Woodland_4: DZE_Veh_Dingo_M240_Woodland_3 {
-	displayName = "$STR_VEH_NAME_DINGO_M240_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_DINGO_M240_WOODLAND_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Dingo_M240_Desert: DZE_Veh_Dingo_M240_Woodland {
-	displayName = "$STR_VEH_NAME_DINGO_M240_DESERT";
+	displayName = "$STR_DZE_VEH_DINGO_M240_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_DINGO_M240_DESERT_DESC";
 	HiddenSelectionsTextures[] = {"\ca\wheeled_acr\dingo\data\ACR_karosse_des_co","\ca\wheeled_acr\dingo\data\ACR_DES_a_teile_co","\ca\wheeled_acr\dingo\data\FLW100_DES_co","\ca\wheeled_acr\dingo\data\FLW200_DES_co"};
 
 	class Upgrades {
@@ -367,7 +371,7 @@ class DZE_Veh_Dingo_M240_Desert: DZE_Veh_Dingo_M240_Woodland {
 };
 
 class DZE_Veh_Dingo_M240_Desert_1: DZE_Veh_Dingo_M240_Desert {
-	displayName = "$STR_VEH_NAME_DINGO_M240_DESERT+";
+	displayName = "$STR_DZE_VEH_DINGO_M240_DESERT_1_NAME";
 	original = "DZE_Veh_Dingo_M240_Desert";
 	maxSpeed = 115; // base 100
 	turnCoef = 5;  // base 4
@@ -379,7 +383,7 @@ class DZE_Veh_Dingo_M240_Desert_1: DZE_Veh_Dingo_M240_Desert {
 };
 
 class DZE_Veh_Dingo_M240_Desert_2: DZE_Veh_Dingo_M240_Desert_1 {
-	displayName = "$STR_VEH_NAME_DINGO_M240_DESERT++";
+	displayName = "$STR_DZE_VEH_DINGO_M240_DESERT_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.013; // base 0.00562
 
@@ -389,7 +393,7 @@ class DZE_Veh_Dingo_M240_Desert_2: DZE_Veh_Dingo_M240_Desert_1 {
 };
 
 class DZE_Veh_Dingo_M240_Desert_3: DZE_Veh_Dingo_M240_Desert_2 {
-	displayName = "$STR_VEH_NAME_DINGO_M240_DESERT+++";
+	displayName = "$STR_DZE_VEH_DINGO_M240_DESERT_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 12;
@@ -400,13 +404,16 @@ class DZE_Veh_Dingo_M240_Desert_3: DZE_Veh_Dingo_M240_Desert_2 {
 };
 
 class DZE_Veh_Dingo_M240_Desert_4: DZE_Veh_Dingo_M240_Desert_3 {
-	displayName = "$STR_VEH_NAME_DINGO_M240_DESERT++++";
+	displayName = "$STR_DZE_VEH_DINGO_M240_DESERT_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Dingo_MK19_Woodland: DZE_Dingo_Base {
+class DZE_Veh_Dingo_MK19_Woodland: DZE_Veh_Dingo_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_DINGO_MK19_WOODLAND";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_DINGO_MK19_WOODLAND_DESC";
 	model = "\CA\Wheeled_ACR\Dingo\AMT_Dingo2a2";
 	Picture = "\Ca\Wheeled_ACR\Data\UI\Picture_Dingo2_CA.paa";
 
@@ -464,7 +471,7 @@ class DZE_Veh_Dingo_MK19_Woodland: DZE_Dingo_Base {
 };
 
 class DZE_Veh_Dingo_MK19_Woodland_1: DZE_Veh_Dingo_MK19_Woodland {
-	displayName = "$STR_VEH_NAME_DINGO_MK19_WOODLAND+";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_WOODLAND_1_NAME";
 	original = "DZE_Veh_Dingo_MK19_Woodland";
 	maxSpeed = 115; // base 100
 	turnCoef = 5;  // base 4
@@ -476,7 +483,7 @@ class DZE_Veh_Dingo_MK19_Woodland_1: DZE_Veh_Dingo_MK19_Woodland {
 };
 
 class DZE_Veh_Dingo_MK19_Woodland_2: DZE_Veh_Dingo_MK19_Woodland_1 {
-	displayName = "$STR_VEH_NAME_DINGO_MK19_WOODLAND++";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_WOODLAND_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.013; // base 0.00562
 
@@ -486,7 +493,7 @@ class DZE_Veh_Dingo_MK19_Woodland_2: DZE_Veh_Dingo_MK19_Woodland_1 {
 };
 
 class DZE_Veh_Dingo_MK19_Woodland_3: DZE_Veh_Dingo_MK19_Woodland_2 {
-	displayName = "$STR_VEH_NAME_DINGO_MK19_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_WOODLAND_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 12;
@@ -497,12 +504,15 @@ class DZE_Veh_Dingo_MK19_Woodland_3: DZE_Veh_Dingo_MK19_Woodland_2 {
 };
 
 class DZE_Veh_Dingo_MK19_Woodland_4: DZE_Veh_Dingo_MK19_Woodland_3 {
-	displayName = "$STR_VEH_NAME_DINGO_MK19_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_WOODLAND_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Dingo_MK19_Desert: DZE_Veh_Dingo_MK19_Woodland {
-	displayname = "$STR_VEH_NAME_DINGO_MK19_DESERT";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_DINGO_MK19_DESERT_DESC";
 	HiddenSelectionsTextures[] = {"\ca\wheeled_acr\dingo\data\ACR_karosse_des_co","\ca\wheeled_acr\dingo\data\ACR_DES_a_teile_co","\ca\wheeled_acr\dingo\data\FLW100_DES_co","\ca\wheeled_acr\dingo\data\FLW200_DES_co"};
 
 	class Upgrades {
@@ -517,7 +527,7 @@ class DZE_Veh_Dingo_MK19_Desert: DZE_Veh_Dingo_MK19_Woodland {
 };
 
 class DZE_Veh_Dingo_MK19_Desert_1: DZE_Veh_Dingo_MK19_Desert {
-	displayName = "$STR_VEH_NAME_DINGO_MK19_DESERT+";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_DESERT_1_NAME";
 	original = "DZE_Veh_Dingo_MK19_Desert";
 	maxSpeed = 115; // base 100
 	turnCoef = 5;  // base 4
@@ -529,7 +539,7 @@ class DZE_Veh_Dingo_MK19_Desert_1: DZE_Veh_Dingo_MK19_Desert {
 };
 
 class DZE_Veh_Dingo_MK19_Desert_2: DZE_Veh_Dingo_MK19_Desert_1 {
-	displayName = "$STR_VEH_NAME_DINGO_MK19_DESERT++";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_DESERT_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.013; // base 0.00562
 
@@ -539,7 +549,7 @@ class DZE_Veh_Dingo_MK19_Desert_2: DZE_Veh_Dingo_MK19_Desert_1 {
 };
 
 class DZE_Veh_Dingo_MK19_Desert_3: DZE_Veh_Dingo_MK19_Desert_2 {
-	displayName = "$STR_VEH_NAME_DINGO_MK19_DESERT+++";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_DESERT_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 12;
@@ -550,6 +560,8 @@ class DZE_Veh_Dingo_MK19_Desert_3: DZE_Veh_Dingo_MK19_Desert_2 {
 };
 
 class DZE_Veh_Dingo_MK19_Desert_4: DZE_Veh_Dingo_MK19_Desert_3 {
-	displayName = "$STR_VEH_NAME_DINGO_MK19_DESERT++++";
+	displayName = "$STR_DZE_VEH_DINGO_MK19_DESERT_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };

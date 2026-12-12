@@ -1,6 +1,7 @@
 class hilux1_civil_1_open;
 class DZE_Veh_Hilux_Tan: hilux1_civil_1_open {
-	displayName = "$STR_VEH_NAME_PICKUP_TAN";
+	displayName = "$STR_DZE_VEH_HILUX_TAN_NAME";
+	descriptionShort = "$STR_DZE_VEH_HILUX_TAN_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	terrainCoef = 2.5;
 
@@ -18,7 +19,7 @@ class DZE_Veh_Hilux_Tan: hilux1_civil_1_open {
 };
 
 class DZE_Veh_Hilux_Tan_1: DZE_Veh_Hilux_Tan {
-	displayName = "$STR_VEH_NAME_PICKUP_TAN+";
+	displayName = "$STR_DZE_VEH_HILUX_TAN_1_NAME";
 	original = "DZE_Veh_Hilux_Tan";
 	maxSpeed = 150; // max engine limit 125-130
 	terrainCoef = 1.8;
@@ -42,7 +43,7 @@ class DZE_Veh_Hilux_Tan_1: DZE_Veh_Hilux_Tan {
 };
 
 class DZE_Veh_Hilux_Tan_2: DZE_Veh_Hilux_Tan_1 {
-	displayName = "$STR_VEH_NAME_PICKUP_TAN++";
+	displayName = "$STR_DZE_VEH_HILUX_TAN_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -85,7 +86,7 @@ class DZE_Veh_Hilux_Tan_2: DZE_Veh_Hilux_Tan_1 {
 };
 
 class DZE_Veh_Hilux_Tan_3: DZE_Veh_Hilux_Tan_2 {
-	displayName = "$STR_VEH_NAME_PICKUP_TAN+++";
+	displayName = "$STR_DZE_VEH_HILUX_TAN_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -97,7 +98,7 @@ class DZE_Veh_Hilux_Tan_3: DZE_Veh_Hilux_Tan_2 {
 };
 
 class DZE_Veh_Hilux_Tan_4: DZE_Veh_Hilux_Tan_3 {
-	displayName = "$STR_VEH_NAME_PICKUP_TAN++++";
+	displayName = "$STR_DZE_VEH_HILUX_TAN_4_NAME";
 	fuelCapacity = 210; // car 100
 
 	class Upgrades {
@@ -107,7 +108,8 @@ class DZE_Veh_Hilux_Tan_4: DZE_Veh_Hilux_Tan_3 {
 
 class hilux1_civil_2_covered;
 class DZE_Veh_Hilux_Covered_Red: hilux1_civil_2_covered {
-	displayName = "$STR_VEH_NAME_PICKUP_COVERED_RED";
+	displayName = "$STR_DZE_VEH_HILUX_COVERED_RED_NAME";
+	descriptionShort = "$STR_DZE_VEH_HILUX_COVERED_RED_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	terrainCoef = 2.5;
 
@@ -125,7 +127,7 @@ class DZE_Veh_Hilux_Covered_Red: hilux1_civil_2_covered {
 };
 
 class DZE_Veh_Hilux_Covered_Red_1: DZE_Veh_Hilux_Covered_Red {
-	displayName = "$STR_VEH_NAME_PICKUP_COVERED_RED+";
+	displayName = "$STR_DZE_VEH_HILUX_COVERED_RED_1_NAME";
 	original = "DZE_Veh_Hilux_Covered_Red";
 	maxSpeed = 150; // car 100
 	terrainCoef = 1.8;
@@ -149,7 +151,7 @@ class DZE_Veh_Hilux_Covered_Red_1: DZE_Veh_Hilux_Covered_Red {
 };
 
 class DZE_Veh_Hilux_Covered_Red_2: DZE_Veh_Hilux_Covered_Red_1 {
-	displayName = "$STR_VEH_NAME_PICKUP_COVERED_RED++";
+	displayName = "$STR_DZE_VEH_HILUX_COVERED_RED_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -192,7 +194,7 @@ class DZE_Veh_Hilux_Covered_Red_2: DZE_Veh_Hilux_Covered_Red_1 {
 };
 
 class DZE_Veh_Hilux_Covered_Red_3: DZE_Veh_Hilux_Covered_Red_2 {
-	displayName = "$STR_VEH_NAME_PICKUP_COVERED_RED+++";
+	displayName = "$STR_DZE_VEH_HILUX_COVERED_RED_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -204,7 +206,7 @@ class DZE_Veh_Hilux_Covered_Red_3: DZE_Veh_Hilux_Covered_Red_2 {
 };
 
 class DZE_Veh_Hilux_Covered_Red_4: DZE_Veh_Hilux_Covered_Red_3 {
-	displayName = "$STR_VEH_NAME_PICKUP_COVERED_RED++++";
+	displayName = "$STR_DZE_VEH_HILUX_COVERED_RED_4_NAME";
 	fuelCapacity = 210; // car 100
 
 	class Upgrades {
@@ -214,7 +216,8 @@ class DZE_Veh_Hilux_Covered_Red_4: DZE_Veh_Hilux_Covered_Red_3 {
 
 class hilux1_civil_3_open;
 class DZE_Veh_Hilux_White: hilux1_civil_3_open {
-	displayName = "$STR_VEH_NAME_PICKUP_WHITE";
+	displayName = "$STR_DZE_VEH_HILUX_WHITE_NAME";
+	descriptionShort = "$STR_DZE_VEH_HILUX_WHITE_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	terrainCoef = 2.5;
 
@@ -232,7 +235,7 @@ class DZE_Veh_Hilux_White: hilux1_civil_3_open {
 };
 
 class DZE_Veh_Hilux_White_1: DZE_Veh_Hilux_White {
-	displayName = "$STR_VEH_NAME_PICKUP_WHITE+";
+	displayName = "$STR_DZE_VEH_HILUX_WHITE_1_NAME";
 	original = "DZE_Veh_Hilux_White";
 	maxSpeed = 150; // car 100
 	terrainCoef = 1.8;
@@ -256,7 +259,7 @@ class DZE_Veh_Hilux_White_1: DZE_Veh_Hilux_White {
 };
 
 class DZE_Veh_Hilux_White_2: DZE_Veh_Hilux_White_1 {
-	displayName = "$STR_VEH_NAME_PICKUP_WHITE++";
+	displayName = "$STR_DZE_VEH_HILUX_WHITE_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -299,7 +302,7 @@ class DZE_Veh_Hilux_White_2: DZE_Veh_Hilux_White_1 {
 };
 
 class DZE_Veh_Hilux_White_3: DZE_Veh_Hilux_White_2 {
-	displayName = "$STR_VEH_NAME_PICKUP_WHITE+++";
+	displayName = "$STR_DZE_VEH_HILUX_WHITE_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -311,7 +314,7 @@ class DZE_Veh_Hilux_White_3: DZE_Veh_Hilux_White_2 {
 };
 
 class DZE_Veh_Hilux_White_4: DZE_Veh_Hilux_White_3 {
-	displayName = "$STR_VEH_NAME_PICKUP_WHITE++++";
+	displayName = "$STR_DZE_VEH_HILUX_WHITE_4_NAME";
 	fuelCapacity = 210; // car 100
 
 	class Upgrades {

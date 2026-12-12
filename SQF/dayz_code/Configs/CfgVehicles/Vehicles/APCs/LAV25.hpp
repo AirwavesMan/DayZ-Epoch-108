@@ -15,7 +15,8 @@ class LAV25: LAV25_Base {
 };
 class DZE_Veh_LAV25: LAV25 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_LAV25";
+	displayName = "$STR_DZE_VEH_LAV25_NAME";
+	descriptionShort = "$STR_DZE_VEH_LAV25_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 
 
@@ -55,7 +56,7 @@ class DZE_Veh_LAV25: LAV25 {
 };
 
 class DZE_Veh_LAV25_1: DZE_Veh_LAV25 {
-	displayName = "$STR_VEH_NAME_LAV25+";
+	displayName = "$STR_DZE_VEH_LAV25_1_NAME";
 	original = "DZE_Veh_LAV25";
 	maxspeed = 120; // base 100
 	terrainCoef = 0.5; // base 1.5
@@ -67,7 +68,7 @@ class DZE_Veh_LAV25_1: DZE_Veh_LAV25 {
 };
 
 class DZE_Veh_LAV25_2: DZE_Veh_LAV25_1 {
-	displayName = "$STR_VEH_NAME_LAV25++";
+	displayName = "$STR_DZE_VEH_LAV25_2_NAME";
 	armor = 220; // base 150
 	damageResistance = 0.048; // base 0.02432
 
@@ -77,7 +78,7 @@ class DZE_Veh_LAV25_2: DZE_Veh_LAV25_1 {
 };
 
 class DZE_Veh_LAV25_3: DZE_Veh_LAV25_2 {
-	displayName = "$STR_VEH_NAME_LAV25+++";
+	displayName = "$STR_DZE_VEH_LAV25_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportmaxbackpacks = 12;
@@ -88,8 +89,10 @@ class DZE_Veh_LAV25_3: DZE_Veh_LAV25_2 {
 };
 
 class DZE_Veh_LAV25_4: DZE_Veh_LAV25_3 {
-	displayName = "$STR_VEH_NAME_LAV25++++";
+	displayName = "$STR_DZE_VEH_LAV25_4_NAME";
 	fuelCapacity = 550; // base 300
+
+	class Upgrades {};
 };
 
 class LAV25_HQ: LAV25_Base {
@@ -100,7 +103,8 @@ class LAV25_HQ: LAV25_Base {
 };
 class DZE_Veh_LAV25_HQ: LAV25_HQ {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_LAV25_HQ";
+	displayName = "$STR_DZE_VEH_LAV25_HQ_NAME";
+	descriptionShort = "$STR_DZE_VEH_LAV25_HQ_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 
 
@@ -144,7 +148,7 @@ class DZE_Veh_LAV25_HQ: LAV25_HQ {
 };
 
 class DZE_Veh_LAV25_HQ_1: DZE_Veh_LAV25_HQ {
-	displayName = "$STR_VEH_NAME_LAV25_HQ+";
+	displayName = "$STR_DZE_VEH_LAV25_HQ_1_NAME";
 	original = "DZE_Veh_LAV25_HQ";
 	maxspeed = 120; // base 100
 	terrainCoef = 0.5; // base 1.5
@@ -156,7 +160,7 @@ class DZE_Veh_LAV25_HQ_1: DZE_Veh_LAV25_HQ {
 };
 
 class DZE_Veh_LAV25_HQ_2: DZE_Veh_LAV25_HQ_1 {
-	displayName = "$STR_VEH_NAME_LAV25_HQ++";
+	displayName = "$STR_DZE_VEH_LAV25_HQ_2_NAME";
 	armor = 220; // base 150
 	damageResistance = 0.048; // base 0.02432
 
@@ -166,7 +170,7 @@ class DZE_Veh_LAV25_HQ_2: DZE_Veh_LAV25_HQ_1 {
 };
 
 class DZE_Veh_LAV25_HQ_3: DZE_Veh_LAV25_HQ_2 {
-	displayName = "$STR_VEH_NAME_LAV25_HQ+++";
+	displayName = "$STR_DZE_VEH_LAV25_HQ_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportmaxbackpacks = 12;
@@ -177,6 +181,8 @@ class DZE_Veh_LAV25_HQ_3: DZE_Veh_LAV25_HQ_2 {
 };
 
 class DZE_Veh_LAV25_HQ_4: DZE_Veh_LAV25_HQ_3 {
-	displayName = "$STR_VEH_NAME_LAV25_HQ++++";
+	displayName = "$STR_DZE_VEH_LAV25_HQ_4_NAME";
 	fuelCapacity = 550; // base 300
+
+	class Upgrades {};
 };

@@ -9,7 +9,8 @@ class RHIB: Boat {
 	};
 };
 class DZE_Veh_RHIB_M2: RHIB {
-	displayName = "$STR_VEH_NAME_RHIB_M2";
+	displayName = "$STR_DZE_VEH_RHIB_M2_NAME";
+	descriptionShort = "$STR_DZE_VEH_RHIB_M2_DESC";
 	vehicleClass = "DZE Vehicles Boats";
 
 	class AnimationSources: AnimationSources {
@@ -53,7 +54,8 @@ class RHIB2Turret: RHIB {
 	};
 };
 class DZE_Veh_RHIB_MK19: RHIB2Turret {
-	displayName = "$STR_VEH_NAME_RHIB_MK19";
+	displayName = "$STR_DZE_VEH_RHIB_MK19_NAME";
+	descriptionShort = "$STR_DZE_VEH_RHIB_MK19_DESC";
 	vehicleClass = "DZE Vehicles Boats";
 
 	class AnimationSources: AnimationSources {
@@ -94,7 +96,7 @@ class DZE_Veh_RHIB_MK19: RHIB2Turret {
 };
 
 class DZE_Veh_RHIB_M2_1: DZE_Veh_RHIB_M2 {
-	displayName = "$STR_VEH_NAME_RHIB_M2+";
+	displayName = "$STR_DZE_VEH_RHIB_M2_1_NAME";
 	original = "DZE_Veh_RHIB_M2";
 	armor = 60;
 
@@ -104,7 +106,7 @@ class DZE_Veh_RHIB_M2_1: DZE_Veh_RHIB_M2 {
 };
 
 class DZE_Veh_RHIB_M2_2: DZE_Veh_RHIB_M2_1 {
-	displayName = "$STR_VEH_NAME_RHIB_M2++";
+	displayName = "$STR_DZE_VEH_RHIB_M2_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 4;
@@ -115,14 +117,14 @@ class DZE_Veh_RHIB_M2_2: DZE_Veh_RHIB_M2_1 {
 };
 
 class DZE_Veh_RHIB_M2_3: DZE_Veh_RHIB_M2_2 {
-	displayName = "$STR_VEH_NAME_RHIB_M2+++";
+	displayName = "$STR_DZE_VEH_RHIB_M2_3_NAME";
 	fuelCapacity = 200;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_RHIB_MK19_1: DZE_Veh_RHIB_MK19 {
-	displayName = "$STR_VEH_NAME_RHIB_MK19+";
+	displayName = "$STR_DZE_VEH_RHIB_MK19_1_NAME";
 	original = "DZE_Veh_RHIB_MK19";
 	armor = 60;
 
@@ -132,7 +134,7 @@ class DZE_Veh_RHIB_MK19_1: DZE_Veh_RHIB_MK19 {
 };
 
 class DZE_Veh_RHIB_MK19_2: DZE_Veh_RHIB_MK19_1 {
-	displayName = "$STR_VEH_NAME_RHIB_MK19++";
+	displayName = "$STR_DZE_VEH_RHIB_MK19_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 4;
@@ -143,7 +145,7 @@ class DZE_Veh_RHIB_MK19_2: DZE_Veh_RHIB_MK19_1 {
 };
 
 class DZE_Veh_RHIB_MK19_3: DZE_Veh_RHIB_MK19_2 {
-	displayName = "$STR_VEH_NAME_RHIB_MK19+++";
+	displayName = "$STR_DZE_VEH_RHIB_MK19_3_NAME";
 	fuelCapacity = 200;
 
 	class Upgrades {};

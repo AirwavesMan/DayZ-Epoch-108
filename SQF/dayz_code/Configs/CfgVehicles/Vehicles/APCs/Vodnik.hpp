@@ -6,7 +6,8 @@ class GAZ_Vodnik_HMG: Wheeled_APC {
 };
 class DZE_Veh_Vodnik_HMG: GAZ_Vodnik_HMG {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_VODNIK_BPPU";
+	displayName = "$STR_DZE_VEH_VODNIK_HMG_NAME";
+	descriptionShort = "$STR_DZE_VEH_VODNIK_HMG_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 	DZE_MACRO_VEHICLE_CANSEE_ARMORED
 
@@ -39,7 +40,7 @@ class DZE_Veh_Vodnik_HMG: GAZ_Vodnik_HMG {
 };
 
 class DZE_Veh_Vodnik_HMG_1: DZE_Veh_Vodnik_HMG {
-	displayName = "$STR_VEH_NAME_VODNIK_BPPU+";
+	displayName = "$STR_DZE_VEH_VODNIK_HMG_1_NAME";
 	original = "DZE_Veh_Vodnik_HMG";
 	maxSpeed = 115; // base 100
 	turnCoef = 7; // base 5
@@ -51,7 +52,7 @@ class DZE_Veh_Vodnik_HMG_1: DZE_Veh_Vodnik_HMG {
 };
 
 class DZE_Veh_Vodnik_HMG_2: DZE_Veh_Vodnik_HMG_1 {
-	displayName = "$STR_VEH_NAME_VODNIK_BPPU++";
+	displayName = "$STR_DZE_VEH_VODNIK_HMG_2_NAME";
 	armor = 120; // base 100
 	damageResistance = 0.06; // base 0.02972
 
@@ -61,7 +62,7 @@ class DZE_Veh_Vodnik_HMG_2: DZE_Veh_Vodnik_HMG_1 {
 };
 
 class DZE_Veh_Vodnik_HMG_3: DZE_Veh_Vodnik_HMG_2 {
-	displayName = "$STR_VEH_NAME_VODNIK_BPPU+++";
+	displayName = "$STR_DZE_VEH_VODNIK_HMG_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -72,8 +73,10 @@ class DZE_Veh_Vodnik_HMG_3: DZE_Veh_Vodnik_HMG_2 {
 };
 
 class DZE_Veh_Vodnik_HMG_4: DZE_Veh_Vodnik_HMG_3 {
-	displayName = "$STR_VEH_NAME_VODNIK_BPPU++++";
+	displayName = "$STR_DZE_VEH_VODNIK_HMG_4_NAME";
 	fuelCapacity = 340; // base 220
+
+	class Upgrades {};
 };
 
 class GAZ_Vodnik: GAZ_Vodnik_HMG {
@@ -85,7 +88,8 @@ class GAZ_Vodnik: GAZ_Vodnik_HMG {
 };
 class DZE_Veh_Vodnik_MG: GAZ_Vodnik {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_VODNIK_PKT";
+	displayName = "$STR_DZE_VEH_VODNIK_MG_NAME";
+	descriptionShort = "$STR_DZE_VEH_VODNIK_MG_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 	DZE_MACRO_VEHICLE_CANSEE_ARMORED
 
@@ -147,7 +151,7 @@ class DZE_Veh_Vodnik_MG: GAZ_Vodnik {
 };
 
 class DZE_Veh_Vodnik_MG_1: DZE_Veh_Vodnik_MG {
-	displayName = "$STR_VEH_NAME_VODNIK_PKT+";
+	displayName = "$STR_DZE_VEH_VODNIK_MG_1_NAME";
 	original = "DZE_Veh_Vodnik_MG";
 	maxSpeed = 115; // base 100
 	turnCoef = 7; // base 5
@@ -159,7 +163,7 @@ class DZE_Veh_Vodnik_MG_1: DZE_Veh_Vodnik_MG {
 };
 
 class DZE_Veh_Vodnik_MG_2: DZE_Veh_Vodnik_MG_1 {
-	displayName = "$STR_VEH_NAME_VODNIK_PKT++";
+	displayName = "$STR_DZE_VEH_VODNIK_MG_2_NAME";
 	armor = 105; // base 85
 	damageResistance = 0.065; // base 0.032
 
@@ -169,7 +173,7 @@ class DZE_Veh_Vodnik_MG_2: DZE_Veh_Vodnik_MG_1 {
 };
 
 class DZE_Veh_Vodnik_MG_3: DZE_Veh_Vodnik_MG_2 {
-	displayName = "$STR_VEH_NAME_VODNIK_PKT+++";
+	displayName = "$STR_DZE_VEH_VODNIK_MG_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -180,14 +184,17 @@ class DZE_Veh_Vodnik_MG_3: DZE_Veh_Vodnik_MG_2 {
 };
 
 class DZE_Veh_Vodnik_MG_4: DZE_Veh_Vodnik_MG_3 {
-	displayName = "$STR_VEH_NAME_VODNIK_PKT++++";
+	displayName = "$STR_DZE_VEH_VODNIK_MG_4_NAME";
 	fuelCapacity = 340; // base 220
+
+	class Upgrades {};
 };
 
 class GAZ_Vodnik_MedEvac;
 class DZE_Veh_Vodnik_MedEvac: GAZ_Vodnik_MedEvac {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_VODNIK_MEDEVAC";
+	displayName = "$STR_DZE_VEH_VODNIK_MEDEVAC_NAME";
+	descriptionShort = "$STR_DZE_VEH_VODNIK_MEDEVAC_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 	crewVulnerable = 1;
 
@@ -305,7 +312,7 @@ class DZE_Veh_Vodnik_MedEvac: GAZ_Vodnik_MedEvac {
 };
 
 class DZE_Veh_Vodnik_MedEvac_1: DZE_Veh_Vodnik_MedEvac {
-	displayName = "$STR_VEH_NAME_VODNIK_MEDEVAC+";
+	displayName = "$STR_DZE_VEH_VODNIK_MEDEVAC_1_NAME";
 	original = "DZE_Veh_Vodnik_MedEvac";
 	maxSpeed = 115; // base 100
 	turnCoef = 7; // base 5
@@ -317,7 +324,7 @@ class DZE_Veh_Vodnik_MedEvac_1: DZE_Veh_Vodnik_MedEvac {
 };
 
 class DZE_Veh_Vodnik_MedEvac_2: DZE_Veh_Vodnik_MedEvac_1 {
-	displayName = "$STR_VEH_NAME_VODNIK_MEDEVAC++";
+	displayName = "$STR_DZE_VEH_VODNIK_MEDEVAC_2_NAME";
 	armor = 105; // base 85
 	damageResistance = 0.065; // base 0.032
 
@@ -327,7 +334,7 @@ class DZE_Veh_Vodnik_MedEvac_2: DZE_Veh_Vodnik_MedEvac_1 {
 };
 
 class DZE_Veh_Vodnik_MedEvac_3: DZE_Veh_Vodnik_MedEvac_2 {
-	displayName = "$STR_VEH_NAME_VODNIK_MEDEVAC+++";
+	displayName = "$STR_DZE_VEH_VODNIK_MEDEVAC_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -338,6 +345,8 @@ class DZE_Veh_Vodnik_MedEvac_3: DZE_Veh_Vodnik_MedEvac_2 {
 };
 
 class DZE_Veh_Vodnik_MedEvac_4: DZE_Veh_Vodnik_MedEvac_3 {
-	displayName = "$STR_VEH_NAME_VODNIK_MEDEVAC++++";
+	displayName = "$STR_DZE_VEH_VODNIK_MEDEVAC_4_NAME";
 	fuelCapacity = 340; // base 220
+
+	class Upgrades {};
 };

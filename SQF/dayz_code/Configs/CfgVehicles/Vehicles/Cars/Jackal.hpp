@@ -9,7 +9,8 @@ class BAF_Jackal2_L2A1_D: BAF_Jackal2_BASE_D {
 	};
 };
 class DZE_Veh_Jackal_L2A1_Desert: BAF_Jackal2_L2A1_D {
-	displayname = "$STR_VEH_NAME_JACKAL_L2A1_DESERT";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_JACKAL_L2A1_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -63,7 +64,7 @@ class DZE_Veh_Jackal_L2A1_Desert: BAF_Jackal2_L2A1_D {
 };
 
 class DZE_Veh_Jackal_L2A1_Desert_1: DZE_Veh_Jackal_L2A1_Desert {
-	displayName = "$STR_VEH_NAME_JACKAL_L2A1_DESERT+";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_DESERT_1_NAME";
 	original = "DZE_Veh_Jackal_L2A1_Desert";
 	maxSpeed = 155; // base 150
 	turnCoef = 4; // base 3
@@ -75,7 +76,7 @@ class DZE_Veh_Jackal_L2A1_Desert_1: DZE_Veh_Jackal_L2A1_Desert {
 };
 
 class DZE_Veh_Jackal_L2A1_Desert_2: DZE_Veh_Jackal_L2A1_Desert_1 {
-	displayName = "$STR_VEH_NAME_JACKAL_L2A1_DESERT++";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_DESERT_2_NAME";
 	armor = 60; // base 30
 	damageResistance = 0.015; // base 0.00719
 
@@ -85,7 +86,7 @@ class DZE_Veh_Jackal_L2A1_Desert_2: DZE_Veh_Jackal_L2A1_Desert_1 {
 };
 
 class DZE_Veh_Jackal_L2A1_Desert_3: DZE_Veh_Jackal_L2A1_Desert_2 {
-	displayName = "$STR_VEH_NAME_JACKAL_L2A1_DESERT+++";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_DESERT_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 10;
@@ -96,12 +97,15 @@ class DZE_Veh_Jackal_L2A1_Desert_3: DZE_Veh_Jackal_L2A1_Desert_2 {
 };
 
 class DZE_Veh_Jackal_L2A1_Desert_4: DZE_Veh_Jackal_L2A1_Desert_3 {
-	displayName = "$STR_VEH_NAME_JACKAL_L2A1_DESERT++++";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_DESERT_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Jackal_L2A1_Woodland: DZE_Veh_Jackal_L2A1_Desert {
-	displayname = "$STR_VEH_NAME_JACKAL_L2A1_WOODLAND";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_JACKAL_L2A1_WOODLAND_DESC";
 	model = "\CorePatch\CorePatch_Vehicles\models\Jackal_L2A1_W_BAF";
 
 	class Upgrades {
@@ -120,7 +124,7 @@ class DZE_Veh_Jackal_L2A1_Woodland: DZE_Veh_Jackal_L2A1_Desert {
 };
 
 class DZE_Veh_Jackal_L2A1_Woodland_1: DZE_Veh_Jackal_L2A1_Woodland {
-	displayName = "$STR_VEH_NAME_JACKAL_L2A1_WOODLAND+";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_WOODLAND_1_NAME";
 	original = "DZE_Veh_Jackal_L2A1_Woodland";
 	maxSpeed = 155; // base 150
 	turnCoef = 4; // base 3
@@ -132,7 +136,7 @@ class DZE_Veh_Jackal_L2A1_Woodland_1: DZE_Veh_Jackal_L2A1_Woodland {
 };
 
 class DZE_Veh_Jackal_L2A1_Woodland_2: DZE_Veh_Jackal_L2A1_Woodland_1 {
-	displayName = "$STR_VEH_NAME_JACKAL_L2A1_WOODLAND++";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_WOODLAND_2_NAME";
 	armor = 60; // base 30
 	damageResistance = 0.015; // base 0.00719
 
@@ -142,7 +146,7 @@ class DZE_Veh_Jackal_L2A1_Woodland_2: DZE_Veh_Jackal_L2A1_Woodland_1 {
 };
 
 class DZE_Veh_Jackal_L2A1_Woodland_3: DZE_Veh_Jackal_L2A1_Woodland_2 {
-	displayName = "$STR_VEH_NAME_JACKAL_L2A1_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_WOODLAND_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 10;
@@ -153,8 +157,10 @@ class DZE_Veh_Jackal_L2A1_Woodland_3: DZE_Veh_Jackal_L2A1_Woodland_2 {
 };
 
 class DZE_Veh_Jackal_L2A1_Woodland_4: DZE_Veh_Jackal_L2A1_Woodland_3 {
-	displayName = "$STR_VEH_NAME_JACKAL_L2A1_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_JACKAL_L2A1_WOODLAND_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class BAF_Jackal2_GMG_D: BAF_Jackal2_BASE_D {
@@ -165,7 +171,8 @@ class BAF_Jackal2_GMG_D: BAF_Jackal2_BASE_D {
 	};
 };
 class DZE_Veh_Jackal_MK19_Desert: BAF_Jackal2_GMG_D {
-	displayname = "$STR_VEH_NAME_JACKAL_MK19_DESERT";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_JACKAL_MK19_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -219,7 +226,7 @@ class DZE_Veh_Jackal_MK19_Desert: BAF_Jackal2_GMG_D {
 };
 
 class DZE_Veh_Jackal_MK19_Desert_1: DZE_Veh_Jackal_MK19_Desert {
-	displayName = "$STR_VEH_NAME_JACKAL_MK19_DESERT+";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_DESERT_1_NAME";
 	original = "DZE_Veh_Jackal_MK19_Desert";
 	maxSpeed = 155; // base 150
 	turnCoef = 4; // base 3
@@ -231,7 +238,7 @@ class DZE_Veh_Jackal_MK19_Desert_1: DZE_Veh_Jackal_MK19_Desert {
 };
 
 class DZE_Veh_Jackal_MK19_Desert_2: DZE_Veh_Jackal_MK19_Desert_1 {
-	displayName = "$STR_VEH_NAME_JACKAL_MK19_DESERT++";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_DESERT_2_NAME";
 	armor = 60; // base 30
 	damageResistance = 0.015; // base 0.00719
 
@@ -241,7 +248,7 @@ class DZE_Veh_Jackal_MK19_Desert_2: DZE_Veh_Jackal_MK19_Desert_1 {
 };
 
 class DZE_Veh_Jackal_MK19_Desert_3: DZE_Veh_Jackal_MK19_Desert_2 {
-	displayName = "$STR_VEH_NAME_JACKAL_MK19_DESERT+++";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_DESERT_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 10;
@@ -252,12 +259,15 @@ class DZE_Veh_Jackal_MK19_Desert_3: DZE_Veh_Jackal_MK19_Desert_2 {
 };
 
 class DZE_Veh_Jackal_MK19_Desert_4: DZE_Veh_Jackal_MK19_Desert_3 {
-	displayName = "$STR_VEH_NAME_JACKAL_MK19_DESERT++++";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_DESERT_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Jackal_MK19_Woodland: DZE_Veh_Jackal_MK19_Desert {
-	displayname = "$STR_VEH_NAME_JACKAL_MK19_WOODLAND";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_JACKAL_MK19_WOODLAND_DESC";
 	model = "\CorePatch\CorePatch_Vehicles\models\Jackal_GMG_W_BAF";
 
 	class Upgrades {
@@ -276,7 +286,7 @@ class DZE_Veh_Jackal_MK19_Woodland: DZE_Veh_Jackal_MK19_Desert {
 };
 
 class DZE_Veh_Jackal_MK19_Woodland_1: DZE_Veh_Jackal_MK19_Woodland {
-	displayName = "$STR_VEH_NAME_JACKAL_MK19_WOODLAND+";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_WOODLAND_1_NAME";
 	original = "DZE_Veh_Jackal_MK19_Woodland";
 	maxSpeed = 155; // base 150
 	turnCoef = 4; // base 3
@@ -288,7 +298,7 @@ class DZE_Veh_Jackal_MK19_Woodland_1: DZE_Veh_Jackal_MK19_Woodland {
 };
 
 class DZE_Veh_Jackal_MK19_Woodland_2: DZE_Veh_Jackal_MK19_Woodland_1 {
-	displayName = "$STR_VEH_NAME_JACKAL_MK19_WOODLAND++";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_WOODLAND_2_NAME";
 	armor = 60; // base 30
 	damageResistance = 0.015; // base 0.00719
 
@@ -298,7 +308,7 @@ class DZE_Veh_Jackal_MK19_Woodland_2: DZE_Veh_Jackal_MK19_Woodland_1 {
 };
 
 class DZE_Veh_Jackal_MK19_Woodland_3: DZE_Veh_Jackal_MK19_Woodland_2 {
-	displayName = "$STR_VEH_NAME_JACKAL_MK19_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_WOODLAND_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 10;
@@ -309,6 +319,8 @@ class DZE_Veh_Jackal_MK19_Woodland_3: DZE_Veh_Jackal_MK19_Woodland_2 {
 };
 
 class DZE_Veh_Jackal_MK19_Woodland_4: DZE_Veh_Jackal_MK19_Woodland_3 {
-	displayName = "$STR_VEH_NAME_JACKAL_MK19_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_JACKAL_MK19_WOODLAND_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };

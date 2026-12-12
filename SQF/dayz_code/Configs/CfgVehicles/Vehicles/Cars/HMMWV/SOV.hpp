@@ -1,6 +1,7 @@
-class DZE_Veh_HMMWV_SOV_Desert: DZE_HMMWV_Base {
+class DZE_Veh_HMMWV_SOV_Desert: DZE_Veh_HMMWV_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_HMMWV_SOV";
+	displayName = "$STR_DZE_VEH_HMMWV_SOV_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_HMMWV_SOV_DESERT_DESC";
 	model = "\ca\wheeled_e\HMMWV\M998A2_sov";
 	Picture = "\CA\wheeled_e\Data\UI\Picture_hmmwv_sov_CA.paa";
 	Icon = "\CA\wheeled_e\Data\UI\Icon_hmmwv_sov_CA.paa";
@@ -227,8 +228,8 @@ class DZE_Veh_HMMWV_SOV_Desert: DZE_HMMWV_Base {
 	};
 };
 
-class DZE_Veh_HMMWV_SOV_Desert_1: DZE_Veh_HMMWV_SOV_Desert  {
-	displayName = "$STR_VEH_NAME_HMMWV_SOV+";
+class DZE_Veh_HMMWV_SOV_Desert_1: DZE_Veh_HMMWV_SOV_Desert {
+	displayName = "$STR_DZE_VEH_HMMWV_SOV_DESERT_1_NAME";
 	original = "DZE_Veh_HMMWV_SOV_Desert";
 	maxSpeed = 115; // base 100
 	turnCoef = 3; // base 2
@@ -240,7 +241,7 @@ class DZE_Veh_HMMWV_SOV_Desert_1: DZE_Veh_HMMWV_SOV_Desert  {
 };
 
 class DZE_Veh_HMMWV_SOV_Desert_2: DZE_Veh_HMMWV_SOV_Desert_1 {
-	displayName = "$STR_VEH_NAME_HMMWV_SOV++";
+	displayName = "$STR_DZE_VEH_HMMWV_SOV_DESERT_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.015; // base 0.00581
 
@@ -283,7 +284,7 @@ class DZE_Veh_HMMWV_SOV_Desert_2: DZE_Veh_HMMWV_SOV_Desert_1 {
 };
 
 class DZE_Veh_HMMWV_SOV_Desert_3: DZE_Veh_HMMWV_SOV_Desert_2 {
-	displayName = "$STR_VEH_NAME_HMMWV_SOV+++";
+	displayName = "$STR_DZE_VEH_HMMWV_SOV_DESERT_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -294,6 +295,8 @@ class DZE_Veh_HMMWV_SOV_Desert_3: DZE_Veh_HMMWV_SOV_Desert_2 {
 };
 
 class DZE_Veh_HMMWV_SOV_Desert_4: DZE_Veh_HMMWV_SOV_Desert_3 {
-	displayName = "$STR_VEH_NAME_HMMWV_SOV++++";
+	displayName = "$STR_DZE_VEH_HMMWV_SOV_DESERT_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };

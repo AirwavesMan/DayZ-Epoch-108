@@ -1,6 +1,7 @@
 class LandRover_CZ_EP1;
 class DZE_Veh_LandRover_Desert: LandRover_CZ_EP1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT";
+	displayName = "$STR_DZE_VEH_LANDROVER_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -29,7 +30,7 @@ class DZE_Veh_LandRover_Desert: LandRover_CZ_EP1 {
 };
 
 class DZE_Veh_LandRover_Desert_1: DZE_Veh_LandRover_Desert {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT+";
+	displayName = "$STR_DZE_VEH_LANDROVER_DESERT_1_NAME";
 	original = "DZE_Veh_LandRover_Desert";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -40,7 +41,7 @@ class DZE_Veh_LandRover_Desert_1: DZE_Veh_LandRover_Desert {
 };
 
 class DZE_Veh_LandRover_Desert_2: DZE_Veh_LandRover_Desert_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT++";
+	displayName = "$STR_DZE_VEH_LANDROVER_DESERT_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -73,7 +74,7 @@ class DZE_Veh_LandRover_Desert_2: DZE_Veh_LandRover_Desert_1 {
 };
 
 class DZE_Veh_LandRover_Desert_3: DZE_Veh_LandRover_Desert_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_DESERT_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -84,12 +85,15 @@ class DZE_Veh_LandRover_Desert_3: DZE_Veh_LandRover_Desert_2 {
 };
 
 class DZE_Veh_LandRover_Desert_4: DZE_Veh_LandRover_Desert_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_DESERT_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_LandRover_Red: DZE_Veh_LandRover_Desert {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_RED";
+	displayName = "$STR_DZE_VEH_LANDROVER_RED_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_RED_DESC";
 	hiddenSelections[] = {"Camo1"};
 	hiddenSelectionsTextures[] = {"\ca\wheeled_E\LR\Data\LR_Base_red_CO.paa"};
 
@@ -110,7 +114,7 @@ class DZE_Veh_LandRover_Red: DZE_Veh_LandRover_Desert {
 };
 
 class DZE_Veh_LandRover_Red_1: DZE_Veh_LandRover_Red {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_RED+";
+	displayName = "$STR_DZE_VEH_LANDROVER_RED_1_NAME";
 	original = "DZE_Veh_LandRover_Red";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -121,7 +125,7 @@ class DZE_Veh_LandRover_Red_1: DZE_Veh_LandRover_Red {
 };
 
 class DZE_Veh_LandRover_Red_2: DZE_Veh_LandRover_Red_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_RED++";
+	displayName = "$STR_DZE_VEH_LANDROVER_RED_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -154,7 +158,7 @@ class DZE_Veh_LandRover_Red_2: DZE_Veh_LandRover_Red_1 {
 };
 
 class DZE_Veh_LandRover_Red_3: DZE_Veh_LandRover_Red_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_RED+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_RED_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -165,12 +169,15 @@ class DZE_Veh_LandRover_Red_3: DZE_Veh_LandRover_Red_2 {
 };
 
 class DZE_Veh_LandRover_Red_4: DZE_Veh_LandRover_Red_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_RED++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_RED_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_LandRover_Woodland: DZE_Veh_LandRover_Desert {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND";
+	displayName = "$STR_DZE_VEH_LANDROVER_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_WOODLAND_DESC";
 	model = "\Ca\Wheeled_ACR\LR\LR_ACR.p3d";
 	class HitPoints;
 	class HitLFWheel;
@@ -189,7 +196,7 @@ class DZE_Veh_LandRover_Woodland: DZE_Veh_LandRover_Desert {
 };
 
 class DZE_Veh_LandRover_Woodland_1: DZE_Veh_LandRover_Woodland {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND+";
+	displayName = "$STR_DZE_VEH_LANDROVER_WOODLAND_1_NAME";
 	original = "DZE_Veh_LandRover_Woodland";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -200,7 +207,7 @@ class DZE_Veh_LandRover_Woodland_1: DZE_Veh_LandRover_Woodland {
 };
 
 class DZE_Veh_LandRover_Woodland_2: DZE_Veh_LandRover_Woodland_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND++";
+	displayName = "$STR_DZE_VEH_LANDROVER_WOODLAND_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -233,7 +240,7 @@ class DZE_Veh_LandRover_Woodland_2: DZE_Veh_LandRover_Woodland_1 {
 };
 
 class DZE_Veh_LandRover_Woodland_3: DZE_Veh_LandRover_Woodland_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_WOODLAND_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -244,12 +251,15 @@ class DZE_Veh_LandRover_Woodland_3: DZE_Veh_LandRover_Woodland_2 {
 };
 
 class DZE_Veh_LandRover_Woodland_4: DZE_Veh_LandRover_Woodland_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_WOODLAND_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_LandRover_Ambulance_Woodland: DZE_Veh_LandRover_Woodland {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_WOODLAND";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_AMBULANCE_WOODLAND_DESC";
 	model = "\Ca\Wheeled_ACR\LR\LR_AMB_ACR";
 	hiddenSelections[] = {"camo2"};
 	hiddenSelectionsTextures[] = {"\ca\wheeled_acr\lr\data\lr_amb_ext_co.paa"};
@@ -266,7 +276,7 @@ class DZE_Veh_LandRover_Ambulance_Woodland: DZE_Veh_LandRover_Woodland {
 };
 
 class DZE_Veh_LandRover_Ambulance_Woodland_1: DZE_Veh_LandRover_Ambulance_Woodland {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_WOODLAND+";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_WOODLAND_1_NAME";
 	original = "DZE_Veh_LandRover_Ambulance_Woodland";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -277,7 +287,7 @@ class DZE_Veh_LandRover_Ambulance_Woodland_1: DZE_Veh_LandRover_Ambulance_Woodla
 };
 
 class DZE_Veh_LandRover_Ambulance_Woodland_2: DZE_Veh_LandRover_Ambulance_Woodland_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_WOODLAND++";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_WOODLAND_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -310,7 +320,7 @@ class DZE_Veh_LandRover_Ambulance_Woodland_2: DZE_Veh_LandRover_Ambulance_Woodla
 };
 
 class DZE_Veh_LandRover_Ambulance_Woodland_3: DZE_Veh_LandRover_Ambulance_Woodland_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_WOODLAND_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -321,12 +331,15 @@ class DZE_Veh_LandRover_Ambulance_Woodland_3: DZE_Veh_LandRover_Ambulance_Woodla
 };
 
 class DZE_Veh_LandRover_Ambulance_Woodland_4: DZE_Veh_LandRover_Ambulance_Woodland_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_WOODLAND_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_LandRover_Ambulance_Desert: DZE_Veh_LandRover_Ambulance_Woodland {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_DESERT";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_AMBULANCE_DESERT_DESC";
 	hiddenSelectionsTextures[] = {"\ca\wheeled_acr\lr\data\lr_amb_ext_desert_co.paa"};
 
 	class Upgrades {
@@ -335,7 +348,7 @@ class DZE_Veh_LandRover_Ambulance_Desert: DZE_Veh_LandRover_Ambulance_Woodland {
 };
 
 class DZE_Veh_LandRover_Ambulance_Desert_1: DZE_Veh_LandRover_Ambulance_Desert {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_DESERT+";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_DESERT_1_NAME";
 	original = "DZE_Veh_LandRover_Ambulance_Desert";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -346,7 +359,7 @@ class DZE_Veh_LandRover_Ambulance_Desert_1: DZE_Veh_LandRover_Ambulance_Desert {
 };
 
 class DZE_Veh_LandRover_Ambulance_Desert_2: DZE_Veh_LandRover_Ambulance_Desert_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_DESERT++";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_DESERT_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -379,7 +392,7 @@ class DZE_Veh_LandRover_Ambulance_Desert_2: DZE_Veh_LandRover_Ambulance_Desert_1
 };
 
 class DZE_Veh_LandRover_Ambulance_Desert_3: DZE_Veh_LandRover_Ambulance_Desert_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_DESERT+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_DESERT_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -390,12 +403,15 @@ class DZE_Veh_LandRover_Ambulance_Desert_3: DZE_Veh_LandRover_Ambulance_Desert_2
 };
 
 class DZE_Veh_LandRover_Ambulance_Desert_4: DZE_Veh_LandRover_Ambulance_Desert_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_MEDIC_DESERT++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_AMBULANCE_DESERT_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_LandRover_Covered_Desert: DZE_Veh_LandRover_Desert {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_COVERED_DESERT_DESC";
 	model = "ca\wheeled_d_baf\LR_covered_soft_BAF";
 	transportMaxWeapons = 15;
 	transportMaxMagazines = 70;
@@ -422,7 +438,7 @@ class DZE_Veh_LandRover_Covered_Desert: DZE_Veh_LandRover_Desert {
 };
 
 class DZE_Veh_LandRover_Covered_Desert_1: DZE_Veh_LandRover_Covered_Desert {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT+";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_DESERT_1_NAME";
 	original = "DZE_Veh_LandRover_Covered_Desert";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -433,7 +449,7 @@ class DZE_Veh_LandRover_Covered_Desert_1: DZE_Veh_LandRover_Covered_Desert {
 };
 
 class DZE_Veh_LandRover_Covered_Desert_2: DZE_Veh_LandRover_Covered_Desert_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT++";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_DESERT_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -466,7 +482,7 @@ class DZE_Veh_LandRover_Covered_Desert_2: DZE_Veh_LandRover_Covered_Desert_1 {
 };
 
 class DZE_Veh_LandRover_Covered_Desert_3: DZE_Veh_LandRover_Covered_Desert_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_DESERT_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -477,12 +493,15 @@ class DZE_Veh_LandRover_Covered_Desert_3: DZE_Veh_LandRover_Covered_Desert_2 {
 };
 
 class DZE_Veh_LandRover_Covered_Desert_4: DZE_Veh_LandRover_Covered_Desert_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_DESERT++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_DESERT_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_LandRover_Covered_Woodland: DZE_Veh_LandRover_Covered_Desert {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_COVERED_WOODLAND_DESC";
 	model = "ca\wheeled_w_baf\LR_covered_soft_W_BAF";
 
 	class HitPoints;
@@ -502,7 +521,7 @@ class DZE_Veh_LandRover_Covered_Woodland: DZE_Veh_LandRover_Covered_Desert {
 };
 
 class DZE_Veh_LandRover_Covered_Woodland_1: DZE_Veh_LandRover_Covered_Woodland {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND+";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_WOODLAND_1_NAME";
 	original = "DZE_Veh_LandRover_Covered_Woodland";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -513,7 +532,7 @@ class DZE_Veh_LandRover_Covered_Woodland_1: DZE_Veh_LandRover_Covered_Woodland {
 };
 
 class DZE_Veh_LandRover_Covered_Woodland_2: DZE_Veh_LandRover_Covered_Woodland_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND++";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_WOODLAND_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -546,7 +565,7 @@ class DZE_Veh_LandRover_Covered_Woodland_2: DZE_Veh_LandRover_Covered_Woodland_1
 };
 
 class DZE_Veh_LandRover_Covered_Woodland_3: DZE_Veh_LandRover_Covered_Woodland_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_WOODLAND_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -557,8 +576,10 @@ class DZE_Veh_LandRover_Covered_Woodland_3: DZE_Veh_LandRover_Covered_Woodland_2
 };
 
 class DZE_Veh_LandRover_Covered_Woodland_4: DZE_Veh_LandRover_Covered_Woodland_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_COVERED_WOODLAND_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 class LandRover_Base: Car {
@@ -572,7 +593,8 @@ class LandRover_Special_CZ_EP1: LandRover_Base {
 	};
 };
 class DZE_Veh_LandRover_AGS30: LandRover_Special_CZ_EP1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPECIAL";
+	displayName = "$STR_DZE_VEH_LANDROVER_AGS30_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_AGS30_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	DZE_MACRO_VEHICLE_CANSEE_NORMAL
 
@@ -636,7 +658,7 @@ class DZE_Veh_LandRover_AGS30: LandRover_Special_CZ_EP1 {
 };
 
 class DZE_Veh_LandRover_AGS30_1: DZE_Veh_LandRover_AGS30 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPECIAL+";
+	displayName = "$STR_DZE_VEH_LANDROVER_AGS30_1_NAME";
 	original = "DZE_Veh_LandRover_AGS30";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -647,7 +669,7 @@ class DZE_Veh_LandRover_AGS30_1: DZE_Veh_LandRover_AGS30 {
 };
 
 class DZE_Veh_LandRover_AGS30_2: DZE_Veh_LandRover_AGS30_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPECIAL++";
+	displayName = "$STR_DZE_VEH_LANDROVER_AGS30_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -680,7 +702,7 @@ class DZE_Veh_LandRover_AGS30_2: DZE_Veh_LandRover_AGS30_1 {
 };
 
 class DZE_Veh_LandRover_AGS30_3: DZE_Veh_LandRover_AGS30_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPECIAL+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_AGS30_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -691,8 +713,10 @@ class DZE_Veh_LandRover_AGS30_3: DZE_Veh_LandRover_AGS30_2 {
 };
 
 class DZE_Veh_LandRover_AGS30_4: DZE_Veh_LandRover_AGS30_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPECIAL++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_AGS30_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 class LandRover_MG_Base_EP1: LandRover_Base {
@@ -705,7 +729,8 @@ class LandRover_MG_TK_EP1: LandRover_MG_Base_EP1 {
 	};
 };
 class DZE_Veh_LandRover_M2: LandRover_MG_TK_EP1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_M2";
+	displayName = "$STR_DZE_VEH_LANDROVER_M2_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_M2_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	DZE_MACRO_VEHICLE_CANSEE_NORMAL
 
@@ -752,7 +777,7 @@ class DZE_Veh_LandRover_M2: LandRover_MG_TK_EP1 {
 };
 
 class DZE_Veh_LandRover_M2_1: DZE_Veh_LandRover_M2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_M2+";
+	displayName = "$STR_DZE_VEH_LANDROVER_M2_1_NAME";
 	original = "DZE_Veh_LandRover_M2";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -763,7 +788,7 @@ class DZE_Veh_LandRover_M2_1: DZE_Veh_LandRover_M2 {
 };
 
 class DZE_Veh_LandRover_M2_2: DZE_Veh_LandRover_M2_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_M2++";
+	displayName = "$STR_DZE_VEH_LANDROVER_M2_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -796,7 +821,7 @@ class DZE_Veh_LandRover_M2_2: DZE_Veh_LandRover_M2_1 {
 };
 
 class DZE_Veh_LandRover_M2_3: DZE_Veh_LandRover_M2_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_M2+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_M2_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -807,8 +832,10 @@ class DZE_Veh_LandRover_M2_3: DZE_Veh_LandRover_M2_2 {
 };
 
 class DZE_Veh_LandRover_M2_4: DZE_Veh_LandRover_M2_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_M2++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_M2_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
 class LandRover_SPG9_Base_EP1: LandRover_Base {
@@ -820,7 +847,8 @@ class LandRover_SPG9_TK_EP1: LandRover_SPG9_Base_EP1 {
 	};
 };
 class DZE_Veh_LandRover_SPG9: LandRover_SPG9_TK_EP1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPG9";
+	displayName = "$STR_DZE_VEH_LANDROVER_SPG9_NAME";
+	descriptionShort = "$STR_DZE_VEH_LANDROVER_SPG9_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	DZE_MACRO_VEHICLE_CANSEE_NORMAL
 
@@ -853,7 +881,7 @@ class DZE_Veh_LandRover_SPG9: LandRover_SPG9_TK_EP1 {
 };
 
 class DZE_Veh_LandRover_SPG9_1: DZE_Veh_LandRover_SPG9 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPG9+";
+	displayName = "$STR_DZE_VEH_LANDROVER_SPG9_1_NAME";
 	original = "DZE_Veh_LandRover_SPG9";
 	maxSpeed = 160;
 	terrainCoef = 1.5;
@@ -864,7 +892,7 @@ class DZE_Veh_LandRover_SPG9_1: DZE_Veh_LandRover_SPG9 {
 };
 
 class DZE_Veh_LandRover_SPG9_2: DZE_Veh_LandRover_SPG9_1 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPG9++";
+	displayName = "$STR_DZE_VEH_LANDROVER_SPG9_2_NAME";
 	armor = 60;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -897,7 +925,7 @@ class DZE_Veh_LandRover_SPG9_2: DZE_Veh_LandRover_SPG9_1 {
 };
 
 class DZE_Veh_LandRover_SPG9_3: DZE_Veh_LandRover_SPG9_2 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPG9+++";
+	displayName = "$STR_DZE_VEH_LANDROVER_SPG9_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
     transportMaxBackpacks = 8;
@@ -908,6 +936,8 @@ class DZE_Veh_LandRover_SPG9_3: DZE_Veh_LandRover_SPG9_2 {
 };
 
 class DZE_Veh_LandRover_SPG9_4: DZE_Veh_LandRover_SPG9_3 {
-	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPG9++++";
+	displayName = "$STR_DZE_VEH_LANDROVER_SPG9_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };

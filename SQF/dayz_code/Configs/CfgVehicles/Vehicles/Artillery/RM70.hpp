@@ -10,7 +10,8 @@ class RM70_ACR: GRAD_Base {
 };
 class DZE_Veh_RM70: RM70_ACR {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_RM70";
+	displayName = "$STR_DZE_VEH_RM70_NAME";
+	descriptionShort = "$STR_DZE_VEH_RM70_DESC";
 	vehicleClass = "DZE Vehicles Artillery";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -51,7 +52,7 @@ class DZE_Veh_RM70: RM70_ACR {
 };
 
 class DZE_Veh_RM70_1: DZE_Veh_RM70 {
-	displayName = "$STR_VEH_NAME_RM70+";
+	displayName = "$STR_DZE_VEH_RM70_1_NAME";
 	original = "DZE_Veh_RM70";
 	maxSpeed = 110; // base 85
 	terrainCoef = 1.8; // base 2.5
@@ -63,7 +64,7 @@ class DZE_Veh_RM70_1: DZE_Veh_RM70 {
 };
 
 class DZE_Veh_RM70_2: DZE_Veh_RM70_1 {
-	displayName = "$STR_VEH_NAME_RM70++";
+	displayName = "$STR_DZE_VEH_RM70_2_NAME";
 	armor = 110; // base 50
 	damageResistance = 0.0255; // base 0.00243
 
@@ -73,7 +74,7 @@ class DZE_Veh_RM70_2: DZE_Veh_RM70_1 {
 };
 
 class DZE_Veh_RM70_3: DZE_Veh_RM70_2 {
-	displayName = "$STR_VEH_NAME_RM70+++";
+	displayName = "$STR_DZE_VEH_RM70_3_NAME";
 	transportMaxWeapons = 20; // base 10
 	transportMaxMagazines = 100; // base 50
 	transportMaxBackpacks = 16;
@@ -84,6 +85,8 @@ class DZE_Veh_RM70_3: DZE_Veh_RM70_2 {
 };
 
 class DZE_Veh_RM70_4: DZE_Veh_RM70_3 {
-	displayName = "$STR_VEH_NAME_RM70++++";
+	displayName = "$STR_DZE_VEH_RM70_4_NAME";
 	fuelCapacity = 205; // base 100
+
+	class Upgrades {};
 };

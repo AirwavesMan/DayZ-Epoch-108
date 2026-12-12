@@ -15,7 +15,8 @@ class BTR90: BTR90_Base {
 };
 class DZE_Veh_BTR90: BTR90 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BTR90";
+	displayName = "$STR_DZE_VEH_BTR90_NAME";
+	descriptionShort = "$STR_DZE_VEH_BTR90_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 
 
@@ -54,7 +55,7 @@ class DZE_Veh_BTR90: BTR90 {
 };
 
 class DZE_Veh_BTR90_1: DZE_Veh_BTR90 {
-	displayName = "$STR_VEH_NAME_BTR90+";
+	displayName = "$STR_DZE_VEH_BTR90_1_NAME";
 	original = "DZE_Veh_BTR90";
 	maxSpeed = 120; // base 100
 	terrainCoef = 0.5; // base 1.5
@@ -66,7 +67,7 @@ class DZE_Veh_BTR90_1: DZE_Veh_BTR90 {
 };
 
 class DZE_Veh_BTR90_2: DZE_Veh_BTR90_1 {
-	displayName = "$STR_VEH_NAME_BTR90++";
+	displayName = "$STR_DZE_VEH_BTR90_2_NAME";
 	armor = 220; // base 150
 	damageResistance = 0.048; // base 0.02432
 
@@ -76,7 +77,7 @@ class DZE_Veh_BTR90_2: DZE_Veh_BTR90_1 {
 };
 
 class DZE_Veh_BTR90_3: DZE_Veh_BTR90_2 {
-	displayName = "$STR_VEH_NAME_BTR90+++";
+	displayName = "$STR_DZE_VEH_BTR90_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -87,8 +88,10 @@ class DZE_Veh_BTR90_3: DZE_Veh_BTR90_2 {
 };
 
 class DZE_Veh_BTR90_4: DZE_Veh_BTR90_3 {
-	displayName = "$STR_VEH_NAME_BTR90++++";
+	displayName = "$STR_DZE_VEH_BTR90_4_NAME";
 	fuelCapacity = 550; // base 300
+
+	class Upgrades {};
 };
 
 class BTR90_HQ: BTR90_Base {
@@ -98,7 +101,8 @@ class BTR90_HQ: BTR90_Base {
 };
 class DZE_Veh_BTR90_HQ: BTR90_HQ {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BTR90_HQ";
+	displayName = "$STR_DZE_VEH_BTR90_HQ_NAME";
+	descriptionShort = "$STR_DZE_VEH_BTR90_HQ_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 
 
@@ -129,7 +133,7 @@ class DZE_Veh_BTR90_HQ: BTR90_HQ {
 };
 
 class DZE_Veh_BTR90_HQ_1: DZE_Veh_BTR90_HQ {
-	displayName = "$STR_VEH_NAME_BTR90_HQ+";
+	displayName = "$STR_DZE_VEH_BTR90_HQ_1_NAME";
 	original = "DZE_Veh_BTR90_HQ";
 	maxSpeed = 120; // base 100
 	terrainCoef = 0.5; // base 1.5
@@ -141,7 +145,7 @@ class DZE_Veh_BTR90_HQ_1: DZE_Veh_BTR90_HQ {
 };
 
 class DZE_Veh_BTR90_HQ_2: DZE_Veh_BTR90_HQ_1 {
-	displayName = "$STR_VEH_NAME_BTR90_HQ++";
+	displayName = "$STR_DZE_VEH_BTR90_HQ_2_NAME";
 	armor = 220; // base 150
 	damageResistance = 0.048; // base 0.02432
 
@@ -151,7 +155,7 @@ class DZE_Veh_BTR90_HQ_2: DZE_Veh_BTR90_HQ_1 {
 };
 
 class DZE_Veh_BTR90_HQ_3: DZE_Veh_BTR90_HQ_2 {
-	displayName = "$STR_VEH_NAME_BTR90_HQ+++";
+	displayName = "$STR_DZE_VEH_BTR90_HQ_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -162,6 +166,8 @@ class DZE_Veh_BTR90_HQ_3: DZE_Veh_BTR90_HQ_2 {
 };
 
 class DZE_Veh_BTR90_HQ_4: DZE_Veh_BTR90_HQ_3 {
-	displayName = "$STR_VEH_NAME_BTR90_HQ++++";
+	displayName = "$STR_DZE_VEH_BTR90_HQ_4_NAME";
 	fuelCapacity = 550; // base 300
+
+	class Upgrades {};
 };

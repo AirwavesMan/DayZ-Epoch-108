@@ -1,7 +1,8 @@
 class AH6J_EP1;
 class DZE_Veh_AH6J_M134: AH6J_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_AH6J_M134";
+	displayName = "$STR_DZE_VEH_AH6J_M134_NAME";
+	descriptionShort = "$STR_DZE_VEH_AH6J_M134_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -65,7 +66,7 @@ class DZE_Veh_AH6J_M134: AH6J_EP1 {
 };
 
 class DZE_Veh_AH6J_M134_1: DZE_Veh_AH6J_M134 {
-	displayName = "$STR_VEH_NAME_AH6J_M134+";
+	displayName = "$STR_DZE_VEH_AH6J_M134_1_NAME";
 	original = "DZE_Veh_AH6J_M134";
 	armor = 70;
 	damageResistance = 0.02078;
@@ -76,7 +77,7 @@ class DZE_Veh_AH6J_M134_1: DZE_Veh_AH6J_M134 {
 };
 
 class DZE_Veh_AH6J_M134_2: DZE_Veh_AH6J_M134_1 {
-	displayName = "$STR_VEH_NAME_AH6J_M134++";
+	displayName = "$STR_DZE_VEH_AH6J_M134_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -87,13 +88,16 @@ class DZE_Veh_AH6J_M134_2: DZE_Veh_AH6J_M134_1 {
 };
 
 class DZE_Veh_AH6J_M134_3: DZE_Veh_AH6J_M134_2 {
-	displayName = "$STR_VEH_NAME_AH6J_M134+++";
+	displayName = "$STR_DZE_VEH_AH6J_M134_3_NAME";
 	fuelCapacity = 500;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_AH6J_FFAR: AH6J_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_AH6J_FFAR";
+	displayName = "$STR_DZE_VEH_AH6J_FFAR_NAME";
+	descriptionShort = "$STR_DZE_VEH_AH6J_FFAR_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -154,7 +158,7 @@ class DZE_Veh_AH6J_FFAR: AH6J_EP1 {
 };
 
 class DZE_Veh_AH6J_FFAR_1: DZE_Veh_AH6J_FFAR {
-	displayName = "$STR_VEH_NAME_AH6J_FFAR+";
+	displayName = "$STR_DZE_VEH_AH6J_FFAR_1_NAME";
 	original = "DZE_Veh_AH6J_FFAR";
 	armor = 70;
 	damageResistance = 0.02078;
@@ -165,7 +169,7 @@ class DZE_Veh_AH6J_FFAR_1: DZE_Veh_AH6J_FFAR {
 };
 
 class DZE_Veh_AH6J_FFAR_2: DZE_Veh_AH6J_FFAR_1 {
-	displayName = "$STR_VEH_NAME_AH6J_FFAR++";
+	displayName = "$STR_DZE_VEH_AH6J_FFAR_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -176,13 +180,16 @@ class DZE_Veh_AH6J_FFAR_2: DZE_Veh_AH6J_FFAR_1 {
 };
 
 class DZE_Veh_AH6J_FFAR_3: DZE_Veh_AH6J_FFAR_2 {
-	displayName = "$STR_VEH_NAME_AH6J_FFAR+++";
+	displayName = "$STR_DZE_VEH_AH6J_FFAR_3_NAME";
 	fuelCapacity = 500;
+
+	class Upgrades {};
 };
 
 class AH6X_EP1;
 class DZE_Veh_AH6X: AH6X_EP1 {
-	displayName = "$STR_VEH_NAME_AH6X";
+	displayName = "$STR_DZE_VEH_AH6X_NAME";
+	descriptionShort = "$STR_DZE_VEH_AH6X_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 	model = "dayz_vehicles\helicopters\greybird\greybird.p3d";
 
@@ -206,7 +213,7 @@ class DZE_Veh_AH6X: AH6X_EP1 {
 };
 
 class DZE_Veh_AH6X_1: DZE_Veh_AH6X {
-	displayName = "$STR_VEH_NAME_AH6X+";
+	displayName = "$STR_DZE_VEH_AH6X_1_NAME";
 	original = "DZE_Veh_AH6X";
 	armor = 70;
 	damageResistance = 0.02078;
@@ -217,7 +224,7 @@ class DZE_Veh_AH6X_1: DZE_Veh_AH6X {
 };
 
 class DZE_Veh_AH6X_2: DZE_Veh_AH6X_1 {
-	displayName = "$STR_VEH_NAME_AH6X++";
+	displayName = "$STR_DZE_VEH_AH6X_2_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 80;
 	transportMaxBackpacks = 8;
@@ -228,6 +235,8 @@ class DZE_Veh_AH6X_2: DZE_Veh_AH6X_1 {
 };
 
 class DZE_Veh_AH6X_3: DZE_Veh_AH6X_2 {
-	displayName = "$STR_VEH_NAME_AH6X+++";
+	displayName = "$STR_DZE_VEH_AH6X_3_NAME";
 	fuelCapacity = 500;
+
+	class Upgrades {};
 };

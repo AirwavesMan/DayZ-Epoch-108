@@ -10,7 +10,8 @@ class GRAD_CDF: GRAD_Base {
 };
 class DZE_Veh_GRAD_CDF: GRAD_CDF {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_GRAD_CDF";
+	displayName = "$STR_DZE_VEH_GRAD_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_GRAD_CDF_DESC";
 	vehicleClass = "DZE Vehicles Artillery";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -31,7 +32,7 @@ class DZE_Veh_GRAD_CDF: GRAD_CDF {
 };
 
 class DZE_Veh_GRAD_CDF_1: DZE_Veh_GRAD_CDF {
-	displayName = "$STR_VEH_NAME_GRAD_CDF+";
+	displayName = "$STR_DZE_VEH_GRAD_CDF_1_NAME";
 	original = "DZE_Veh_GRAD_CDF";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8; // base 2.5
@@ -43,7 +44,7 @@ class DZE_Veh_GRAD_CDF_1: DZE_Veh_GRAD_CDF {
 };
 
 class DZE_Veh_GRAD_CDF_2: DZE_Veh_GRAD_CDF_1 {
-	displayName = "$STR_VEH_NAME_GRAD_CDF++";
+	displayName = "$STR_DZE_VEH_GRAD_CDF_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -53,7 +54,7 @@ class DZE_Veh_GRAD_CDF_2: DZE_Veh_GRAD_CDF_1 {
 };
 
 class DZE_Veh_GRAD_CDF_3: DZE_Veh_GRAD_CDF_2 {
-	displayName = "$STR_VEH_NAME_GRAD_CDF+++";
+	displayName = "$STR_DZE_VEH_GRAD_CDF_3_NAME";
 	transportMaxWeapons = 20; // base 10
 	transportMaxMagazines = 100; // base 50
 	transportMaxBackpacks = 16;
@@ -64,8 +65,10 @@ class DZE_Veh_GRAD_CDF_3: DZE_Veh_GRAD_CDF_2 {
 };
 
 class DZE_Veh_GRAD_CDF_4: DZE_Veh_GRAD_CDF_3 {
-	displayName = "$STR_VEH_NAME_GRAD_CDF++++";
+	displayName = "$STR_DZE_VEH_GRAD_CDF_4_NAME";
 	fuelCapacity = 205; // base 100
+
+	class Upgrades {};
 };
 
 class GRAD_INS: GRAD_Base {
@@ -75,7 +78,8 @@ class GRAD_INS: GRAD_Base {
 };
 class DZE_Veh_GRAD_INS: GRAD_INS {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_GRAD_INS";
+	displayName = "$STR_DZE_VEH_GRAD_INS_NAME";
+	descriptionShort = "$STR_DZE_VEH_GRAD_INS_DESC";
 	vehicleClass = "DZE Vehicles Artillery";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -96,7 +100,7 @@ class DZE_Veh_GRAD_INS: GRAD_INS {
 };
 
 class DZE_Veh_GRAD_INS_1: DZE_Veh_GRAD_INS {
-	displayName = "$STR_VEH_NAME_GRAD_INS+";
+	displayName = "$STR_DZE_VEH_GRAD_INS_1_NAME";
 	original = "DZE_Veh_GRAD_INS";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8; // base 2.5
@@ -108,7 +112,7 @@ class DZE_Veh_GRAD_INS_1: DZE_Veh_GRAD_INS {
 };
 
 class DZE_Veh_GRAD_INS_2: DZE_Veh_GRAD_INS_1 {
-	displayName = "$STR_VEH_NAME_GRAD_INS++";
+	displayName = "$STR_DZE_VEH_GRAD_INS_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -118,7 +122,7 @@ class DZE_Veh_GRAD_INS_2: DZE_Veh_GRAD_INS_1 {
 };
 
 class DZE_Veh_GRAD_INS_3: DZE_Veh_GRAD_INS_2 {
-	displayName = "$STR_VEH_NAME_GRAD_INS+++";
+	displayName = "$STR_DZE_VEH_GRAD_INS_3_NAME";
 	transportMaxWeapons = 20; // base 10
 	transportMaxMagazines = 100; // base 50
 	transportMaxBackpacks = 16;
@@ -129,8 +133,10 @@ class DZE_Veh_GRAD_INS_3: DZE_Veh_GRAD_INS_2 {
 };
 
 class DZE_Veh_GRAD_INS_4: DZE_Veh_GRAD_INS_3 {
-	displayName = "$STR_VEH_NAME_GRAD_INS++++";
+	displayName = "$STR_DZE_VEH_GRAD_INS_4_NAME";
 	fuelCapacity = 205; // base 100
+
+	class Upgrades {};
 };
 
 class GRAD_RU: GRAD_Base {
@@ -140,7 +146,8 @@ class GRAD_RU: GRAD_Base {
 };
 class DZE_Veh_GRAD_RU: GRAD_RU {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_GRAD_RU";
+	displayName = "$STR_DZE_VEH_GRAD_RU_NAME";
+	descriptionShort = "$STR_DZE_VEH_GRAD_RU_DESC";
 	vehicleClass = "DZE Vehicles Artillery";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -161,7 +168,7 @@ class DZE_Veh_GRAD_RU: GRAD_RU {
 };
 
 class DZE_Veh_GRAD_RU_1: DZE_Veh_GRAD_RU {
-	displayName = "$STR_VEH_NAME_GRAD_RU+";
+	displayName = "$STR_DZE_VEH_GRAD_RU_1_NAME";
 	original = "DZE_Veh_GRAD_RU";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8; // base 2.5
@@ -173,7 +180,7 @@ class DZE_Veh_GRAD_RU_1: DZE_Veh_GRAD_RU {
 };
 
 class DZE_Veh_GRAD_RU_2: DZE_Veh_GRAD_RU_1 {
-	displayName = "$STR_VEH_NAME_GRAD_RU++";
+	displayName = "$STR_DZE_VEH_GRAD_RU_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -183,7 +190,7 @@ class DZE_Veh_GRAD_RU_2: DZE_Veh_GRAD_RU_1 {
 };
 
 class DZE_Veh_GRAD_RU_3: DZE_Veh_GRAD_RU_2 {
-	displayName = "$STR_VEH_NAME_GRAD_RU+++";
+	displayName = "$STR_DZE_VEH_GRAD_RU_3_NAME";
 	transportMaxWeapons = 20; // base 10
 	transportMaxMagazines = 100; // base 50
 	transportMaxBackpacks = 16;
@@ -194,8 +201,10 @@ class DZE_Veh_GRAD_RU_3: DZE_Veh_GRAD_RU_2 {
 };
 
 class DZE_Veh_GRAD_RU_4: DZE_Veh_GRAD_RU_3 {
-	displayName = "$STR_VEH_NAME_GRAD_RU++++";
+	displayName = "$STR_DZE_VEH_GRAD_RU_4_NAME";
 	fuelCapacity = 205; // base 100
+
+	class Upgrades {};
 };
 
 class GRAD_TK_EP1: GRAD_Base {
@@ -205,7 +214,8 @@ class GRAD_TK_EP1: GRAD_Base {
 };
 class DZE_Veh_GRAD_TK: GRAD_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_GRAD_TK";
+	displayName = "$STR_DZE_VEH_GRAD_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_GRAD_TK_DESC";
 	vehicleClass = "DZE Vehicles Artillery";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -226,7 +236,7 @@ class DZE_Veh_GRAD_TK: GRAD_TK_EP1 {
 };
 
 class DZE_Veh_GRAD_TK_1: DZE_Veh_GRAD_TK {
-	displayName = "$STR_VEH_NAME_GRAD_TK+";
+	displayName = "$STR_DZE_VEH_GRAD_TK_1_NAME";
 	original = "DZE_Veh_GRAD_TK";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8; // base 2.5
@@ -238,7 +248,7 @@ class DZE_Veh_GRAD_TK_1: DZE_Veh_GRAD_TK {
 };
 
 class DZE_Veh_GRAD_TK_2: DZE_Veh_GRAD_TK_1 {
-	displayName = "$STR_VEH_NAME_GRAD_TK++";
+	displayName = "$STR_DZE_VEH_GRAD_TK_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -248,7 +258,7 @@ class DZE_Veh_GRAD_TK_2: DZE_Veh_GRAD_TK_1 {
 };
 
 class DZE_Veh_GRAD_TK_3: DZE_Veh_GRAD_TK_2 {
-	displayName = "$STR_VEH_NAME_GRAD_TK+++";
+	displayName = "$STR_DZE_VEH_GRAD_TK_3_NAME";
 	transportMaxWeapons = 20; // base 10
 	transportMaxMagazines = 100; // base 50
 	transportMaxBackpacks = 16;
@@ -259,6 +269,8 @@ class DZE_Veh_GRAD_TK_3: DZE_Veh_GRAD_TK_2 {
 };
 
 class DZE_Veh_GRAD_TK_4: DZE_Veh_GRAD_TK_3 {
-	displayName = "$STR_VEH_NAME_GRAD_TK++++";
+	displayName = "$STR_DZE_VEH_GRAD_TK_4_NAME";
 	fuelCapacity = 205; // base 100
+
+	class Upgrades {};
 };

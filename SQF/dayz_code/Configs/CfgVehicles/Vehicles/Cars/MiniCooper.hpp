@@ -1,6 +1,6 @@
-class DZE_MiniCooper_Base: DZE_Car_Base {
+class DZE_Veh_MiniCooper_Base: DZE_Veh_Car_Base {
 	scope = 0;
-	displayname = "Mini Cooper";
+	displayName = "Mini Cooper";
 	model = "\z\addons\dayz_epoch_v\vehicles\mini\dze_cooper_s";
 	picture = "\dayz_epoch_c\icons\vehicles\minicooper.paa";
 	driverAction = "Golf_Driver";
@@ -195,9 +195,10 @@ class DZE_MiniCooper_Base: DZE_Car_Base {
 	};
 };
 
-class DZE_Veh_MiniCooper_Red: DZE_MiniCooper_Base {
+class DZE_Veh_MiniCooper_Red: DZE_Veh_MiniCooper_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_MINI_COOPER";
+	displayName = "$STR_DZE_VEH_MINICOOPER_RED_NAME";
+	descriptionShort = "$STR_DZE_VEH_MINICOOPER_RED_DESC";
 	terrainCoef = 5;
 
 	class Upgrades {
@@ -207,7 +208,7 @@ class DZE_Veh_MiniCooper_Red: DZE_MiniCooper_Base {
 
 // Performance 1
 class DZE_Veh_MiniCooper_Red_1: DZE_Veh_MiniCooper_Red {
-	displayname = "$STR_VEH_NAME_MINI_COOPER+";
+	displayName = "$STR_DZE_VEH_MINICOOPER_RED_1_NAME";
 	original = "DZE_Veh_MiniCooper_Red";
 	maxSpeed = 260;
 	terrainCoef = 2.5;
@@ -219,7 +220,7 @@ class DZE_Veh_MiniCooper_Red_1: DZE_Veh_MiniCooper_Red {
 
 // Armor 2
 class DZE_Veh_MiniCooper_Red_2: DZE_Veh_MiniCooper_Red_1 {
-	displayname = "$STR_VEH_NAME_MINI_COOPER++";
+	displayName = "$STR_DZE_VEH_MINICOOPER_RED_2_NAME";
 	armor = 55;
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -262,7 +263,7 @@ class DZE_Veh_MiniCooper_Red_2: DZE_Veh_MiniCooper_Red_1 {
 
 // Cargo 3
 class DZE_Veh_MiniCooper_Red_3: DZE_Veh_MiniCooper_Red_2 {
-	displayname = "$STR_VEH_NAME_MINI_COOPER+++";
+	displayName = "$STR_DZE_VEH_MINICOOPER_RED_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 4;
@@ -274,6 +275,8 @@ class DZE_Veh_MiniCooper_Red_3: DZE_Veh_MiniCooper_Red_2 {
 
 // Fuel 4
 class DZE_Veh_MiniCooper_Red_4: DZE_Veh_MiniCooper_Red_3 {
-	displayname = "$STR_VEH_NAME_MINI_COOPER++++";
+	displayName = "$STR_DZE_VEH_MINICOOPER_RED_4_NAME";
 	fuelCapacity = 150;
+
+	class Upgrades {};
 };

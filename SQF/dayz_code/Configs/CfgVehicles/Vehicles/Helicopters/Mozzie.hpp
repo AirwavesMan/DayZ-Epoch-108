@@ -1,4 +1,4 @@
-class DZE_Mozzie_Base: Helicopter {
+class DZE_Veh_Mozzie_Base: Helicopter {
 	scope = 0;
 	displayName = "Mozzie";
 	model = "\CSJ_GyroAC\CSJ_GyroC.p3d";
@@ -91,8 +91,10 @@ class DZE_Mozzie_Base: Helicopter {
 	};
 };
 
-class DZE_Veh_Mozzie: DZE_Mozzie_Base {
-	displayName = "$STR_VEH_NAME_MOZZIE";
+class DZE_Veh_Mozzie: DZE_Veh_Mozzie_Base {
+	scope = 2;
+	displayName = "$STR_DZE_VEH_MOZZIE_NAME";
+	descriptionShort = "$STR_DZE_VEH_MOZZIE_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	class Upgrades {
@@ -108,7 +110,7 @@ class DZE_Veh_Mozzie: DZE_Mozzie_Base {
 };
 
 class DZE_Veh_Mozzie_1: DZE_Veh_Mozzie {
-	displayName = "$STR_VEH_NAME_MOZZIE+";
+	displayName = "$STR_DZE_VEH_MOZZIE_1_NAME";
 	original = "DZE_Veh_Mozzie";
 	armor = 60;
 	damageResistance = 0.006;
@@ -119,7 +121,7 @@ class DZE_Veh_Mozzie_1: DZE_Veh_Mozzie {
 };
 
 class DZE_Veh_Mozzie_2: DZE_Veh_Mozzie_1 {
-	displayName = "$STR_VEH_NAME_MOZZIE++";
+	displayName = "$STR_DZE_VEH_MOZZIE_2_NAME";
 	transportMaxWeapons = 2;
 	transportMaxMagazines = 6;
 	transportMaxBackpacks = 2;
@@ -130,7 +132,7 @@ class DZE_Veh_Mozzie_2: DZE_Veh_Mozzie_1 {
 };
 
 class DZE_Veh_Mozzie_3: DZE_Veh_Mozzie_2 {
-	displayName = "$STR_VEH_NAME_MOZZIE+++";
+	displayName = "$STR_DZE_VEH_MOZZIE_3_NAME";
 	fuelCapacity = 400;
 
 	class Upgrades {};

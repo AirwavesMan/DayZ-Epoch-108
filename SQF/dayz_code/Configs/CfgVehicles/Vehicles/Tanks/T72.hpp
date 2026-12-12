@@ -15,7 +15,8 @@ class T72_INS: T72_Base {
 };
 class DZE_Veh_T72_Rusty: T72_INS {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_T72_RUST";
+	displayName = "$STR_DZE_VEH_T72_RUSTY_NAME";
+	descriptionShort = "$STR_DZE_VEH_T72_RUSTY_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 	DZE_MACRO_VEHICLE_CANSEE_ARMORED
 
@@ -58,7 +59,7 @@ class DZE_Veh_T72_Rusty: T72_INS {
 };
 
 class DZE_Veh_T72_Rusty_1: DZE_Veh_T72_Rusty {
-	displayName = "$STR_VEH_NAME_T72_RUST+";
+	displayName = "$STR_DZE_VEH_T72_RUSTY_1_NAME";
 	original = "DZE_Veh_T72_Rusty";
 	maxSpeed = 85; // base 60
 	turnCoef = 2.0;  // base 1
@@ -69,7 +70,7 @@ class DZE_Veh_T72_Rusty_1: DZE_Veh_T72_Rusty {
 };
 
 class DZE_Veh_T72_Rusty_2: DZE_Veh_T72_Rusty_1 {
-	displayName = "$STR_VEH_NAME_T72_RUST++";
+	displayName = "$STR_DZE_VEH_T72_RUSTY_2_NAME";
 	armor = 885; // base 690
 	damageResistance = 0.0106; // base 0.00544
 
@@ -79,7 +80,7 @@ class DZE_Veh_T72_Rusty_2: DZE_Veh_T72_Rusty_1 {
 };
 
 class DZE_Veh_T72_Rusty_3: DZE_Veh_T72_Rusty_2 {
-	displayName = "$STR_VEH_NAME_T72_RUST+++";
+	displayName = "$STR_DZE_VEH_T72_RUSTY_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -90,13 +91,16 @@ class DZE_Veh_T72_Rusty_3: DZE_Veh_T72_Rusty_2 {
 };
 
 class DZE_Veh_T72_Rusty_4: DZE_Veh_T72_Rusty_3 {
-	displayName = "$STR_VEH_NAME_T72_RUST++++";
+	displayName = "$STR_DZE_VEH_T72_RUSTY_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T72_Winter: T72_INS {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_T72_WINTER";
+	displayName = "$STR_DZE_VEH_T72_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_T72_WINTER_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 	DZE_MACRO_VEHICLE_CANSEE_ARMORED
 
@@ -139,7 +143,7 @@ class DZE_Veh_T72_Winter: T72_INS {
 };
 
 class DZE_Veh_T72_Winter_1: DZE_Veh_T72_Winter {
-	displayName = "$STR_VEH_NAME_T72_WINTER+";
+	displayName = "$STR_DZE_VEH_T72_WINTER_1_NAME";
 	original = "DZE_Veh_T72_Winter";
 	maxSpeed = 85; // base 60
 	turnCoef = 2.0;  // base 1
@@ -150,7 +154,7 @@ class DZE_Veh_T72_Winter_1: DZE_Veh_T72_Winter {
 };
 
 class DZE_Veh_T72_Winter_2: DZE_Veh_T72_Winter_1 {
-	displayName = "$STR_VEH_NAME_T72_WINTER++";
+	displayName = "$STR_DZE_VEH_T72_WINTER_2_NAME";
 	armor = 885; // base 690
 	damageResistance = 0.0106; // base 0.00544
 
@@ -160,7 +164,7 @@ class DZE_Veh_T72_Winter_2: DZE_Veh_T72_Winter_1 {
 };
 
 class DZE_Veh_T72_Winter_3: DZE_Veh_T72_Winter_2 {
-	displayName = "$STR_VEH_NAME_T72_WINTER+++";
+	displayName = "$STR_DZE_VEH_T72_WINTER_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -171,8 +175,10 @@ class DZE_Veh_T72_Winter_3: DZE_Veh_T72_Winter_2 {
 };
 
 class DZE_Veh_T72_Winter_4: DZE_Veh_T72_Winter_3 {
-	displayName = "$STR_VEH_NAME_T72_WINTER++++";
+	displayName = "$STR_DZE_VEH_T72_WINTER_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class T72_ACR: T72_Base {
@@ -187,7 +193,8 @@ class T72_ACR: T72_Base {
 };
 class DZE_Veh_T72M4: T72_ACR {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_T72M4";
+	displayName = "$STR_DZE_VEH_T72M4_NAME";
+	descriptionShort = "$STR_DZE_VEH_T72M4_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -236,7 +243,7 @@ class DZE_Veh_T72M4: T72_ACR {
 };
 
 class DZE_Veh_T72M4_1: DZE_Veh_T72M4 {
-	displayName = "$STR_VEH_NAME_T72M4+";
+	displayName = "$STR_DZE_VEH_T72M4_1_NAME";
 	original = "DZE_Veh_T72M4";
 	maxSpeed = 100; // base 70
 	turnCoef = 2.0;  // base 1
@@ -247,7 +254,7 @@ class DZE_Veh_T72M4_1: DZE_Veh_T72M4 {
 };
 
 class DZE_Veh_T72M4_2: DZE_Veh_T72M4_1 {
-	displayName = "$STR_VEH_NAME_T72M4++";
+	displayName = "$STR_DZE_VEH_T72M4_2_NAME";
 	armor = 955; // base 745
 	damageResistance = 0.00974; // base 0.005
 
@@ -257,7 +264,7 @@ class DZE_Veh_T72M4_2: DZE_Veh_T72M4_1 {
 };
 
 class DZE_Veh_T72M4_3: DZE_Veh_T72M4_2 {
-	displayName = "$STR_VEH_NAME_T72M4+++";
+	displayName = "$STR_DZE_VEH_T72M4_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -268,8 +275,10 @@ class DZE_Veh_T72M4_3: DZE_Veh_T72M4_2 {
 };
 
 class DZE_Veh_T72M4_4: DZE_Veh_T72M4_3 {
-	displayName = "$STR_VEH_NAME_T72M4++++";
+	displayName = "$STR_DZE_VEH_T72M4_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class T72_CDF: T72_Base {
@@ -284,7 +293,8 @@ class T72_CDF: T72_Base {
 };
 class DZE_Veh_T72_CDF: T72_CDF {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_T72_CDF";
+	displayName = "$STR_DZE_VEH_T72_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_T72_CDF_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -333,7 +343,7 @@ class DZE_Veh_T72_CDF: T72_CDF {
 };
 
 class DZE_Veh_T72_CDF_1: DZE_Veh_T72_CDF {
-	displayName = "$STR_VEH_NAME_T72_CDF+";
+	displayName = "$STR_DZE_VEH_T72_CDF_1_NAME";
 	original = "DZE_Veh_T72_CDF";
 	maxSpeed = 85; // base 60
 	turnCoef = 2.0;  // base 1
@@ -344,7 +354,7 @@ class DZE_Veh_T72_CDF_1: DZE_Veh_T72_CDF {
 };
 
 class DZE_Veh_T72_CDF_2: DZE_Veh_T72_CDF_1 {
-	displayName = "$STR_VEH_NAME_T72_CDF++";
+	displayName = "$STR_DZE_VEH_T72_CDF_2_NAME";
 	armor = 885; // base 690
 	damageResistance = 0.0106; // base 0.00544
 
@@ -354,7 +364,7 @@ class DZE_Veh_T72_CDF_2: DZE_Veh_T72_CDF_1 {
 };
 
 class DZE_Veh_T72_CDF_3: DZE_Veh_T72_CDF_2 {
-	displayName = "$STR_VEH_NAME_T72_CDF+++";
+	displayName = "$STR_DZE_VEH_T72_CDF_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -365,8 +375,10 @@ class DZE_Veh_T72_CDF_3: DZE_Veh_T72_CDF_2 {
 };
 
 class DZE_Veh_T72_CDF_4: DZE_Veh_T72_CDF_3 {
-	displayName = "$STR_VEH_NAME_T72_CDF++++";
+	displayName = "$STR_DZE_VEH_T72_CDF_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class T72_Gue: T72_Base {
@@ -381,7 +393,8 @@ class T72_Gue: T72_Base {
 };
 class DZE_Veh_T72_GUE: T72_Gue {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_T72_GUE";
+	displayName = "$STR_DZE_VEH_T72_GUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_T72_GUE_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -430,7 +443,7 @@ class DZE_Veh_T72_GUE: T72_Gue {
 };
 
 class DZE_Veh_T72_GUE_1: DZE_Veh_T72_GUE {
-	displayName = "$STR_VEH_NAME_T72_GUE+";
+	displayName = "$STR_DZE_VEH_T72_GUE_1_NAME";
 	original = "DZE_Veh_T72_GUE";
 	maxSpeed = 85; // base 60
 	turnCoef = 2.0;  // base 1
@@ -441,7 +454,7 @@ class DZE_Veh_T72_GUE_1: DZE_Veh_T72_GUE {
 };
 
 class DZE_Veh_T72_GUE_2: DZE_Veh_T72_GUE_1 {
-	displayName = "$STR_VEH_NAME_T72_GUE++";
+	displayName = "$STR_DZE_VEH_T72_GUE_2_NAME";
 	armor = 885; // base 690
 	damageResistance = 0.0106; // base 0.00544
 
@@ -451,7 +464,7 @@ class DZE_Veh_T72_GUE_2: DZE_Veh_T72_GUE_1 {
 };
 
 class DZE_Veh_T72_GUE_3: DZE_Veh_T72_GUE_2 {
-	displayName = "$STR_VEH_NAME_T72_GUE+++";
+	displayName = "$STR_DZE_VEH_T72_GUE_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -462,8 +475,10 @@ class DZE_Veh_T72_GUE_3: DZE_Veh_T72_GUE_2 {
 };
 
 class DZE_Veh_T72_GUE_4: DZE_Veh_T72_GUE_3 {
-	displayName = "$STR_VEH_NAME_T72_GUE++++";
+	displayName = "$STR_DZE_VEH_T72_GUE_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class T72_RU: T72_Base {
@@ -478,7 +493,8 @@ class T72_RU: T72_Base {
 };
 class DZE_Veh_T72_RU: T72_RU {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_T72_RU";
+	displayName = "$STR_DZE_VEH_T72_RU_NAME";
+	descriptionShort = "$STR_DZE_VEH_T72_RU_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -527,7 +543,7 @@ class DZE_Veh_T72_RU: T72_RU {
 };
 
 class DZE_Veh_T72_RU_1: DZE_Veh_T72_RU {
-	displayName = "$STR_VEH_NAME_T72_RU+";
+	displayName = "$STR_DZE_VEH_T72_RU_1_NAME";
 	original = "DZE_Veh_T72_RU";
 	maxSpeed = 85; // base 60
 	turnCoef = 2.0;  // base 1
@@ -538,7 +554,7 @@ class DZE_Veh_T72_RU_1: DZE_Veh_T72_RU {
 };
 
 class DZE_Veh_T72_RU_2: DZE_Veh_T72_RU_1 {
-	displayName = "$STR_VEH_NAME_T72_RU++";
+	displayName = "$STR_DZE_VEH_T72_RU_2_NAME";
 	armor = 885; // base 690
 	damageResistance = 0.0106; // base 0.00544
 
@@ -548,7 +564,7 @@ class DZE_Veh_T72_RU_2: DZE_Veh_T72_RU_1 {
 };
 
 class DZE_Veh_T72_RU_3: DZE_Veh_T72_RU_2 {
-	displayName = "$STR_VEH_NAME_T72_RU+++";
+	displayName = "$STR_DZE_VEH_T72_RU_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -559,8 +575,10 @@ class DZE_Veh_T72_RU_3: DZE_Veh_T72_RU_2 {
 };
 
 class DZE_Veh_T72_RU_4: DZE_Veh_T72_RU_3 {
-	displayName = "$STR_VEH_NAME_T72_RU++++";
+	displayName = "$STR_DZE_VEH_T72_RU_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class T72_TK_EP1: T72_Base {
@@ -575,7 +593,8 @@ class T72_TK_EP1: T72_Base {
 };
 class DZE_Veh_T72_TK: T72_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_T72_TK";
+	displayName = "$STR_DZE_VEH_T72_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_T72_TK_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -624,7 +643,7 @@ class DZE_Veh_T72_TK: T72_TK_EP1 {
 };
 
 class DZE_Veh_T72_TK_1: DZE_Veh_T72_TK {
-	displayName = "$STR_VEH_NAME_T72_TK+";
+	displayName = "$STR_DZE_VEH_T72_TK_1_NAME";
 	original = "DZE_Veh_T72_TK";
 	maxSpeed = 85; // base 60
 	turnCoef = 2.0;  // base 1
@@ -635,7 +654,7 @@ class DZE_Veh_T72_TK_1: DZE_Veh_T72_TK {
 };
 
 class DZE_Veh_T72_TK_2: DZE_Veh_T72_TK_1 {
-	displayName = "$STR_VEH_NAME_T72_TK++";
+	displayName = "$STR_DZE_VEH_T72_TK_2_NAME";
 	armor = 885; // base 690
 	damageResistance = 0.0106; // base 0.00544
 
@@ -645,7 +664,7 @@ class DZE_Veh_T72_TK_2: DZE_Veh_T72_TK_1 {
 };
 
 class DZE_Veh_T72_TK_3: DZE_Veh_T72_TK_2 {
-	displayName = "$STR_VEH_NAME_T72_TK+++";
+	displayName = "$STR_DZE_VEH_T72_TK_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -656,6 +675,8 @@ class DZE_Veh_T72_TK_3: DZE_Veh_T72_TK_2 {
 };
 
 class DZE_Veh_T72_TK_4: DZE_Veh_T72_TK_3 {
-	displayName = "$STR_VEH_NAME_T72_TK++++";
+	displayName = "$STR_DZE_VEH_T72_TK_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };

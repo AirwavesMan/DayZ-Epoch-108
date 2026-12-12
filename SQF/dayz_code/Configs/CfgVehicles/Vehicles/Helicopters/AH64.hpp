@@ -8,7 +8,8 @@ class AH64D: AH64_base_EP1 {
 };
 class DZE_Veh_AH64D_USMC: AH64D {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_AH64D_USMC";
+	displayName = "$STR_DZE_VEH_AH64D_USMC_NAME";
+	descriptionShort = "$STR_DZE_VEH_AH64D_USMC_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -31,7 +32,7 @@ class DZE_Veh_AH64D_USMC: AH64D {
 };
 
 class DZE_Veh_AH64D_USMC_1: DZE_Veh_AH64D_USMC {
-	displayName = "$STR_VEH_NAME_AH64D_USMC+";
+	displayName = "$STR_DZE_VEH_AH64D_USMC_1_NAME";
 	original = "DZE_Veh_AH64D_USMC";
 	armor = 120; // base 60
 	damageResistance = 0.01186; // base 0.00593
@@ -42,7 +43,7 @@ class DZE_Veh_AH64D_USMC_1: DZE_Veh_AH64D_USMC {
 };
 
 class DZE_Veh_AH64D_USMC_2: DZE_Veh_AH64D_USMC_1 {
-	displayName = "$STR_VEH_NAME_AH64D_USMC++";
+	displayName = "$STR_DZE_VEH_AH64D_USMC_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 2;
@@ -53,8 +54,10 @@ class DZE_Veh_AH64D_USMC_2: DZE_Veh_AH64D_USMC_1 {
 };
 
 class DZE_Veh_AH64D_USMC_3: DZE_Veh_AH64D_USMC_2 {
-	displayName = "$STR_VEH_NAME_AH64D_USMC+++";
+	displayName = "$STR_DZE_VEH_AH64D_USMC_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };
 
 class AH64D_EP1: AH64_base_EP1 {
@@ -64,7 +67,8 @@ class AH64D_EP1: AH64_base_EP1 {
 };
 class DZE_Veh_AH64D_US: AH64D_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_AH64D_US";
+	displayName = "$STR_DZE_VEH_AH64D_US_NAME";
+	descriptionShort = "$STR_DZE_VEH_AH64D_US_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -87,7 +91,7 @@ class DZE_Veh_AH64D_US: AH64D_EP1 {
 };
 
 class DZE_Veh_AH64D_US_1: DZE_Veh_AH64D_US {
-	displayName = "$STR_VEH_NAME_AH64D_US+";
+	displayName = "$STR_DZE_VEH_AH64D_US_1_NAME";
 	original = "DZE_Veh_AH64D_US";
 	armor = 120; // base 60
 	damageResistance = 0.0111; // base 0.00555
@@ -98,7 +102,7 @@ class DZE_Veh_AH64D_US_1: DZE_Veh_AH64D_US {
 };
 
 class DZE_Veh_AH64D_US_2: DZE_Veh_AH64D_US_1 {
-	displayName = "$STR_VEH_NAME_AH64D_US++";
+	displayName = "$STR_DZE_VEH_AH64D_US_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 2;
@@ -109,8 +113,10 @@ class DZE_Veh_AH64D_US_2: DZE_Veh_AH64D_US_1 {
 };
 
 class DZE_Veh_AH64D_US_3: DZE_Veh_AH64D_US_2 {
-	displayName = "$STR_VEH_NAME_AH64D_US+++";
+	displayName = "$STR_DZE_VEH_AH64D_US_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };
 
 class BAF_Apache_AH1_D: AH64D_EP1 {
@@ -120,7 +126,8 @@ class BAF_Apache_AH1_D: AH64D_EP1 {
 };
 class DZE_Veh_Apache_AH1: BAF_Apache_AH1_D {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_APACHE_AH1";
+	displayName = "$STR_DZE_VEH_APACHE_AH1_NAME";
+	descriptionShort = "$STR_DZE_VEH_APACHE_AH1_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -143,7 +150,7 @@ class DZE_Veh_Apache_AH1: BAF_Apache_AH1_D {
 };
 
 class DZE_Veh_Apache_AH1_1: DZE_Veh_Apache_AH1 {
-	displayName = "$STR_VEH_NAME_APACHE_AH1+";
+	displayName = "$STR_DZE_VEH_APACHE_AH1_1_NAME";
 	original = "DZE_Veh_Apache_AH1";
 	armor = 120; // base 60
 	damageResistance = 0.0111; // base 0.00555
@@ -154,7 +161,7 @@ class DZE_Veh_Apache_AH1_1: DZE_Veh_Apache_AH1 {
 };
 
 class DZE_Veh_Apache_AH1_2: DZE_Veh_Apache_AH1_1 {
-	displayName = "$STR_VEH_NAME_APACHE_AH1++";
+	displayName = "$STR_DZE_VEH_APACHE_AH1_2_NAME";
 	transportMaxWeapons = 36;
 	transportMaxMagazines = 360;
 	transportMaxBackpacks = 2;
@@ -165,6 +172,8 @@ class DZE_Veh_Apache_AH1_2: DZE_Veh_Apache_AH1_1 {
 };
 
 class DZE_Veh_Apache_AH1_3: DZE_Veh_Apache_AH1_2 {
-	displayName = "$STR_VEH_NAME_APACHE_AH1+++";
+	displayName = "$STR_DZE_VEH_APACHE_AH1_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };

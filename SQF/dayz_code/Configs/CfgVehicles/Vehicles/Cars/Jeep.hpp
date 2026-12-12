@@ -1,6 +1,6 @@
-class DZE_Jeep_Base: DZE_Car_Base {
+class DZE_Veh_Jeep_Base: DZE_Veh_Car_Base {
 	scope = 0;
-	displayname = "Old Jeep";
+	displayName = "Old Jeep";
 	model = "\z\addons\dayz_epoch_v\vehicles\jeep\h4_jeep";
 	picture = "\dayz_epoch_c\icons\vehicles\jeep.paa";
 	driveraction = "HMMWV_Driver";
@@ -168,9 +168,10 @@ class DZE_Jeep_Base: DZE_Car_Base {
 	};
 };
 
-class DZE_Veh_OldJeep: DZE_Jeep_Base {
+class DZE_Veh_OldJeep: DZE_Veh_Jeep_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_OLD_JEEP";
+	displayName = "$STR_DZE_VEH_OLDJEEP_NAME";
+	descriptionShort = "$STR_DZE_VEH_OLDJEEP_DESC";
 
 	class HitPoints: HitPoints {
 		class HitLFWheel;
@@ -190,7 +191,7 @@ class DZE_Veh_OldJeep: DZE_Jeep_Base {
 
 // Performance 1
 class DZE_Veh_OldJeep_1: DZE_Veh_OldJeep {
-	displayname = "$STR_VEH_NAME_OLD_JEEP+";
+	displayName = "$STR_DZE_VEH_OLDJEEP_1_NAME";
 	original = "DZE_Veh_OldJeep";
 	maxSpeed = 150;
 	terrainCoef = 1.0;
@@ -203,7 +204,7 @@ class DZE_Veh_OldJeep_1: DZE_Veh_OldJeep {
 
 // Armor 2
 class DZE_Veh_OldJeep_2: DZE_Veh_OldJeep_1 {
-	displayname = "$STR_VEH_NAME_OLD_JEEP++";
+	displayName = "$STR_DZE_VEH_OLDJEEP_2_NAME";
 	armor = 65;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -239,7 +240,7 @@ class DZE_Veh_OldJeep_2: DZE_Veh_OldJeep_1 {
 
 // Cargo 3
 class DZE_Veh_OldJeep_3: DZE_Veh_OldJeep_2 {
-	displayname = "$STR_VEH_NAME_OLD_JEEP+++";
+	displayName = "$STR_DZE_VEH_OLDJEEP_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 10;
@@ -251,6 +252,8 @@ class DZE_Veh_OldJeep_3: DZE_Veh_OldJeep_2 {
 
 // Fuel 4
 class DZE_Veh_OldJeep_4: DZE_Veh_OldJeep_3 {
-	displayname = "$STR_VEH_NAME_OLD_JEEP++++";
+	displayName = "$STR_DZE_VEH_OLDJEEP_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };

@@ -6,7 +6,8 @@ class MQ9PredatorB: UAV {
 };
 class DZE_Veh_MQ9_USMC: MQ9PredatorB {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MQ9_USMC";
+	displayName = "$STR_DZE_VEH_MQ9_USMC_NAME";
+	descriptionShort = "$STR_DZE_VEH_MQ9_USMC_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -35,7 +36,8 @@ class MQ9PredatorB_US_EP1: MQ9PredatorB {
 };
 class DZE_Veh_MQ9_US: MQ9PredatorB_US_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MQ9_US";
+	displayName = "$STR_DZE_VEH_MQ9_US_NAME";
+	descriptionShort = "$STR_DZE_VEH_MQ9_US_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -58,7 +60,7 @@ class DZE_Veh_MQ9_US: MQ9PredatorB_US_EP1 {
 };
 
 class DZE_Veh_MQ9_USMC_1: DZE_Veh_MQ9_USMC {
-	displayName = "$STR_VEH_NAME_MQ9_USMC+";
+	displayName = "$STR_DZE_VEH_MQ9_USMC_1_NAME";
 	original = "DZE_Veh_MQ9_USMC";
 	armor = 20;
 	damageResistance = 0.01352;
@@ -69,7 +71,7 @@ class DZE_Veh_MQ9_USMC_1: DZE_Veh_MQ9_USMC {
 };
 
 class DZE_Veh_MQ9_USMC_2: DZE_Veh_MQ9_USMC_1 {
-	displayName = "$STR_VEH_NAME_MQ9_USMC++";
+	displayName = "$STR_DZE_VEH_MQ9_USMC_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -79,14 +81,14 @@ class DZE_Veh_MQ9_USMC_2: DZE_Veh_MQ9_USMC_1 {
 };
 
 class DZE_Veh_MQ9_USMC_3: DZE_Veh_MQ9_USMC_2 {
-	displayName = "$STR_VEH_NAME_MQ9_USMC+++";
+	displayName = "$STR_DZE_VEH_MQ9_USMC_3_NAME";
 	fuelCapacity = 7200;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_MQ9_US_1: DZE_Veh_MQ9_US {
-	displayName = "$STR_VEH_NAME_MQ9_US+";
+	displayName = "$STR_DZE_VEH_MQ9_US_1_NAME";
 	original = "DZE_Veh_MQ9_US";
 	armor = 20;
 	damageResistance = 0.01352;
@@ -97,7 +99,7 @@ class DZE_Veh_MQ9_US_1: DZE_Veh_MQ9_US {
 };
 
 class DZE_Veh_MQ9_US_2: DZE_Veh_MQ9_US_1 {
-	displayName = "$STR_VEH_NAME_MQ9_US++";
+	displayName = "$STR_DZE_VEH_MQ9_US_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -107,7 +109,7 @@ class DZE_Veh_MQ9_US_2: DZE_Veh_MQ9_US_1 {
 };
 
 class DZE_Veh_MQ9_US_3: DZE_Veh_MQ9_US_2 {
-	displayName = "$STR_VEH_NAME_MQ9_US+++";
+	displayName = "$STR_DZE_VEH_MQ9_US_3_NAME";
 	fuelCapacity = 7200;
 
 	class Upgrades {};

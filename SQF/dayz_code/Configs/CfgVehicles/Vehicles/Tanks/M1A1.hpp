@@ -10,7 +10,8 @@ class M1A1: Tank {
 };
 class DZE_Veh_M1A1_Woodland: M1A1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M1A1_WOODLAND";
+	displayName = "$STR_DZE_VEH_M1A1_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_M1A1_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -58,7 +59,7 @@ class DZE_Veh_M1A1_Woodland: M1A1 {
 };
 
 class DZE_Veh_M1A1_Woodland_1: DZE_Veh_M1A1_Woodland {
-	displayName = "$STR_VEH_NAME_M1A1_WOODLAND+";
+	displayName = "$STR_DZE_VEH_M1A1_WOODLAND_1_NAME";
 	original = "DZE_Veh_M1A1_Woodland";
 	maxSpeed = 100; // base 72
 	turnCoef = 2.0;  // base 1
@@ -69,7 +70,7 @@ class DZE_Veh_M1A1_Woodland_1: DZE_Veh_M1A1_Woodland {
 };
 
 class DZE_Veh_M1A1_Woodland_2: DZE_Veh_M1A1_Woodland_1 {
-	displayName = "$STR_VEH_NAME_M1A1_WOODLAND++";
+	displayName = "$STR_DZE_VEH_M1A1_WOODLAND_2_NAME";
 	armor = 1090; // base 850
 	damageResistance = 0.01066; // base 0.00547
 
@@ -79,7 +80,7 @@ class DZE_Veh_M1A1_Woodland_2: DZE_Veh_M1A1_Woodland_1 {
 };
 
 class DZE_Veh_M1A1_Woodland_3: DZE_Veh_M1A1_Woodland_2 {
-	displayName = "$STR_VEH_NAME_M1A1_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_M1A1_WOODLAND_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -90,8 +91,10 @@ class DZE_Veh_M1A1_Woodland_3: DZE_Veh_M1A1_Woodland_2 {
 };
 
 class DZE_Veh_M1A1_Woodland_4: DZE_Veh_M1A1_Woodland_3 {
-	displayName = "$STR_VEH_NAME_M1A1_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_M1A1_WOODLAND_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class M1A1_base: M1A1 {
@@ -111,7 +114,8 @@ class M1A1_US_DES_EP1: M1A1_base {
 };
 class DZE_Veh_M1A1_Desert: M1A1_US_DES_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_M1A1_DESERT";
+	displayName = "$STR_DZE_VEH_M1A1_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_M1A1_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -160,7 +164,7 @@ class DZE_Veh_M1A1_Desert: M1A1_US_DES_EP1 {
 };
 
 class DZE_Veh_M1A1_Desert_1: DZE_Veh_M1A1_Desert {
-	displayName = "$STR_VEH_NAME_M1A1_DESERT+";
+	displayName = "$STR_DZE_VEH_M1A1_DESERT_1_NAME";
 	original = "DZE_Veh_M1A1_Desert";
 	maxSpeed = 100; // base 72
 	turnCoef = 2.0;  // base 1
@@ -171,7 +175,7 @@ class DZE_Veh_M1A1_Desert_1: DZE_Veh_M1A1_Desert {
 };
 
 class DZE_Veh_M1A1_Desert_2: DZE_Veh_M1A1_Desert_1 {
-	displayName = "$STR_VEH_NAME_M1A1_DESERT++";
+	displayName = "$STR_DZE_VEH_M1A1_DESERT_2_NAME";
 	armor = 1090; // base 850
 	damageResistance = 0.01066; // base 0.00547
 
@@ -181,7 +185,7 @@ class DZE_Veh_M1A1_Desert_2: DZE_Veh_M1A1_Desert_1 {
 };
 
 class DZE_Veh_M1A1_Desert_3: DZE_Veh_M1A1_Desert_2 {
-	displayName = "$STR_VEH_NAME_M1A1_DESERT+++";
+	displayName = "$STR_DZE_VEH_M1A1_DESERT_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -192,6 +196,8 @@ class DZE_Veh_M1A1_Desert_3: DZE_Veh_M1A1_Desert_2 {
 };
 
 class DZE_Veh_M1A1_Desert_4: DZE_Veh_M1A1_Desert_3 {
-	displayName = "$STR_VEH_NAME_M1A1_DESERT++++";
+	displayName = "$STR_DZE_VEH_M1A1_DESERT_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };

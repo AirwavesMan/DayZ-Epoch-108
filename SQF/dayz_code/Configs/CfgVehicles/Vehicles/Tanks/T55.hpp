@@ -9,7 +9,8 @@ class T55_TK_EP1: T55_Base {
 };
 class DZE_Veh_T55_TK: T55_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_T55_TK";
+	displayName = "$STR_DZE_VEH_T55_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_T55_TK_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -40,7 +41,7 @@ class DZE_Veh_T55_TK: T55_TK_EP1 {
 };
 
 class DZE_Veh_T55_TK_1: DZE_Veh_T55_TK {
-	displayName = "$STR_VEH_NAME_T55_TK+";
+	displayName = "$STR_DZE_VEH_T55_TK_1_NAME";
 	original = "DZE_Veh_T55_TK";
 	maxSpeed = 80; // base 55
 	turnCoef = 2.0;  // base 1
@@ -51,7 +52,7 @@ class DZE_Veh_T55_TK_1: DZE_Veh_T55_TK {
 };
 
 class DZE_Veh_T55_TK_2: DZE_Veh_T55_TK_1 {
-	displayName = "$STR_VEH_NAME_T55_TK++";
+	displayName = "$STR_DZE_VEH_T55_TK_2_NAME";
 	armor = 580; // base 450
 	damageResistance = 0.01643; // base 0.00843
 
@@ -61,7 +62,7 @@ class DZE_Veh_T55_TK_2: DZE_Veh_T55_TK_1 {
 };
 
 class DZE_Veh_T55_TK_3: DZE_Veh_T55_TK_2 {
-	displayName = "$STR_VEH_NAME_T55_TK+++";
+	displayName = "$STR_DZE_VEH_T55_TK_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -72,8 +73,10 @@ class DZE_Veh_T55_TK_3: DZE_Veh_T55_TK_2 {
 };
 
 class DZE_Veh_T55_TK_4: DZE_Veh_T55_TK_3 {
-	displayName = "$STR_VEH_NAME_T55_TK++++";
+	displayName = "$STR_DZE_VEH_T55_TK_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class T55_TK_GUE_EP1: T55_Base {
@@ -84,7 +87,8 @@ class T55_TK_GUE_EP1: T55_Base {
 };
 class DZE_Veh_T55_TK_GUE: T55_TK_GUE_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_T55_TK_GUE";
+	displayName = "$STR_DZE_VEH_T55_TK_GUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_T55_TK_GUE_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -115,7 +119,7 @@ class DZE_Veh_T55_TK_GUE: T55_TK_GUE_EP1 {
 };
 
 class DZE_Veh_T55_TK_GUE_1: DZE_Veh_T55_TK_GUE {
-	displayName = "$STR_VEH_NAME_T55_TK_GUE+";
+	displayName = "$STR_DZE_VEH_T55_TK_GUE_1_NAME";
 	original = "DZE_Veh_T55_TK_GUE";
 	maxSpeed = 80; // base 55
 	turnCoef = 2.0;  // base 1
@@ -126,7 +130,7 @@ class DZE_Veh_T55_TK_GUE_1: DZE_Veh_T55_TK_GUE {
 };
 
 class DZE_Veh_T55_TK_GUE_2: DZE_Veh_T55_TK_GUE_1 {
-	displayName = "$STR_VEH_NAME_T55_TK_GUE++";
+	displayName = "$STR_DZE_VEH_T55_TK_GUE_2_NAME";
 	armor = 580; // base 450
 	damageResistance = 0.01643; // base 0.00843
 
@@ -136,7 +140,7 @@ class DZE_Veh_T55_TK_GUE_2: DZE_Veh_T55_TK_GUE_1 {
 };
 
 class DZE_Veh_T55_TK_GUE_3: DZE_Veh_T55_TK_GUE_2 {
-	displayName = "$STR_VEH_NAME_T55_TK_GUE+++";
+	displayName = "$STR_DZE_VEH_T55_TK_GUE_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -147,6 +151,8 @@ class DZE_Veh_T55_TK_GUE_3: DZE_Veh_T55_TK_GUE_2 {
 };
 
 class DZE_Veh_T55_TK_GUE_4: DZE_Veh_T55_TK_GUE_3 {
-	displayName = "$STR_VEH_NAME_T55_TK_GUE++++";
+	displayName = "$STR_DZE_VEH_T55_TK_GUE_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };

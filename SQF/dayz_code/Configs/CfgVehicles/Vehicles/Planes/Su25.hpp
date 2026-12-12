@@ -1,7 +1,8 @@
 class Su25_CDF;
 class DZE_Veh_Su25_CDF: Su25_CDF {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_SU25_CDF";
+	displayName = "$STR_DZE_VEH_SU25_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_SU25_CDF_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -20,7 +21,8 @@ class DZE_Veh_Su25_CDF: Su25_CDF {
 class Su25_Ins;
 class DZE_Veh_Su25_INS: Su25_Ins {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_SU25_INS";
+	displayName = "$STR_DZE_VEH_SU25_INS_NAME";
+	descriptionShort = "$STR_DZE_VEH_SU25_INS_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -39,7 +41,8 @@ class DZE_Veh_Su25_INS: Su25_Ins {
 class Su25_TK_EP1;
 class DZE_Veh_Su25_TK: Su25_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_SU25_TK";
+	displayName = "$STR_DZE_VEH_SU25_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_SU25_TK_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -58,7 +61,8 @@ class DZE_Veh_Su25_TK: Su25_TK_EP1 {
 class Su39;
 class DZE_Veh_Su25_RU: Su39 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_SU25_RU";
+	displayName = "$STR_DZE_VEH_SU25_RU_NAME";
+	descriptionShort = "$STR_DZE_VEH_SU25_RU_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -75,7 +79,7 @@ class DZE_Veh_Su25_RU: Su39 {
 };
 
 class DZE_Veh_Su25_CDF_1: DZE_Veh_Su25_CDF {
-	displayName = "$STR_VEH_NAME_SU25_CDF+";
+	displayName = "$STR_DZE_VEH_SU25_CDF_1_NAME";
 	original = "DZE_Veh_Su25_CDF";
 	armor = 150;
 	damageResistance = 0.0097;
@@ -86,7 +90,7 @@ class DZE_Veh_Su25_CDF_1: DZE_Veh_Su25_CDF {
 };
 
 class DZE_Veh_Su25_CDF_2: DZE_Veh_Su25_CDF_1 {
-	displayName = "$STR_VEH_NAME_SU25_CDF++";
+	displayName = "$STR_DZE_VEH_SU25_CDF_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -96,14 +100,14 @@ class DZE_Veh_Su25_CDF_2: DZE_Veh_Su25_CDF_1 {
 };
 
 class DZE_Veh_Su25_CDF_3: DZE_Veh_Su25_CDF_2 {
-	displayName = "$STR_VEH_NAME_SU25_CDF+++";
+	displayName = "$STR_DZE_VEH_SU25_CDF_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_Su25_INS_1: DZE_Veh_Su25_INS {
-	displayName = "$STR_VEH_NAME_SU25_INS+";
+	displayName = "$STR_DZE_VEH_SU25_INS_1_NAME";
 	original = "DZE_Veh_Su25_INS";
 	armor = 150;
 	damageResistance = 0.0097;
@@ -114,7 +118,7 @@ class DZE_Veh_Su25_INS_1: DZE_Veh_Su25_INS {
 };
 
 class DZE_Veh_Su25_INS_2: DZE_Veh_Su25_INS_1 {
-	displayName = "$STR_VEH_NAME_SU25_INS++";
+	displayName = "$STR_DZE_VEH_SU25_INS_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -124,14 +128,14 @@ class DZE_Veh_Su25_INS_2: DZE_Veh_Su25_INS_1 {
 };
 
 class DZE_Veh_Su25_INS_3: DZE_Veh_Su25_INS_2 {
-	displayName = "$STR_VEH_NAME_SU25_INS+++";
+	displayName = "$STR_DZE_VEH_SU25_INS_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_Su25_TK_1: DZE_Veh_Su25_TK {
-	displayName = "$STR_VEH_NAME_SU25_TK+";
+	displayName = "$STR_DZE_VEH_SU25_TK_1_NAME";
 	original = "DZE_Veh_Su25_TK";
 	armor = 150;
 	damageResistance = 0.0097;
@@ -142,7 +146,7 @@ class DZE_Veh_Su25_TK_1: DZE_Veh_Su25_TK {
 };
 
 class DZE_Veh_Su25_TK_2: DZE_Veh_Su25_TK_1 {
-	displayName = "$STR_VEH_NAME_SU25_TK++";
+	displayName = "$STR_DZE_VEH_SU25_TK_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -152,14 +156,14 @@ class DZE_Veh_Su25_TK_2: DZE_Veh_Su25_TK_1 {
 };
 
 class DZE_Veh_Su25_TK_3: DZE_Veh_Su25_TK_2 {
-	displayName = "$STR_VEH_NAME_SU25_TK+++";
+	displayName = "$STR_DZE_VEH_SU25_TK_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_Su25_RU_1: DZE_Veh_Su25_RU {
-	displayName = "$STR_VEH_NAME_SU25_RU+";
+	displayName = "$STR_DZE_VEH_SU25_RU_1_NAME";
 	original = "DZE_Veh_Su25_RU";
 	armor = 150;
 	damageResistance = 0.0097;
@@ -170,7 +174,7 @@ class DZE_Veh_Su25_RU_1: DZE_Veh_Su25_RU {
 };
 
 class DZE_Veh_Su25_RU_2: DZE_Veh_Su25_RU_1 {
-	displayName = "$STR_VEH_NAME_SU25_RU++";
+	displayName = "$STR_DZE_VEH_SU25_RU_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -180,7 +184,7 @@ class DZE_Veh_Su25_RU_2: DZE_Veh_Su25_RU_1 {
 };
 
 class DZE_Veh_Su25_RU_3: DZE_Veh_Su25_RU_2 {
-	displayName = "$STR_VEH_NAME_SU25_RU+++";
+	displayName = "$STR_DZE_VEH_SU25_RU_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};

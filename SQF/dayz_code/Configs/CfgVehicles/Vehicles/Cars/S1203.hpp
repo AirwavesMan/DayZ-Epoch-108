@@ -1,6 +1,7 @@
 class S1203_TK_CIV_EP1;
 class DZE_Veh_S1203_Blue: S1203_TK_CIV_EP1 {
-	displayName = "$STR_VEH_NAME_SKODA_BUS";
+	displayName = "$STR_DZE_VEH_S1203_BLUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_S1203_BLUE_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -27,7 +28,7 @@ class DZE_Veh_S1203_Blue: S1203_TK_CIV_EP1 {
 };
 
 class DZE_Veh_S1203_Blue_1: DZE_Veh_S1203_Blue {
-	displayname = "$STR_VEH_NAME_SKODA_BUS+";
+	displayName = "$STR_DZE_VEH_S1203_BLUE_1_NAME";
 	original = "DZE_Veh_S1203_Blue";
 	maxSpeed = 155; // base 105
 	terrainCoef = 2;
@@ -38,7 +39,7 @@ class DZE_Veh_S1203_Blue_1: DZE_Veh_S1203_Blue {
 };
 
 class DZE_Veh_S1203_Blue_2: DZE_Veh_S1203_Blue_1 {
-	displayname = "$STR_VEH_NAME_SKODA_BUS++";
+	displayName = "$STR_DZE_VEH_S1203_BLUE_2_NAME";
 	armor = 55; // base 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -80,7 +81,7 @@ class DZE_Veh_S1203_Blue_2: DZE_Veh_S1203_Blue_1 {
 };
 
 class DZE_Veh_S1203_Blue_3: DZE_Veh_S1203_Blue_2 {
-	displayname = "$STR_VEH_NAME_SKODA_BUS+++";
+	displayName = "$STR_DZE_VEH_S1203_BLUE_3_NAME";
 	transportMaxWeapons = 20;  // base 10
 	transportMaxMagazines = 100; // base 50
     transportMaxBackpacks = 4; // base 2
@@ -91,13 +92,16 @@ class DZE_Veh_S1203_Blue_3: DZE_Veh_S1203_Blue_2 {
 };
 
 class DZE_Veh_S1203_Blue_4: DZE_Veh_S1203_Blue_3 {
-	displayname = "$STR_VEH_NAME_SKODA_BUS++++";
+	displayName = "$STR_DZE_VEH_S1203_BLUE_4_NAME";
 	fuelCapacity = 200; // base 100
+
+	class Upgrades {};
 };
 
 class S1203_ambulance_EP1;
 class DZE_Veh_S1203_Ambulance: S1203_ambulance_EP1 {
-	displayName = "$STR_VEH_NAME_SKODA_AMBULANCE";
+	displayName = "$STR_DZE_VEH_S1203_AMBULANCE_NAME";
+	descriptionShort = "$STR_DZE_VEH_S1203_AMBULANCE_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -124,7 +128,7 @@ class DZE_Veh_S1203_Ambulance: S1203_ambulance_EP1 {
 };
 
 class DZE_Veh_S1203_Ambulance_1: DZE_Veh_S1203_Ambulance {
-	displayname = "$STR_VEH_NAME_SKODA_AMBULANCE+";
+	displayName = "$STR_DZE_VEH_S1203_AMBULANCE_1_NAME";
 	original = "DZE_Veh_S1203_Ambulance";
 	maxSpeed = 155; // base 105
 	terrainCoef = 2;
@@ -135,7 +139,7 @@ class DZE_Veh_S1203_Ambulance_1: DZE_Veh_S1203_Ambulance {
 };
 
 class DZE_Veh_S1203_Ambulance_2: DZE_Veh_S1203_Ambulance_1 {
-	displayname = "$STR_VEH_NAME_SKODA_AMBULANCE++";
+	displayName = "$STR_DZE_VEH_S1203_AMBULANCE_2_NAME";
 	armor = 55; // base 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -177,7 +181,7 @@ class DZE_Veh_S1203_Ambulance_2: DZE_Veh_S1203_Ambulance_1 {
 };
 
 class DZE_Veh_S1203_Ambulance_3: DZE_Veh_S1203_Ambulance_2 {
-	displayname = "$STR_VEH_NAME_SKODA_AMBULANCE+++";
+	displayName = "$STR_DZE_VEH_S1203_AMBULANCE_3_NAME";
 	transportMaxWeapons = 20;  // base 10
 	transportMaxMagazines = 100; // base 50
     transportMaxBackpacks = 4; // base 2
@@ -188,6 +192,8 @@ class DZE_Veh_S1203_Ambulance_3: DZE_Veh_S1203_Ambulance_2 {
 };
 
 class DZE_Veh_S1203_Ambulance_4: DZE_Veh_S1203_Ambulance_3 {
-	displayname = "$STR_VEH_NAME_SKODA_AMBULANCE++++";
+	displayName = "$STR_DZE_VEH_S1203_AMBULANCE_4_NAME";
 	fuelCapacity = 200; // base 100
+
+	class Upgrades {};
 };

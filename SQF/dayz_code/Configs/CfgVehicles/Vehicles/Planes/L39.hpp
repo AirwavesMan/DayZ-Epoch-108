@@ -1,7 +1,8 @@
 class L39_2_ACR;
 class DZE_Veh_L39ZA_Green: L39_2_ACR {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_L39ZA_GREEN";
+	displayName = "$STR_DZE_VEH_L39ZA_GREEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_L39ZA_GREEN_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -20,7 +21,8 @@ class DZE_Veh_L39ZA_Green: L39_2_ACR {
 class L39_ACR;
 class DZE_Veh_L39C: L39_ACR {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_L39C";
+	displayName = "$STR_DZE_VEH_L39C_NAME";
+	descriptionShort = "$STR_DZE_VEH_L39C_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -37,7 +39,8 @@ class DZE_Veh_L39C: L39_ACR {
 class L39_TK_EP1;
 class DZE_Veh_L39ZA_TK: L39_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_L39ZA_TK";
+	displayName = "$STR_DZE_VEH_L39ZA_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_L39ZA_TK_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -54,7 +57,7 @@ class DZE_Veh_L39ZA_TK: L39_TK_EP1 {
 };
 
 class DZE_Veh_L39ZA_Green_1: DZE_Veh_L39ZA_Green {
-	displayName = "$STR_VEH_NAME_L39ZA_GREEN+";
+	displayName = "$STR_DZE_VEH_L39ZA_GREEN_1_NAME";
 	original = "DZE_Veh_L39ZA_Green";
 	armor = 120;
 	damageResistance = 0.008;
@@ -65,7 +68,7 @@ class DZE_Veh_L39ZA_Green_1: DZE_Veh_L39ZA_Green {
 };
 
 class DZE_Veh_L39ZA_Green_2: DZE_Veh_L39ZA_Green_1 {
-	displayName = "$STR_VEH_NAME_L39ZA_GREEN++";
+	displayName = "$STR_DZE_VEH_L39ZA_GREEN_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -75,14 +78,14 @@ class DZE_Veh_L39ZA_Green_2: DZE_Veh_L39ZA_Green_1 {
 };
 
 class DZE_Veh_L39ZA_Green_3: DZE_Veh_L39ZA_Green_2 {
-	displayName = "$STR_VEH_NAME_L39ZA_GREEN+++";
+	displayName = "$STR_DZE_VEH_L39ZA_GREEN_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_L39C_1: DZE_Veh_L39C {
-	displayName = "$STR_VEH_NAME_L39C+";
+	displayName = "$STR_DZE_VEH_L39C_1_NAME";
 	original = "DZE_Veh_L39C";
 	armor = 120;
 	damageResistance = 0.008;
@@ -93,7 +96,7 @@ class DZE_Veh_L39C_1: DZE_Veh_L39C {
 };
 
 class DZE_Veh_L39C_2: DZE_Veh_L39C_1 {
-	displayName = "$STR_VEH_NAME_L39C++";
+	displayName = "$STR_DZE_VEH_L39C_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -103,14 +106,14 @@ class DZE_Veh_L39C_2: DZE_Veh_L39C_1 {
 };
 
 class DZE_Veh_L39C_3: DZE_Veh_L39C_2 {
-	displayName = "$STR_VEH_NAME_L39C+++";
+	displayName = "$STR_DZE_VEH_L39C_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_L39ZA_TK_1: DZE_Veh_L39ZA_TK {
-	displayName = "$STR_VEH_NAME_L39ZA_TK+";
+	displayName = "$STR_DZE_VEH_L39ZA_TK_1_NAME";
 	original = "DZE_Veh_L39ZA_TK";
 	armor = 120;
 	damageResistance = 0.008;
@@ -121,7 +124,7 @@ class DZE_Veh_L39ZA_TK_1: DZE_Veh_L39ZA_TK {
 };
 
 class DZE_Veh_L39ZA_TK_2: DZE_Veh_L39ZA_TK_1 {
-	displayName = "$STR_VEH_NAME_L39ZA_TK++";
+	displayName = "$STR_DZE_VEH_L39ZA_TK_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -131,7 +134,7 @@ class DZE_Veh_L39ZA_TK_2: DZE_Veh_L39ZA_TK_1 {
 };
 
 class DZE_Veh_L39ZA_TK_3: DZE_Veh_L39ZA_TK_2 {
-	displayName = "$STR_VEH_NAME_L39ZA_TK+++";
+	displayName = "$STR_DZE_VEH_L39ZA_TK_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};

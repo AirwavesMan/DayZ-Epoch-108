@@ -9,7 +9,8 @@ class AH1Z: AH1_Base {
 };
 class DZE_Veh_AH1Z: AH1Z {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_AH1Z";
+	displayName = "$STR_DZE_VEH_AH1Z_NAME";
+	descriptionShort = "$STR_DZE_VEH_AH1Z_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -68,7 +69,7 @@ class DZE_Veh_AH1Z: AH1Z {
 };
 
 class DZE_Veh_AH1Z_1: DZE_Veh_AH1Z {
-	displayName = "$STR_VEH_NAME_AH1Z+";
+	displayName = "$STR_DZE_VEH_AH1Z_1_NAME";
 	original = "DZE_Veh_AH1Z";
 	armor = 120; // base 60
 	damageResistance = 0.01186; // base 0.00593
@@ -79,7 +80,7 @@ class DZE_Veh_AH1Z_1: DZE_Veh_AH1Z {
 };
 
 class DZE_Veh_AH1Z_2: DZE_Veh_AH1Z_1 {
-	displayName = "$STR_VEH_NAME_AH1Z++";
+	displayName = "$STR_DZE_VEH_AH1Z_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 2;
@@ -90,6 +91,8 @@ class DZE_Veh_AH1Z_2: DZE_Veh_AH1Z_1 {
 };
 
 class DZE_Veh_AH1Z_3: DZE_Veh_AH1Z_2 {
-	displayName = "$STR_VEH_NAME_AH1Z+++";
+	displayName = "$STR_DZE_VEH_AH1Z_3_NAME";
 	fuelCapacity = 2666; // base 1333
+
+	class Upgrades {};
 };

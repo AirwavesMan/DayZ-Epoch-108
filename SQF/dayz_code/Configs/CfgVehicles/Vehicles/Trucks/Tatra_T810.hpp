@@ -1,4 +1,4 @@
-class DZE_T810_Base: Truck {
+class DZE_Veh_T810_Base: Truck {
 	scope = 0;
 	picture = "\Ca\Wheeled_ACR\Data\UI\Picture_T810_CA.paa";
 	Icon = "\Ca\Wheeled_ACR\Data\UI\Icon_T810_CA.paa";
@@ -293,9 +293,10 @@ class DZE_T810_Base: Truck {
 	class AnimationSources;
 };
 
-class DZE_Veh_T810_PKT_Woodland: DZE_T810_Base {
+class DZE_Veh_T810_PKT_Woodland: DZE_Veh_T810_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WOODLAND";
+	displayName = "$STR_DZE_VEH_T810_PKT_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_PKT_WOODLAND_DESC";
 	model = "\CorePatch\CorePatch_Vehicles\models\T810_vp2_ACR";
 	picture = "\Ca\Wheeled_ACR\Data\UI\Picture_T810_MG_CA.paa";
 	class AnimationSources: AnimationSources {
@@ -344,7 +345,7 @@ class DZE_Veh_T810_PKT_Woodland: DZE_T810_Base {
 };
 
 class DZE_Veh_T810_PKT_Woodland_1: DZE_Veh_T810_PKT_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WOODLAND+";
+	displayName = "$STR_DZE_VEH_T810_PKT_WOODLAND_1_NAME";
 	original = "DZE_Veh_T810_PKT_Woodland";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -356,7 +357,7 @@ class DZE_Veh_T810_PKT_Woodland_1: DZE_Veh_T810_PKT_Woodland {
 };
 
 class DZE_Veh_T810_PKT_Woodland_2: DZE_Veh_T810_PKT_Woodland_1 {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WOODLAND++";
+	displayName = "$STR_DZE_VEH_T810_PKT_WOODLAND_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -366,7 +367,7 @@ class DZE_Veh_T810_PKT_Woodland_2: DZE_Veh_T810_PKT_Woodland_1 {
 };
 
 class DZE_Veh_T810_PKT_Woodland_3: DZE_Veh_T810_PKT_Woodland_2 {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_T810_PKT_WOODLAND_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -377,12 +378,15 @@ class DZE_Veh_T810_PKT_Woodland_3: DZE_Veh_T810_PKT_Woodland_2 {
 };
 
 class DZE_Veh_T810_PKT_Woodland_4: DZE_Veh_T810_PKT_Woodland_3 {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_T810_PKT_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T810_PKT_Desert: DZE_Veh_T810_PKT_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_DESERT";
+	displayName = "$STR_DZE_VEH_T810_PKT_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_PKT_DESERT_DESC";
 	hiddenSelections[] = {"camo1","camo2","camo3"};
 	hiddenSelectionsTextures[] = {"Ca\Wheeled_ACR\T810\data\cabin2_des_CO.paa","Ca\Wheeled_ACR\T810\data\bed_desert_co.paa","Ca\Wheeled_ACR\T810\data\undercarriage_des_CO.paa"};
 
@@ -398,7 +402,7 @@ class DZE_Veh_T810_PKT_Desert: DZE_Veh_T810_PKT_Woodland {
 };
 
 class DZE_Veh_T810_PKT_Desert_1: DZE_Veh_T810_PKT_Desert {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_DESERT+";
+	displayName = "$STR_DZE_VEH_T810_PKT_DESERT_1_NAME";
 	original = "DZE_Veh_T810_PKT_Desert";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -410,7 +414,7 @@ class DZE_Veh_T810_PKT_Desert_1: DZE_Veh_T810_PKT_Desert {
 };
 
 class DZE_Veh_T810_PKT_Desert_2: DZE_Veh_T810_PKT_Desert_1 {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_DESERT++";
+	displayName = "$STR_DZE_VEH_T810_PKT_DESERT_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -420,7 +424,7 @@ class DZE_Veh_T810_PKT_Desert_2: DZE_Veh_T810_PKT_Desert_1 {
 };
 
 class DZE_Veh_T810_PKT_Desert_3: DZE_Veh_T810_PKT_Desert_2 {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_DESERT+++";
+	displayName = "$STR_DZE_VEH_T810_PKT_DESERT_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -431,13 +435,16 @@ class DZE_Veh_T810_PKT_Desert_3: DZE_Veh_T810_PKT_Desert_2 {
 };
 
 class DZE_Veh_T810_PKT_Desert_4: DZE_Veh_T810_PKT_Desert_3 {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_DESERT++++";
+	displayName = "$STR_DZE_VEH_T810_PKT_DESERT_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T810_PKT_Winter: DZE_Veh_T810_PKT_Woodland {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WINTER";
+	displayName = "$STR_DZE_VEH_T810_PKT_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_PKT_WINTER_DESC";
 	hiddenSelections[] = {"camo1","camo2","camo3"};
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\t810\cabin_wintercamo.paa","\dayz_epoch_c\skins\t810\bed_wintercamo.paa","ca\wheeled_acr\t810\data\undercarriage_co.paa"};
 
@@ -455,7 +462,7 @@ class DZE_Veh_T810_PKT_Winter: DZE_Veh_T810_PKT_Woodland {
 };
 
 class DZE_Veh_T810_PKT_Winter_1: DZE_Veh_T810_PKT_Winter {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WINTER+";
+	displayName = "$STR_DZE_VEH_T810_PKT_WINTER_1_NAME";
 	original = "DZE_Veh_T810_PKT_Winter";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -467,7 +474,7 @@ class DZE_Veh_T810_PKT_Winter_1: DZE_Veh_T810_PKT_Winter {
 };
 
 class DZE_Veh_T810_PKT_Winter_2: DZE_Veh_T810_PKT_Winter_1 {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WINTER++";
+	displayName = "$STR_DZE_VEH_T810_PKT_WINTER_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -477,7 +484,7 @@ class DZE_Veh_T810_PKT_Winter_2: DZE_Veh_T810_PKT_Winter_1 {
 };
 
 class DZE_Veh_T810_PKT_Winter_3: DZE_Veh_T810_PKT_Winter_2 {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WINTER+++";
+	displayName = "$STR_DZE_VEH_T810_PKT_WINTER_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -488,13 +495,16 @@ class DZE_Veh_T810_PKT_Winter_3: DZE_Veh_T810_PKT_Winter_2 {
 };
 
 class DZE_Veh_T810_PKT_Winter_4: DZE_Veh_T810_PKT_Winter_3 {
-	displayName = "$STR_VEH_NAME_TATRA_PKT_WINTER++++";
+	displayName = "$STR_DZE_VEH_T810_PKT_WINTER_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_T810_Woodland: DZE_T810_Base {
+class DZE_Veh_T810_Woodland: DZE_Veh_T810_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND";
+	displayName = "$STR_DZE_VEH_T810_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_WOODLAND_DESC";
 	model = "\Ca\Wheeled_ACR\T810\t810_v_acr.p3d";
 	transportSoldier = 12;
 	cargoIsCoDriver[] = {1,1,0};
@@ -513,7 +523,7 @@ class DZE_Veh_T810_Woodland: DZE_T810_Base {
 };
 
 class DZE_Veh_T810_Woodland_1: DZE_Veh_T810_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND+";
+	displayName = "$STR_DZE_VEH_T810_WOODLAND_1_NAME";
 	original = "DZE_Veh_T810_Woodland";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -526,7 +536,7 @@ class DZE_Veh_T810_Woodland_1: DZE_Veh_T810_Woodland {
 };
 
 class DZE_Veh_T810_Woodland_2: DZE_Veh_T810_Woodland_1 {
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND++";
+	displayName = "$STR_DZE_VEH_T810_WOODLAND_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -537,7 +547,7 @@ class DZE_Veh_T810_Woodland_2: DZE_Veh_T810_Woodland_1 {
 };
 
 class DZE_Veh_T810_Woodland_3: DZE_Veh_T810_Woodland_2 {
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_T810_WOODLAND_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -549,7 +559,7 @@ class DZE_Veh_T810_Woodland_3: DZE_Veh_T810_Woodland_2 {
 };
 
 class DZE_Veh_T810_Woodland_4: DZE_Veh_T810_Woodland_3 {
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_T810_WOODLAND_4_NAME";
 	fuelCapacity = 615;
 
 	class Upgrades {
@@ -558,7 +568,8 @@ class DZE_Veh_T810_Woodland_4: DZE_Veh_T810_Woodland_3 {
 };
 
 class DZE_Veh_T810_Desert: DZE_Veh_T810_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT";
+	displayName = "$STR_DZE_VEH_T810_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_DESERT_DESC";
 	hiddenSelections[] = {"camo1","camo2","camo3","camo6"};
 	hiddenSelectionsTextures[] = {"Ca\Wheeled_ACR\T810\data\cabin_desert_co.paa","Ca\Wheeled_ACR\T810\data\bed_desert_co.paa","Ca\Wheeled_ACR\T810\data\undercarriage_des_CO.paa","Ca\Wheeled_ACR\T810\data\T810_desert_mlod_CO.paa"};
 	class Upgrades {
@@ -568,7 +579,7 @@ class DZE_Veh_T810_Desert: DZE_Veh_T810_Woodland {
 };
 
 class DZE_Veh_T810_Desert_1: DZE_Veh_T810_Desert {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT+";
+	displayName = "$STR_DZE_VEH_T810_DESERT_1_NAME";
 	original = "DZE_Veh_T810_Desert";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -581,7 +592,7 @@ class DZE_Veh_T810_Desert_1: DZE_Veh_T810_Desert {
 };
 
 class DZE_Veh_T810_Desert_2: DZE_Veh_T810_Desert_1 {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT++";
+	displayName = "$STR_DZE_VEH_T810_DESERT_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -592,7 +603,7 @@ class DZE_Veh_T810_Desert_2: DZE_Veh_T810_Desert_1 {
 };
 
 class DZE_Veh_T810_Desert_3: DZE_Veh_T810_Desert_2 {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT+++";
+	displayName = "$STR_DZE_VEH_T810_DESERT_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -604,7 +615,7 @@ class DZE_Veh_T810_Desert_3: DZE_Veh_T810_Desert_2 {
 };
 
 class DZE_Veh_T810_Desert_4: DZE_Veh_T810_Desert_3 {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT++++";
+	displayName = "$STR_DZE_VEH_T810_DESERT_4_NAME";
 	fuelCapacity = 615;
 
 	class Upgrades {
@@ -613,7 +624,8 @@ class DZE_Veh_T810_Desert_4: DZE_Veh_T810_Desert_3 {
 };
 
 class DZE_Veh_T810_Open_Woodland: DZE_Veh_T810_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_WOODLAND";
+	displayName = "$STR_DZE_VEH_T810_OPEN_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_OPEN_WOODLAND_DESC";
 	class AnimationSources: AnimationSources {
 		class Select_plachta {
 			source = "user";
@@ -627,7 +639,7 @@ class DZE_Veh_T810_Open_Woodland: DZE_Veh_T810_Woodland {
 };
 
 class DZE_Veh_T810_Open_Woodland_1: DZE_Veh_T810_Open_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_WOODLAND+";
+	displayName = "$STR_DZE_VEH_T810_OPEN_WOODLAND_1_NAME";
 	original = "DZE_Veh_T810_Open_Woodland";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -639,7 +651,7 @@ class DZE_Veh_T810_Open_Woodland_1: DZE_Veh_T810_Open_Woodland {
 };
 
 class DZE_Veh_T810_Open_Woodland_2: DZE_Veh_T810_Open_Woodland_1 {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_WOODLAND++";
+	displayName = "$STR_DZE_VEH_T810_OPEN_WOODLAND_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -649,7 +661,7 @@ class DZE_Veh_T810_Open_Woodland_2: DZE_Veh_T810_Open_Woodland_1 {
 };
 
 class DZE_Veh_T810_Open_Woodland_3: DZE_Veh_T810_Open_Woodland_2 {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_T810_OPEN_WOODLAND_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -660,12 +672,15 @@ class DZE_Veh_T810_Open_Woodland_3: DZE_Veh_T810_Open_Woodland_2 {
 };
 
 class DZE_Veh_T810_Open_Woodland_4: DZE_Veh_T810_Open_Woodland_3 {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_T810_OPEN_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T810_Open_Desert: DZE_Veh_T810_Open_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_DESERT";
+	displayName = "$STR_DZE_VEH_T810_OPEN_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_OPEN_DESERT_DESC";
 	hiddenSelections[] = {"camo1","camo2","camo3","camo6"};
 	hiddenSelectionsTextures[] = {"Ca\Wheeled_ACR\T810\data\cabin_desert_co.paa","Ca\Wheeled_ACR\T810\data\bed_desert_co.paa","Ca\Wheeled_ACR\T810\data\undercarriage_des_CO.paa","Ca\Wheeled_ACR\T810\data\T810_desert_mlod_CO.paa"};
 
@@ -675,7 +690,7 @@ class DZE_Veh_T810_Open_Desert: DZE_Veh_T810_Open_Woodland {
 };
 
 class DZE_Veh_T810_Open_Desert_1: DZE_Veh_T810_Open_Desert {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_DESERT+";
+	displayName = "$STR_DZE_VEH_T810_OPEN_DESERT_1_NAME";
 	original = "DZE_Veh_T810_Open_Desert";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -687,7 +702,7 @@ class DZE_Veh_T810_Open_Desert_1: DZE_Veh_T810_Open_Desert {
 };
 
 class DZE_Veh_T810_Open_Desert_2: DZE_Veh_T810_Open_Desert_1 {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_DESERT++";
+	displayName = "$STR_DZE_VEH_T810_OPEN_DESERT_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -697,7 +712,7 @@ class DZE_Veh_T810_Open_Desert_2: DZE_Veh_T810_Open_Desert_1 {
 };
 
 class DZE_Veh_T810_Open_Desert_3: DZE_Veh_T810_Open_Desert_2 {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_DESERT+++";
+	displayName = "$STR_DZE_VEH_T810_OPEN_DESERT_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -708,12 +723,15 @@ class DZE_Veh_T810_Open_Desert_3: DZE_Veh_T810_Open_Desert_2 {
 };
 
 class DZE_Veh_T810_Open_Desert_4: DZE_Veh_T810_Open_Desert_3 {
-	displayName = "$STR_VEH_NAME_TATRA_OPEN_DESERT++++";
+	displayName = "$STR_DZE_VEH_T810_OPEN_DESERT_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T810_Fuel_Woodland: DZE_Veh_T810_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND_REFUEL";
+	displayName = "$STR_DZE_VEH_T810_FUEL_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_FUEL_WOODLAND_DESC";
 	model = "\Ca\Wheeled_ACR\T810\t810_refuel_acr.p3d";
 	picture = "\Ca\Wheeled_ACR\Data\UI\Picture_T810refuel_CA.paa";
 	Icon = "\Ca\Wheeled_ACR\Data\UI\Icon_T810fuel_CA.paa";
@@ -735,7 +753,7 @@ class DZE_Veh_T810_Fuel_Woodland: DZE_Veh_T810_Woodland {
 	};
 };
 class DZE_Veh_T810_Fuel_Woodland_1: DZE_Veh_T810_Fuel_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND_REFUEL+";
+	displayName = "$STR_DZE_VEH_T810_FUEL_WOODLAND_1_NAME";
 	original = "DZE_Veh_T810_Fuel_Woodland";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -746,7 +764,7 @@ class DZE_Veh_T810_Fuel_Woodland_1: DZE_Veh_T810_Fuel_Woodland {
 	};
 };
 class DZE_Veh_T810_Fuel_Woodland_2: DZE_Veh_T810_Fuel_Woodland_1 {
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND_REFUEL++";
+	displayName = "$STR_DZE_VEH_T810_FUEL_WOODLAND_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -755,7 +773,7 @@ class DZE_Veh_T810_Fuel_Woodland_2: DZE_Veh_T810_Fuel_Woodland_1 {
 	};
 };
 class DZE_Veh_T810_Fuel_Woodland_3: DZE_Veh_T810_Fuel_Woodland_2 {
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND_REFUEL+++";
+	displayName = "$STR_DZE_VEH_T810_FUEL_WOODLAND_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 10;
@@ -765,12 +783,15 @@ class DZE_Veh_T810_Fuel_Woodland_3: DZE_Veh_T810_Fuel_Woodland_2 {
 	};
 };
 class DZE_Veh_T810_Fuel_Woodland_4: DZE_Veh_T810_Fuel_Woodland_3 {
-	displayName = "$STR_VEH_NAME_TATRA_WOODLAND_REFUEL++++";
+	displayName = "$STR_DZE_VEH_T810_FUEL_WOODLAND_4_NAME";
 	fuelCapacity = 20000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T810_Fuel_Desert: DZE_Veh_T810_Fuel_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT_REFUEL";
+	displayName = "$STR_DZE_VEH_T810_FUEL_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_FUEL_DESERT_DESC";
 	hiddenSelections[] = {"camo1","camo2","camo3","camo6"};
 	hiddenSelectionsTextures[] = {"Ca\Wheeled_ACR\T810\data\cabin_desert_co.paa","Ca\Wheeled_ACR\T810\data\t810_fueltank_desert_co.paa","Ca\Wheeled_ACR\T810\data\undercarriage_des_CO.paa","Ca\Wheeled_ACR\T810\data\T810_desert_mlod_CO.paa"};
 
@@ -779,7 +800,7 @@ class DZE_Veh_T810_Fuel_Desert: DZE_Veh_T810_Fuel_Woodland {
 	};
 };
 class DZE_Veh_T810_Fuel_Desert_1: DZE_Veh_T810_Fuel_Desert {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT_REFUEL+";
+	displayName = "$STR_DZE_VEH_T810_FUEL_DESERT_1_NAME";
 	original = "DZE_Veh_T810_Fuel_Desert";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -790,7 +811,7 @@ class DZE_Veh_T810_Fuel_Desert_1: DZE_Veh_T810_Fuel_Desert {
 	};
 };
 class DZE_Veh_T810_Fuel_Desert_2: DZE_Veh_T810_Fuel_Desert_1 {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT_REFUEL++";
+	displayName = "$STR_DZE_VEH_T810_FUEL_DESERT_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -799,7 +820,7 @@ class DZE_Veh_T810_Fuel_Desert_2: DZE_Veh_T810_Fuel_Desert_1 {
 	};
 };
 class DZE_Veh_T810_Fuel_Desert_3: DZE_Veh_T810_Fuel_Desert_2 {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT_REFUEL+++";
+	displayName = "$STR_DZE_VEH_T810_FUEL_DESERT_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 10;
@@ -809,12 +830,15 @@ class DZE_Veh_T810_Fuel_Desert_3: DZE_Veh_T810_Fuel_Desert_2 {
 	};
 };
 class DZE_Veh_T810_Fuel_Desert_4: DZE_Veh_T810_Fuel_Desert_3 {
-	displayName = "$STR_VEH_NAME_TATRA_DESERT_REFUEL++++";
+	displayName = "$STR_DZE_VEH_T810_FUEL_DESERT_4_NAME";
 	fuelCapacity = 20000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T810_WeaponTransport_Woodland: DZE_Veh_T810_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_WOODLAND";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_WOODLAND_DESC";
 	model = "\Ca\Wheeled_ACR\T810\t810_reammo_acr.p3d";
 	cargoAction[] = {"Truck_Cargo01"};
 	transportSoldier = 2;
@@ -828,7 +852,7 @@ class DZE_Veh_T810_WeaponTransport_Woodland: DZE_Veh_T810_Woodland {
 };
 
 class DZE_Veh_T810_WeaponTransport_Woodland_1: DZE_Veh_T810_WeaponTransport_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_WOODLAND+";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_WOODLAND_1_NAME";
 	original = "DZE_Veh_T810_WeaponTransport_Woodland";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -840,7 +864,7 @@ class DZE_Veh_T810_WeaponTransport_Woodland_1: DZE_Veh_T810_WeaponTransport_Wood
 };
 
 class DZE_Veh_T810_WeaponTransport_Woodland_2: DZE_Veh_T810_WeaponTransport_Woodland_1 {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_WOODLAND++";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_WOODLAND_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -850,7 +874,7 @@ class DZE_Veh_T810_WeaponTransport_Woodland_2: DZE_Veh_T810_WeaponTransport_Wood
 };
 
 class DZE_Veh_T810_WeaponTransport_Woodland_3: DZE_Veh_T810_WeaponTransport_Woodland_2 {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_WOODLAND_3_NAME";
 	transportMaxWeapons = 150;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 16;
@@ -861,12 +885,15 @@ class DZE_Veh_T810_WeaponTransport_Woodland_3: DZE_Veh_T810_WeaponTransport_Wood
 };
 
 class DZE_Veh_T810_WeaponTransport_Woodland_4: DZE_Veh_T810_WeaponTransport_Woodland_3 {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T810_WeaponTransport_Desert: DZE_Veh_T810_WeaponTransport_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_DESERT";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_DESERT_DESC";
 	hiddenSelections[] = {"camo1","camo2","camo3","camo6"};
 	hiddenSelectionsTextures[] = {"Ca\Wheeled_ACR\T810\data\cabin_desert_co.paa","Ca\Wheeled_ACR\T810\data\bed_desert_co.paa","Ca\Wheeled_ACR\T810\data\undercarriage_des_CO.paa","Ca\Wheeled_ACR\T810\data\T810_desert_mlod_CO.paa"};
 
@@ -876,7 +903,7 @@ class DZE_Veh_T810_WeaponTransport_Desert: DZE_Veh_T810_WeaponTransport_Woodland
 };
 
 class DZE_Veh_T810_WeaponTransport_Desert_1: DZE_Veh_T810_WeaponTransport_Desert {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_DESERT+";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_DESERT_1_NAME";
 	original = "DZE_Veh_T810_WeaponTransport_Desert";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -888,7 +915,7 @@ class DZE_Veh_T810_WeaponTransport_Desert_1: DZE_Veh_T810_WeaponTransport_Desert
 };
 
 class DZE_Veh_T810_WeaponTransport_Desert_2: DZE_Veh_T810_WeaponTransport_Desert_1 {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_DESERT++";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_DESERT_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -898,7 +925,7 @@ class DZE_Veh_T810_WeaponTransport_Desert_2: DZE_Veh_T810_WeaponTransport_Desert
 };
 
 class DZE_Veh_T810_WeaponTransport_Desert_3: DZE_Veh_T810_WeaponTransport_Desert_2 {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_DESERT+++";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_DESERT_3_NAME";
 	transportMaxWeapons = 150;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 16;
@@ -909,12 +936,15 @@ class DZE_Veh_T810_WeaponTransport_Desert_3: DZE_Veh_T810_WeaponTransport_Desert
 };
 
 class DZE_Veh_T810_WeaponTransport_Desert_4: DZE_Veh_T810_WeaponTransport_Desert_3 {
-	displayName = "$STR_VEH_NAME_TATRA_WEAPONS_DESERT++++";
+	displayName = "$STR_DZE_VEH_T810_WEAPONTRANSPORT_DESERT_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T810_MaterialTransport_Woodland: DZE_Veh_T810_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_WOODLAND";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_WOODLAND_DESC";
 	model = "\Ca\Wheeled_ACR\T810\t810_repair_acr.p3d";
 	Icon = "\Ca\Wheeled_ACR\Data\UI\Icon_T810repair_CA.paa";
 	transportSoldier = 2;
@@ -929,7 +959,7 @@ class DZE_Veh_T810_MaterialTransport_Woodland: DZE_Veh_T810_Woodland {
 };
 
 class DZE_Veh_T810_MaterialTransport_Woodland_1: DZE_Veh_T810_MaterialTransport_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_WOODLAND+";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_WOODLAND_1_NAME";
 	original = "DZE_Veh_T810_MaterialTransport_Woodland";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -941,7 +971,7 @@ class DZE_Veh_T810_MaterialTransport_Woodland_1: DZE_Veh_T810_MaterialTransport_
 };
 
 class DZE_Veh_T810_MaterialTransport_Woodland_2: DZE_Veh_T810_MaterialTransport_Woodland_1 {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_WOODLAND++";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_WOODLAND_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -951,7 +981,7 @@ class DZE_Veh_T810_MaterialTransport_Woodland_2: DZE_Veh_T810_MaterialTransport_
 };
 
 class DZE_Veh_T810_MaterialTransport_Woodland_3: DZE_Veh_T810_MaterialTransport_Woodland_2 {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_WOODLAND_3_NAME";
 	transportMaxWeapons = 50;
 	transportMaxMagazines = 600;
 	transportMaxBackpacks = 16;
@@ -962,12 +992,15 @@ class DZE_Veh_T810_MaterialTransport_Woodland_3: DZE_Veh_T810_MaterialTransport_
 };
 
 class DZE_Veh_T810_MaterialTransport_Woodland_4: DZE_Veh_T810_MaterialTransport_Woodland_3 {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_T810_MaterialTransport_Desert: DZE_Veh_T810_MaterialTransport_Woodland {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_DESERT";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_DESERT_DESC";
 	hiddenSelections[] = {"camo1","camo2","camo3","camo6"};
 	hiddenSelectionsTextures[] = {"Ca\Wheeled_ACR\T810\data\cabin_desert_co.paa","Ca\Wheeled_ACR\T810\data\bed_desert_co.paa","Ca\Wheeled_ACR\T810\data\undercarriage_des_CO.paa","Ca\Wheeled_ACR\T810\data\T810_desert_mlod_CO.paa"};
 
@@ -977,7 +1010,7 @@ class DZE_Veh_T810_MaterialTransport_Desert: DZE_Veh_T810_MaterialTransport_Wood
 };
 
 class DZE_Veh_T810_MaterialTransport_Desert_1: DZE_Veh_T810_MaterialTransport_Desert {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_DESERT+";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_DESERT_1_NAME";
 	original = "DZE_Veh_T810_MaterialTransport_Desert";
 	maxSpeed = 120; //base 106
 	terrainCoef = 1.8;  // base 2.5
@@ -989,7 +1022,7 @@ class DZE_Veh_T810_MaterialTransport_Desert_1: DZE_Veh_T810_MaterialTransport_De
 };
 
 class DZE_Veh_T810_MaterialTransport_Desert_2: DZE_Veh_T810_MaterialTransport_Desert_1 {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_DESERT++";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_DESERT_2_NAME";
 	armor = 80;
 	damageResistance = 0.04;
 
@@ -999,7 +1032,7 @@ class DZE_Veh_T810_MaterialTransport_Desert_2: DZE_Veh_T810_MaterialTransport_De
 };
 
 class DZE_Veh_T810_MaterialTransport_Desert_3: DZE_Veh_T810_MaterialTransport_Desert_2 {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_DESERT+++";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_DESERT_3_NAME";
 	transportMaxWeapons = 50;
 	transportMaxMagazines = 600;
 	transportMaxBackpacks = 16;
@@ -1010,6 +1043,8 @@ class DZE_Veh_T810_MaterialTransport_Desert_3: DZE_Veh_T810_MaterialTransport_De
 };
 
 class DZE_Veh_T810_MaterialTransport_Desert_4: DZE_Veh_T810_MaterialTransport_Desert_3 {
-	displayName = "$STR_VEH_NAME_TATRA_AMMO_DESERT++++";
+	displayName = "$STR_DZE_VEH_T810_MATERIALTRANSPORT_DESERT_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };

@@ -5,7 +5,8 @@ class AAV: Tracked_APC {
 };
 class DZE_Veh_AAVP7A1: AAV {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_AAV";
+	displayName = "$STR_DZE_VEH_AAVP7A1_NAME";
+	descriptionShort = "$STR_DZE_VEH_AAVP7A1_DESC";
 	vehicleClass = "DZE Vehicles APCs";
 
 
@@ -32,7 +33,7 @@ class DZE_Veh_AAVP7A1: AAV {
 };
 
 class DZE_Veh_AAVP7A1_1: DZE_Veh_AAVP7A1 {
-	displayName = "$STR_VEH_NAME_AAV+";
+	displayName = "$STR_DZE_VEH_AAVP7A1_1_NAME";
 	original = "DZE_Veh_AAVP7A1";
 	maxspeed = 110; // base 72
 	turnCoef = 0.5;  // base 1
@@ -43,7 +44,7 @@ class DZE_Veh_AAVP7A1_1: DZE_Veh_AAVP7A1 {
 };
 
 class DZE_Veh_AAVP7A1_2: DZE_Veh_AAVP7A1_1 {
-	displayName = "$STR_VEH_NAME_AAV++";
+	displayName = "$STR_DZE_VEH_AAVP7A1_2_NAME";
 	armor = 350; // base 210
 	damageResistance = 0.023; // base 0.01168
 
@@ -53,7 +54,7 @@ class DZE_Veh_AAVP7A1_2: DZE_Veh_AAVP7A1_1 {
 };
 
 class DZE_Veh_AAVP7A1_3: DZE_Veh_AAVP7A1_2 {
-	displayName = "$STR_VEH_NAME_AAV+++";
+	displayName = "$STR_DZE_VEH_AAVP7A1_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportmaxbackpacks = 12;
@@ -64,7 +65,9 @@ class DZE_Veh_AAVP7A1_3: DZE_Veh_AAVP7A1_2 {
 };
 
 class DZE_Veh_AAVP7A1_4: DZE_Veh_AAVP7A1_3 {
-	displayName = "$STR_VEH_NAME_AAV++++";
+	displayName = "$STR_DZE_VEH_AAVP7A1_4_NAME";
 	fuelCapacity = 980; // base 700
+
+	class Upgrades {};
 };
 

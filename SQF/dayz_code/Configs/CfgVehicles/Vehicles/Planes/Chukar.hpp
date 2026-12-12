@@ -1,7 +1,8 @@
 class Chukar;
 class DZE_Veh_BQM74_USMC: Chukar {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BQM74_USMC";
+	displayName = "$STR_DZE_VEH_BQM74_USMC_NAME";
+	descriptionShort = "$STR_DZE_VEH_BQM74_USMC_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -20,7 +21,8 @@ class DZE_Veh_BQM74_USMC: Chukar {
 class Chukar_EP1;
 class DZE_Veh_BQM74_US: Chukar_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BQM74_US";
+	displayName = "$STR_DZE_VEH_BQM74_US_NAME";
+	descriptionShort = "$STR_DZE_VEH_BQM74_US_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -37,7 +39,7 @@ class DZE_Veh_BQM74_US: Chukar_EP1 {
 };
 
 class DZE_Veh_BQM74_USMC_1: DZE_Veh_BQM74_USMC {
-	displayName = "$STR_VEH_NAME_BQM74_USMC+";
+	displayName = "$STR_DZE_VEH_BQM74_USMC_1_NAME";
 	original = "DZE_Veh_BQM74_USMC";
 	armor = 20;
 	damageResistance = 0.01352;
@@ -48,7 +50,7 @@ class DZE_Veh_BQM74_USMC_1: DZE_Veh_BQM74_USMC {
 };
 
 class DZE_Veh_BQM74_USMC_2: DZE_Veh_BQM74_USMC_1 {
-	displayName = "$STR_VEH_NAME_BQM74_USMC++";
+	displayName = "$STR_DZE_VEH_BQM74_USMC_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -58,14 +60,14 @@ class DZE_Veh_BQM74_USMC_2: DZE_Veh_BQM74_USMC_1 {
 };
 
 class DZE_Veh_BQM74_USMC_3: DZE_Veh_BQM74_USMC_2 {
-	displayName = "$STR_VEH_NAME_BQM74_USMC+++";
+	displayName = "$STR_DZE_VEH_BQM74_USMC_3_NAME";
 	fuelCapacity = 6000;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_BQM74_US_1: DZE_Veh_BQM74_US {
-	displayName = "$STR_VEH_NAME_BQM74_US+";
+	displayName = "$STR_DZE_VEH_BQM74_US_1_NAME";
 	original = "DZE_Veh_BQM74_US";
 	armor = 20;
 	damageResistance = 0.01352;
@@ -76,7 +78,7 @@ class DZE_Veh_BQM74_US_1: DZE_Veh_BQM74_US {
 };
 
 class DZE_Veh_BQM74_US_2: DZE_Veh_BQM74_US_1 {
-	displayName = "$STR_VEH_NAME_BQM74_US++";
+	displayName = "$STR_DZE_VEH_BQM74_US_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -86,7 +88,7 @@ class DZE_Veh_BQM74_US_2: DZE_Veh_BQM74_US_1 {
 };
 
 class DZE_Veh_BQM74_US_3: DZE_Veh_BQM74_US_2 {
-	displayName = "$STR_VEH_NAME_BQM74_US+++";
+	displayName = "$STR_DZE_VEH_BQM74_US_3_NAME";
 	fuelCapacity = 6000;
 
 	class Upgrades {};

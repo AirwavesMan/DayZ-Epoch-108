@@ -1,6 +1,7 @@
 class car_sedan;
 class DZE_Veh_Sedan_White: car_sedan {
-	displayname = "$STR_VEH_NAME_SEDAN_WHITE";
+	displayName = "$STR_DZE_VEH_SEDAN_WHITE_NAME";
+	descriptionShort = "$STR_DZE_VEH_SEDAN_WHITE_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	maxSpeed = 125;
 	armor = 20;
@@ -21,7 +22,7 @@ class DZE_Veh_Sedan_White: car_sedan {
 
 // Performance 1
 class DZE_Veh_Sedan_White_1: DZE_Veh_Sedan_White {
-	displayname = "$STR_VEH_NAME_SEDAN_WHITE+";
+	displayName = "$STR_DZE_VEH_SEDAN_WHITE_1_NAME";
 	original = "DZE_Veh_Sedan_White";
 	maxSpeed = 150; // max engine limit 125-130
 	terrainCoef = 2.5;
@@ -46,7 +47,7 @@ class DZE_Veh_Sedan_White_1: DZE_Veh_Sedan_White {
 
 // Armor 2
 class DZE_Veh_Sedan_White_2: DZE_Veh_Sedan_White_1 {
-	displayname = "$STR_VEH_NAME_SEDAN_WHITE++";
+	displayName = "$STR_DZE_VEH_SEDAN_WHITE_2_NAME";
 	armor = 50; // car 20
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -88,7 +89,7 @@ class DZE_Veh_Sedan_White_2: DZE_Veh_Sedan_White_1 {
 
 // Cargo 3
 class DZE_Veh_Sedan_White_3: DZE_Veh_Sedan_White_2 {
-	displayname = "$STR_VEH_NAME_SEDAN_WHITE+++";
+	displayName = "$STR_DZE_VEH_SEDAN_WHITE_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -100,13 +101,16 @@ class DZE_Veh_Sedan_White_3: DZE_Veh_Sedan_White_2 {
 
 // Fuel 4
 class DZE_Veh_Sedan_White_4: DZE_Veh_Sedan_White_3 {
-	displayname = "$STR_VEH_NAME_SEDAN_WHITE++++";
+	displayName = "$STR_DZE_VEH_SEDAN_WHITE_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class GLT_M300_ST;
 class DZE_Veh_Sedan_Taxi: GLT_M300_ST {
-	displayname = "$STR_VEH_NAME_SEDAN_TAXI";
+	displayName = "$STR_DZE_VEH_SEDAN_TAXI_NAME";
+	descriptionShort = "$STR_DZE_VEH_SEDAN_TAXI_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -136,7 +140,7 @@ class DZE_Veh_Sedan_Taxi: GLT_M300_ST {
 };
 
 class DZE_Veh_Sedan_Taxi_1: DZE_Veh_Sedan_Taxi {
-	displayname = "$STR_VEH_NAME_SEDAN_TAXI+";
+	displayName = "$STR_DZE_VEH_SEDAN_TAXI_1_NAME";
 	original = "DZE_Veh_Sedan_Taxi";
 	maxSpeed = 160; // car 110
 	terrainCoef = 2;
@@ -147,7 +151,7 @@ class DZE_Veh_Sedan_Taxi_1: DZE_Veh_Sedan_Taxi {
 };
 
 class DZE_Veh_Sedan_Taxi_2: DZE_Veh_Sedan_Taxi_1 {
-	displayname = "$STR_VEH_NAME_SEDAN_TAXI++";
+	displayName = "$STR_DZE_VEH_SEDAN_TAXI_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -189,7 +193,7 @@ class DZE_Veh_Sedan_Taxi_2: DZE_Veh_Sedan_Taxi_1 {
 };
 
 class DZE_Veh_Sedan_Taxi_3: DZE_Veh_Sedan_Taxi_2 {
-	displayname = "$STR_VEH_NAME_SEDAN_TAXI+++";
+	displayName = "$STR_DZE_VEH_SEDAN_TAXI_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
     transportMaxBackpacks = 4; // car 2
@@ -200,6 +204,8 @@ class DZE_Veh_Sedan_Taxi_3: DZE_Veh_Sedan_Taxi_2 {
 };
 
 class DZE_Veh_Sedan_Taxi_4: DZE_Veh_Sedan_Taxi_3 {
-	displayname = "$STR_VEH_NAME_SEDAN_TAXI++++";
+	displayName = "$STR_DZE_VEH_SEDAN_TAXI_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };

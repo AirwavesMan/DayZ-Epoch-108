@@ -10,7 +10,8 @@ class Ka60_GL_PMC: Ka60_GL_BASE_PMC {
 };
 
 class DZE_Veh_Ka60_PKT: Ka60_GL_PMC {
-	displayName = "$STR_VEH_NAME_KA60";
+	displayName = "$STR_DZE_VEH_KA60_PKT_NAME";
+	descriptionShort = "$STR_DZE_VEH_KA60_PKT_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -135,7 +136,7 @@ class DZE_Veh_Ka60_PKT: Ka60_GL_PMC {
 };
 
 class DZE_Veh_Ka60_PKT_1: DZE_Veh_Ka60_PKT {
-	displayName = "$STR_VEH_NAME_KA60+";
+	displayName = "$STR_DZE_VEH_KA60_PKT_1_NAME";
 	original = "DZE_Veh_Ka60_PKT";
 	armor = 70;
 	damageResistance = 0.02078;
@@ -146,7 +147,7 @@ class DZE_Veh_Ka60_PKT_1: DZE_Veh_Ka60_PKT {
 };
 
 class DZE_Veh_Ka60_PKT_2: DZE_Veh_Ka60_PKT_1 {
-	displayName = "$STR_VEH_NAME_KA60++";
+	displayName = "$STR_DZE_VEH_KA60_PKT_2_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 240;
 	transportMaxBackpacks = 12;
@@ -157,13 +158,16 @@ class DZE_Veh_Ka60_PKT_2: DZE_Veh_Ka60_PKT_1 {
 };
 
 class DZE_Veh_Ka60_PKT_3: DZE_Veh_Ka60_PKT_2 {
-	displayName = "$STR_VEH_NAME_KA60+++";
+	displayName = "$STR_DZE_VEH_KA60_PKT_3_NAME";
 	fuelCapacity = 4500;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Ka60_M32: Ka60_GL_PMC {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_KA60_M32";
+	displayName = "$STR_DZE_VEH_KA60_M32_NAME";
+	descriptionShort = "$STR_DZE_VEH_KA60_M32_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -200,7 +204,7 @@ class DZE_Veh_Ka60_M32: Ka60_GL_PMC {
 };
 
 class DZE_Veh_Ka60_M32_1: DZE_Veh_Ka60_M32 {
-	displayName = "$STR_VEH_NAME_KA60_M32+";
+	displayName = "$STR_DZE_VEH_KA60_M32_1_NAME";
 	original = "DZE_Veh_Ka60_M32";
 	armor = 60; // base 30
 	damageResistance = 0.008; // base 0.004
@@ -211,7 +215,7 @@ class DZE_Veh_Ka60_M32_1: DZE_Veh_Ka60_M32 {
 };
 
 class DZE_Veh_Ka60_M32_2: DZE_Veh_Ka60_M32_1 {
-	displayName = "$STR_VEH_NAME_KA60_M32++";
+	displayName = "$STR_DZE_VEH_KA60_M32_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 2;
@@ -222,14 +226,17 @@ class DZE_Veh_Ka60_M32_2: DZE_Veh_Ka60_M32_1 {
 };
 
 class DZE_Veh_Ka60_M32_3: DZE_Veh_Ka60_M32_2 {
-	displayName = "$STR_VEH_NAME_KA60_M32+++";
+	displayName = "$STR_DZE_VEH_KA60_M32_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };
 
 class Ka60_PMC;
 class DZE_Veh_Ka60_Rockets: Ka60_PMC {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_KA60_ROCKETS";
+	displayName = "$STR_DZE_VEH_KA60_ROCKETS_NAME";
+	descriptionShort = "$STR_DZE_VEH_KA60_ROCKETS_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -246,7 +253,7 @@ class DZE_Veh_Ka60_Rockets: Ka60_PMC {
 };
 
 class DZE_Veh_Ka60_Rockets_1: DZE_Veh_Ka60_Rockets {
-	displayName = "$STR_VEH_NAME_KA60_ROCKETS+";
+	displayName = "$STR_DZE_VEH_KA60_ROCKETS_1_NAME";
 	original = "DZE_Veh_Ka60_Rockets";
 	armor = 60; // base 30
 	damageResistance = 0.008; // base 0.004
@@ -257,7 +264,7 @@ class DZE_Veh_Ka60_Rockets_1: DZE_Veh_Ka60_Rockets {
 };
 
 class DZE_Veh_Ka60_Rockets_2: DZE_Veh_Ka60_Rockets_1 {
-	displayName = "$STR_VEH_NAME_KA60_ROCKETS++";
+	displayName = "$STR_DZE_VEH_KA60_ROCKETS_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 2;
@@ -268,6 +275,8 @@ class DZE_Veh_Ka60_Rockets_2: DZE_Veh_Ka60_Rockets_1 {
 };
 
 class DZE_Veh_Ka60_Rockets_3: DZE_Veh_Ka60_Rockets_2 {
-	displayName = "$STR_VEH_NAME_KA60_ROCKETS+++";
+	displayName = "$STR_DZE_VEH_KA60_ROCKETS_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };

@@ -7,7 +7,8 @@ class MH60S: UH60_Base {
 	};
 };
 class DZE_Veh_MH60S: MH60S {
-	displayName = "$STR_VEH_NAME_MH60";
+	displayName = "$STR_DZE_VEH_MH60S_NAME";
+	descriptionShort = "$STR_DZE_VEH_MH60S_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -126,7 +127,7 @@ class DZE_Veh_MH60S: MH60S {
 };
 
 class DZE_Veh_MH60S_1: DZE_Veh_MH60S {
-	displayName = "$STR_VEH_NAME_MH60+";
+	displayName = "$STR_DZE_VEH_MH60S_1_NAME";
 	original = "DZE_Veh_MH60S";
 	armor = 80;
 	damageResistance = 0.02078;
@@ -137,7 +138,7 @@ class DZE_Veh_MH60S_1: DZE_Veh_MH60S {
 };
 
 class DZE_Veh_MH60S_2: DZE_Veh_MH60S_1 {
-	displayName = "$STR_VEH_NAME_MH60++";
+	displayName = "$STR_DZE_VEH_MH60S_2_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -148,8 +149,10 @@ class DZE_Veh_MH60S_2: DZE_Veh_MH60S_1 {
 };
 
 class DZE_Veh_MH60S_3: DZE_Veh_MH60S_2 {
-	displayName = "$STR_VEH_NAME_MH60+++";
+	displayName = "$STR_DZE_VEH_MH60S_3_NAME";
 	fuelCapacity = 5800;
+
+	class Upgrades {};
 };
 
 class UH60M_base_EP1: UH60_Base {};
@@ -162,7 +165,8 @@ class UH60M_EP1: UH60M_US_base_EP1 {
 	};
 };
 class DZE_Veh_UH60M: UH60M_EP1 {
-	displayName = "$STR_VEH_NAME_UH60";
+	displayName = "$STR_DZE_VEH_UH60M_NAME";
+	descriptionShort = "$STR_DZE_VEH_UH60M_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -262,7 +266,7 @@ class DZE_Veh_UH60M: UH60M_EP1 {
 };
 
 class DZE_Veh_UH60M_1: DZE_Veh_UH60M {
-	displayName = "$STR_VEH_NAME_UH60+";
+	displayName = "$STR_DZE_VEH_UH60M_1_NAME";
 	original = "DZE_Veh_UH60M";
 	armor = 80;
 	damageResistance = 0.02078;
@@ -273,7 +277,7 @@ class DZE_Veh_UH60M_1: DZE_Veh_UH60M {
 };
 
 class DZE_Veh_UH60M_2: DZE_Veh_UH60M_1 {
-	displayName = "$STR_VEH_NAME_UH60++";
+	displayName = "$STR_DZE_VEH_UH60M_2_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -284,14 +288,17 @@ class DZE_Veh_UH60M_2: DZE_Veh_UH60M_1 {
 };
 
 class DZE_Veh_UH60M_3: DZE_Veh_UH60M_2 {
-	displayName = "$STR_VEH_NAME_UH60+++";
+	displayName = "$STR_DZE_VEH_UH60M_3_NAME";
 	fuelCapacity = 5800;
+
+	class Upgrades {};
 };
 
 // Unarmed medevac
 class UH60M_MEV_EP1;
 class DZE_Veh_HH60M_MedEvac: UH60M_MEV_EP1 {
-	displayName = "$STR_VEH_NAME_HH60";
+	displayName = "$STR_DZE_VEH_HH60M_MEDEVAC_NAME";
+	descriptionShort = "$STR_DZE_VEH_HH60M_MEDEVAC_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -314,7 +321,7 @@ class DZE_Veh_HH60M_MedEvac: UH60M_MEV_EP1 {
 };
 
 class DZE_Veh_HH60M_MedEvac_1: DZE_Veh_HH60M_MedEvac {
-	displayName = "$STR_VEH_NAME_HH60+";
+	displayName = "$STR_DZE_VEH_HH60M_MEDEVAC_1_NAME";
 	original = "DZE_Veh_HH60M_MedEvac";
 	armor = 80;
 	damageResistance = 0.02078;
@@ -325,7 +332,7 @@ class DZE_Veh_HH60M_MedEvac_1: DZE_Veh_HH60M_MedEvac {
 };
 
 class DZE_Veh_HH60M_MedEvac_2: DZE_Veh_HH60M_MedEvac_1 {
-	displayName = "$STR_VEH_NAME_HH60++";
+	displayName = "$STR_DZE_VEH_HH60M_MEDEVAC_2_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -336,6 +343,8 @@ class DZE_Veh_HH60M_MedEvac_2: DZE_Veh_HH60M_MedEvac_1 {
 };
 
 class DZE_Veh_HH60M_MedEvac_3: DZE_Veh_HH60M_MedEvac_2 {
-	displayName = "$STR_VEH_NAME_HH60+++";
+	displayName = "$STR_DZE_VEH_HH60M_MEDEVAC_3_NAME";
 	fuelCapacity = 5800;
+
+	class Upgrades {};
 };

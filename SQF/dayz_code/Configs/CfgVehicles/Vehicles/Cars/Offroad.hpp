@@ -8,7 +8,8 @@ class Offroad_DSHKM_Gue: Offroad_DSHKM_base {
 	};
 };
 class DZE_Veh_Offroad_DShKM: Offroad_DSHKM_Gue {
-	displayName = "$STR_VEH_NAME_PICKUP_DSHKM";
+	displayName = "$STR_DZE_VEH_OFFROAD_DSHKM_NAME";
+	descriptionShort = "$STR_DZE_VEH_OFFROAD_DSHKM_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -55,7 +56,7 @@ class DZE_Veh_Offroad_DShKM: Offroad_DSHKM_Gue {
 
 // Performance 1
 class DZE_Veh_Offroad_DShKM_1: DZE_Veh_Offroad_DShKM {
-	displayName = "$STR_VEH_NAME_PICKUP_DSHKM+";
+	displayName = "$STR_DZE_VEH_OFFROAD_DSHKM_1_NAME";
 	original = "DZE_Veh_Offroad_DShKM";
 	maxSpeed = 170; // Offroad_DSHKM_base 150 | car 100
 
@@ -65,7 +66,7 @@ class DZE_Veh_Offroad_DShKM_1: DZE_Veh_Offroad_DShKM {
 };
 // Armmor 2
 class DZE_Veh_Offroad_DShKM_2: DZE_Veh_Offroad_DShKM_1 {
-	displayName = "$STR_VEH_NAME_PICKUP_DSHKM++";
+	displayName = "$STR_DZE_VEH_OFFROAD_DSHKM_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -108,7 +109,7 @@ class DZE_Veh_Offroad_DShKM_2: DZE_Veh_Offroad_DShKM_1 {
 };
 // Cargo 3
 class DZE_Veh_Offroad_DShKM_3: DZE_Veh_Offroad_DShKM_2 {
-	displayName = "$STR_VEH_NAME_PICKUP_DSHKM+++";
+	displayName = "$STR_DZE_VEH_OFFROAD_DSHKM_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
 	transportMaxBackpacks = 4; // car 2
@@ -120,8 +121,10 @@ class DZE_Veh_Offroad_DShKM_3: DZE_Veh_Offroad_DShKM_2 {
 
 // Fuel 4
 class DZE_Veh_Offroad_DShKM_4: DZE_Veh_Offroad_DShKM_3 {
-	displayName = "$STR_VEH_NAME_PICKUP_DSHKM++++";
+	displayName = "$STR_DZE_VEH_OFFROAD_DSHKM_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class Offroad_SPG9_Gue: Offroad_DSHKM_base {
@@ -131,7 +134,8 @@ class Offroad_SPG9_Gue: Offroad_DSHKM_base {
 	};
 };
 class DZE_Veh_Offroad_SPG9_GUE: Offroad_SPG9_Gue {
-	displayName = "$STR_VEH_NAME_PICKUP_GUE_SPG9";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_GUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_OFFROAD_SPG9_GUE_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -180,7 +184,7 @@ class DZE_Veh_Offroad_SPG9_GUE: Offroad_SPG9_Gue {
 
 // Performance 1
 class DZE_Veh_Offroad_SPG9_GUE_1: DZE_Veh_Offroad_SPG9_GUE {
-	displayName = "$STR_VEH_NAME_PICKUP_GUE_SPG9+";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_GUE_1_NAME";
 	original = "DZE_Veh_Offroad_SPG9_GUE";
 	maxSpeed = 170; // Offroad_SPG9_base 150 | car 100
 
@@ -190,7 +194,7 @@ class DZE_Veh_Offroad_SPG9_GUE_1: DZE_Veh_Offroad_SPG9_GUE {
 };
 // Armor 2
 class DZE_Veh_Offroad_SPG9_GUE_2: DZE_Veh_Offroad_SPG9_GUE_1 {
-	displayName = "$STR_VEH_NAME_PICKUP_GUE_SPG9++";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_GUE_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -233,7 +237,7 @@ class DZE_Veh_Offroad_SPG9_GUE_2: DZE_Veh_Offroad_SPG9_GUE_1 {
 };
 // Cargo 3
 class DZE_Veh_Offroad_SPG9_GUE_3: DZE_Veh_Offroad_SPG9_GUE_2 {
-	displayName = "$STR_VEH_NAME_PICKUP_GUE_SPG9+++";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_GUE_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
 	transportMaxBackpacks = 4; // car 2
@@ -245,8 +249,10 @@ class DZE_Veh_Offroad_SPG9_GUE_3: DZE_Veh_Offroad_SPG9_GUE_2 {
 
 // Fuel 4
 class DZE_Veh_Offroad_SPG9_GUE_4: DZE_Veh_Offroad_SPG9_GUE_3 {
-	displayName = "$STR_VEH_NAME_PICKUP_GUE_SPG9++++";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_GUE_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };
 
 class Offroad_SPG9_base: Offroad_SPG9_Gue {
@@ -259,7 +265,8 @@ class Offroad_SPG9_TK_GUE_EP1: Offroad_SPG9_base {
 	};
 };
 class DZE_Veh_Offroad_SPG9_TK: Offroad_SPG9_TK_GUE_EP1 {
-	displayName = "$STR_VEH_NAME_PICKUP_TK_GUE_SPG9";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_OFFROAD_SPG9_TK_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -308,7 +315,7 @@ class DZE_Veh_Offroad_SPG9_TK: Offroad_SPG9_TK_GUE_EP1 {
 
 // Performance 1
 class DZE_Veh_Offroad_SPG9_TK_1: DZE_Veh_Offroad_SPG9_TK {
-	displayName = "$STR_VEH_NAME_PICKUP_TK_GUE_SPG9+";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_TK_1_NAME";
 	original = "DZE_Veh_Offroad_SPG9_TK";
 	maxSpeed = 170; // Offroad_SPG9_base 150 | car 100
 
@@ -318,7 +325,7 @@ class DZE_Veh_Offroad_SPG9_TK_1: DZE_Veh_Offroad_SPG9_TK {
 };
 // Armor 2
 class DZE_Veh_Offroad_SPG9_TK_2: DZE_Veh_Offroad_SPG9_TK_1 {
-	displayName = "$STR_VEH_NAME_PICKUP_TK_GUE_SPG9++";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_TK_2_NAME";
 	armor = 55; // car 20
 	damageResistance = 0.02099;
 	class HitPoints: HitPoints {
@@ -361,7 +368,7 @@ class DZE_Veh_Offroad_SPG9_TK_2: DZE_Veh_Offroad_SPG9_TK_1 {
 };
 // Cargo 3
 class DZE_Veh_Offroad_SPG9_TK_3: DZE_Veh_Offroad_SPG9_TK_2 {
-	displayName = "$STR_VEH_NAME_PICKUP_TK_GUE_SPG9+++";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_TK_3_NAME";
 	transportMaxWeapons = 20;  // car 10
 	transportMaxMagazines = 100; // car 50
 	transportMaxBackpacks = 4; // car 2
@@ -373,6 +380,8 @@ class DZE_Veh_Offroad_SPG9_TK_3: DZE_Veh_Offroad_SPG9_TK_2 {
 
 // Fuel 4
 class DZE_Veh_Offroad_SPG9_TK_4: DZE_Veh_Offroad_SPG9_TK_3 {
-	displayName = "$STR_VEH_NAME_PICKUP_TK_GUE_SPG9++++";
+	displayName = "$STR_DZE_VEH_OFFROAD_SPG9_TK_4_NAME";
 	fuelCapacity = 210; // car 100
+
+	class Upgrades {};
 };

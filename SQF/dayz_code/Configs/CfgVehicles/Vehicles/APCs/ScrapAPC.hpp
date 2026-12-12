@@ -1,4 +1,4 @@
-class DZE_ScrapAPC_Base: DZE_Car_Base {
+class DZE_Veh_ScrapAPC_Base: DZE_Veh_Car_Base {
 	scope = 0;
 	displayName = "Scrap APC";
 	vehicleClass = "DZE Vehicles APCs";
@@ -193,9 +193,10 @@ class DZE_ScrapAPC_Base: DZE_Car_Base {
 	};
 };
 
-class DZE_Veh_ScrapAPC: DZE_ScrapAPC_Base {
+class DZE_Veh_ScrapAPC: DZE_Veh_ScrapAPC_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_SCRAP_APC";
+	displayName = "$STR_DZE_VEH_SCRAPAPC_NAME";
+	descriptionShort = "$STR_DZE_VEH_SCRAPAPC_DESC";
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_ScrapAPC_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
@@ -203,7 +204,7 @@ class DZE_Veh_ScrapAPC: DZE_ScrapAPC_Base {
 };
 
 class DZE_Veh_ScrapAPC_1: DZE_Veh_ScrapAPC {
-	displayName = "$STR_VEH_NAME_SCRAP_APC+";
+	displayName = "$STR_DZE_VEH_SCRAPAPC_1_NAME";
 	original = "DZE_Veh_ScrapAPC";
 	maxSpeed = 95; // base 60
 	turnCoef = 2.5;  // base 1
@@ -215,7 +216,7 @@ class DZE_Veh_ScrapAPC_1: DZE_Veh_ScrapAPC {
 };
 
 class DZE_Veh_ScrapAPC_2: DZE_Veh_ScrapAPC_1 {
-	displayName = "$STR_VEH_NAME_SCRAP_APC++";
+	displayName = "$STR_DZE_VEH_SCRAPAPC_2_NAME";
 	armor = 160;
 	damageResistance = 0.064;
 
@@ -225,7 +226,7 @@ class DZE_Veh_ScrapAPC_2: DZE_Veh_ScrapAPC_1 {
 };
 
 class DZE_Veh_ScrapAPC_3: DZE_Veh_ScrapAPC_2 {
-	displayName = "$STR_VEH_NAME_SCRAP_APC+++";
+	displayName = "$STR_DZE_VEH_SCRAPAPC_3_NAME";
 	transportMaxWeapons = 24;
 	transportMaxMagazines = 120;
 	transportMaxBackpacks = 10;
@@ -236,6 +237,8 @@ class DZE_Veh_ScrapAPC_3: DZE_Veh_ScrapAPC_2 {
 };
 
 class DZE_Veh_ScrapAPC_4: DZE_Veh_ScrapAPC_3 {
-	displayName = "$STR_VEH_NAME_SCRAP_APC++++";
+	displayName = "$STR_DZE_VEH_SCRAPAPC_4_NAME";
 	fuelCapacity = 800;
+
+	class Upgrades {};
 };

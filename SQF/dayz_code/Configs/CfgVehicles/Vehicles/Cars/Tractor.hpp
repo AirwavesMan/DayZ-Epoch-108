@@ -1,6 +1,7 @@
 class Tractor;
 class DZE_Veh_Tractor: Tractor {
-	displayname = "$STR_VEH_NAME_TRACTOR";
+	displayName = "$STR_DZE_VEH_TRACTOR_NAME";
+	descriptionShort = "$STR_DZE_VEH_TRACTOR_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Tractor_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
@@ -37,7 +38,8 @@ class DZE_Veh_Tractor: Tractor {
 
 class tractorOld;
 class DZE_Veh_OldTractor: tractorOld {
-	displayname = "$STR_VEH_NAME_TRACTOR_OLD";
+	displayName = "$STR_DZE_VEH_OLDTRACTOR_NAME";
+	descriptionShort = "$STR_DZE_VEH_OLDTRACTOR_DESC";
 	vehicleClass = "DZE Vehicles Cars";
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_OldTractor_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
@@ -63,7 +65,8 @@ class DZE_Veh_OldTractor: tractorOld {
 };
 
 class DZE_Veh_Tractor_Armored: DZE_Veh_Tractor {
-	displayname = "$STR_VEH_NAME_TRACTOR_ARMORED";
+	displayName = "$STR_DZE_VEH_TRACTOR_ARMORED_NAME";
+	descriptionShort = "$STR_DZE_VEH_TRACTOR_ARMORED_DESC";
 	model = "\z\addons\dayz_epoch_v\vehicles\tractor\dze_tractor";
 	picture = "\dayz_epoch_c\icons\vehicles\ArmoredTractor.paa";
 	class Upgrades {
@@ -114,7 +117,7 @@ class DZE_Veh_Tractor_Armored: DZE_Veh_Tractor {
 
 // Performance 1
 class DZE_Veh_Tractor_1: DZE_Veh_Tractor {
-	displayname = "$STR_VEH_NAME_TRACTOR+";
+	displayName = "$STR_DZE_VEH_TRACTOR_1_NAME";
 	original = "DZE_Veh_Tractor";
 	maxSpeed = 48;
 	terrainCoef = 0.7;
@@ -126,7 +129,7 @@ class DZE_Veh_Tractor_1: DZE_Veh_Tractor {
 
 // Armor 2
 class DZE_Veh_Tractor_2: DZE_Veh_Tractor_1 {
-	displayname = "$STR_VEH_NAME_TRACTOR++";
+	displayName = "$STR_DZE_VEH_TRACTOR_2_NAME";
 	armor = 50;
 
 	class Upgrades {
@@ -136,7 +139,7 @@ class DZE_Veh_Tractor_2: DZE_Veh_Tractor_1 {
 
 // Cargo 3
 class DZE_Veh_Tractor_3: DZE_Veh_Tractor_2 {
-	displayname = "$STR_VEH_NAME_TRACTOR+++";
+	displayName = "$STR_DZE_VEH_TRACTOR_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 4;
@@ -148,13 +151,15 @@ class DZE_Veh_Tractor_3: DZE_Veh_Tractor_2 {
 
 // Fuel 4
 class DZE_Veh_Tractor_4: DZE_Veh_Tractor_3 {
-	displayname = "$STR_VEH_NAME_TRACTOR++++";
+	displayName = "$STR_DZE_VEH_TRACTOR_4_NAME";
 	fuelCapacity = 210;
+
+	class Upgrades {};
 };
 
 // Performance 1
 class DZE_Veh_OldTractor_1: DZE_Veh_OldTractor {
-	displayname = "$STR_VEH_NAME_TRACTOR_OLD+";
+	displayName = "$STR_DZE_VEH_OLDTRACTOR_1_NAME";
 	original = "DZE_Veh_OldTractor";
 	maxSpeed = 48;
 	terrainCoef = 0.7;
@@ -166,7 +171,7 @@ class DZE_Veh_OldTractor_1: DZE_Veh_OldTractor {
 
 // Armor 2
 class DZE_Veh_OldTractor_2: DZE_Veh_OldTractor_1 {
-	displayname = "$STR_VEH_NAME_TRACTOR_OLD++";
+	displayName = "$STR_DZE_VEH_OLDTRACTOR_2_NAME";
 	armor = 50;
 
 	class Upgrades {
@@ -176,7 +181,7 @@ class DZE_Veh_OldTractor_2: DZE_Veh_OldTractor_1 {
 
 // Cargo 3
 class DZE_Veh_OldTractor_3: DZE_Veh_OldTractor_2 {
-	displayname = "$STR_VEH_NAME_TRACTOR_OLD+++";
+	displayName = "$STR_DZE_VEH_OLDTRACTOR_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 4;
@@ -188,13 +193,15 @@ class DZE_Veh_OldTractor_3: DZE_Veh_OldTractor_2 {
 
 // Fuel 4
 class DZE_Veh_OldTractor_4: DZE_Veh_OldTractor_3 {
-	displayname = "$STR_VEH_NAME_TRACTOR_OLD++++";
+	displayName = "$STR_DZE_VEH_OLDTRACTOR_4_NAME";
 	fuelCapacity = 210;
+
+	class Upgrades {};
 };
 
 // Performance 1
 class DZE_Veh_Tractor_Armored_1: DZE_Veh_Tractor_Armored {
-	displayname = "$STR_VEH_NAME_TRACTOR_ARMORED+";
+	displayName = "$STR_DZE_VEH_TRACTOR_ARMORED_1_NAME";
 	original = "DZE_Veh_Tractor_Armored";
 	maxSpeed = 90;
 	terrainCoef = 0.35;
@@ -206,7 +213,7 @@ class DZE_Veh_Tractor_Armored_1: DZE_Veh_Tractor_Armored {
 
 // Armor 2
 class DZE_Veh_Tractor_Armored_2: DZE_Veh_Tractor_Armored_1 {
-	displayname = "$STR_VEH_NAME_TRACTOR_ARMORED++";
+	displayName = "$STR_DZE_VEH_TRACTOR_ARMORED_2_NAME";
 	armor = 240;
 
 	class Upgrades {
@@ -216,7 +223,7 @@ class DZE_Veh_Tractor_Armored_2: DZE_Veh_Tractor_Armored_1 {
 
 // Cargo 3
 class DZE_Veh_Tractor_Armored_3: DZE_Veh_Tractor_Armored_2 {
-	displayname = "$STR_VEH_NAME_TRACTOR_ARMORED+++";
+	displayName = "$STR_DZE_VEH_TRACTOR_ARMORED_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 160;
 	transportMaxBackpacks = 20;
@@ -228,6 +235,8 @@ class DZE_Veh_Tractor_Armored_3: DZE_Veh_Tractor_Armored_2 {
 
 // Fuel 4
 class DZE_Veh_Tractor_Armored_4: DZE_Veh_Tractor_Armored_3 {
-	displayname = "$STR_VEH_NAME_TRACTOR_ARMORED++++";
+	displayName = "$STR_DZE_VEH_TRACTOR_ARMORED_4_NAME";
 	fuelCapacity = 210;
+
+	class Upgrades {};
 };

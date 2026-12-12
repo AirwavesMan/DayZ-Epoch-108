@@ -1,6 +1,6 @@
-class DZE_Nissan350Z_Base: DZE_Car_Base {
+class DZE_Veh_Nissan350Z_Base: DZE_Veh_Car_Base {
 	scope = 0;
-	displayname = "Nissun 350z";
+	displayName = "Nissan 350Z";
 	model = "\z\addons\dayz_epoch_v\vehicles\nissan\nissan350z";
 	picture = "\dayz_epoch_c\icons\vehicles\nissan.paa";
 	armor = 60;
@@ -216,9 +216,10 @@ class DZE_Nissan350Z_Base: DZE_Car_Base {
 	};
 };
 
-class DZE_Veh_Nissan350Z_Orange: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Orange: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_ORANGE";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_ORANGE_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_ORANGE_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -233,7 +234,7 @@ class DZE_Veh_Nissan350Z_Orange: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Orange_1: DZE_Veh_Nissan350Z_Orange {
-	displayname = "$STR_VEH_NAME_NISSAN_ORANGE+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_ORANGE_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Orange";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -246,7 +247,7 @@ class DZE_Veh_Nissan350Z_Orange_1: DZE_Veh_Nissan350Z_Orange {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Orange_2: DZE_Veh_Nissan350Z_Orange_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_ORANGE++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_ORANGE_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -282,7 +283,7 @@ class DZE_Veh_Nissan350Z_Orange_2: DZE_Veh_Nissan350Z_Orange_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Orange_3: DZE_Veh_Nissan350Z_Orange_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_ORANGE+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_ORANGE_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -294,13 +295,16 @@ class DZE_Veh_Nissan350Z_Orange_3: DZE_Veh_Nissan350Z_Orange_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Orange_4: DZE_Veh_Nissan350Z_Orange_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_ORANGE++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_ORANGE_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_Blue: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Blue: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_BLUE";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_BLUE_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -315,7 +319,7 @@ class DZE_Veh_Nissan350Z_Blue: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Blue_1: DZE_Veh_Nissan350Z_Blue {
-	displayname = "$STR_VEH_NAME_NISSAN_BLUE+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLUE_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Blue";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -328,7 +332,7 @@ class DZE_Veh_Nissan350Z_Blue_1: DZE_Veh_Nissan350Z_Blue {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Blue_2: DZE_Veh_Nissan350Z_Blue_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_BLUE++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLUE_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -364,7 +368,7 @@ class DZE_Veh_Nissan350Z_Blue_2: DZE_Veh_Nissan350Z_Blue_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Blue_3: DZE_Veh_Nissan350Z_Blue_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_BLUE+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLUE_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -376,13 +380,16 @@ class DZE_Veh_Nissan350Z_Blue_3: DZE_Veh_Nissan350Z_Blue_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Blue_4: DZE_Veh_Nissan350Z_Blue_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_BLUE++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLUE_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_Mod: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Mod: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_MOD";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_MOD_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_MOD_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -397,7 +404,7 @@ class DZE_Veh_Nissan350Z_Mod: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Mod_1: DZE_Veh_Nissan350Z_Mod {
-	displayname = "$STR_VEH_NAME_NISSAN_MOD+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_MOD_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Mod";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -410,7 +417,7 @@ class DZE_Veh_Nissan350Z_Mod_1: DZE_Veh_Nissan350Z_Mod {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Mod_2: DZE_Veh_Nissan350Z_Mod_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_MOD++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_MOD_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -446,7 +453,7 @@ class DZE_Veh_Nissan350Z_Mod_2: DZE_Veh_Nissan350Z_Mod_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Mod_3: DZE_Veh_Nissan350Z_Mod_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_MOD+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_MOD_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -458,13 +465,16 @@ class DZE_Veh_Nissan350Z_Mod_3: DZE_Veh_Nissan350Z_Mod_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Mod_4: DZE_Veh_Nissan350Z_Mod_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_MOD++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_MOD_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_Gold: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Gold: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_GOLD";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GOLD_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_GOLD_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -479,7 +489,7 @@ class DZE_Veh_Nissan350Z_Gold: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Gold_1: DZE_Veh_Nissan350Z_Gold {
-	displayname = "$STR_VEH_NAME_NISSAN_GOLD+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GOLD_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Gold";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -492,7 +502,7 @@ class DZE_Veh_Nissan350Z_Gold_1: DZE_Veh_Nissan350Z_Gold {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Gold_2: DZE_Veh_Nissan350Z_Gold_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_GOLD++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GOLD_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -528,7 +538,7 @@ class DZE_Veh_Nissan350Z_Gold_2: DZE_Veh_Nissan350Z_Gold_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Gold_3: DZE_Veh_Nissan350Z_Gold_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_GOLD+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GOLD_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -540,13 +550,16 @@ class DZE_Veh_Nissan350Z_Gold_3: DZE_Veh_Nissan350Z_Gold_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Gold_4: DZE_Veh_Nissan350Z_Gold_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_GOLD++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GOLD_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_Green: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Green: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_GREEN";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GREEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_GREEN_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -561,7 +574,7 @@ class DZE_Veh_Nissan350Z_Green: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Green_1: DZE_Veh_Nissan350Z_Green {
-	displayname = "$STR_VEH_NAME_NISSAN_GREEN+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GREEN_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Green";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -574,7 +587,7 @@ class DZE_Veh_Nissan350Z_Green_1: DZE_Veh_Nissan350Z_Green {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Green_2: DZE_Veh_Nissan350Z_Green_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_GREEN++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GREEN_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -610,7 +623,7 @@ class DZE_Veh_Nissan350Z_Green_2: DZE_Veh_Nissan350Z_Green_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Green_3: DZE_Veh_Nissan350Z_Green_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_GREEN+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GREEN_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -622,13 +635,16 @@ class DZE_Veh_Nissan350Z_Green_3: DZE_Veh_Nissan350Z_Green_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Green_4: DZE_Veh_Nissan350Z_Green_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_GREEN++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_GREEN_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_Black: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Black: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_BLACK";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLACK_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_BLACK_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -643,7 +659,7 @@ class DZE_Veh_Nissan350Z_Black: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Black_1: DZE_Veh_Nissan350Z_Black {
-	displayname = "$STR_VEH_NAME_NISSAN_BLACK+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLACK_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Black";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -656,7 +672,7 @@ class DZE_Veh_Nissan350Z_Black_1: DZE_Veh_Nissan350Z_Black {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Black_2: DZE_Veh_Nissan350Z_Black_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_BLACK++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLACK_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -692,7 +708,7 @@ class DZE_Veh_Nissan350Z_Black_2: DZE_Veh_Nissan350Z_Black_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Black_3: DZE_Veh_Nissan350Z_Black_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_BLACK+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLACK_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -704,13 +720,16 @@ class DZE_Veh_Nissan350Z_Black_3: DZE_Veh_Nissan350Z_Black_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Black_4: DZE_Veh_Nissan350Z_Black_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_BLACK++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_BLACK_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_Pink: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Pink: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_PINK";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_PINK_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_PINK_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -725,7 +744,7 @@ class DZE_Veh_Nissan350Z_Pink: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Pink_1: DZE_Veh_Nissan350Z_Pink {
-	displayname = "$STR_VEH_NAME_NISSAN_PINK+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_PINK_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Pink";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -738,7 +757,7 @@ class DZE_Veh_Nissan350Z_Pink_1: DZE_Veh_Nissan350Z_Pink {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Pink_2: DZE_Veh_Nissan350Z_Pink_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_PINK++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_PINK_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -774,7 +793,7 @@ class DZE_Veh_Nissan350Z_Pink_2: DZE_Veh_Nissan350Z_Pink_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Pink_3: DZE_Veh_Nissan350Z_Pink_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_PINK+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_PINK_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -786,13 +805,16 @@ class DZE_Veh_Nissan350Z_Pink_3: DZE_Veh_Nissan350Z_Pink_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Pink_4: DZE_Veh_Nissan350Z_Pink_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_PINK++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_PINK_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_Red: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Red: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_RED";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RED_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_RED_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -807,7 +829,7 @@ class DZE_Veh_Nissan350Z_Red: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Red_1: DZE_Veh_Nissan350Z_Red {
-	displayname = "$STR_VEH_NAME_NISSAN_RED+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RED_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Red";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -820,7 +842,7 @@ class DZE_Veh_Nissan350Z_Red_1: DZE_Veh_Nissan350Z_Red {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Red_2: DZE_Veh_Nissan350Z_Red_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_RED++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RED_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -856,7 +878,7 @@ class DZE_Veh_Nissan350Z_Red_2: DZE_Veh_Nissan350Z_Red_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Red_3: DZE_Veh_Nissan350Z_Red_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_RED+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RED_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -868,13 +890,16 @@ class DZE_Veh_Nissan350Z_Red_3: DZE_Veh_Nissan350Z_Red_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Red_4: DZE_Veh_Nissan350Z_Red_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_RED++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RED_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_Ruben: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Ruben: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_RUBEN";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RUBEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_RUBEN_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -889,7 +914,7 @@ class DZE_Veh_Nissan350Z_Ruben: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Ruben_1: DZE_Veh_Nissan350Z_Ruben {
-	displayname = "$STR_VEH_NAME_NISSAN_RUBEN+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RUBEN_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Ruben";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -902,7 +927,7 @@ class DZE_Veh_Nissan350Z_Ruben_1: DZE_Veh_Nissan350Z_Ruben {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Ruben_2: DZE_Veh_Nissan350Z_Ruben_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_RUBEN++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RUBEN_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -938,7 +963,7 @@ class DZE_Veh_Nissan350Z_Ruben_2: DZE_Veh_Nissan350Z_Ruben_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Ruben_3: DZE_Veh_Nissan350Z_Ruben_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_RUBEN+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RUBEN_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -950,13 +975,16 @@ class DZE_Veh_Nissan350Z_Ruben_3: DZE_Veh_Nissan350Z_Ruben_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Ruben_4: DZE_Veh_Nissan350Z_Ruben_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_RUBEN++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_RUBEN_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_V: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_V: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_V";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_V_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_V_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -971,7 +999,7 @@ class DZE_Veh_Nissan350Z_V: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_V_1: DZE_Veh_Nissan350Z_V {
-	displayname = "$STR_VEH_NAME_NISSAN_V+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_V_1_NAME";
 	original = "DZE_Veh_Nissan350Z_V";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -984,7 +1012,7 @@ class DZE_Veh_Nissan350Z_V_1: DZE_Veh_Nissan350Z_V {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_V_2: DZE_Veh_Nissan350Z_V_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_V++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_V_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -1020,7 +1048,7 @@ class DZE_Veh_Nissan350Z_V_2: DZE_Veh_Nissan350Z_V_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_V_3: DZE_Veh_Nissan350Z_V_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_V+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_V_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -1032,13 +1060,16 @@ class DZE_Veh_Nissan350Z_V_3: DZE_Veh_Nissan350Z_V_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_V_4: DZE_Veh_Nissan350Z_V_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_V++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_V_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };
 
-class DZE_Veh_Nissan350Z_Yellow: DZE_Nissan350Z_Base {
+class DZE_Veh_Nissan350Z_Yellow: DZE_Veh_Nissan350Z_Base {
 	scope = 2;
-	displayname = "$STR_VEH_NAME_NISSAN_YELLOW";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_YELLOW_NAME";
+	descriptionShort = "$STR_DZE_VEH_NISSAN350Z_YELLOW_DESC";
 	hiddenselectionstextures[] =
 	{
 		"\z\addons\dayz_epoch_v\vehicles\nissan\data\nissan350z_atlas_co.paa",
@@ -1053,7 +1084,7 @@ class DZE_Veh_Nissan350Z_Yellow: DZE_Nissan350Z_Base {
 
 // Performance 1
 class DZE_Veh_Nissan350Z_Yellow_1: DZE_Veh_Nissan350Z_Yellow {
-	displayname = "$STR_VEH_NAME_NISSAN_YELLOW+";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_YELLOW_1_NAME";
 	original = "DZE_Veh_Nissan350Z_Yellow";
 	maxSpeed = 250;
 	terrainCoef = 1.0;
@@ -1066,7 +1097,7 @@ class DZE_Veh_Nissan350Z_Yellow_1: DZE_Veh_Nissan350Z_Yellow {
 
 // Armor 2
 class DZE_Veh_Nissan350Z_Yellow_2: DZE_Veh_Nissan350Z_Yellow_1 {
-	displayname = "$STR_VEH_NAME_NISSAN_YELLOW++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_YELLOW_2_NAME";
 	armor = 80;
 	class HitPoints: HitPoints {
 		class HitLFWheel: HitLFWheel {
@@ -1102,7 +1133,7 @@ class DZE_Veh_Nissan350Z_Yellow_2: DZE_Veh_Nissan350Z_Yellow_1 {
 
 // Cargo 3
 class DZE_Veh_Nissan350Z_Yellow_3: DZE_Veh_Nissan350Z_Yellow_2 {
-	displayname = "$STR_VEH_NAME_NISSAN_YELLOW+++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_YELLOW_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
     transportMaxBackpacks = 8;
@@ -1114,6 +1145,8 @@ class DZE_Veh_Nissan350Z_Yellow_3: DZE_Veh_Nissan350Z_Yellow_2 {
 
 // Fuel 4
 class DZE_Veh_Nissan350Z_Yellow_4: DZE_Veh_Nissan350Z_Yellow_3 {
-	displayname = "$STR_VEH_NAME_NISSAN_YELLOW++++";
+	displayName = "$STR_DZE_VEH_NISSAN350Z_YELLOW_4_NAME";
 	fuelCapacity = 250;
+
+	class Upgrades {};
 };

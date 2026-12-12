@@ -1,6 +1,7 @@
 class USEC_ch53_E;
 class DZE_Veh_CH53E: USEC_ch53_E {
-	displayName = "$STR_VEH_NAME_CH53";
+	displayName = "$STR_DZE_VEH_CH53E_NAME";
+	descriptionShort = "$STR_DZE_VEH_CH53E_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 	destrType = "DestructWreck";
 	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
@@ -79,7 +80,7 @@ class DZE_Veh_CH53E: USEC_ch53_E {
 };
 
 class DZE_Veh_CH53E_1: DZE_Veh_CH53E {
-	displayName = "$STR_VEH_NAME_CH53+";
+	displayName = "$STR_DZE_VEH_CH53E_1_NAME";
 	original = "DZE_Veh_CH53E";
 	armor = 80;
 	damageResistance = 0.02078;
@@ -90,7 +91,7 @@ class DZE_Veh_CH53E_1: DZE_Veh_CH53E {
 };
 
 class DZE_Veh_CH53E_2: DZE_Veh_CH53E_1 {
-	displayName = "$STR_VEH_NAME_CH53++";
+	displayName = "$STR_DZE_VEH_CH53E_2_NAME";
 	transportMaxWeapons = 80;
 	transportMaxMagazines = 500;
 	transportMaxBackpacks = 30;
@@ -101,6 +102,8 @@ class DZE_Veh_CH53E_2: DZE_Veh_CH53E_1 {
 };
 
 class DZE_Veh_CH53E_3: DZE_Veh_CH53E_2 {
-	displayName = "$STR_VEH_NAME_CH53+++";
+	displayName = "$STR_DZE_VEH_CH53E_3_NAME";
 	fuelCapacity = 8000;
+
+	class Upgrades {};
 };

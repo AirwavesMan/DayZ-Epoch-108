@@ -10,7 +10,8 @@ class Mi24_D: Mi24_Base_CDF {
 };
 class DZE_Veh_Mi24D_CDF: Mi24_D {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI24D_CDF";
+	displayName = "$STR_DZE_VEH_MI24D_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI24D_CDF_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -39,7 +40,7 @@ class DZE_Veh_Mi24D_CDF: Mi24_D {
 };
 
 class DZE_Veh_Mi24D_CDF_1: DZE_Veh_Mi24D_CDF {
-	displayName = "$STR_VEH_NAME_MI24D_CDF+";
+	displayName = "$STR_DZE_VEH_MI24D_CDF_1_NAME";
 	original = "DZE_Veh_Mi24D_CDF";
 	armor = 100; // base 50
 	damageResistance = 0.00276; // base 0.00138
@@ -50,7 +51,7 @@ class DZE_Veh_Mi24D_CDF_1: DZE_Veh_Mi24D_CDF {
 };
 
 class DZE_Veh_Mi24D_CDF_2: DZE_Veh_Mi24D_CDF_1 {
-	displayName = "$STR_VEH_NAME_MI24D_CDF++";
+	displayName = "$STR_DZE_VEH_MI24D_CDF_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 20;
@@ -61,8 +62,10 @@ class DZE_Veh_Mi24D_CDF_2: DZE_Veh_Mi24D_CDF_1 {
 };
 
 class DZE_Veh_Mi24D_CDF_3: DZE_Veh_Mi24D_CDF_2 {
-	displayName = "$STR_VEH_NAME_MI24D_CDF+++";
+	displayName = "$STR_DZE_VEH_MI24D_CDF_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };
 
 class Mi24_Base_CZ_ACR;
@@ -77,7 +80,8 @@ class Mi24_D_CZ_ACR: Mi24_D_Base_CZ_ACR {
 };
 class DZE_Veh_Mi24V_Woodland: Mi24_D_CZ_ACR {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI24V_WOODLAND";
+	displayName = "$STR_DZE_VEH_MI24V_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI24V_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -106,7 +110,7 @@ class DZE_Veh_Mi24V_Woodland: Mi24_D_CZ_ACR {
 };
 
 class DZE_Veh_Mi24V_Woodland_1: DZE_Veh_Mi24V_Woodland {
-	displayName = "$STR_VEH_NAME_MI24V_WOODLAND+";
+	displayName = "$STR_DZE_VEH_MI24V_WOODLAND_1_NAME";
 	original = "DZE_Veh_Mi24V_Woodland";
 	armor = 100; // base 50
 	damageResistance = 0.00276; // base 0.00138
@@ -117,7 +121,7 @@ class DZE_Veh_Mi24V_Woodland_1: DZE_Veh_Mi24V_Woodland {
 };
 
 class DZE_Veh_Mi24V_Woodland_2: DZE_Veh_Mi24V_Woodland_1 {
-	displayName = "$STR_VEH_NAME_MI24V_WOODLAND++";
+	displayName = "$STR_DZE_VEH_MI24V_WOODLAND_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 20;
@@ -128,8 +132,10 @@ class DZE_Veh_Mi24V_Woodland_2: DZE_Veh_Mi24V_Woodland_1 {
 };
 
 class DZE_Veh_Mi24V_Woodland_3: DZE_Veh_Mi24V_Woodland_2 {
-	displayName = "$STR_VEH_NAME_MI24V_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_MI24V_WOODLAND_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };
 
 class Mi24_Base_TK_EP1;
@@ -144,7 +150,8 @@ class Mi24_D_TK_EP1: Mi24_D_Base_TK_EP1 {
 };
 class DZE_Veh_Mi24D_TK: Mi24_D_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI24D_TK";
+	displayName = "$STR_DZE_VEH_MI24D_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI24D_TK_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -173,7 +180,7 @@ class DZE_Veh_Mi24D_TK: Mi24_D_TK_EP1 {
 };
 
 class DZE_Veh_Mi24D_TK_1: DZE_Veh_Mi24D_TK {
-	displayName = "$STR_VEH_NAME_MI24D_TK+";
+	displayName = "$STR_DZE_VEH_MI24D_TK_1_NAME";
 	original = "DZE_Veh_Mi24D_TK";
 	armor = 100; // base 50
 	damageResistance = 0.00276; // base 0.00138
@@ -184,7 +191,7 @@ class DZE_Veh_Mi24D_TK_1: DZE_Veh_Mi24D_TK {
 };
 
 class DZE_Veh_Mi24D_TK_2: DZE_Veh_Mi24D_TK_1 {
-	displayName = "$STR_VEH_NAME_MI24D_TK++";
+	displayName = "$STR_DZE_VEH_MI24D_TK_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 20;
@@ -195,8 +202,10 @@ class DZE_Veh_Mi24D_TK_2: DZE_Veh_Mi24D_TK_1 {
 };
 
 class DZE_Veh_Mi24D_TK_3: DZE_Veh_Mi24D_TK_2 {
-	displayName = "$STR_VEH_NAME_MI24D_TK+++";
+	displayName = "$STR_DZE_VEH_MI24D_TK_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };
 
 class Mi24_Base_RU: Mi24_Base {
@@ -209,7 +218,8 @@ class Mi24_P: Mi24_Base_RU {
 };
 class DZE_Veh_Mi24P: Mi24_P {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI24P";
+	displayName = "$STR_DZE_VEH_MI24P_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI24P_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -232,7 +242,7 @@ class DZE_Veh_Mi24P: Mi24_P {
 };
 
 class DZE_Veh_Mi24P_1: DZE_Veh_Mi24P {
-	displayName = "$STR_VEH_NAME_MI24P+";
+	displayName = "$STR_DZE_VEH_MI24P_1_NAME";
 	original = "DZE_Veh_Mi24P";
 	armor = 100; // base 50
 	damageResistance = 0.00276; // base 0.00138
@@ -243,7 +253,7 @@ class DZE_Veh_Mi24P_1: DZE_Veh_Mi24P {
 };
 
 class DZE_Veh_Mi24P_2: DZE_Veh_Mi24P_1 {
-	displayName = "$STR_VEH_NAME_MI24P++";
+	displayName = "$STR_DZE_VEH_MI24P_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 20;
@@ -254,8 +264,10 @@ class DZE_Veh_Mi24P_2: DZE_Veh_Mi24P_1 {
 };
 
 class DZE_Veh_Mi24P_3: DZE_Veh_Mi24P_2 {
-	displayName = "$STR_VEH_NAME_MI24P+++";
+	displayName = "$STR_DZE_VEH_MI24P_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };
 
 class Mi24_V: Mi24_Base_RU {
@@ -266,7 +278,8 @@ class Mi24_V: Mi24_Base_RU {
 };
 class DZE_Veh_Mi24V_RU: Mi24_V {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_MI24V_RU";
+	displayName = "$STR_DZE_VEH_MI24V_RU_NAME";
+	descriptionShort = "$STR_DZE_VEH_MI24V_RU_DESC";
 	vehicleClass = "DZE Vehicles Helicopters";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -295,7 +308,7 @@ class DZE_Veh_Mi24V_RU: Mi24_V {
 };
 
 class DZE_Veh_Mi24V_RU_1: DZE_Veh_Mi24V_RU {
-	displayName = "$STR_VEH_NAME_MI24V_RU+";
+	displayName = "$STR_DZE_VEH_MI24V_RU_1_NAME";
 	original = "DZE_Veh_Mi24V_RU";
 	armor = 100; // base 50
 	damageResistance = 0.00276; // base 0.00138
@@ -306,7 +319,7 @@ class DZE_Veh_Mi24V_RU_1: DZE_Veh_Mi24V_RU {
 };
 
 class DZE_Veh_Mi24V_RU_2: DZE_Veh_Mi24V_RU_1 {
-	displayName = "$STR_VEH_NAME_MI24V_RU++";
+	displayName = "$STR_DZE_VEH_MI24V_RU_2_NAME";
 	transportMaxWeapons = 60;
 	transportMaxMagazines = 300;
 	transportMaxBackpacks = 20;
@@ -317,6 +330,8 @@ class DZE_Veh_Mi24V_RU_2: DZE_Veh_Mi24V_RU_1 {
 };
 
 class DZE_Veh_Mi24V_RU_3: DZE_Veh_Mi24V_RU_2 {
-	displayName = "$STR_VEH_NAME_MI24V_RU+++";
+	displayName = "$STR_DZE_VEH_MI24V_RU_3_NAME";
 	fuelCapacity = 2000; // base 1000
+
+	class Upgrades {};
 };

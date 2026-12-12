@@ -8,7 +8,8 @@ class Motorcycle: LandVehicle {
 
 class Old_moto_TK_Civ_EP1;
 class DZE_Veh_Motorbike_White: Old_moto_TK_Civ_EP1 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_WHITE";
+	displayName = "$STR_DZE_VEH_MOTORBIKE_WHITE_NAME";
+	descriptionShort = "$STR_DZE_VEH_MOTORBIKE_WHITE_DESC";
 	vehicleClass = "DZE Vehicles Motorbikes";
 
 	class Upgrades {
@@ -25,7 +26,8 @@ class DZE_Veh_Motorbike_White: Old_moto_TK_Civ_EP1 {
 
 class TT650_Civ;
 class DZE_Veh_TT650_RedWhite: TT650_Civ {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_REDWHITE";
+	displayName = "$STR_DZE_VEH_TT650_REDWHITE_NAME";
+	descriptionShort = "$STR_DZE_VEH_TT650_REDWHITE_DESC";
 	vehicleClass = "DZE Vehicles Motorbikes";
 
 	class Upgrades {
@@ -42,7 +44,8 @@ class DZE_Veh_TT650_RedWhite: TT650_Civ {
 
 class TT650_TK_CIV_EP1;
 class DZE_Veh_TT650_Rusty: TT650_TK_CIV_EP1 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_RUSTY";
+	displayName = "$STR_DZE_VEH_TT650_RUSTY_NAME";
+	descriptionShort = "$STR_DZE_VEH_TT650_RUSTY_DESC";
 	vehicleClass = "DZE Vehicles Motorbikes";
 
 	class Upgrades {
@@ -59,7 +62,8 @@ class DZE_Veh_TT650_Rusty: TT650_TK_CIV_EP1 {
 
 class TT650_Ins;
 class DZE_Veh_TT650_FireRed: TT650_Ins {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_FIRERED";
+	displayName = "$STR_DZE_VEH_TT650_FIRERED_NAME";
+	descriptionShort = "$STR_DZE_VEH_TT650_FIRERED_DESC";
 	vehicleClass = "DZE Vehicles Motorbikes";
 
 	class Upgrades {
@@ -76,7 +80,8 @@ class DZE_Veh_TT650_FireRed: TT650_Ins {
 
 class M1030_US_DES_EP1;
 class DZE_Veh_M1030_Green: M1030_US_DES_EP1 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_M1030_GREEN";
+	displayName = "$STR_DZE_VEH_M1030_GREEN_NAME";
+	descriptionShort = "$STR_DZE_VEH_M1030_GREEN_DESC";
 	vehicleClass = "DZE Vehicles Motorbikes";
 
 	class Upgrades {
@@ -92,7 +97,7 @@ class DZE_Veh_M1030_Green: M1030_US_DES_EP1 {
 };
 
 class DZE_Veh_Motorbike_White_1: DZE_Veh_Motorbike_White {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_WHITE+";
+	displayName = "$STR_DZE_VEH_MOTORBIKE_WHITE_1_NAME";
 	original = "DZE_Veh_Motorbike_White";
 	maxSpeed = 144;
 	terrainCoef = 2.1;
@@ -103,7 +108,7 @@ class DZE_Veh_Motorbike_White_1: DZE_Veh_Motorbike_White {
 };
 
 class DZE_Veh_Motorbike_White_2: DZE_Veh_Motorbike_White_1 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_WHITE++";
+	displayName = "$STR_DZE_VEH_MOTORBIKE_WHITE_2_NAME";
 	armor = 60;
 
 	class Upgrades {
@@ -112,7 +117,7 @@ class DZE_Veh_Motorbike_White_2: DZE_Veh_Motorbike_White_1 {
 };
 
 class DZE_Veh_Motorbike_White_3: DZE_Veh_Motorbike_White_2 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_WHITE+++";
+	displayName = "$STR_DZE_VEH_MOTORBIKE_WHITE_3_NAME";
 	transportMaxWeapons = 2;
 	transportMaxMagazines = 10;
 
@@ -122,14 +127,14 @@ class DZE_Veh_Motorbike_White_3: DZE_Veh_Motorbike_White_2 {
 };
 
 class DZE_Veh_Motorbike_White_4: DZE_Veh_Motorbike_White_3 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_WHITE++++";
+	displayName = "$STR_DZE_VEH_MOTORBIKE_WHITE_4_NAME";
 	fuelCapacity = 100;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_TT650_RedWhite_1: DZE_Veh_TT650_RedWhite {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_REDWHITE+";
+	displayName = "$STR_DZE_VEH_TT650_REDWHITE_1_NAME";
 	original = "DZE_Veh_TT650_RedWhite";
 	maxSpeed = 144;
 	terrainCoef = 2.1;
@@ -140,7 +145,7 @@ class DZE_Veh_TT650_RedWhite_1: DZE_Veh_TT650_RedWhite {
 };
 
 class DZE_Veh_TT650_RedWhite_2: DZE_Veh_TT650_RedWhite_1 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_REDWHITE++";
+	displayName = "$STR_DZE_VEH_TT650_REDWHITE_2_NAME";
 	armor = 100;
 
 	class Upgrades {
@@ -149,7 +154,7 @@ class DZE_Veh_TT650_RedWhite_2: DZE_Veh_TT650_RedWhite_1 {
 };
 
 class DZE_Veh_TT650_RedWhite_3: DZE_Veh_TT650_RedWhite_2 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_REDWHITE+++";
+	displayName = "$STR_DZE_VEH_TT650_REDWHITE_3_NAME";
 	transportMaxWeapons = 2;
 	transportMaxMagazines = 10;
 
@@ -159,14 +164,14 @@ class DZE_Veh_TT650_RedWhite_3: DZE_Veh_TT650_RedWhite_2 {
 };
 
 class DZE_Veh_TT650_RedWhite_4: DZE_Veh_TT650_RedWhite_3 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_REDWHITE++++";
+	displayName = "$STR_DZE_VEH_TT650_REDWHITE_4_NAME";
 	fuelCapacity = 100;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_TT650_Rusty_1: DZE_Veh_TT650_Rusty {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_RUSTY+";
+	displayName = "$STR_DZE_VEH_TT650_RUSTY_1_NAME";
 	original = "DZE_Veh_TT650_Rusty";
 	maxSpeed = 144;
 	terrainCoef = 2.1;
@@ -177,7 +182,7 @@ class DZE_Veh_TT650_Rusty_1: DZE_Veh_TT650_Rusty {
 };
 
 class DZE_Veh_TT650_Rusty_2: DZE_Veh_TT650_Rusty_1 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_RUSTY++";
+	displayName = "$STR_DZE_VEH_TT650_RUSTY_2_NAME";
 	armor = 100;
 
 	class Upgrades {
@@ -186,7 +191,7 @@ class DZE_Veh_TT650_Rusty_2: DZE_Veh_TT650_Rusty_1 {
 };
 
 class DZE_Veh_TT650_Rusty_3: DZE_Veh_TT650_Rusty_2 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_RUSTY+++";
+	displayName = "$STR_DZE_VEH_TT650_RUSTY_3_NAME";
 	transportMaxWeapons = 2;
 	transportMaxMagazines = 10;
 
@@ -196,14 +201,14 @@ class DZE_Veh_TT650_Rusty_3: DZE_Veh_TT650_Rusty_2 {
 };
 
 class DZE_Veh_TT650_Rusty_4: DZE_Veh_TT650_Rusty_3 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_RUSTY++++";
+	displayName = "$STR_DZE_VEH_TT650_RUSTY_4_NAME";
 	fuelCapacity = 100;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_TT650_FireRed_1: DZE_Veh_TT650_FireRed {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_FIRERED+";
+	displayName = "$STR_DZE_VEH_TT650_FIRERED_1_NAME";
 	original = "DZE_Veh_TT650_FireRed";
 	maxSpeed = 144;
 	terrainCoef = 2.1;
@@ -214,7 +219,7 @@ class DZE_Veh_TT650_FireRed_1: DZE_Veh_TT650_FireRed {
 };
 
 class DZE_Veh_TT650_FireRed_2: DZE_Veh_TT650_FireRed_1 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_FIRERED++";
+	displayName = "$STR_DZE_VEH_TT650_FIRERED_2_NAME";
 	armor = 100;
 
 	class Upgrades {
@@ -223,7 +228,7 @@ class DZE_Veh_TT650_FireRed_2: DZE_Veh_TT650_FireRed_1 {
 };
 
 class DZE_Veh_TT650_FireRed_3: DZE_Veh_TT650_FireRed_2 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_FIRERED+++";
+	displayName = "$STR_DZE_VEH_TT650_FIRERED_3_NAME";
 	transportMaxWeapons = 2;
 	transportMaxMagazines = 10;
 
@@ -233,14 +238,14 @@ class DZE_Veh_TT650_FireRed_3: DZE_Veh_TT650_FireRed_2 {
 };
 
 class DZE_Veh_TT650_FireRed_4: DZE_Veh_TT650_FireRed_3 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_TT650_FIRERED++++";
+	displayName = "$STR_DZE_VEH_TT650_FIRERED_4_NAME";
 	fuelCapacity = 100;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_M1030_Green_1: DZE_Veh_M1030_Green {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_M1030_GREEN+";
+	displayName = "$STR_DZE_VEH_M1030_GREEN_1_NAME";
 	original = "DZE_Veh_M1030_Green";
 	maxSpeed = 144;
 	terrainCoef = 2.1;
@@ -251,7 +256,7 @@ class DZE_Veh_M1030_Green_1: DZE_Veh_M1030_Green {
 };
 
 class DZE_Veh_M1030_Green_2: DZE_Veh_M1030_Green_1 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_M1030_GREEN++";
+	displayName = "$STR_DZE_VEH_M1030_GREEN_2_NAME";
 	armor = 100;
 
 	class Upgrades {
@@ -260,7 +265,7 @@ class DZE_Veh_M1030_Green_2: DZE_Veh_M1030_Green_1 {
 };
 
 class DZE_Veh_M1030_Green_3: DZE_Veh_M1030_Green_2 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_M1030_GREEN+++";
+	displayName = "$STR_DZE_VEH_M1030_GREEN_3_NAME";
 	transportMaxWeapons = 2;
 	transportMaxMagazines = 10;
 
@@ -270,7 +275,7 @@ class DZE_Veh_M1030_Green_3: DZE_Veh_M1030_Green_2 {
 };
 
 class DZE_Veh_M1030_Green_4: DZE_Veh_M1030_Green_3 {
-	displayName = "$STR_VEH_NAME_MOTORBIKE_M1030_GREEN++++";
+	displayName = "$STR_DZE_VEH_M1030_GREEN_4_NAME";
 	fuelCapacity = 100;
 
 	class Upgrades {};

@@ -1,6 +1,7 @@
 class Fishing_Boat;
 class DZE_Veh_FishingBoat: Fishing_Boat {
-	displayName = "$STR_VEH_NAME_FISHING_BOAT";
+	displayName = "$STR_DZE_VEH_FISHINGBOAT_NAME";
+	descriptionShort = "$STR_DZE_VEH_FISHINGBOAT_DESC";
 	vehicleClass = "DZE Vehicles Boats";
 
 	class Upgrades {
@@ -21,7 +22,7 @@ class DZE_Veh_FishingBoat: Fishing_Boat {
 };
 
 class DZE_Veh_FishingBoat_1: DZE_Veh_FishingBoat {
-	displayName = "$STR_VEH_NAME_FISHING_BOAT+";
+	displayName = "$STR_DZE_VEH_FISHINGBOAT_1_NAME";
 	original = "DZE_Veh_FishingBoat";
 	armor = 20;
 	damageResistance = 0.00636;
@@ -32,7 +33,7 @@ class DZE_Veh_FishingBoat_1: DZE_Veh_FishingBoat {
 };
 
 class DZE_Veh_FishingBoat_2: DZE_Veh_FishingBoat_1 {
-	displayName = "$STR_VEH_NAME_FISHING_BOAT++";
+	displayName = "$STR_DZE_VEH_FISHINGBOAT_2_NAME";
 	transportMaxWeapons = 80;
 	transportMaxMagazines = 800;
 	transportMaxBackpacks = 16;
@@ -43,7 +44,7 @@ class DZE_Veh_FishingBoat_2: DZE_Veh_FishingBoat_1 {
 };
 
 class DZE_Veh_FishingBoat_3: DZE_Veh_FishingBoat_2 {
-	displayName = "$STR_VEH_NAME_FISHING_BOAT+++";
+	displayName = "$STR_DZE_VEH_FISHINGBOAT_3_NAME";
 	fuelCapacity = 200;
 
 	class Upgrades {};

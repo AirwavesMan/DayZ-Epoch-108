@@ -5,7 +5,8 @@ class BMP2_HQ_CDF: BMP2_HQ_Base {
 };
 class DZE_Veh_BMP2_HQ_CDF: BMP2_HQ_CDF {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_CDF";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_HQ_CDF_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -50,7 +51,7 @@ class DZE_Veh_BMP2_HQ_CDF: BMP2_HQ_CDF {
 };
 
 class DZE_Veh_BMP2_HQ_CDF_1: DZE_Veh_BMP2_HQ_CDF {
-	displayName = "$STR_VEH_NAME_BMP2_CDF+";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_CDF_1_NAME";
 	original = "DZE_Veh_BMP2_HQ_CDF";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -61,7 +62,7 @@ class DZE_Veh_BMP2_HQ_CDF_1: DZE_Veh_BMP2_HQ_CDF {
 };
 
 class DZE_Veh_BMP2_HQ_CDF_2: DZE_Veh_BMP2_HQ_CDF_1 {
-	displayName = "$STR_VEH_NAME_BMP2_CDF++";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_CDF_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -71,7 +72,7 @@ class DZE_Veh_BMP2_HQ_CDF_2: DZE_Veh_BMP2_HQ_CDF_1 {
 };
 
 class DZE_Veh_BMP2_HQ_CDF_3: DZE_Veh_BMP2_HQ_CDF_2 {
-	displayName = "$STR_VEH_NAME_BMP2_CDF+++";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_CDF_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -82,8 +83,10 @@ class DZE_Veh_BMP2_HQ_CDF_3: DZE_Veh_BMP2_HQ_CDF_2 {
 };
 
 class DZE_Veh_BMP2_HQ_CDF_4: DZE_Veh_BMP2_HQ_CDF_3 {
-	displayName = "$STR_VEH_NAME_BMP2_CDF++++";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_CDF_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_HQ_INS: BMP2_HQ_Base {
@@ -92,7 +95,8 @@ class BMP2_HQ_INS: BMP2_HQ_Base {
 };
 class DZE_Veh_BMP2_HQ_INS: BMP2_HQ_INS {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_INS";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_INS_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_HQ_INS_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -137,7 +141,7 @@ class DZE_Veh_BMP2_HQ_INS: BMP2_HQ_INS {
 };
 
 class DZE_Veh_BMP2_HQ_INS_1: DZE_Veh_BMP2_HQ_INS {
-	displayName = "$STR_VEH_NAME_BMP2_INS+";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_INS_1_NAME";
 	original = "DZE_Veh_BMP2_HQ_INS";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -148,7 +152,7 @@ class DZE_Veh_BMP2_HQ_INS_1: DZE_Veh_BMP2_HQ_INS {
 };
 
 class DZE_Veh_BMP2_HQ_INS_2: DZE_Veh_BMP2_HQ_INS_1 {
-	displayName = "$STR_VEH_NAME_BMP2_INS++";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_INS_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -158,7 +162,7 @@ class DZE_Veh_BMP2_HQ_INS_2: DZE_Veh_BMP2_HQ_INS_1 {
 };
 
 class DZE_Veh_BMP2_HQ_INS_3: DZE_Veh_BMP2_HQ_INS_2 {
-	displayName = "$STR_VEH_NAME_BMP2_INS+++";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_INS_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -169,8 +173,10 @@ class DZE_Veh_BMP2_HQ_INS_3: DZE_Veh_BMP2_HQ_INS_2 {
 };
 
 class DZE_Veh_BMP2_HQ_INS_4: DZE_Veh_BMP2_HQ_INS_3 {
-	displayName = "$STR_VEH_NAME_BMP2_INS++++";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_INS_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_HQ_TK_EP1: BMP2_HQ_Base {
@@ -179,7 +185,8 @@ class BMP2_HQ_TK_EP1: BMP2_HQ_Base {
 };
 class DZE_Veh_BMP2_HQ_TK: BMP2_HQ_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_TK";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_HQ_TK_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -224,7 +231,7 @@ class DZE_Veh_BMP2_HQ_TK: BMP2_HQ_TK_EP1 {
 };
 
 class DZE_Veh_BMP2_HQ_TK_1: DZE_Veh_BMP2_HQ_TK {
-	displayName = "$STR_VEH_NAME_BMP2_TK+";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_TK_1_NAME";
 	original = "DZE_Veh_BMP2_HQ_TK";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -235,7 +242,7 @@ class DZE_Veh_BMP2_HQ_TK_1: DZE_Veh_BMP2_HQ_TK {
 };
 
 class DZE_Veh_BMP2_HQ_TK_2: DZE_Veh_BMP2_HQ_TK_1 {
-	displayName = "$STR_VEH_NAME_BMP2_TK++";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_TK_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -245,7 +252,7 @@ class DZE_Veh_BMP2_HQ_TK_2: DZE_Veh_BMP2_HQ_TK_1 {
 };
 
 class DZE_Veh_BMP2_HQ_TK_3: DZE_Veh_BMP2_HQ_TK_2 {
-	displayName = "$STR_VEH_NAME_BMP2_TK+++";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_TK_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -256,14 +263,16 @@ class DZE_Veh_BMP2_HQ_TK_3: DZE_Veh_BMP2_HQ_TK_2 {
 };
 
 class DZE_Veh_BMP2_HQ_TK_4: DZE_Veh_BMP2_HQ_TK_3 {
-	displayName = "$STR_VEH_NAME_BMP2_TK++++";
+	displayName = "$STR_DZE_VEH_BMP2_HQ_TK_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_Ambul_INS;
 class DZE_Veh_BMP2_Ambulance_INS: BMP2_Ambul_INS {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_INS";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_INS";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_INS_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_AMBULANCE_INS_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -292,8 +301,7 @@ class DZE_Veh_BMP2_Ambulance_INS: BMP2_Ambul_INS {
 };
 
 class DZE_Veh_BMP2_Ambulance_INS_1: DZE_Veh_BMP2_Ambulance_INS {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_INS+";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_INS+";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_INS_1_NAME";
 	original = "DZE_Veh_BMP2_Ambulance_INS";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -304,8 +312,7 @@ class DZE_Veh_BMP2_Ambulance_INS_1: DZE_Veh_BMP2_Ambulance_INS {
 };
 
 class DZE_Veh_BMP2_Ambulance_INS_2: DZE_Veh_BMP2_Ambulance_INS_1 {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_INS++";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_INS++";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_INS_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -315,8 +322,7 @@ class DZE_Veh_BMP2_Ambulance_INS_2: DZE_Veh_BMP2_Ambulance_INS_1 {
 };
 
 class DZE_Veh_BMP2_Ambulance_INS_3: DZE_Veh_BMP2_Ambulance_INS_2 {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_INS+++";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_INS+++";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_INS_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -327,15 +333,16 @@ class DZE_Veh_BMP2_Ambulance_INS_3: DZE_Veh_BMP2_Ambulance_INS_2 {
 };
 
 class DZE_Veh_BMP2_Ambulance_INS_4: DZE_Veh_BMP2_Ambulance_INS_3 {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_INS++++";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_INS++++";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_INS_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_Ambul_CDF;
 class DZE_Veh_BMP2_Ambulance_CDF: BMP2_Ambul_CDF {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_AMBULANCE_CDF_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -364,8 +371,7 @@ class DZE_Veh_BMP2_Ambulance_CDF: BMP2_Ambul_CDF {
 };
 
 class DZE_Veh_BMP2_Ambulance_CDF_1: DZE_Veh_BMP2_Ambulance_CDF {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF+";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF+";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_CDF_1_NAME";
 	original = "DZE_Veh_BMP2_Ambulance_CDF";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -376,8 +382,7 @@ class DZE_Veh_BMP2_Ambulance_CDF_1: DZE_Veh_BMP2_Ambulance_CDF {
 };
 
 class DZE_Veh_BMP2_Ambulance_CDF_2: DZE_Veh_BMP2_Ambulance_CDF_1 {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF++";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF++";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_CDF_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -387,8 +392,7 @@ class DZE_Veh_BMP2_Ambulance_CDF_2: DZE_Veh_BMP2_Ambulance_CDF_1 {
 };
 
 class DZE_Veh_BMP2_Ambulance_CDF_3: DZE_Veh_BMP2_Ambulance_CDF_2 {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF+++";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF+++";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_CDF_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -399,14 +403,15 @@ class DZE_Veh_BMP2_Ambulance_CDF_3: DZE_Veh_BMP2_Ambulance_CDF_2 {
 };
 
 class DZE_Veh_BMP2_Ambulance_CDF_4: DZE_Veh_BMP2_Ambulance_CDF_3 {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF++++";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF++++";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_CDF_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class DZE_Veh_BMP2_Ambulance_Winter: DZE_Veh_BMP2_Ambulance_CDF {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_AMBULANCE_WINTER_DESC";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\bmp\bmp2_01_camo_winter_co.paa","\dayz_epoch_c\skins\bmp\bmp2_02_camo_winter_co.paa"};
 
 	class Upgrades {
@@ -417,8 +422,7 @@ class DZE_Veh_BMP2_Ambulance_Winter: DZE_Veh_BMP2_Ambulance_CDF {
 };
 
 class DZE_Veh_BMP2_Ambulance_Winter_1: DZE_Veh_BMP2_Ambulance_Winter {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER+";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER+";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_WINTER_1_NAME";
 	original = "DZE_Veh_BMP2_Ambulance_Winter";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -429,8 +433,7 @@ class DZE_Veh_BMP2_Ambulance_Winter_1: DZE_Veh_BMP2_Ambulance_Winter {
 };
 
 class DZE_Veh_BMP2_Ambulance_Winter_2: DZE_Veh_BMP2_Ambulance_Winter_1 {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER++";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER++";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_WINTER_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -440,8 +443,7 @@ class DZE_Veh_BMP2_Ambulance_Winter_2: DZE_Veh_BMP2_Ambulance_Winter_1 {
 };
 
 class DZE_Veh_BMP2_Ambulance_Winter_3: DZE_Veh_BMP2_Ambulance_Winter_2 {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER+++";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER+++";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_WINTER_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -452,9 +454,10 @@ class DZE_Veh_BMP2_Ambulance_Winter_3: DZE_Veh_BMP2_Ambulance_Winter_2 {
 };
 
 class DZE_Veh_BMP2_Ambulance_Winter_4: DZE_Veh_BMP2_Ambulance_Winter_3 {
-	displayName = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER++++";
-	displayNameShort = "$STR_VEH_NAME_BMP2_AMBULANCE_CDF_WINTER++++";
+	displayName = "$STR_DZE_VEH_BMP2_AMBULANCE_WINTER_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class Tracked_APC: Tank {
@@ -479,7 +482,8 @@ class BMP2_INS: BMP2_Base {
 };
 class DZE_Veh_BMP2_Rusty: BMP2_INS {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_RUST";
+	displayName = "$STR_DZE_VEH_BMP2_RUSTY_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_RUSTY_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 	DZE_MACRO_VEHICLE_CANSEE_ARMORED
 
@@ -510,7 +514,7 @@ class DZE_Veh_BMP2_Rusty: BMP2_INS {
 };
 
 class DZE_Veh_BMP2_Rusty_1: DZE_Veh_BMP2_Rusty {
-	displayName = "$STR_VEH_NAME_BMP2_RUST+";
+	displayName = "$STR_DZE_VEH_BMP2_RUSTY_1_NAME";
 	original = "DZE_Veh_BMP2_Rusty";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -521,7 +525,7 @@ class DZE_Veh_BMP2_Rusty_1: DZE_Veh_BMP2_Rusty {
 };
 
 class DZE_Veh_BMP2_Rusty_2: DZE_Veh_BMP2_Rusty_1 {
-	displayName = "$STR_VEH_NAME_BMP2_RUST++";
+	displayName = "$STR_DZE_VEH_BMP2_RUSTY_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -531,7 +535,7 @@ class DZE_Veh_BMP2_Rusty_2: DZE_Veh_BMP2_Rusty_1 {
 };
 
 class DZE_Veh_BMP2_Rusty_3: DZE_Veh_BMP2_Rusty_2 {
-	displayName = "$STR_VEH_NAME_BMP2_RUST+++";
+	displayName = "$STR_DZE_VEH_BMP2_RUSTY_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -542,13 +546,16 @@ class DZE_Veh_BMP2_Rusty_3: DZE_Veh_BMP2_Rusty_2 {
 };
 
 class DZE_Veh_BMP2_Rusty_4: DZE_Veh_BMP2_Rusty_3 {
-	displayName = "$STR_VEH_NAME_BMP2_RUST++++";
+	displayName = "$STR_DZE_VEH_BMP2_RUSTY_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class DZE_Veh_BMP2_Winter: BMP2_INS {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_WINTER";
+	displayName = "$STR_DZE_VEH_BMP2_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_WINTER_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 	DZE_MACRO_VEHICLE_CANSEE_ARMORED
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\bmp\bmp2_01_winter.paa","\dayz_epoch_c\skins\bmp\bmp2_02_winter.paa"};
@@ -578,7 +585,7 @@ class DZE_Veh_BMP2_Winter: BMP2_INS {
 };
 
 class DZE_Veh_BMP2_Winter_1: DZE_Veh_BMP2_Winter {
-	displayName = "$STR_VEH_NAME_BMP2_WINTER+";
+	displayName = "$STR_DZE_VEH_BMP2_WINTER_1_NAME";
 	original = "DZE_Veh_BMP2_Winter";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -589,7 +596,7 @@ class DZE_Veh_BMP2_Winter_1: DZE_Veh_BMP2_Winter {
 };
 
 class DZE_Veh_BMP2_Winter_2: DZE_Veh_BMP2_Winter_1 {
-	displayName = "$STR_VEH_NAME_BMP2_WINTER++";
+	displayName = "$STR_DZE_VEH_BMP2_WINTER_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -599,7 +606,7 @@ class DZE_Veh_BMP2_Winter_2: DZE_Veh_BMP2_Winter_1 {
 };
 
 class DZE_Veh_BMP2_Winter_3: DZE_Veh_BMP2_Winter_2 {
-	displayName = "$STR_VEH_NAME_BMP2_WINTER+++";
+	displayName = "$STR_DZE_VEH_BMP2_WINTER_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -610,8 +617,10 @@ class DZE_Veh_BMP2_Winter_3: DZE_Veh_BMP2_Winter_2 {
 };
 
 class DZE_Veh_BMP2_Winter_4: DZE_Veh_BMP2_Winter_3 {
-	displayName = "$STR_VEH_NAME_BMP2_WINTER++++";
+	displayName = "$STR_DZE_VEH_BMP2_WINTER_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_ACR: BMP2_Base {
@@ -626,7 +635,8 @@ class BMP2_ACR: BMP2_Base {
 };
 class DZE_Veh_BMP2_Woodland: BMP2_ACR {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_IFV_WOODLAND";
+	displayName = "$STR_DZE_VEH_BMP2_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -663,7 +673,7 @@ class DZE_Veh_BMP2_Woodland: BMP2_ACR {
 };
 
 class DZE_Veh_BMP2_Woodland_1: DZE_Veh_BMP2_Woodland {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_WOODLAND+";
+	displayName = "$STR_DZE_VEH_BMP2_WOODLAND_1_NAME";
 	original = "DZE_Veh_BMP2_Woodland";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -674,7 +684,7 @@ class DZE_Veh_BMP2_Woodland_1: DZE_Veh_BMP2_Woodland {
 };
 
 class DZE_Veh_BMP2_Woodland_2: DZE_Veh_BMP2_Woodland_1 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_WOODLAND++";
+	displayName = "$STR_DZE_VEH_BMP2_WOODLAND_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -684,7 +694,7 @@ class DZE_Veh_BMP2_Woodland_2: DZE_Veh_BMP2_Woodland_1 {
 };
 
 class DZE_Veh_BMP2_Woodland_3: DZE_Veh_BMP2_Woodland_2 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_WOODLAND+++";
+	displayName = "$STR_DZE_VEH_BMP2_WOODLAND_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -695,8 +705,10 @@ class DZE_Veh_BMP2_Woodland_3: DZE_Veh_BMP2_Woodland_2 {
 };
 
 class DZE_Veh_BMP2_Woodland_4: DZE_Veh_BMP2_Woodland_3 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_WOODLAND++++";
+	displayName = "$STR_DZE_VEH_BMP2_WOODLAND_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_CDF: BMP2_Base {
@@ -711,7 +723,8 @@ class BMP2_CDF: BMP2_Base {
 };
 class DZE_Veh_BMP2_CDF: BMP2_CDF {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_IFV_CDF";
+	displayName = "$STR_DZE_VEH_BMP2_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_CDF_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -748,7 +761,7 @@ class DZE_Veh_BMP2_CDF: BMP2_CDF {
 };
 
 class DZE_Veh_BMP2_CDF_1: DZE_Veh_BMP2_CDF {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_CDF+";
+	displayName = "$STR_DZE_VEH_BMP2_CDF_1_NAME";
 	original = "DZE_Veh_BMP2_CDF";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -759,7 +772,7 @@ class DZE_Veh_BMP2_CDF_1: DZE_Veh_BMP2_CDF {
 };
 
 class DZE_Veh_BMP2_CDF_2: DZE_Veh_BMP2_CDF_1 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_CDF++";
+	displayName = "$STR_DZE_VEH_BMP2_CDF_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -769,7 +782,7 @@ class DZE_Veh_BMP2_CDF_2: DZE_Veh_BMP2_CDF_1 {
 };
 
 class DZE_Veh_BMP2_CDF_3: DZE_Veh_BMP2_CDF_2 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_CDF+++";
+	displayName = "$STR_DZE_VEH_BMP2_CDF_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -780,8 +793,10 @@ class DZE_Veh_BMP2_CDF_3: DZE_Veh_BMP2_CDF_2 {
 };
 
 class DZE_Veh_BMP2_CDF_4: DZE_Veh_BMP2_CDF_3 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_CDF++++";
+	displayName = "$STR_DZE_VEH_BMP2_CDF_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_Des_ACR: BMP2_ACR {
@@ -796,7 +811,8 @@ class BMP2_Des_ACR: BMP2_ACR {
 };
 class DZE_Veh_BMP2_Desert: BMP2_Des_ACR {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_IFV_DESERT";
+	displayName = "$STR_DZE_VEH_BMP2_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_DESERT_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -833,7 +849,7 @@ class DZE_Veh_BMP2_Desert: BMP2_Des_ACR {
 };
 
 class DZE_Veh_BMP2_Desert_1: DZE_Veh_BMP2_Desert {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_DESERT+";
+	displayName = "$STR_DZE_VEH_BMP2_DESERT_1_NAME";
 	original = "DZE_Veh_BMP2_Desert";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -844,7 +860,7 @@ class DZE_Veh_BMP2_Desert_1: DZE_Veh_BMP2_Desert {
 };
 
 class DZE_Veh_BMP2_Desert_2: DZE_Veh_BMP2_Desert_1 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_DESERT++";
+	displayName = "$STR_DZE_VEH_BMP2_DESERT_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -854,7 +870,7 @@ class DZE_Veh_BMP2_Desert_2: DZE_Veh_BMP2_Desert_1 {
 };
 
 class DZE_Veh_BMP2_Desert_3: DZE_Veh_BMP2_Desert_2 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_DESERT+++";
+	displayName = "$STR_DZE_VEH_BMP2_DESERT_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -865,8 +881,10 @@ class DZE_Veh_BMP2_Desert_3: DZE_Veh_BMP2_Desert_2 {
 };
 
 class DZE_Veh_BMP2_Desert_4: DZE_Veh_BMP2_Desert_3 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_DESERT++++";
+	displayName = "$STR_DZE_VEH_BMP2_DESERT_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_Gue: BMP2_Base {
@@ -881,7 +899,8 @@ class BMP2_Gue: BMP2_Base {
 };
 class DZE_Veh_BMP2_GUE: BMP2_Gue {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_IFV_GUE";
+	displayName = "$STR_DZE_VEH_BMP2_GUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_GUE_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -918,7 +937,7 @@ class DZE_Veh_BMP2_GUE: BMP2_Gue {
 };
 
 class DZE_Veh_BMP2_GUE_1: DZE_Veh_BMP2_GUE {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_GUE+";
+	displayName = "$STR_DZE_VEH_BMP2_GUE_1_NAME";
 	original = "DZE_Veh_BMP2_GUE";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -929,7 +948,7 @@ class DZE_Veh_BMP2_GUE_1: DZE_Veh_BMP2_GUE {
 };
 
 class DZE_Veh_BMP2_GUE_2: DZE_Veh_BMP2_GUE_1 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_GUE++";
+	displayName = "$STR_DZE_VEH_BMP2_GUE_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -939,7 +958,7 @@ class DZE_Veh_BMP2_GUE_2: DZE_Veh_BMP2_GUE_1 {
 };
 
 class DZE_Veh_BMP2_GUE_3: DZE_Veh_BMP2_GUE_2 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_GUE+++";
+	displayName = "$STR_DZE_VEH_BMP2_GUE_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -950,8 +969,10 @@ class DZE_Veh_BMP2_GUE_3: DZE_Veh_BMP2_GUE_2 {
 };
 
 class DZE_Veh_BMP2_GUE_4: DZE_Veh_BMP2_GUE_3 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_GUE++++";
+	displayName = "$STR_DZE_VEH_BMP2_GUE_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_TK_EP1: BMP2_Base {
@@ -966,7 +987,8 @@ class BMP2_TK_EP1: BMP2_Base {
 };
 class DZE_Veh_BMP2_TK: BMP2_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_IFV_TK";
+	displayName = "$STR_DZE_VEH_BMP2_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_TK_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -1003,7 +1025,7 @@ class DZE_Veh_BMP2_TK: BMP2_TK_EP1 {
 };
 
 class DZE_Veh_BMP2_TK_1: DZE_Veh_BMP2_TK {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_TK+";
+	displayName = "$STR_DZE_VEH_BMP2_TK_1_NAME";
 	original = "DZE_Veh_BMP2_TK";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -1014,7 +1036,7 @@ class DZE_Veh_BMP2_TK_1: DZE_Veh_BMP2_TK {
 };
 
 class DZE_Veh_BMP2_TK_2: DZE_Veh_BMP2_TK_1 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_TK++";
+	displayName = "$STR_DZE_VEH_BMP2_TK_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -1024,7 +1046,7 @@ class DZE_Veh_BMP2_TK_2: DZE_Veh_BMP2_TK_1 {
 };
 
 class DZE_Veh_BMP2_TK_3: DZE_Veh_BMP2_TK_2 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_TK+++";
+	displayName = "$STR_DZE_VEH_BMP2_TK_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -1035,8 +1057,10 @@ class DZE_Veh_BMP2_TK_3: DZE_Veh_BMP2_TK_2 {
 };
 
 class DZE_Veh_BMP2_TK_4: DZE_Veh_BMP2_TK_3 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_TK++++";
+	displayName = "$STR_DZE_VEH_BMP2_TK_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };
 
 class BMP2_UN_EP1: BMP2_Base {
@@ -1051,7 +1075,8 @@ class BMP2_UN_EP1: BMP2_Base {
 };
 class DZE_Veh_BMP2_UN: BMP2_UN_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_BMP2_IFV_UN";
+	displayName = "$STR_DZE_VEH_BMP2_UN_NAME";
+	descriptionShort = "$STR_DZE_VEH_BMP2_UN_DESC";
 	vehicleClass = "DZE Vehicles Tanks";
 
 
@@ -1088,7 +1113,7 @@ class DZE_Veh_BMP2_UN: BMP2_UN_EP1 {
 };
 
 class DZE_Veh_BMP2_UN_1: DZE_Veh_BMP2_UN {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_UN+";
+	displayName = "$STR_DZE_VEH_BMP2_UN_1_NAME";
 	original = "DZE_Veh_BMP2_UN";
 	maxSpeed = 90; // base 65
 	turnCoef = 2.0;  // base 1
@@ -1099,7 +1124,7 @@ class DZE_Veh_BMP2_UN_1: DZE_Veh_BMP2_UN {
 };
 
 class DZE_Veh_BMP2_UN_2: DZE_Veh_BMP2_UN_1 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_UN++";
+	displayName = "$STR_DZE_VEH_BMP2_UN_2_NAME";
 	armor = 320; // base 250
 	damageResistance = 0.035; // base 0.01796
 
@@ -1109,7 +1134,7 @@ class DZE_Veh_BMP2_UN_2: DZE_Veh_BMP2_UN_1 {
 };
 
 class DZE_Veh_BMP2_UN_3: DZE_Veh_BMP2_UN_2 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_UN+++";
+	displayName = "$STR_DZE_VEH_BMP2_UN_3_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 12;
@@ -1120,6 +1145,8 @@ class DZE_Veh_BMP2_UN_3: DZE_Veh_BMP2_UN_2 {
 };
 
 class DZE_Veh_BMP2_UN_4: DZE_Veh_BMP2_UN_3 {
-	displayName = "$STR_VEH_NAME_BMP2_IFV_UN++++";
+	displayName = "$STR_DZE_VEH_BMP2_UN_4_NAME";
 	fuelCapacity = 1200; // base 700
+
+	class Upgrades {};
 };

@@ -1,6 +1,7 @@
 class KamazOpen;
 class DZE_Veh_Kamaz_Open_Woodland: KamazOpen {
-	displayName = "$STR_VEH_NAME_KAMAZ";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_OPEN_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -15,7 +16,7 @@ class DZE_Veh_Kamaz_Open_Woodland: KamazOpen {
 };
 
 class DZE_Veh_Kamaz_Open_Woodland_1: DZE_Veh_Kamaz_Open_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ+";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WOODLAND_1_NAME";
 	original = "DZE_Veh_Kamaz_Open_Woodland";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -27,7 +28,7 @@ class DZE_Veh_Kamaz_Open_Woodland_1: DZE_Veh_Kamaz_Open_Woodland {
 };
 
 class DZE_Veh_Kamaz_Open_Woodland_2: DZE_Veh_Kamaz_Open_Woodland_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ++";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WOODLAND_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -37,7 +38,7 @@ class DZE_Veh_Kamaz_Open_Woodland_2: DZE_Veh_Kamaz_Open_Woodland_1 {
 };
 
 class DZE_Veh_Kamaz_Open_Woodland_3: DZE_Veh_Kamaz_Open_Woodland_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WOODLAND_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -48,13 +49,16 @@ class DZE_Veh_Kamaz_Open_Woodland_3: DZE_Veh_Kamaz_Open_Woodland_2 {
 };
 
 class DZE_Veh_Kamaz_Open_Woodland_4: DZE_Veh_Kamaz_Open_Woodland_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class Kamaz;
 class DZE_Veh_Kamaz_Woodland: Kamaz {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT";
+	displayName = "$STR_DZE_VEH_KAMAZ_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -69,7 +73,7 @@ class DZE_Veh_Kamaz_Woodland: Kamaz {
 };
 
 class DZE_Veh_Kamaz_Woodland_1: DZE_Veh_Kamaz_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT+";
+	displayName = "$STR_DZE_VEH_KAMAZ_WOODLAND_1_NAME";
 	original = "DZE_Veh_Kamaz_Woodland";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -81,7 +85,7 @@ class DZE_Veh_Kamaz_Woodland_1: DZE_Veh_Kamaz_Woodland {
 };
 
 class DZE_Veh_Kamaz_Woodland_2: DZE_Veh_Kamaz_Woodland_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WOODLAND_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 	class Upgrades {
@@ -90,7 +94,7 @@ class DZE_Veh_Kamaz_Woodland_2: DZE_Veh_Kamaz_Woodland_1 {
 };
 
 class DZE_Veh_Kamaz_Woodland_3: DZE_Veh_Kamaz_Woodland_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WOODLAND_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -101,13 +105,16 @@ class DZE_Veh_Kamaz_Woodland_3: DZE_Veh_Kamaz_Woodland_2 {
 };
 
 class DZE_Veh_Kamaz_Woodland_4: DZE_Veh_Kamaz_Woodland_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class KamazRefuel;
 class DZE_Veh_Kamaz_Fuel_Woodland: KamazRefuel {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_FUEL_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -126,7 +133,7 @@ class DZE_Veh_Kamaz_Fuel_Woodland: KamazRefuel {
 	};
 };
 class DZE_Veh_Kamaz_Fuel_Woodland_1: DZE_Veh_Kamaz_Fuel_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL+";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WOODLAND_1_NAME";
 	original = "DZE_Veh_Kamaz_Fuel_Woodland";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -137,7 +144,7 @@ class DZE_Veh_Kamaz_Fuel_Woodland_1: DZE_Veh_Kamaz_Fuel_Woodland {
 	};
 };
 class DZE_Veh_Kamaz_Fuel_Woodland_2: DZE_Veh_Kamaz_Fuel_Woodland_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL++";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WOODLAND_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -146,7 +153,7 @@ class DZE_Veh_Kamaz_Fuel_Woodland_2: DZE_Veh_Kamaz_Fuel_Woodland_1 {
 	};
 };
 class DZE_Veh_Kamaz_Fuel_Woodland_3: DZE_Veh_Kamaz_Fuel_Woodland_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WOODLAND_3_NAME";
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 100;
 	transportMaxBackpacks = 10;
@@ -156,13 +163,16 @@ class DZE_Veh_Kamaz_Fuel_Woodland_3: DZE_Veh_Kamaz_Fuel_Woodland_2 {
 	};
 };
 class DZE_Veh_Kamaz_Fuel_Woodland_4: DZE_Veh_Kamaz_Fuel_Woodland_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WOODLAND_4_NAME";
 	fuelCapacity = 20000;
+
+	class Upgrades {};
 };
 
 class KamazRepair;
 class DZE_Veh_Kamaz_MaterialTransport_Woodland: KamazRepair {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -181,7 +191,7 @@ class DZE_Veh_Kamaz_MaterialTransport_Woodland: KamazRepair {
 };
 
 class DZE_Veh_Kamaz_MaterialTransport_Woodland_1: DZE_Veh_Kamaz_MaterialTransport_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO+";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WOODLAND_1_NAME";
 	original = "DZE_Veh_Kamaz_MaterialTransport_Woodland";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
@@ -193,7 +203,7 @@ class DZE_Veh_Kamaz_MaterialTransport_Woodland_1: DZE_Veh_Kamaz_MaterialTranspor
 };
 
 class DZE_Veh_Kamaz_MaterialTransport_Woodland_2: DZE_Veh_Kamaz_MaterialTransport_Woodland_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO++";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WOODLAND_2_NAME";
 	armor = 70;
 	damageResistance = 0.0255;
 
@@ -203,7 +213,7 @@ class DZE_Veh_Kamaz_MaterialTransport_Woodland_2: DZE_Veh_Kamaz_MaterialTranspor
 };
 
 class DZE_Veh_Kamaz_MaterialTransport_Woodland_3: DZE_Veh_Kamaz_MaterialTransport_Woodland_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WOODLAND_3_NAME";
 	transportMaxWeapons = 50;
 	transportMaxMagazines = 600;
 	transportMaxBackpacks = 16;
@@ -214,13 +224,16 @@ class DZE_Veh_Kamaz_MaterialTransport_Woodland_3: DZE_Veh_Kamaz_MaterialTranspor
 };
 
 class DZE_Veh_Kamaz_MaterialTransport_Woodland_4: DZE_Veh_Kamaz_MaterialTransport_Woodland_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class KamazReammo;
 class DZE_Veh_Kamaz_WeaponTransport_Woodland: KamazReammo {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WOODLAND_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -239,7 +252,7 @@ class DZE_Veh_Kamaz_WeaponTransport_Woodland: KamazReammo {
 };
 
 class DZE_Veh_Kamaz_WeaponTransport_Woodland_1: DZE_Veh_Kamaz_WeaponTransport_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS+";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WOODLAND_1_NAME";
 	original = "DZE_Veh_Kamaz_WeaponTransport_Woodland";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
@@ -251,7 +264,7 @@ class DZE_Veh_Kamaz_WeaponTransport_Woodland_1: DZE_Veh_Kamaz_WeaponTransport_Wo
 };
 
 class DZE_Veh_Kamaz_WeaponTransport_Woodland_2: DZE_Veh_Kamaz_WeaponTransport_Woodland_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WOODLAND_2_NAME";
 	armor = 70;
 	damageResistance = 0.0255;
 
@@ -261,7 +274,7 @@ class DZE_Veh_Kamaz_WeaponTransport_Woodland_2: DZE_Veh_Kamaz_WeaponTransport_Wo
 };
 
 class DZE_Veh_Kamaz_WeaponTransport_Woodland_3: DZE_Veh_Kamaz_WeaponTransport_Woodland_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WOODLAND_3_NAME";
 	transportMaxWeapons = 150;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 16;
@@ -272,12 +285,15 @@ class DZE_Veh_Kamaz_WeaponTransport_Woodland_3: DZE_Veh_Kamaz_WeaponTransport_Wo
 };
 
 class DZE_Veh_Kamaz_WeaponTransport_Woodland_4: DZE_Veh_Kamaz_WeaponTransport_Woodland_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WOODLAND_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Kamaz_Open_Winter: DZE_Veh_Kamaz_Open_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ_WINTER";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_OPEN_WINTER_DESC";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\kamaz\kamaz_kab_winter_co.paa","\dayz_epoch_c\skins\kamaz\kamaz_kuz_winter_co.paa"};
 
 	class Upgrades {
@@ -286,7 +302,7 @@ class DZE_Veh_Kamaz_Open_Winter: DZE_Veh_Kamaz_Open_Woodland {
 };
 
 class DZE_Veh_Kamaz_Open_Winter_1: DZE_Veh_Kamaz_Open_Winter {
-	displayName = "$STR_VEH_NAME_KAMAZ_WINTER+";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WINTER_1_NAME";
 	original = "DZE_Veh_Kamaz_Open_Winter";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -298,7 +314,7 @@ class DZE_Veh_Kamaz_Open_Winter_1: DZE_Veh_Kamaz_Open_Winter {
 };
 
 class DZE_Veh_Kamaz_Open_Winter_2: DZE_Veh_Kamaz_Open_Winter_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ_WINTER++";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WINTER_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -308,7 +324,7 @@ class DZE_Veh_Kamaz_Open_Winter_2: DZE_Veh_Kamaz_Open_Winter_1 {
 };
 
 class DZE_Veh_Kamaz_Open_Winter_3: DZE_Veh_Kamaz_Open_Winter_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ_WINTER+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WINTER_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -319,12 +335,15 @@ class DZE_Veh_Kamaz_Open_Winter_3: DZE_Veh_Kamaz_Open_Winter_2 {
 };
 
 class DZE_Veh_Kamaz_Open_Winter_4: DZE_Veh_Kamaz_Open_Winter_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ_WINTER++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_OPEN_WINTER_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Kamaz_Winter: DZE_Veh_Kamaz_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT_WINTER";
+	displayName = "$STR_DZE_VEH_KAMAZ_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_WINTER_DESC";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\kamaz\kamaz_kab_winter_co.paa","\dayz_epoch_c\skins\kamaz\kamaz_kuz_winter_co.paa"};
 
 	class Upgrades {
@@ -333,7 +352,7 @@ class DZE_Veh_Kamaz_Winter: DZE_Veh_Kamaz_Woodland {
 };
 
 class DZE_Veh_Kamaz_Winter_1: DZE_Veh_Kamaz_Winter {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT_WINTER+";
+	displayName = "$STR_DZE_VEH_KAMAZ_WINTER_1_NAME";
 	original = "DZE_Veh_Kamaz_Winter";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -345,7 +364,7 @@ class DZE_Veh_Kamaz_Winter_1: DZE_Veh_Kamaz_Winter {
 };
 
 class DZE_Veh_Kamaz_Winter_2: DZE_Veh_Kamaz_Winter_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT_WINTER++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WINTER_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 	class Upgrades {
@@ -354,7 +373,7 @@ class DZE_Veh_Kamaz_Winter_2: DZE_Veh_Kamaz_Winter_1 {
 };
 
 class DZE_Veh_Kamaz_Winter_3: DZE_Veh_Kamaz_Winter_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT_WINTER+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WINTER_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -365,12 +384,15 @@ class DZE_Veh_Kamaz_Winter_3: DZE_Veh_Kamaz_Winter_2 {
 };
 
 class DZE_Veh_Kamaz_Winter_4: DZE_Veh_Kamaz_Winter_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ_COVERT_WINTER++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WINTER_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Kamaz_Fuel_Winter: DZE_Veh_Kamaz_Fuel_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL_WINTER";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_FUEL_WINTER_DESC";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\kamaz\kamaz_kab_winter_co.paa","\dayz_epoch_c\skins\kamaz\kamaz_fuel_winter_co.paa"};
 
 	class Upgrades {
@@ -379,7 +401,7 @@ class DZE_Veh_Kamaz_Fuel_Winter: DZE_Veh_Kamaz_Fuel_Woodland {
 };
 
 class DZE_Veh_Kamaz_Fuel_Winter_1: DZE_Veh_Kamaz_Fuel_Winter {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL_WINTER+";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WINTER_1_NAME";
 	original = "DZE_Veh_Kamaz_Fuel_Winter";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -391,7 +413,7 @@ class DZE_Veh_Kamaz_Fuel_Winter_1: DZE_Veh_Kamaz_Fuel_Winter {
 };
 
 class DZE_Veh_Kamaz_Fuel_Winter_2: DZE_Veh_Kamaz_Fuel_Winter_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL_WINTER++";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WINTER_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -401,7 +423,7 @@ class DZE_Veh_Kamaz_Fuel_Winter_2: DZE_Veh_Kamaz_Fuel_Winter_1 {
 };
 
 class DZE_Veh_Kamaz_Fuel_Winter_3: DZE_Veh_Kamaz_Fuel_Winter_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL_WINTER+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WINTER_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -412,12 +434,15 @@ class DZE_Veh_Kamaz_Fuel_Winter_3: DZE_Veh_Kamaz_Fuel_Winter_2 {
 };
 
 class DZE_Veh_Kamaz_Fuel_Winter_4: DZE_Veh_Kamaz_Fuel_Winter_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ_REFUEL_WINTER++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_FUEL_WINTER_4_NAME";
 	fuelCapacity = 20000;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Kamaz_MaterialTransport_Winter: DZE_Veh_Kamaz_MaterialTransport_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO_WINTER";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WINTER_DESC";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\kamaz\kamaz_kab_winter_co.paa","\dayz_epoch_c\skins\kamaz\kamaz_repair_winter_co.paa"};
 
 	class Upgrades {
@@ -426,7 +451,7 @@ class DZE_Veh_Kamaz_MaterialTransport_Winter: DZE_Veh_Kamaz_MaterialTransport_Wo
 };
 
 class DZE_Veh_Kamaz_MaterialTransport_Winter_1: DZE_Veh_Kamaz_MaterialTransport_Winter {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO_WINTER+";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WINTER_1_NAME";
 	original = "DZE_Veh_Kamaz_MaterialTransport_Winter";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
@@ -438,7 +463,7 @@ class DZE_Veh_Kamaz_MaterialTransport_Winter_1: DZE_Veh_Kamaz_MaterialTransport_
 };
 
 class DZE_Veh_Kamaz_MaterialTransport_Winter_2: DZE_Veh_Kamaz_MaterialTransport_Winter_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO_WINTER++";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WINTER_2_NAME";
 	armor = 70;
 	damageResistance = 0.0255;
 
@@ -448,7 +473,7 @@ class DZE_Veh_Kamaz_MaterialTransport_Winter_2: DZE_Veh_Kamaz_MaterialTransport_
 };
 
 class DZE_Veh_Kamaz_MaterialTransport_Winter_3: DZE_Veh_Kamaz_MaterialTransport_Winter_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO_WINTER+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WINTER_3_NAME";
 	transportMaxWeapons = 50;
 	transportMaxMagazines = 600;
 	transportMaxBackpacks = 16;
@@ -459,12 +484,15 @@ class DZE_Veh_Kamaz_MaterialTransport_Winter_3: DZE_Veh_Kamaz_MaterialTransport_
 };
 
 class DZE_Veh_Kamaz_MaterialTransport_Winter_4: DZE_Veh_Kamaz_MaterialTransport_Winter_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ_AMMO_WINTER++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_MATERIALTRANSPORT_WINTER_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class DZE_Veh_Kamaz_WeaponTransport_Winter: DZE_Veh_Kamaz_WeaponTransport_Woodland {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS_WINTER";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WINTER_NAME";
+	descriptionShort = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WINTER_DESC";
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\kamaz\kamaz_kab_winter_co.paa","\dayz_epoch_c\skins\kamaz\kamaz_kuz_winter_co.paa"};
 
 	class Upgrades {
@@ -473,7 +501,7 @@ class DZE_Veh_Kamaz_WeaponTransport_Winter: DZE_Veh_Kamaz_WeaponTransport_Woodla
 };
 
 class DZE_Veh_Kamaz_WeaponTransport_Winter_1: DZE_Veh_Kamaz_WeaponTransport_Winter {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS_WINTER+";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WINTER_1_NAME";
 	original = "DZE_Veh_Kamaz_WeaponTransport_Winter";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
@@ -485,7 +513,7 @@ class DZE_Veh_Kamaz_WeaponTransport_Winter_1: DZE_Veh_Kamaz_WeaponTransport_Wint
 };
 
 class DZE_Veh_Kamaz_WeaponTransport_Winter_2: DZE_Veh_Kamaz_WeaponTransport_Winter_1 {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS_WINTER++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WINTER_2_NAME";
 	armor = 70;
 	damageResistance = 0.0255;
 
@@ -495,7 +523,7 @@ class DZE_Veh_Kamaz_WeaponTransport_Winter_2: DZE_Veh_Kamaz_WeaponTransport_Wint
 };
 
 class DZE_Veh_Kamaz_WeaponTransport_Winter_3: DZE_Veh_Kamaz_WeaponTransport_Winter_2 {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS_WINTER+++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WINTER_3_NAME";
 	transportMaxWeapons = 150;
 	transportMaxMagazines = 200;
 	transportMaxBackpacks = 16;
@@ -506,6 +534,8 @@ class DZE_Veh_Kamaz_WeaponTransport_Winter_3: DZE_Veh_Kamaz_WeaponTransport_Wint
 };
 
 class DZE_Veh_Kamaz_WeaponTransport_Winter_4: DZE_Veh_Kamaz_WeaponTransport_Winter_3 {
-	displayName = "$STR_VEH_NAME_KAMAZ_WEAPONS_WINTER++++";
+	displayName = "$STR_DZE_VEH_KAMAZ_WEAPONTRANSPORT_WINTER_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };

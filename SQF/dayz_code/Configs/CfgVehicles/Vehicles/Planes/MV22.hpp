@@ -1,6 +1,7 @@
 class MV22;
 class DZE_Veh_MV22: MV22 {
-	displayName = "$STR_VEH_NAME_MV22";
+	displayName = "$STR_DZE_VEH_MV22_NAME";
+	descriptionShort = "$STR_DZE_VEH_MV22_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -77,7 +78,7 @@ class DZE_Veh_MV22: MV22 {
 };
 
 class DZE_Veh_MV22_1: DZE_Veh_MV22 {
-	displayName = "$STR_VEH_NAME_MV22+";
+	displayName = "$STR_DZE_VEH_MV22_1_NAME";
 	original = "DZE_Veh_MV22";
 	armor = 50;
 	damageResistance = 0.00344;
@@ -88,7 +89,7 @@ class DZE_Veh_MV22_1: DZE_Veh_MV22 {
 };
 
 class DZE_Veh_MV22_2: DZE_Veh_MV22_1 {
-	displayName = "$STR_VEH_NAME_MV22++";
+	displayName = "$STR_DZE_VEH_MV22_2_NAME";
 	transportMaxWeapons = 40;
 	transportMaxMagazines = 800;
 	transportMaxBackpacks = 20;
@@ -99,7 +100,7 @@ class DZE_Veh_MV22_2: DZE_Veh_MV22_1 {
 };
 
 class DZE_Veh_MV22_3: DZE_Veh_MV22_2 {
-	displayName = "$STR_VEH_NAME_MV22+++";
+	displayName = "$STR_DZE_VEH_MV22_3_NAME";
 	fuelCapacity = 13026;
 
 	class Upgrades {};

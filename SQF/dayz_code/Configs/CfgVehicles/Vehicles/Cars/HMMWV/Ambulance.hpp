@@ -1,6 +1,7 @@
-class DZE_Veh_HMMWV_Ambulance_Woodland: DZE_HMMWV_Base {
+class DZE_Veh_HMMWV_Ambulance_Woodland: DZE_Veh_HMMWV_Base {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE";
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_WOODLAND_NAME";
+	descriptionShort = "$STR_DZE_VEH_HMMWV_AMBULANCE_WOODLAND_DESC";
 	model = "\ca\wheeled2\HMMWV\M997A2_Ambulance\M997A2_Ambulance";
 	vehicleClass = "Support";
 	mapSize = 5;
@@ -30,8 +31,8 @@ class DZE_Veh_HMMWV_Ambulance_Woodland: DZE_HMMWV_Base {
 	};
 };
 
-class DZE_Veh_HMMWV_Ambulance_Woodland_1: DZE_Veh_HMMWV_Ambulance_Woodland  {
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE+";
+class DZE_Veh_HMMWV_Ambulance_Woodland_1: DZE_Veh_HMMWV_Ambulance_Woodland {
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_WOODLAND_1_NAME";
 	original = "DZE_Veh_HMMWV_Ambulance_Woodland";
 	maxSpeed = 115; // base 100
 	turnCoef = 3; // base 2
@@ -43,7 +44,7 @@ class DZE_Veh_HMMWV_Ambulance_Woodland_1: DZE_Veh_HMMWV_Ambulance_Woodland  {
 };
 
 class DZE_Veh_HMMWV_Ambulance_Woodland_2: DZE_Veh_HMMWV_Ambulance_Woodland_1 {
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE++";
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_WOODLAND_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.015; // base 0.00581
 
@@ -86,7 +87,7 @@ class DZE_Veh_HMMWV_Ambulance_Woodland_2: DZE_Veh_HMMWV_Ambulance_Woodland_1 {
 };
 
 class DZE_Veh_HMMWV_Ambulance_Woodland_3: DZE_Veh_HMMWV_Ambulance_Woodland_2 {
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE+++";
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_WOODLAND_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -97,12 +98,15 @@ class DZE_Veh_HMMWV_Ambulance_Woodland_3: DZE_Veh_HMMWV_Ambulance_Woodland_2 {
 };
 
 class DZE_Veh_HMMWV_Ambulance_Woodland_4: DZE_Veh_HMMWV_Ambulance_Woodland_3 {
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE++++";
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_WOODLAND_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };
 
 class DZE_Veh_HMMWV_Ambulance_Desert: DZE_Veh_HMMWV_Ambulance_Woodland {
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE_DES";
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_DESERT_NAME";
+	descriptionShort = "$STR_DZE_VEH_HMMWV_AMBULANCE_DESERT_DESC";
 	hiddenSelections[] = {"Camo1","Camo2"};
 	hiddenSelectionsTextures[] = {"\CA\wheeled_E\HMMWV\Data\HMMWV_body_US_CO.paa","\ca\wheeled\hmmwv\data\hmmwv_parts_1_ca.paa"};
 	attendant = 0;
@@ -112,8 +116,8 @@ class DZE_Veh_HMMWV_Ambulance_Desert: DZE_Veh_HMMWV_Ambulance_Woodland {
 	};
 };
 
-class DZE_Veh_HMMWV_Ambulance_Desert_1: DZE_Veh_HMMWV_Ambulance_Desert  {
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE_DES+";
+class DZE_Veh_HMMWV_Ambulance_Desert_1: DZE_Veh_HMMWV_Ambulance_Desert {
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_DESERT_1_NAME";
 	original = "DZE_Veh_HMMWV_Ambulance_Desert";
 	maxSpeed = 115; // base 100
 	turnCoef = 3; // base 2
@@ -125,7 +129,7 @@ class DZE_Veh_HMMWV_Ambulance_Desert_1: DZE_Veh_HMMWV_Ambulance_Desert  {
 };
 
 class DZE_Veh_HMMWV_Ambulance_Desert_2: DZE_Veh_HMMWV_Ambulance_Desert_1 {
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE_DES++";
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_DESERT_2_NAME";
 	armor = 75; // base 40
 	damageResistance = 0.015; // base 0.00581
 
@@ -168,7 +172,7 @@ class DZE_Veh_HMMWV_Ambulance_Desert_2: DZE_Veh_HMMWV_Ambulance_Desert_1 {
 };
 
 class DZE_Veh_HMMWV_Ambulance_Desert_3: DZE_Veh_HMMWV_Ambulance_Desert_2 {
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE_DES+++";
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_DESERT_3_NAME";
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 140;
 	transportMaxBackpacks = 8;
@@ -179,6 +183,8 @@ class DZE_Veh_HMMWV_Ambulance_Desert_3: DZE_Veh_HMMWV_Ambulance_Desert_2 {
 };
 
 class DZE_Veh_HMMWV_Ambulance_Desert_4: DZE_Veh_HMMWV_Ambulance_Desert_3 {
-	displayName = "$STR_VEH_NAME_HMMWV_AMBULANCE_DES++++";
+	displayName = "$STR_DZE_VEH_HMMWV_AMBULANCE_DESERT_4_NAME";
 	fuelCapacity = 180; // base 100
+
+	class Upgrades {};
 };

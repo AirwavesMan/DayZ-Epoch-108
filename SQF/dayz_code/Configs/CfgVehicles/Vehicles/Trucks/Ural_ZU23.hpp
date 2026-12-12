@@ -12,7 +12,8 @@ class Ural_ZU23_CDF: Ural_ZU23_Base {
 };
 class DZE_Veh_Ural_ZU23_CDF: Ural_ZU23_CDF {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_URAL_ZU23_CDF";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_CDF_NAME";
+	descriptionShort = "$STR_DZE_VEH_URAL_ZU23_CDF_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -39,7 +40,7 @@ class DZE_Veh_Ural_ZU23_CDF: Ural_ZU23_CDF {
 };
 
 class DZE_Veh_Ural_ZU23_CDF_1: DZE_Veh_Ural_ZU23_CDF {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_CDF+";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_CDF_1_NAME";
 	original = "DZE_Veh_Ural_ZU23_CDF";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -51,7 +52,7 @@ class DZE_Veh_Ural_ZU23_CDF_1: DZE_Veh_Ural_ZU23_CDF {
 };
 
 class DZE_Veh_Ural_ZU23_CDF_2: DZE_Veh_Ural_ZU23_CDF_1 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_CDF++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_CDF_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -61,7 +62,7 @@ class DZE_Veh_Ural_ZU23_CDF_2: DZE_Veh_Ural_ZU23_CDF_1 {
 };
 
 class DZE_Veh_Ural_ZU23_CDF_3: DZE_Veh_Ural_ZU23_CDF_2 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_CDF+++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_CDF_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -72,8 +73,10 @@ class DZE_Veh_Ural_ZU23_CDF_3: DZE_Veh_Ural_ZU23_CDF_2 {
 };
 
 class DZE_Veh_Ural_ZU23_CDF_4: DZE_Veh_Ural_ZU23_CDF_3 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_CDF++++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_CDF_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class Ural_ZU23_INS: Ural_ZU23_Base {
@@ -84,7 +87,8 @@ class Ural_ZU23_INS: Ural_ZU23_Base {
 };
 class DZE_Veh_Ural_ZU23_INS: Ural_ZU23_INS {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_URAL_ZU23_INS";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_INS_NAME";
+	descriptionShort = "$STR_DZE_VEH_URAL_ZU23_INS_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -111,7 +115,7 @@ class DZE_Veh_Ural_ZU23_INS: Ural_ZU23_INS {
 };
 
 class DZE_Veh_Ural_ZU23_INS_1: DZE_Veh_Ural_ZU23_INS {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_INS+";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_INS_1_NAME";
 	original = "DZE_Veh_Ural_ZU23_INS";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -123,7 +127,7 @@ class DZE_Veh_Ural_ZU23_INS_1: DZE_Veh_Ural_ZU23_INS {
 };
 
 class DZE_Veh_Ural_ZU23_INS_2: DZE_Veh_Ural_ZU23_INS_1 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_INS++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_INS_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -133,7 +137,7 @@ class DZE_Veh_Ural_ZU23_INS_2: DZE_Veh_Ural_ZU23_INS_1 {
 };
 
 class DZE_Veh_Ural_ZU23_INS_3: DZE_Veh_Ural_ZU23_INS_2 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_INS+++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_INS_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -144,8 +148,10 @@ class DZE_Veh_Ural_ZU23_INS_3: DZE_Veh_Ural_ZU23_INS_2 {
 };
 
 class DZE_Veh_Ural_ZU23_INS_4: DZE_Veh_Ural_ZU23_INS_3 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_INS++++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_INS_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class Ural_ZU23_Gue: Ural_ZU23_Base {
@@ -156,7 +162,8 @@ class Ural_ZU23_Gue: Ural_ZU23_Base {
 };
 class DZE_Veh_Ural_ZU23_GUE: Ural_ZU23_Gue {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_URAL_ZU23_GUE";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_GUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_URAL_ZU23_GUE_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -183,7 +190,7 @@ class DZE_Veh_Ural_ZU23_GUE: Ural_ZU23_Gue {
 };
 
 class DZE_Veh_Ural_ZU23_GUE_1: DZE_Veh_Ural_ZU23_GUE {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_GUE+";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_GUE_1_NAME";
 	original = "DZE_Veh_Ural_ZU23_GUE";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -195,7 +202,7 @@ class DZE_Veh_Ural_ZU23_GUE_1: DZE_Veh_Ural_ZU23_GUE {
 };
 
 class DZE_Veh_Ural_ZU23_GUE_2: DZE_Veh_Ural_ZU23_GUE_1 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_GUE++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_GUE_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -205,7 +212,7 @@ class DZE_Veh_Ural_ZU23_GUE_2: DZE_Veh_Ural_ZU23_GUE_1 {
 };
 
 class DZE_Veh_Ural_ZU23_GUE_3: DZE_Veh_Ural_ZU23_GUE_2 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_GUE+++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_GUE_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -216,8 +223,10 @@ class DZE_Veh_Ural_ZU23_GUE_3: DZE_Veh_Ural_ZU23_GUE_2 {
 };
 
 class DZE_Veh_Ural_ZU23_GUE_4: DZE_Veh_Ural_ZU23_GUE_3 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_GUE++++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_GUE_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class Ural_ZU23_TK_EP1: Ural_ZU23_Base {
@@ -228,7 +237,8 @@ class Ural_ZU23_TK_EP1: Ural_ZU23_Base {
 };
 class DZE_Veh_Ural_ZU23_TK: Ural_ZU23_TK_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_NAME";
+	descriptionShort = "$STR_DZE_VEH_URAL_ZU23_TK_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -255,7 +265,7 @@ class DZE_Veh_Ural_ZU23_TK: Ural_ZU23_TK_EP1 {
 };
 
 class DZE_Veh_Ural_ZU23_TK_1: DZE_Veh_Ural_ZU23_TK {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK+";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_1_NAME";
 	original = "DZE_Veh_Ural_ZU23_TK";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -267,7 +277,7 @@ class DZE_Veh_Ural_ZU23_TK_1: DZE_Veh_Ural_ZU23_TK {
 };
 
 class DZE_Veh_Ural_ZU23_TK_2: DZE_Veh_Ural_ZU23_TK_1 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -277,7 +287,7 @@ class DZE_Veh_Ural_ZU23_TK_2: DZE_Veh_Ural_ZU23_TK_1 {
 };
 
 class DZE_Veh_Ural_ZU23_TK_3: DZE_Veh_Ural_ZU23_TK_2 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK+++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -288,8 +298,10 @@ class DZE_Veh_Ural_ZU23_TK_3: DZE_Veh_Ural_ZU23_TK_2 {
 };
 
 class DZE_Veh_Ural_ZU23_TK_4: DZE_Veh_Ural_ZU23_TK_3 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK++++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };
 
 class Ural_ZU23_TK_GUE_EP1: Ural_ZU23_Base {
@@ -300,7 +312,8 @@ class Ural_ZU23_TK_GUE_EP1: Ural_ZU23_Base {
 };
 class DZE_Veh_Ural_ZU23_TK_GUE: Ural_ZU23_TK_GUE_EP1 {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK_GUE";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_GUE_NAME";
+	descriptionShort = "$STR_DZE_VEH_URAL_ZU23_TK_GUE_DESC";
 	vehicleClass = "DZE Vehicles Trucks";
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -327,7 +340,7 @@ class DZE_Veh_Ural_ZU23_TK_GUE: Ural_ZU23_TK_GUE_EP1 {
 };
 
 class DZE_Veh_Ural_ZU23_TK_GUE_1: DZE_Veh_Ural_ZU23_TK_GUE {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK_GUE+";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_GUE_1_NAME";
 	original = "DZE_Veh_Ural_ZU23_TK_GUE";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
@@ -339,7 +352,7 @@ class DZE_Veh_Ural_ZU23_TK_GUE_1: DZE_Veh_Ural_ZU23_TK_GUE {
 };
 
 class DZE_Veh_Ural_ZU23_TK_GUE_2: DZE_Veh_Ural_ZU23_TK_GUE_1 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK_GUE++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_GUE_2_NAME";
 	armor = 70; //base 32
 	damageResistance = 0.0255; // base 0.00243
 
@@ -349,7 +362,7 @@ class DZE_Veh_Ural_ZU23_TK_GUE_2: DZE_Veh_Ural_ZU23_TK_GUE_1 {
 };
 
 class DZE_Veh_Ural_ZU23_TK_GUE_3: DZE_Veh_Ural_ZU23_TK_GUE_2 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK_GUE+++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_GUE_3_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 400;
 	transportMaxBackpacks = 16;
@@ -360,6 +373,8 @@ class DZE_Veh_Ural_ZU23_TK_GUE_3: DZE_Veh_Ural_ZU23_TK_GUE_2 {
 };
 
 class DZE_Veh_Ural_ZU23_TK_GUE_4: DZE_Veh_Ural_ZU23_TK_GUE_3 {
-	displayName = "$STR_VEH_NAME_URAL_ZU23_TK_GUE++++";
+	displayName = "$STR_DZE_VEH_URAL_ZU23_TK_GUE_4_NAME";
 	fuelCapacity = 615;
+
+	class Upgrades {};
 };

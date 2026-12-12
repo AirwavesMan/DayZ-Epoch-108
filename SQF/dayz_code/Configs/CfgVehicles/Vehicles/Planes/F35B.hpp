@@ -1,7 +1,8 @@
 class F35B;
 class DZE_Veh_F35B: F35B {
 	scope = 2;
-	displayName = "$STR_VEH_NAME_F35B";
+	displayName = "$STR_DZE_VEH_F35B_NAME";
+	descriptionShort = "$STR_DZE_VEH_F35B_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -18,7 +19,7 @@ class DZE_Veh_F35B: F35B {
 };
 
 class DZE_Veh_F35B_1: DZE_Veh_F35B {
-	displayName = "$STR_VEH_NAME_F35B+";
+	displayName = "$STR_DZE_VEH_F35B_1_NAME";
 	original = "DZE_Veh_F35B";
 	armor = 80;
 	damageResistance = 0.02192;
@@ -29,7 +30,7 @@ class DZE_Veh_F35B_1: DZE_Veh_F35B {
 };
 
 class DZE_Veh_F35B_2: DZE_Veh_F35B_1 {
-	displayName = "$STR_VEH_NAME_F35B++";
+	displayName = "$STR_DZE_VEH_F35B_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -39,7 +40,7 @@ class DZE_Veh_F35B_2: DZE_Veh_F35B_1 {
 };
 
 class DZE_Veh_F35B_3: DZE_Veh_F35B_2 {
-	displayName = "$STR_VEH_NAME_F35B+++";
+	displayName = "$STR_DZE_VEH_F35B_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};

@@ -1,4 +1,4 @@
-class DZE_AutoGyro_Base: Plane {
+class DZE_Veh_AutoGyro_Base: Plane {
 	scope = 0;
 	displayName = "AutoGyro";
 	faction = "CIV";
@@ -127,7 +127,10 @@ class DZE_AutoGyro_Base: Plane {
 	};
 };
 
-class DZE_Veh_AutoGyro: DZE_AutoGyro_Base {
+class DZE_Veh_AutoGyro: DZE_Veh_AutoGyro_Base {
+	scope = 2;
+	displayName = "$STR_DZE_VEH_AUTOGYRO_NAME";
+	descriptionShort = "$STR_DZE_VEH_AUTOGYRO_DESC";
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AutoGyro_1",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
@@ -136,8 +139,10 @@ class DZE_Veh_AutoGyro: DZE_AutoGyro_Base {
 	magazines[] = {"DZE_Mag_3Rnd_GyroGrenade"};
 };
 
-class DZE_Veh_AutoGyro_Enclosed: DZE_AutoGyro_Base {
-	displayName = "AutoGyro enclosed";
+class DZE_Veh_AutoGyro_Enclosed: DZE_Veh_AutoGyro_Base {
+	scope = 2;
+	displayName = "$STR_DZE_VEH_AUTOGYRO_ENCLOSED_NAME";
+	descriptionShort = "$STR_DZE_VEH_AUTOGYRO_ENCLOSED_DESC";
 	model = "\CSJ_GyroAC\CSJ_GyroCover";
 
 	class Upgrades {
@@ -153,7 +158,7 @@ class DZE_Veh_AutoGyro_Enclosed: DZE_AutoGyro_Base {
 };
 
 class DZE_Veh_AutoGyro_1: DZE_Veh_AutoGyro {
-	displayName = "$STR_VEH_NAME_AUTOGYRO+";
+	displayName = "$STR_DZE_VEH_AUTOGYRO_1_NAME";
 	original = "DZE_Veh_AutoGyro";
 	armor = 40;
 
@@ -163,7 +168,7 @@ class DZE_Veh_AutoGyro_1: DZE_Veh_AutoGyro {
 };
 
 class DZE_Veh_AutoGyro_2: DZE_Veh_AutoGyro_1 {
-	displayName = "$STR_VEH_NAME_AUTOGYRO++";
+	displayName = "$STR_DZE_VEH_AUTOGYRO_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -173,14 +178,14 @@ class DZE_Veh_AutoGyro_2: DZE_Veh_AutoGyro_1 {
 };
 
 class DZE_Veh_AutoGyro_3: DZE_Veh_AutoGyro_2 {
-	displayName = "$STR_VEH_NAME_AUTOGYRO+++";
+	displayName = "$STR_DZE_VEH_AUTOGYRO_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};
 };
 
 class DZE_Veh_AutoGyro_Enclosed_1: DZE_Veh_AutoGyro_Enclosed {
-	displayName = "$STR_VEH_NAME_AUTOGYRO_ENCLOSED+";
+	displayName = "$STR_DZE_VEH_AUTOGYRO_ENCLOSED_1_NAME";
 	original = "DZE_Veh_AutoGyro_Enclosed";
 	armor = 40;
 
@@ -190,7 +195,7 @@ class DZE_Veh_AutoGyro_Enclosed_1: DZE_Veh_AutoGyro_Enclosed {
 };
 
 class DZE_Veh_AutoGyro_Enclosed_2: DZE_Veh_AutoGyro_Enclosed_1 {
-	displayName = "$STR_VEH_NAME_AUTOGYRO_ENCLOSED++";
+	displayName = "$STR_DZE_VEH_AUTOGYRO_ENCLOSED_2_NAME";
 	transportMaxWeapons = 6;
 	transportMaxMagazines = 40;
 
@@ -200,7 +205,7 @@ class DZE_Veh_AutoGyro_Enclosed_2: DZE_Veh_AutoGyro_Enclosed_1 {
 };
 
 class DZE_Veh_AutoGyro_Enclosed_3: DZE_Veh_AutoGyro_Enclosed_2 {
-	displayName = "$STR_VEH_NAME_AUTOGYRO_ENCLOSED+++";
+	displayName = "$STR_DZE_VEH_AUTOGYRO_ENCLOSED_3_NAME";
 	fuelCapacity = 2000;
 
 	class Upgrades {};

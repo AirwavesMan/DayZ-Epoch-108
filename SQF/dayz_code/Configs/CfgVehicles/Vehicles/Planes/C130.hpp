@@ -1,6 +1,7 @@
 class C130J_US_EP1;
 class DZE_Veh_C130J: C130J_US_EP1 {
-	displayName = "$STR_VEH_NAME_C130";
+	displayName = "$STR_DZE_VEH_C130J_NAME";
+	descriptionShort = "$STR_DZE_VEH_C130J_DESC";
 	vehicleClass = "DZE Vehicles Planes";
 
 	class Upgrades {
@@ -21,7 +22,7 @@ class DZE_Veh_C130J: C130J_US_EP1 {
 };
 
 class DZE_Veh_C130J_1: DZE_Veh_C130J {
-	displayName = "$STR_VEH_NAME_C130+";
+	displayName = "$STR_DZE_VEH_C130J_1_NAME";
 	original = "DZE_Veh_C130J";
 	armor = 140;
 
@@ -31,7 +32,7 @@ class DZE_Veh_C130J_1: DZE_Veh_C130J {
 };
 
 class DZE_Veh_C130J_2: DZE_Veh_C130J_1 {
-	displayName = "$STR_VEH_NAME_C130++";
+	displayName = "$STR_DZE_VEH_C130J_2_NAME";
 	transportMaxWeapons = 100;
 	transportMaxMagazines = 800;
 	transportMaxBackpacks = 40;
@@ -42,7 +43,7 @@ class DZE_Veh_C130J_2: DZE_Veh_C130J_1 {
 };
 
 class DZE_Veh_C130J_3: DZE_Veh_C130J_2 {
-	displayName = "$STR_VEH_NAME_C130+++";
+	displayName = "$STR_DZE_VEH_C130J_3_NAME";
 	fuelCapacity = 68190;
 
 	class Upgrades {};
