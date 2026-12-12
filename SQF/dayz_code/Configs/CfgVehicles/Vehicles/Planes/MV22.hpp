@@ -72,6 +72,8 @@ class DZE_Veh_MV22: MV22 {
 			onlyForPlayer = 1;
 		};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class DZE_Veh_MV22_1: DZE_Veh_MV22 {

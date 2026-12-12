@@ -8,8 +8,8 @@
 //TODO: configure recoil, rate of fire etc (different from akm)
 
 class DZE_Wep_RPK : AK_47_M {
-	displayName = "$STR_DZ_WPN_RPK_NAME";
-	descriptionShort = "$STR_DZ_WPN_RPK_DESC";
+	displayName = "$STR_DZE_WEP_RPK_NAME";
+	descriptionShort = "$STR_DZE_WEP_RPK_DESC";
 	model = "z\addons\dayz_communityweapons\rpk\rpk.p3d";
 	picture = "\z\addons\dayz_communityweapons\rpk\data\w_rpk_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -32,7 +32,8 @@ class DZE_Wep_RPK : AK_47_M {
 };
 
 class DZE_Wep_RPK_Kobra : DZE_Wep_RPK {
-	displayName = "$STR_DZ_WPN_RPK_KOBRA_NAME";
+	displayName = "$STR_DZE_WEP_RPK_KOBRA_NAME";
+	descriptionShort = "$STR_DZE_WEP_RPK_KOBRA_DESC";
 	model = "z\addons\dayz_communityweapons\rpk\rpk_kobra.p3d";
 	picture = "\z\addons\dayz_communityweapons\rpk\data\w_rpk_kobra_ca.paa";
 	weaponInfoType = "RscWeaponEmpty";
@@ -55,7 +56,8 @@ class DZE_Wep_RPK_Kobra : DZE_Wep_RPK {
 };
 
 class DZE_Wep_RPK_PSO1 : DZE_Wep_RPK_Kobra {
-	displayName = "$STR_DZ_WPN_RPK_PSO1_NAME";
+	displayName = "$STR_DZE_WEP_RPK_PSO1_NAME";
+	descriptionShort = "$STR_DZE_WEP_RPK_PSO1_DESC";
 	model = "z\addons\dayz_communityweapons\rpk\rpk_pso.p3d";
 	picture = "\z\addons\dayz_communityweapons\rpk\data\w_rpk_pso_ca.paa";
 	modelOptics = "\ca\weapons\optika_snpiere";

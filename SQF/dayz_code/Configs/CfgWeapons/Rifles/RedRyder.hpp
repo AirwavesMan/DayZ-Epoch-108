@@ -4,8 +4,8 @@
 
 class RedRyder;
 class DZE_Wep_RedRyder: RedRyder {
-	displayName = "$STR_DZ_WPN_RED_RYDER_NAME";
-	descriptionShort = "$STR_DZ_WPN_RED_RYDER_DESC";
+	displayName = "$STR_DZE_WEP_REDRYDER_NAME";
+	descriptionShort = "$STR_DZE_WEP_REDRYDER_DESC";
 	RedRyder_Magazines
 };
 

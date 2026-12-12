@@ -21,10 +21,10 @@ weaponsRU[] =
 	{Loot_WEAPON,		1,		DZE_Wep_SVD_Gold},
 	{Loot_WEAPON,		4,		DZE_Wep_SVD},
 	{Loot_WEAPON,		1,		DZE_Wep_VSS_Vintorez},
-	{Loot_WEAPON,		4,		DZE_Wep_Groza9_Sniper},
-	{Loot_WEAPON,		1,		DZE_Wep_Groza9_Sniper_SD},
-	{Loot_WEAPON,		4,		DZE_Wep_Groza1_Sniper},
-	{Loot_WEAPON,		1,		DZE_Wep_Groza1_Sniper_SD},
+	{Loot_WEAPON,		4,		DZE_Wep_Groza9_DMR},
+	{Loot_WEAPON,		1,		DZE_Wep_Groza9_DMR_SD},
+	{Loot_WEAPON,		4,		DZE_Wep_Groza1_DMR},
+	{Loot_WEAPON,		1,		DZE_Wep_Groza1_DMR_SD},
 	{Loot_WEAPON,		1,		DZE_Wep_KSVK}, // High value weapon, low spawn chance.
 	{Loot_WEAPON,		1,		DZE_Wep_Anzio_20}, // High value weapon, low spawn chance.
 	
@@ -56,10 +56,10 @@ weaponsRU[] =
 weaponsUS[] =
 {
 	// Pistols
-	{Loot_WEAPON,		1,		DZE_Wep_MK22},
-	{Loot_WEAPON,		1,		DZE_Wep_MK22_SD},
-	{Loot_WEAPON,		1,		DZE_Wep_MK22_2},
-	{Loot_WEAPON,		1,		DZE_Wep_MK22_2_SD},
+	{Loot_WEAPON,		1,		DZE_Wep_Mk22},
+	{Loot_WEAPON,		1,		DZE_Wep_Mk22_SD},
+	{Loot_WEAPON,		1,		DZE_Wep_Mk22_2},
+	{Loot_WEAPON,		1,		DZE_Wep_Mk22_2_SD},
 	{Loot_WEAPON,		2,		DZE_Wep_M9},
 	{Loot_WEAPON,		1,		DZE_Wep_M9_SD},
 	{Loot_WEAPON,		2,		DZE_Wep_M9_Camo},
@@ -78,8 +78,8 @@ weaponsUS[] =
 	{Loot_WEAPON,		4,		DZE_Wep_M40A3},
 	{Loot_WEAPON,		4,		DZE_Wep_M24_DES},
 	{Loot_WEAPON,		4,		DZE_Wep_M24},
-	{Loot_WEAPON,		3,		DZE_Wep_DMR},
-	{Loot_WEAPON,		3,		DZE_Wep_MK14_Sniper},
+	{Loot_WEAPON,		3,		DZE_Wep_M14_DMR},
+	{Loot_WEAPON,		3,		DZE_Wep_Mk14_DMR},
 	{Loot_WEAPON,		3,		DZE_Wep_M21A5},
 	{Loot_WEAPON,		1,		DZE_Wep_M107}, // High value weapon, low spawn chance.
 	{Loot_WEAPON,		1,		DZE_Wep_MSR}, // High value weapon, low spawn chance.
@@ -93,7 +93,7 @@ weaponsUS[] =
 	
 	// Assault Rifles
 	{Loot_WEAPON,		6,		DZE_Wep_M14},
-	{Loot_WEAPON,		6,		DZE_Wep_MK14},
+	{Loot_WEAPON,		6,		DZE_Wep_Mk14},
 	{Loot_WEAPON,		6,		DZE_Wep_Masada},
 	{Loot_WEAPON,		6,		DZE_Wep_Masada_BL},
 	{Loot_WEAPON,		6,		DZE_Wep_CTAR21},
@@ -111,7 +111,7 @@ weaponsUS[] =
 	// Machine Guns
 	{Loot_WEAPON,		3,		DZE_Wep_M60A4},
 	{Loot_WEAPON,		3,		DZE_Wep_Mk43},
-	{Loot_WEAPON,		3,		DZE_Wep_MK43_M145},
+	{Loot_WEAPON,		3,		DZE_Wep_Mk43_M145},
 	{Loot_WEAPON,		5,		DZE_Wep_M249_M145},
 	{Loot_WEAPON,		3,		DZE_Wep_M240_M145},
 	{Loot_WEAPON,		3,		DZE_Wep_M240},
@@ -142,16 +142,16 @@ weaponsEU[] =
 	// Sniper Rifles
 	{Loot_WEAPON,		1,		DZE_Wep_L115A3}, // Tan Lapua
 	{Loot_WEAPON,		1,		DZE_Wep_L115A3_2}, // Green Lapua
-	{Loot_WEAPON,		2,		DZE_Wep_MK17_Sniper_SD},
-	{Loot_WEAPON,		2,		DZE_Wep_MK17_Sniper},
-	{Loot_WEAPON,		2,		DZE_Wep_HK417_Sniper_SD},
-	{Loot_WEAPON,		2,		DZE_Wep_HK417_Sniper},
+	{Loot_WEAPON,		2,		DZE_Wep_Mk17_DMR_SD},
+	{Loot_WEAPON,		2,		DZE_Wep_Mk17_DMR},
+	{Loot_WEAPON,		2,		DZE_Wep_HK417_DMR_SD},
+	{Loot_WEAPON,		2,		DZE_Wep_HK417_DMR},
 	{Loot_WEAPON,		1,		DZE_Wep_RSASS},
 	{Loot_WEAPON,		4,		DZE_Wep_FNFAL},
 	{Loot_WEAPON,		3,		DZE_Wep_FN_FAL_ANPVS4_NVSwitch}, //DZE_Wep_FNFAL_ANPVS4 is NV only _DZE is toggleable with attachment support
 	{Loot_WEAPON,		4,		DZE_Wep_G3},
 	{Loot_WEAPON,		1,		DZE_Wep_AS50}, // High value weapon, low spawn chance.
-	{Loot_WEAPON,		1,		DZE_Wep_Barrett_MRAD_Sniper}, // High value weapon, low spawn chance.
+	{Loot_WEAPON,		1,		DZE_Wep_Barrett_MRAD_DMR}, // High value weapon, low spawn chance.
 	
 	// Submachine Guns
 	{Loot_WEAPON,		7,		DZE_Wep_MP5},
@@ -174,7 +174,7 @@ weaponsEU[] =
 	{Loot_WEAPON,		5,		DZE_Wep_G36K_Camo},
 	{Loot_WEAPON,		5,		DZE_Wep_G36C_Camo_Holo_SD},
 	{Loot_WEAPON,		5,		DZE_Wep_XM8_Compact},
-	{Loot_WEAPON,		5,		DZE_Wep_XM8_Sharpsh},
+	{Loot_WEAPON,		5,		DZE_Wep_XM8_DMR},
 	{Loot_WEAPON,		5,		DZE_Wep_XM8_SD},
 	{Loot_WEAPON,		5,		DZE_Wep_XM8},
 	{Loot_WEAPON,		5,		DZE_Wep_XM8_GL},
@@ -185,17 +185,17 @@ weaponsEU[] =
 	{Loot_WEAPON,		5,		DZE_Wep_HK416C},
 	{Loot_WEAPON,		5,		DZE_Wep_HK417},
 	{Loot_WEAPON,		5,		DZE_Wep_HK417C},
-	{Loot_WEAPON,		5,		DZE_Wep_MK16},
-	{Loot_WEAPON,		5,		DZE_Wep_MK16_CCO_SD},
-	{Loot_WEAPON,		5,		DZE_Wep_MK16_Holo_SD},
-	{Loot_WEAPON,		5,		DZE_Wep_MK16_ACOG_SD},
-	{Loot_WEAPON,		3,		DZE_Wep_MK17},
-	{Loot_WEAPON,		3,		DZE_Wep_MK17_CCO_SD},
-	{Loot_WEAPON,		3,		DZE_Wep_MK17_Holo_SD},
-	{Loot_WEAPON,		3,		DZE_Wep_MK17_ACOG_SD},
-	{Loot_WEAPON,		3,		DZE_Wep_SteyrAug_A3_Green},
-	{Loot_WEAPON,		3,		DZE_Wep_SteyrAug_A3_ACOG_Green},
-	{Loot_WEAPON,		3,		DZE_Wep_SteyrAug_A3_Holo_Green},
+	{Loot_WEAPON,		5,		DZE_Wep_Mk16},
+	{Loot_WEAPON,		5,		DZE_Wep_Mk16_CCO_SD},
+	{Loot_WEAPON,		5,		DZE_Wep_Mk16_Holo_SD},
+	{Loot_WEAPON,		5,		DZE_Wep_Mk16_ACOG_SD},
+	{Loot_WEAPON,		3,		DZE_Wep_Mk17},
+	{Loot_WEAPON,		3,		DZE_Wep_Mk17_CCO_SD},
+	{Loot_WEAPON,		3,		DZE_Wep_Mk17_Holo_SD},
+	{Loot_WEAPON,		3,		DZE_Wep_Mk17_ACOG_SD},
+	{Loot_WEAPON,		3,		DZE_Wep_SteyrAUG_A3_Green},
+	{Loot_WEAPON,		3,		DZE_Wep_SteyrAUG_A3_Green_ACOG},
+	{Loot_WEAPON,		3,		DZE_Wep_SteyrAUG_A3_Green_Holo},
 	
 	// Machine Guns
 	{Loot_WEAPON,		6,		DZE_Wep_XM8_SAW},
@@ -232,10 +232,10 @@ weaponsCZ[] =
 	{Loot_WEAPON,		7,		DZE_Wep_M31},
 	
 	// Assault Rifles
-	{Loot_WEAPON,		6,		DZE_Wep_SA58},
+	{Loot_WEAPON,		6,		DZE_Wep_Sa58},
 	{Loot_WEAPON,		6,		DZE_Wep_Sa58V_Camo_CCO},
 	{Loot_WEAPON,		6,		DZE_Wep_Sa58V_Camo_ACOG},
-	{Loot_WEAPON,		6,		DZE_Wep_SA58_RIS},
+	{Loot_WEAPON,		6,		DZE_Wep_Sa58_RIS},
 	{Loot_WEAPON,		6,		DZE_Wep_CZ805_A1},
 	{Loot_WEAPON,		6,		DZE_Wep_CZ805_A1_GL},
 	{Loot_WEAPON,		6,		DZE_Wep_CZ805_A2},

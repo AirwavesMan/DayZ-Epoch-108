@@ -7,7 +7,7 @@ class DZE_Mag_30Rnd_9x19_UZI {
 class DZE_Mag_17Rnd_9x19_Glock17 {
 	weight =  0.29;
 };
-class DZE_Mag_17Rnd_9x19_Glock17SD {
+class DZE_Mag_17Rnd_9x19_Glock17_SD {
 	weight =  0.29;
 };
 class DZE_Mag_6Rnd_45ACP {
@@ -16,13 +16,13 @@ class DZE_Mag_6Rnd_45ACP {
 class DZE_Mag_15Rnd_9x19_M9 {
 	weight =  0.26;
 };
-class DZE_Mag_15Rnd_9x19_M9SD {
+class DZE_Mag_15Rnd_9x19_M9_SD {
 	weight =  0.26;
 };
 class DZE_Mag_8Rnd_9x18_Makarov {
 	weight =  0.23;
 };
-class DZE_Mag_8Rnd_9x18_MakarovSD {
+class DZE_Mag_8Rnd_9x18_Makarov_SD {
 	weight =  0.23;
 };
 class DZE_Mag_7Rnd_45ACP_1911 {
@@ -53,19 +53,19 @@ class DZE_Mag_8Rnd_9x19_P38 {
 class DZE_Mag_7Rnd_9x17_PPK {
 	weight = 0.21;
 };
-class DZE_Mag_8Rnd_9x19_MK22 {
+class DZE_Mag_8Rnd_9x19_Mk22 {
 	weight = 0.2;
 };
-class DZE_Mag_8Rnd_9x19_MK22SD {
+class DZE_Mag_8Rnd_9x19_Mk22_SD {
 	weight = 0.2;
 };
-class DZE_Mag_10Rnd_22lfB_RUGERMK2 {
+class DZE_Mag_10Rnd_22lfB_RugerMk2 {
 	weight = 0.18; 
 };
 class DZE_Mag_20Rnd_9x18_APS {
 	weight = 0.32; 
 };
-class DZE_Mag_20Rnd_9x18_APSSD {
+class DZE_Mag_20Rnd_9x18_APS_SD {
 	weight = 0.32; 
 };
 class DZE_Mag_33Rnd_9x19_G18 {
@@ -77,10 +77,10 @@ class DZE_Mag_32Rnd_9x19_TEC9 {
 class DZE_Mag_15Rnd_45ACP_USP {
 	weight = 0.43; 
 };
-class DZE_Mag_15Rnd_45ACP_USPSD {
+class DZE_Mag_15Rnd_45ACP_USP_SD {
 	weight = 0.43; 
 };
-class DZE_Mag_7Rnd_45ACP_1911SD {
+class DZE_Mag_7Rnd_45ACP_1911_SD {
 	weight = 0.28; 
 };
 class DZE_Mag_6Rnd_44Magnum {
@@ -98,6 +98,6 @@ class DZE_Mag_8Rnd_762x25_TT33 {
 class DZE_Mag_18Rnd_9x19_Phantom {
 	weight = 0.3; 
 };
-class DZE_Mag_18Rnd_9x19_PhantomSD {
+class DZE_Mag_18Rnd_9x19_Phantom_SD {
 	weight = 0.3; 
 };

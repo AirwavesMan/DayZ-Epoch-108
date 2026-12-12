@@ -5,14 +5,16 @@
 };
 
 class DZE_Wep_AKS_Gold: DZE_Wep_AKM {
-	displayName = "$STR_DZ_WPN_AKS_GOLD_NAME";
+	displayName = "$STR_DZE_WEP_AKS_GOLD_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS_GOLD_DESC";
 	model = "\RH_aks\RH_aks47g.p3d";
 	picture = "\RH_aks\inv\aks47g.paa";
 	class Attachments {};
 };
 
 class DZE_Wep_AKS_Silver: DZE_Wep_AKM {
-	displayName = "$STR_DZ_WPN_AKS_SILVER_NAME";
+	displayName = "$STR_DZE_WEP_AKS_SILVER_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS_SILVER_DESC";
 	model = "\RH_aks\RH_aks47s.p3d";
 	picture = "\RH_aks\inv\aks47s.paa";
 	class Attachments {};
@@ -20,7 +22,8 @@ class DZE_Wep_AKS_Silver: DZE_Wep_AKM {
 
 class AK_47_S;
 class DZE_Wep_AKS: AK_47_S {
-	displayName = "$STR_DZ_WPN_AKS_NAME";
+	displayName = "$STR_DZE_WEP_AKS_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS_DESC";
 	modes[] = {"Single","FullAuto"};
 	AKS_Magazines
 };

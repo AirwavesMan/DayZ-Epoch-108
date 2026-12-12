@@ -3,12 +3,12 @@
 };
 
 #define Kriss_SD_Magazines magazines[] = {\
-	"DZE_Mag_33Rnd_45ACP_KRISSSD"\
+	"DZE_Mag_33Rnd_45ACP_KRISS_SD"\
 };
 
 class DZE_Wep_Kriss: DZE_Wep_MP5 {
-	displayName = "$STR_DZ_WPN_KRISS_NAME";
-	descriptionShort = "$STR_DZ_WPN_KRISS_DESC";
+	displayName = "$STR_DZE_WEP_KRISS_NAME";
+	descriptionShort = "$STR_DZE_WEP_KRISS_DESC";
 	model = "\RH_smg\RH_kriss.p3d";
 	picture = "\RH_smg\inv\kriss.paa";
 	Kriss_Magazines
@@ -63,12 +63,13 @@ class DZE_Wep_Kriss: DZE_Wep_MP5 {
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_Kriss_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_Kriss_Holo";
-		DZE_Item_Att_Sup45 = "DZE_Wep_Kriss_SD";
+		DZE_Item_Att_Sup_45 = "DZE_Wep_Kriss_SD";
 	};
 };
 
 class DZE_Wep_Kriss_CCO: DZE_Wep_Kriss {
-	displayname = "$STR_DZ_WPN_KRISS_CCO_NAME";
+	displayName = "$STR_DZE_WEP_KRISS_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_KRISS_CCO_DESC";
 	model = "\RH_smg\RH_krissaim.p3d";
 	picture = "\RH_smg\inv\krissaim.paa";
 	opticsDisablePeripherialVision = 1;
@@ -76,7 +77,7 @@ class DZE_Wep_Kriss_CCO: DZE_Wep_Kriss {
 	distanceZoomMax = 100;
 
 	class Attachments {
-		DZE_Item_Att_Sup45 = "DZE_Wep_Kriss_CCO_SD";
+		DZE_Item_Att_Sup_45 = "DZE_Wep_Kriss_CCO_SD";
 	};
 
 	class ItemActions {
@@ -88,7 +89,8 @@ class DZE_Wep_Kriss_CCO: DZE_Wep_Kriss {
 };
 
 class DZE_Wep_Kriss_Holo: DZE_Wep_Kriss {
-	displayname = "$STR_DZ_WPN_KRISS_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_KRISS_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_KRISS_HOLO_DESC";
 	model = "\RH_smg\RH_krisseot.p3d";
 	picture = "\RH_smg\inv\krisseot.paa";
 	opticsDisablePeripherialVision = 1;
@@ -96,7 +98,7 @@ class DZE_Wep_Kriss_Holo: DZE_Wep_Kriss {
 	distanceZoomMax = 100;
 
 	class Attachments {
-		DZE_Item_Att_Sup45 = "DZE_Wep_Kriss_Holo_SD";
+		DZE_Item_Att_Sup_45 = "DZE_Wep_Kriss_Holo_SD";
 	};
 
 	class ItemActions {
@@ -108,8 +110,8 @@ class DZE_Wep_Kriss_Holo: DZE_Wep_Kriss {
 };
 
 class DZE_Wep_Kriss_SD: DZE_Wep_MP5_SD {
-	displayName = "$STR_DZ_WPN_KRISS_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_KRISS_SD_DESC";
+	displayName = "$STR_DZE_WEP_KRISS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_KRISS_SD_DESC";
 	model = "\RH_smg\RH_krisssd.p3d";
 	picture = "\RH_smg\inv\krisssd.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_smg\Anim\NORRN_RH_Kris1.rtm"};
@@ -171,13 +173,14 @@ class DZE_Wep_Kriss_SD: DZE_Wep_MP5_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup45',_id,'DZE_Wep_Kriss'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_45',_id,'DZE_Wep_Kriss'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Kriss_CCO_SD: DZE_Wep_Kriss_SD {
-	displayname = "$STR_DZ_WPN_KRISS_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_KRISS_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_KRISS_CCO_SD_DESC";
 	model = "\RH_smg\RH_krisssdaim.p3d";
 	picture = "\RH_smg\inv\krisssdaim.paa";
 	opticsDisablePeripherialVision = 1;
@@ -193,13 +196,14 @@ class DZE_Wep_Kriss_CCO_SD: DZE_Wep_Kriss_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup45',_id,'DZE_Wep_Kriss_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_45',_id,'DZE_Wep_Kriss_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Kriss_Holo_SD: DZE_Wep_Kriss_SD {
-	displayname = "$STR_DZ_WPN_KRISS_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_KRISS_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_KRISS_HOLO_SD_DESC";
 	model = "\RH_smg\RH_krisssdeot.p3d";
 	picture = "\RH_smg\inv\krisssdeot.paa";
 	opticsDisablePeripherialVision = 1;
@@ -215,7 +219,7 @@ class DZE_Wep_Kriss_Holo_SD: DZE_Wep_Kriss_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup45',_id,'DZE_Wep_Kriss_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_45',_id,'DZE_Wep_Kriss_Holo'] call player_removeAttachment";
 		};
 	};
 };

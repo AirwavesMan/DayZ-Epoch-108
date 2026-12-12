@@ -1,12 +1,8 @@
 class TimeBomb;
-class Mine;
-class MineE;
-class PipeBomb;
-
 class DZE_Item_Expl_TimeBomb: TimeBomb {
 	scope = 1;
-	displayName = "$STR_MN_TIME_BOMB";
-	descriptionShort = "$STR_DSS_TimeBomb";
+	displayName = "$STR_DZE_MAG_EXPL_TIMEBOMB_NAME";
+	descriptionShort = "$STR_DZE_MAG_EXPL_TIMEBOMB_DESC";
 	picture = "\CA\weapons\data\equip\m_satchel_CA.paa";
 	useActionTitle = "$STR_ACTION_PUTBOMB";
 	ammo = "TimeBomb";
@@ -21,10 +17,11 @@ class DZE_Item_Expl_TimeBomb: TimeBomb {
 	sound[] = {"\ca\Weapons\Data\Sound\gravel_L",0.00031622776,1,10};
 };
 
+class Mine;
 class DZE_Item_Expl_Mine: Mine {
 	scope = 2;
-	displayName = "$STR_MN_MINE";
-	descriptionShort = "$STR_DSS_MINE";
+	displayName = "$STR_DZE_MAG_EXPL_MINE_NAME";
+	descriptionShort = "$STR_DZE_MAG_EXPL_MINE_DESC";
 	picture = "\CA\weapons\data\equip\m_AT15_ca.paa";
 	model = "\ca\CommunityConfigurationProject_E\Gameplay_ActualModelsOfWeaponMagazinesVisibleOnTheGround\p3d\Mine.p3d";
 	ammo = "Mine";
@@ -33,10 +30,11 @@ class DZE_Item_Expl_Mine: Mine {
 	type = 256;
 };
 
+class MineE;
 class DZE_Item_Expl_MineE: MineE {
 	scope = 2;
-	displayName = "$STR_MN_MINE";
-	descriptionShort = "$STR_DSS_MINE_E";
+	displayName = "$STR_DZE_MAG_EXPL_MINEE_NAME";
+	descriptionShort = "$STR_DZE_MAG_EXPL_MINEE_DESC";
 	picture = "\CA\weapons\data\equip\m_TM46_ca.paa";
 	model = "\ca\CommunityConfigurationProject_E\Gameplay_ActualModelsOfWeaponMagazinesVisibleOnTheGround\p3d\MineE.p3d";
 	ammo = "MineE";
@@ -44,10 +42,11 @@ class DZE_Item_Expl_MineE: MineE {
 	type = 256;
 };
 
+class PipeBomb;
 class DZE_Item_Expl_PipeBomb: PipeBomb {
 	scope = 2;
-	displayName = "$STR_DZ_MAG_SATCHEL_NAME"; // Singular "Satchel Charge" for death messages "with a x"
-	descriptionShort = "$STR_DSS_Pipe_Bomb";
+	displayName = "$STR_DZE_MAG_EXPL_PIPEBOMB_NAME"; // Singular "Satchel Charge" for death messages "with a x"
+	descriptionShort = "$STR_DZE_MAG_EXPL_PIPEBOMB_DESC";
 	picture = "\CA\weapons\data\equip\m_satchel_CA.paa";
 	model = "\z\addons\dayz_epoch_w\magazine\dze_satchel.p3d";
 	ammo = "PipeBomb";
@@ -64,8 +63,8 @@ class DZE_Item_Expl_PipeBomb: PipeBomb {
 
 class DZE_Item_Expl_C4Charge: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_C4_CHARGE";
-	descriptionShort = "$STR_EPOCH_C4_CHARGE_DESC";
+	displayName = "$STR_DZE_MAG_EXPL_C4CHARGE_NAME";
+	descriptionShort = "$STR_DZE_MAG_EXPL_C4CHARGE_DESC";
 	model = "\ca\weapons\explosive.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\carbomb.paa";
 	count = 1;
@@ -74,8 +73,8 @@ class DZE_Item_Expl_C4Charge: CA_Magazine {
 
 class DZE_Item_Expl_CarBomb: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_carbomb";
-	descriptionShort = "$STR_ITEM_DESC_equip_carbomb";
+	displayName = "$STR_DZE_MAG_EXPL_CARBOMB_NAME";
+	descriptionShort = "$STR_DZE_MAG_EXPL_CARBOMB_DESC";
 	model = "\ca\weapons\explosive.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\carbomb.paa";
 	count = 1;
@@ -90,8 +89,8 @@ class DZE_Item_Expl_CarBomb: CA_Magazine {
 
 class DZE_Item_Expl_SuitcaseBomb: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_SUITCASE_BOMB";
-	descriptionShort = "$STR_EPOCH_SUITCASE_BOMB_DESC";
+	displayName = "$STR_DZE_MAG_EXPL_SUITCASEBOMB_NAME";
+	descriptionShort = "$STR_DZE_MAG_EXPL_SUITCASEBOMB_DESC";
 	model = "\CA\misc3\briefcase";
 	picture = "\dayz_epoch_c\icons\equipment\Suitcase.paa";
 	count = 1;

@@ -1,4 +1,8 @@
-class 2S6M_Tunguska;
+class 2S6M_Tunguska: Tank {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_2S6M_Tunguska: 2S6M_Tunguska {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_2S6M_TUNGUSKA";
@@ -16,6 +20,12 @@ class DZE_Veh_2S6M_Tunguska: 2S6M_Tunguska {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_2S6M_Tunguska_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A38M", "DZE_WepVeh_9M311Launcher"};
+			magazines[] = {"DZE_Mag_1904Rnd_30mmAA_2A38M", "DZE_Mag_8Rnd_9M311"};
+		};
 	};
 };
 

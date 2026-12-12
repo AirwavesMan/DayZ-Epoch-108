@@ -1,7 +1,7 @@
 class DZE_Melee_Hatchet : DZE_Melee_Weapon_Base {
 	scope = 2;	
-	displayName = "$STR_EQUIP_NAME_HATCHET";
-	descriptionShort = "$STR_EQUIP_DESC_HATCHET";
+	displayName = "$STR_DZE_WEP_MELEE_HATCHET_NAME";
+	descriptionShort = "$STR_DZE_WEP_MELEE_HATCHET_DESC";
 	model = "\dayz_weapons\models\Hatchet_weaponized";
 	picture = "\dayz_equip\textures\equip_hatchet_CA.paa";
 	droppeditem = "DZE_Tool_Hatchet";

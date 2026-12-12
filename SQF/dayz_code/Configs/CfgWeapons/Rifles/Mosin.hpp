@@ -27,6 +27,8 @@
 #define MOSIN_BROKEN magazines[] = {};
 
 class DZE_Wep_Mosin_Base : Rifle {
+	displayName = "$STR_DZE_WEP_MOSIN_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_BASE_DESC";
 	recoil = "recoil_single_primary_9outof10";
 	recoilProne = "recoil_single_primary_prone_8outof10";
 	magazineReloadTime = 7.5;
@@ -52,8 +54,8 @@ class DZE_Wep_Mosin_Base : Rifle {
 
 class DZE_Wep_Mosin : DZE_Wep_Mosin_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_MOSIN_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -62,28 +64,32 @@ class DZE_Wep_Mosin : DZE_Wep_Mosin_Base {
 	discreteDistanceInitIndex = 2;
 
 	class Attachments {
-		DZE_Item_Att_SCOPED = "DZE_Wep_Mosin_PU";
+		DZE_Item_Att_Scope = "DZE_Wep_Mosin_PU";
 		DZE_Item_Att_FL = "DZE_Wep_Mosin_FL";
 		DZE_Item_Att_MFL = "DZE_Wep_Mosin_MFL";
-		DZE_Item_Att_BELT = "DZE_Wep_Mosin_Belt";
+		DZE_Item_Att_Belt = "DZE_Wep_Mosin_Belt";
 	};
 };
 
 class DZE_Wep_Mosin_BR : DZE_Wep_Mosin {
+	displayName = "$STR_DZE_WEP_MOSIN_BR_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_BR_DESC";
 	MOSIN_BROKEN
+
+	class Attachments {};
 };
 
 class DZE_Wep_Mosin_FL : DZE_Wep_Mosin {
-	displayName = "$STR_DZ_WPN_MOSIN_FL_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_FL_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_FL_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891_FL.paa";
 
 	MOSIN_FLASHLIGHT
 
 	class Attachments {
-		DZE_Item_Att_SCOPED = "DZE_Wep_Mosin_PU_FL";
-		DZE_Item_Att_BELT = "DZE_Wep_Mosin_Belt_FL";
+		DZE_Item_Att_Scope = "DZE_Wep_Mosin_PU_FL";
+		DZE_Item_Att_Belt = "DZE_Wep_Mosin_Belt_FL";
 	};
 
 	class ItemActions {
@@ -95,16 +101,16 @@ class DZE_Wep_Mosin_FL : DZE_Wep_Mosin {
 };
 
 class DZE_Wep_Mosin_MFL : DZE_Wep_Mosin {
-	displayName = "$STR_DZ_WPN_MOSIN_MFL_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_MFL_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_FL_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891_FL.paa";
 
 	MOSIN_MFLASHLIGHT
 
 	class Attachments {
-		DZE_Item_Att_SCOPED = "DZE_Wep_Mosin_PU_MFL";
-		DZE_Item_Att_BELT = "DZE_Wep_Mosin_Belt_MFL";
+		DZE_Item_Att_Scope = "DZE_Wep_Mosin_PU_MFL";
+		DZE_Item_Att_Belt = "DZE_Wep_Mosin_Belt_MFL";
 	};
 
 	class ItemActions {
@@ -116,15 +122,15 @@ class DZE_Wep_Mosin_MFL : DZE_Wep_Mosin {
 };
 
 class DZE_Wep_Mosin_Belt : DZE_Wep_Mosin {
-	displayName = "$STR_DZ_WPN_MOSIN_BELT_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_BELT_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_BELT_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_belt_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891B.paa";
 
 	MOSIN_BELT
 
 	class Attachments {
-		DZE_Item_Att_SCOPED = "DZE_Wep_Mosin_PU_Belt";
+		DZE_Item_Att_Scope = "DZE_Wep_Mosin_PU_Belt";
 		DZE_Item_Att_FL = "DZE_Wep_Mosin_Belt_FL";
 		DZE_Item_Att_MFL = "DZE_Wep_Mosin_Belt_MFL";
 	};
@@ -132,27 +138,27 @@ class DZE_Wep_Mosin_Belt : DZE_Wep_Mosin {
 	class ItemActions {
 		class RemoveBelt {
 			text = "$STR_DZ_ATT_BELT_RMVE";
-			script = "; ['DZE_Item_Att_BELT',_id,'DZE_Wep_Mosin'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Belt',_id,'DZE_Wep_Mosin'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Mosin_Belt_FL : DZE_Wep_Mosin_FL {
-	displayName = "$STR_DZ_WPN_MOSIN_BELT_FL_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_BELT_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_BELT_FL_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_belt_FL_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891B_FL.paa";
 
 	MOSIN_BELT
 
 	class Attachments {
-		DZE_Item_Att_SCOPED = "DZE_Wep_Mosin_PU_Belt_FL";
+		DZE_Item_Att_Scope = "DZE_Wep_Mosin_PU_Belt_FL";
 	};
 
 	class ItemActions {
 		class RemoveBelt {
 			text = "$STR_DZ_ATT_BELT_RMVE";
-			script = "; ['DZE_Item_Att_BELT',_id,'DZE_Wep_Mosin_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Belt',_id,'DZE_Wep_Mosin_FL'] call player_removeAttachment";
 		};
 
 		class RemoveFlashlight {
@@ -163,21 +169,21 @@ class DZE_Wep_Mosin_Belt_FL : DZE_Wep_Mosin_FL {
 };
 
 class DZE_Wep_Mosin_Belt_MFL : DZE_Wep_Mosin_MFL {
-	displayName = "$STR_DZ_WPN_MOSIN_BELT_MFL_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_BELT_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_BELT_MFL_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_belt_FL_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891B_FL.paa";
 
 	MOSIN_BELT
 
 	class Attachments {
-		DZE_Item_Att_SCOPED = "DZE_Wep_Mosin_PU_Belt_MFL";
+		DZE_Item_Att_Scope = "DZE_Wep_Mosin_PU_Belt_MFL";
 	};
 
 	class ItemActions {
 		class RemoveBelt {
 			text = "$STR_DZ_ATT_BELT_RMVE";
-			script = "; ['DZE_Item_Att_BELT',_id,'DZE_Wep_Mosin_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Belt',_id,'DZE_Wep_Mosin_MFL'] call player_removeAttachment";
 		};
 
 		class RemoveFlashlight {
@@ -191,8 +197,8 @@ class DZE_Wep_Mosin_Belt_MFL : DZE_Wep_Mosin_MFL {
 
 class DZE_Wep_Mosin_PU : DZE_Wep_Mosin_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_MOSIN_PU_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_PU_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_PU_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_scoped_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891S.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -208,33 +214,33 @@ class DZE_Wep_Mosin_PU : DZE_Wep_Mosin_Base {
 	class Attachments {
 		DZE_Item_Att_FL = "DZE_Wep_Mosin_PU_FL";
 		DZE_Item_Att_MFL = "DZE_Wep_Mosin_PU_MFL";
-		DZE_Item_Att_BELT = "DZE_Wep_Mosin_PU_Belt";
+		DZE_Item_Att_Belt = "DZE_Wep_Mosin_PU_Belt";
 	};
 
 	class ItemActions {
 		class RemoveScope {
 			text = "$STR_DZ_ATT_PU_RMVE";
-			script = "; ['DZE_Item_Att_SCOPED',_id,'DZE_Wep_Mosin'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Scope',_id,'DZE_Wep_Mosin'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Mosin_PU_FL : DZE_Wep_Mosin_PU {
-	displayName = "$STR_DZ_WPN_MOSIN_PU_FL_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_PU_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_PU_FL_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_scoped_FL_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891S_FL.paa";
 
 	MOSIN_FLASHLIGHT
 
 	class Attachments {
-		DZE_Item_Att_BELT = "DZE_Wep_Mosin_PU_Belt_FL";
+		DZE_Item_Att_Belt = "DZE_Wep_Mosin_PU_Belt_FL";
 	};
 
 	class ItemActions {
 		class RemoveScope {
 			text = "$STR_DZ_ATT_PU_RMVE";
-			script = "; ['DZE_Item_Att_SCOPED',_id,'DZE_Wep_Mosin_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Scope',_id,'DZE_Wep_Mosin_FL'] call player_removeAttachment";
 		};
 
 		class RemoveFlashlight {
@@ -245,21 +251,21 @@ class DZE_Wep_Mosin_PU_FL : DZE_Wep_Mosin_PU {
 };
 
 class DZE_Wep_Mosin_PU_MFL : DZE_Wep_Mosin_PU {
-	displayName = "$STR_DZ_WPN_MOSIN_PU_MFL_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_PU_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_PU_MFL_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_scoped_FL_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891S_FL.paa";
 
 	MOSIN_MFLASHLIGHT
 
 	class Attachments {
-		DZE_Item_Att_BELT = "DZE_Wep_Mosin_PU_Belt_MFL";
+		DZE_Item_Att_Belt = "DZE_Wep_Mosin_PU_Belt_MFL";
 	};
 
 	class ItemActions {
 		class RemoveScope {
 			text = "$STR_DZ_ATT_PU_RMVE";
-			script = "; ['DZE_Item_Att_SCOPED',_id,'DZE_Wep_Mosin_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Scope',_id,'DZE_Wep_Mosin_MFL'] call player_removeAttachment";
 		};
 
 		class RemoveFlashlight {
@@ -270,8 +276,8 @@ class DZE_Wep_Mosin_PU_MFL : DZE_Wep_Mosin_PU {
 };
 
 class DZE_Wep_Mosin_PU_Belt : DZE_Wep_Mosin_PU {
-	displayName = "$STR_DZ_WPN_MOSIN_PU_BELT_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_PU_BELT_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_PU_BELT_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_belt_scoped_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891SB.paa";
 
@@ -285,19 +291,19 @@ class DZE_Wep_Mosin_PU_Belt : DZE_Wep_Mosin_PU {
 	class ItemActions {
 		class RemoveScope {
 			text = "$STR_DZ_ATT_PU_RMVE";
-			script = "; ['DZE_Item_Att_SCOPED',_id,'DZE_Wep_Mosin_Belt'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Scope',_id,'DZE_Wep_Mosin_Belt'] call player_removeAttachment";
 		};
 
 		class RemoveBelt {
 			text = "$STR_DZ_ATT_BELT_RMVE";
-			script = "; ['DZE_Item_Att_BELT',_id,'DZE_Wep_Mosin_PU'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Belt',_id,'DZE_Wep_Mosin_PU'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Mosin_PU_Belt_FL :  DZE_Wep_Mosin_PU_FL {
-	displayName = "$STR_DZ_WPN_MOSIN_PU_BELT_FL_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_PU_BELT_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_PU_BELT_FL_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_belt_scoped_FL_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891SB_FL.paa";
 
@@ -308,12 +314,12 @@ class DZE_Wep_Mosin_PU_Belt_FL :  DZE_Wep_Mosin_PU_FL {
 	class ItemActions {
 		class RemoveScope {
 			text = "$STR_DZ_ATT_PU_RMVE";
-			script = "; ['DZE_Item_Att_SCOPED',_id,'DZE_Wep_Mosin_Belt_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Scope',_id,'DZE_Wep_Mosin_Belt_FL'] call player_removeAttachment";
 		};
 
 		class RemoveBelt {
 			text = "$STR_DZ_ATT_BELT_RMVE";
-			script = "; ['DZE_Item_Att_BELT',_id,'DZE_Wep_Mosin_PU_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Belt',_id,'DZE_Wep_Mosin_PU_FL'] call player_removeAttachment";
 		};
 
 		class RemoveFlashlight {
@@ -324,8 +330,8 @@ class DZE_Wep_Mosin_PU_Belt_FL :  DZE_Wep_Mosin_PU_FL {
 };
 
 class DZE_Wep_Mosin_PU_Belt_MFL :  DZE_Wep_Mosin_PU_MFL {
-	displayName = "$STR_DZ_WPN_MOSIN_PU_BELT_MFL_NAME";
-	descriptionShort = "$STR_DZ_WPN_MOSIN_DESC";
+	displayName = "$STR_DZE_WEP_MOSIN_PU_BELT_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MOSIN_PU_BELT_MFL_DESC";
 	model = "z\addons\dayz_communityweapons\models\mosin_nagant\mosin_1891_belt_scoped_FL_animated";
 	picture = "\z\addons\dayz_communityweapons\models\mosin_nagant\images\1891SB_FL.paa";
 
@@ -336,12 +342,12 @@ class DZE_Wep_Mosin_PU_Belt_MFL :  DZE_Wep_Mosin_PU_MFL {
 	class ItemActions {
 		class RemoveScope {
 			text = "$STR_DZ_ATT_PU_RMVE";
-			script = "; ['DZE_Item_Att_SCOPED',_id,'DZE_Wep_Mosin_Belt_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Scope',_id,'DZE_Wep_Mosin_Belt_MFL'] call player_removeAttachment";
 		};
 
 		class RemoveBelt {
 			text = "$STR_DZ_ATT_BELT_RMVE";
-			script = "; ['DZE_Item_Att_BELT',_id,'DZE_Wep_Mosin_PU_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Belt',_id,'DZE_Wep_Mosin_PU_MFL'] call player_removeAttachment";
 		};
 
 		class RemoveFlashlight {

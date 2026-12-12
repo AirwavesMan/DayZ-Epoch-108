@@ -24,16 +24,22 @@
 
 class M32_EP1;
 class DZE_Wep_M32: M32_EP1 {
+	displayName = "$STR_DZE_WEP_M32_NAME";
+	descriptionShort = "$STR_DZE_WEP_M32_DESC";
 	M32_Magazines
 };
 
 class M79_EP1;
 class DZE_Wep_M79: M79_EP1 {
+	displayName = "$STR_DZE_WEP_M79_NAME";
+	descriptionShort = "$STR_DZE_WEP_M79_DESC";
 	M203_Single_Magazines
 };
 
 class Mk13_EP1;
 class DZE_Wep_Mk13: Mk13_EP1 {
+	displayName = "$STR_DZE_WEP_MK13_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK13_DESC";
 	M203_Single_Magazines
 };
 

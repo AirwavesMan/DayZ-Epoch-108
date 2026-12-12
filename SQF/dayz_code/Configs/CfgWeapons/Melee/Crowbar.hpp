@@ -1,7 +1,7 @@
 class DZE_Melee_Crowbar : DZE_Melee_Weapon_Base {
 	scope = 2;	
-	displayName = "$STR_EQUIP_NAME_CROWBAR";
-	descriptionShort = "$STR_EQUIP_DESC_CROWBAR";
+	displayName = "$STR_DZE_WEP_MELEE_CROWBAR_NAME";
+	descriptionShort = "$STR_DZE_WEP_MELEE_CROWBAR_DESC";
 	model = "\dayz_weapons\models\crowbar_weaponized";
 	picture = "\dayz_weapons\textures\equip_crowbar_CA.paa";
 	droppeditem = "DZE_Tool_Crowbar";

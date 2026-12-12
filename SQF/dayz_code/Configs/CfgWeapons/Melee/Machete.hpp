@@ -1,7 +1,7 @@
 class DZE_Melee_Machete: DZE_Melee_Weapon_Base {
 	scope = 2;	
-	displayName = "$STR_EQUIP_NAME_MACHETE";
-	descriptionShort = "$STR_EQUIP_DESC_MACHETE";
+	displayName = "$STR_DZE_WEP_MELEE_MACHETE_NAME";
+	descriptionShort = "$STR_DZE_WEP_MELEE_MACHETE_DESC";
 	model = "\z\addons\dayz_communityassets\models\machete_weaponized.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_machete_CA.paa";
 	droppeditem = "DZE_Melee_Machete";

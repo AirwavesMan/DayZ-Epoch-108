@@ -5,6 +5,8 @@
 
 class VSS_vintorez;
 class DZE_Wep_VSS_Vintorez: VSS_vintorez {
+	displayName = "$STR_DZE_WEP_VSS_VINTOREZ_NAME";
+	descriptionShort = "$STR_DZE_WEP_VSS_VINTOREZ_DESC";
 	modelOptics = "\ca\weapons\optika_snpiere";
 	opticsPPEffects[] = {"OpticsCHAbera3", "OpticsBlur3"};
 	class OpticsModes {

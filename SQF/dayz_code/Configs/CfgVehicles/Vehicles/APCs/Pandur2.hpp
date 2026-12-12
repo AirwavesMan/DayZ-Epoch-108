@@ -1,4 +1,12 @@
-class Pandur2_ACR;
+class Pandur2_Base: StrykerBase_EP1 {
+	class Turrets;
+};
+class Pandur2_ACR: Pandur2_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Pandur2: Pandur2_ACR {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_PANDUR2";
@@ -17,8 +25,32 @@ class DZE_Veh_Pandur2: Pandur2_ACR {
 
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M240_ACR";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M240_ACR";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M240_ACR";
+		};
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_ATKMk44_ACR";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_Pandur2_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_ATKMk44_ACR", "DZE_WepVeh_M240_ACR", "DZE_WepVeh_SpikeLauncher_ACR", "DZE_WepVeh_Launcher_Smoke"};
+			magazines[] = {"DZE_Mag_140Rnd_30mm_ATKMk44_HE_ACR", "DZE_Mag_60Rnd_30mm_ATKMk44_AP_ACR", "DZE_Mag_200Rnd_762x51_M240", "DZE_Mag_200Rnd_762x51_M240", "DZE_Mag_200Rnd_762x51_M240", "DZE_Mag_2Rnd_Spike_ACR", "DZE_Mag_2Rnd_Spike_ACR", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+		};
 	};
 };
 

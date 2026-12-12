@@ -1,4 +1,15 @@
-class BMP3;
+class BMP3: Tracked_APC {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+		class LeftTurret;
+		class RightTurret;
+	};
+};
 class DZE_Veh_BMP3: BMP3 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP3";
@@ -14,8 +25,34 @@ class DZE_Veh_BMP3: BMP3 {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A70";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP3_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A72", "DZE_WepVeh_2A70", "DZE_WepVeh_PKTBC", "DZE_WepVeh_2A70Rocket"};
+			magazines[] = {"DZE_Mag_8Rnd_AT10_BMP3", "DZE_Mag_250Rnd_30mmAP_2A72", "DZE_Mag_250Rnd_30mmHE_2A72", "DZE_Mag_22Rnd_100mm_HE_2A70", "DZE_Mag_1500Rnd_762x54_PKT"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
+		class LeftTurret: LeftTurret {
+			weapons[] = {"DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT"};
+		};
+		class RightTurret: RightTurret {
+			weapons[] = {"DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT"};
+		};
 	};
 };
 

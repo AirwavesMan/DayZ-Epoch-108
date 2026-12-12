@@ -561,7 +561,16 @@ class DZE_Veh_LandRover_Covered_Woodland_4: DZE_Veh_LandRover_Covered_Woodland_3
 	fuelCapacity = 250;
 };
 
-class LandRover_Special_CZ_EP1;
+class LandRover_Base: Car {
+	class Turrets;
+};
+class LandRover_Special_CZ_EP1: LandRover_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class AGS30_Turret;
+		class PK_Turret;
+	};
+};
 class DZE_Veh_LandRover_AGS30: LandRover_Special_CZ_EP1 {
 	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPECIAL";
 	vehicleClass = "DZE Vehicles Cars";
@@ -570,6 +579,32 @@ class DZE_Veh_LandRover_AGS30: LandRover_Special_CZ_EP1 {
 	DZE_MACRO_VEHICLE_SIDE
 	class ViewOptics;
 	typicalCargo[] = {};
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class ReloadAnim_2 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class ReloadMagazine_2 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class Revolving_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+	};
 	class TransportMagazines {};
 	class TransportWeapons {};
 	transportMaxWeapons = 15;
@@ -587,6 +622,16 @@ class DZE_Veh_LandRover_AGS30: LandRover_Special_CZ_EP1 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_LandRover_AGS30_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class AGS30_Turret: AGS30_Turret {
+			weapons[] = {"DZE_WepVeh_AGS30"};
+			magazines[] = {"DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30"};
+		};
+		class PK_Turret: PK_Turret {
+			weapons[] = {"DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
@@ -650,7 +695,15 @@ class DZE_Veh_LandRover_AGS30_4: DZE_Veh_LandRover_AGS30_3 {
 	fuelCapacity = 250;
 };
 
-class LandRover_MG_TK_EP1;
+class LandRover_MG_Base_EP1: LandRover_Base {
+	class Turrets;
+};
+class LandRover_MG_TK_EP1: LandRover_MG_Base_EP1 {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_LandRover_M2: LandRover_MG_TK_EP1 {
 	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_M2";
 	vehicleClass = "DZE Vehicles Cars";
@@ -658,6 +711,20 @@ class DZE_Veh_LandRover_M2: LandRover_MG_TK_EP1 {
 
 	DZE_MACRO_VEHICLE_SIDE
 	typicalCargo[] = {};
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+	};
 	class TransportMagazines {};
 	class TransportWeapons {};
 	transportMaxWeapons = 15;
@@ -675,6 +742,12 @@ class DZE_Veh_LandRover_M2: LandRover_MG_TK_EP1 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_LandRover_M2_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M2BC"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2"};
+		};
 	};
 };
 
@@ -738,7 +811,14 @@ class DZE_Veh_LandRover_M2_4: DZE_Veh_LandRover_M2_3 {
 	fuelCapacity = 250;
 };
 
-class LandRover_SPG9_TK_EP1;
+class LandRover_SPG9_Base_EP1: LandRover_Base {
+	class Turrets;
+};
+class LandRover_SPG9_TK_EP1: LandRover_SPG9_Base_EP1 {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_LandRover_SPG9: LandRover_SPG9_TK_EP1 {
 	displayname = "$STR_VEH_NAME_MILITARY_OFFROAD_SPG9";
 	vehicleClass = "DZE Vehicles Cars";
@@ -763,6 +843,12 @@ class DZE_Veh_LandRover_SPG9: LandRover_SPG9_TK_EP1 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_LandRover_SPG9_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_SPG9"};
+			magazines[] = {"DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE"};
+		};
 	};
 };
 

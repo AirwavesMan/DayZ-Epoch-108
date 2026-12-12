@@ -1,4 +1,11 @@
-class AH64D;
+class AH64_base_EP1: Helicopter {
+	class Turrets;
+};
+class AH64D: AH64_base_EP1 {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_AH64D_USMC: AH64D {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_AH64D_USMC";
@@ -12,6 +19,14 @@ class DZE_Veh_AH64D_USMC: AH64D {
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AH64D_USMC_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_FFARLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_38Rnd_FFAR", "DZE_Mag_60Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M230", "DZE_WepVeh_HellfireLauncher"};
+			magazines[] = {"DZE_Mag_1200Rnd_30x113mm_M789_HEDP", "DZE_Mag_8Rnd_Hellfire"};
+		};
 	};
 };
 
@@ -42,7 +57,11 @@ class DZE_Veh_AH64D_USMC_3: DZE_Veh_AH64D_USMC_2 {
 	fuelCapacity = 2000; // base 1000
 };
 
-class AH64D_EP1;
+class AH64D_EP1: AH64_base_EP1 {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_AH64D_US: AH64D_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_AH64D_US";
@@ -56,6 +75,14 @@ class DZE_Veh_AH64D_US: AH64D_EP1 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AH64D_US_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_FFARLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_38Rnd_FFAR", "DZE_Mag_60Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M230", "DZE_WepVeh_HellfireLauncher"};
+			magazines[] = {"DZE_Mag_1200Rnd_30x113mm_M789_HEDP", "DZE_Mag_8Rnd_Hellfire"};
+		};
 	};
 };
 
@@ -86,7 +113,11 @@ class DZE_Veh_AH64D_US_3: DZE_Veh_AH64D_US_2 {
 	fuelCapacity = 2000; // base 1000
 };
 
-class BAF_Apache_AH1_D;
+class BAF_Apache_AH1_D: AH64D_EP1 {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Apache_AH1: BAF_Apache_AH1_D {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_APACHE_AH1";
@@ -100,6 +131,14 @@ class DZE_Veh_Apache_AH1: BAF_Apache_AH1_D {
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Apache_AH1_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_CRV7_PG", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_19Rnd_CRV7_HEPD", "DZE_Mag_19Rnd_CRV7_FAT", "DZE_Mag_60Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M230", "DZE_WepVeh_HellfireLauncher"};
+			magazines[] = {"DZE_Mag_1200Rnd_30x113mm_M789_HEDP", "DZE_Mag_8Rnd_Hellfire"};
+		};
 	};
 };
 

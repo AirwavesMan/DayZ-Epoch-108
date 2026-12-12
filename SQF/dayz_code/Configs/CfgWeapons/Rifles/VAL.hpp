@@ -4,8 +4,8 @@
 };
 
 class DZE_Wep_VAL: DZE_Wep_Groza9 {
-	displayname = "$STR_DZ_WPN_ASVAL_NAME";
-	descriptionShort = "$STR_DZ_WPN_ASVAL_DESC";
+	displayName = "$STR_DZE_WEP_VAL_NAME";
+	descriptionShort = "$STR_DZE_WEP_VAL_DESC";
 	model = "\RH_aks\RH_asval.p3d";
 	picture = "\RH_aks\inv\asval.paa";
 	VAL_Magazines
@@ -57,7 +57,8 @@ class DZE_Wep_VAL: DZE_Wep_Groza9 {
 };
 
 class DZE_Wep_VAL_Kobra: DZE_Wep_VAL {
-	displayName = "$STR_DZ_WPN_ASVAL_Kobra_NAME";
+	displayName = "$STR_DZE_WEP_VAL_KOBRA_NAME";
+	descriptionShort = "$STR_DZE_WEP_VAL_KOBRA_DESC";
 	model = "\RH_aks\RH_asvalk.p3d";
 	picture = "\RH_aks\inv\asvalk.paa";
 	distanceZoomMin = 200;
@@ -74,7 +75,8 @@ class DZE_Wep_VAL_Kobra: DZE_Wep_VAL {
 };
 
 class DZE_Wep_VAL_PSO1: DZE_Wep_VAL {
-	displayName = "$STR_DZ_WPN_ASVAL_PSO1_NAME";
+	displayName = "$STR_DZE_WEP_VAL_PSO1_NAME";
+	descriptionShort = "$STR_DZE_WEP_VAL_PSO1_DESC";
 	model = "\RH_aks\RH_asvalsp.p3d";
 	picture = "\RH_aks\inv\asvalsp.paa";
 	opticsFlare = "true";

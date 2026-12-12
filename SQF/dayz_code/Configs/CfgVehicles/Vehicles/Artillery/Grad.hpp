@@ -1,4 +1,13 @@
-class GRAD_CDF;
+class GRAD_Base: Ural_Base_withTurret {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
+class GRAD_CDF: GRAD_Base {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_GRAD_CDF: GRAD_CDF {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_GRAD_CDF";
@@ -12,6 +21,12 @@ class DZE_Veh_GRAD_CDF: GRAD_CDF {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_GRAD_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_GRAD"};
+			magazines[] = {"DZE_Mag_40Rnd_GRAD"};
+		};
 	};
 };
 
@@ -53,7 +68,11 @@ class DZE_Veh_GRAD_CDF_4: DZE_Veh_GRAD_CDF_3 {
 	fuelCapacity = 205; // base 100
 };
 
-class GRAD_INS;
+class GRAD_INS: GRAD_Base {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_GRAD_INS: GRAD_INS {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_GRAD_INS";
@@ -67,6 +86,12 @@ class DZE_Veh_GRAD_INS: GRAD_INS {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_GRAD_INS_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_GRAD"};
+			magazines[] = {"DZE_Mag_40Rnd_GRAD"};
+		};
 	};
 };
 
@@ -108,7 +133,11 @@ class DZE_Veh_GRAD_INS_4: DZE_Veh_GRAD_INS_3 {
 	fuelCapacity = 205; // base 100
 };
 
-class GRAD_RU;
+class GRAD_RU: GRAD_Base {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_GRAD_RU: GRAD_RU {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_GRAD_RU";
@@ -122,6 +151,12 @@ class DZE_Veh_GRAD_RU: GRAD_RU {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_GRAD_RU_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_GRAD"};
+			magazines[] = {"DZE_Mag_40Rnd_GRAD"};
+		};
 	};
 };
 
@@ -163,7 +198,11 @@ class DZE_Veh_GRAD_RU_4: DZE_Veh_GRAD_RU_3 {
 	fuelCapacity = 205; // base 100
 };
 
-class GRAD_TK_EP1;
+class GRAD_TK_EP1: GRAD_Base {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_GRAD_TK: GRAD_TK_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_GRAD_TK";
@@ -177,6 +216,12 @@ class DZE_Veh_GRAD_TK: GRAD_TK_EP1 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_GRAD_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_GRAD"};
+			magazines[] = {"DZE_Mag_40Rnd_GRAD"};
+		};
 	};
 };
 

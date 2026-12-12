@@ -2,6 +2,7 @@ class DZE_Item_Kit_M240_Nest
 {
 	weight = 125;
 };
+class DZE_Item_Kit_PK_Nest: DZE_Item_Kit_M240_Nest {};
 class DZE_Item_Kit_Static_M2_MG
 {
 	weight = 38;

@@ -1,4 +1,5 @@
 class UH1_Base: Helicopter {
+	class AnimationSources;
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			class ViewOptics;
@@ -23,64 +24,42 @@ class DZE_Veh_UH1Y_M134: UH1_Base {
 	transportMaxWeapons = 10;
 	transportMaxMagazines = 30;
 	transportMaxBackpacks = 4;
-	weapons[] = {"CMFlareLauncher"};
-	magazines[] = {"120Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 	fuelCapacity = 1333;
 	radartype = 0;
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M134";
+		};
+		class Gatling_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M134_2";
+		};
+	};
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
-			gunnerCompartments = "Compartment3";
 			//gunnerOpticsModel = "\ca\Weapons\optika_empty";
-			magazines[] = {"2000Rnd_762x51_M134"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
 
 			//gunnerOpticsModel = "\ca\Weapons\optika_empty";
 
+			weapons[] = {"DZE_WepVeh_M134"};
 		};
 		class RightDoorGun: RightDoorGun {
-			gunnerCompartments = "Compartment3";
 			//gunnerOpticsModel = "\ca\Weapons\optika_empty";
 			visionMode[] = {"Normal","NVG"};
-			magazines[] = {"2000Rnd_762x51_M134"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
 
 			//gunnerOpticsModel = "\ca\Weapons\optika_empty";
 
+			weapons[] = {"DZE_WepVeh_M134_2"};
 		};
-		class CoPilotObs: CoPilotObs {
-			class OpticsIn {
-				class Wide {
-					opticsDisplayName = "W";
-					gunnerOpticsModel = "\ca\weapons\optika_SOFLAM";
-					initAngleX = 0;
-					minAngleX = -30;
-					maxAngleX = 30;
-					initAngleY = 0;
-					minAngleY = -100;
-					maxAngleY = 100;
-					initFov = 0.466;
-					minFov = 0.466;
-					maxFov = 0.466;
-					visionMode[] = {"Normal","NVG"};
-					thermalMode[] = {};
-				};
-				class Medium: Wide {
-					opticsDisplayName = "M";
-					gunnerOpticsModel = "\ca\weapons\optika_SOFLAM";
-					initFov = 0.093;
-					minFov = 0.093;
-					maxFov = 0.093;
-				};
-				class Narrow: Wide {
-					opticsDisplayName = "N";
-					gunnerOpticsModel = "\ca\weapons\optika_SOFLAM";
-					initFov = 0.029;
-					minFov = 0.029;
-					maxFov = 0.029;
-				};
-			};
-		};
+		delete CoPilotObs;
 	};
 
 	class EventHandlers: DefaultEventhandlers {
@@ -133,7 +112,6 @@ class DZE_Veh_UH1Y_M134: UH1_Base {
 			onlyForPlayer = 1;
 		};
 	};
-	cargoCompartments[] = {"Compartment1","Compartment2","Compartment3"};
 	enableManualFire = 0;
 
 
@@ -172,13 +150,23 @@ class DZE_Veh_UH1Y_M134_3: DZE_Veh_UH1Y_M134_2 {
 class DZE_Veh_UH1Y_M240: DZE_Veh_UH1Y_M134 {
 	displayName = "$STR_VEH_NAME_UH1Y_M240";
 
+	class AnimationSources: AnimationSources {
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M240BC";
+		};
+		class Gatling_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M240BC_2";
+		};
+	};
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
-			weapons[] = {"M240BC_veh"};
+			weapons[] = {"DZE_WepVeh_M240BC"};
 			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 		};
 		class RightDoorGun: RightDoorGun {
-			weapons[] = {"M240BC_veh"};
+			weapons[] = {"DZE_WepVeh_M240BC_2"};
 			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 		};
 	};
@@ -186,6 +174,8 @@ class DZE_Veh_UH1Y_M240: DZE_Veh_UH1Y_M134 {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_UH1Y_M240_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_UH1Y_M240_1: DZE_Veh_UH1Y_M240 {
@@ -215,7 +205,14 @@ class DZE_Veh_UH1Y_M240_3: DZE_Veh_UH1Y_M240_2 {
 	fuelCapacity = 3000;
 };
 
-class UH1Y;
+class UH1Y: UH1_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+		class RightDoorGun;
+		class CoPilotObs;
+	};
+};
 class DZE_Veh_UH1Y_FFAR: UH1Y {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_UH1Y_FFAR";
@@ -231,6 +228,16 @@ class DZE_Veh_UH1Y_FFAR: UH1Y {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M134";
+		};
+		class Gatling_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M134_2";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_UH1Y_FFAR_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
@@ -283,6 +290,22 @@ class DZE_Veh_UH1Y_FFAR: UH1Y {
 			showWindow = 0;
 			radius = 1;
 			onlyForPlayer = 1;
+		};
+	};
+	weapons[] = {"DZE_WepVeh_FFARLauncher_14", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_14Rnd_FFAR", "DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M134"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
+		};
+		class RightDoorGun: RightDoorGun {
+			weapons[] = {"DZE_WepVeh_M134_2"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
+		};
+		class CoPilotObs: CoPilotObs {
+			weapons[] = {"Laserdesignator_mounted"};
+			magazines[] = {"Laserbatteries"};
 		};
 	};
 };

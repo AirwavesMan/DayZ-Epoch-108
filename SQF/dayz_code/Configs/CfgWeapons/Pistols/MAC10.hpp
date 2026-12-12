@@ -1,5 +1,6 @@
 class DZE_Wep_Mac10: DZE_Wep_PDW {
-	displayName = "$STR_DZ_WPN_MAC10_NAME";
+	displayName = "$STR_DZE_WEP_MAC10_NAME";
+	descriptionShort = "$STR_DZE_WEP_MAC10_DESC";
 	model = "\RH_smg\RH_mac10p.p3d";
 	picture = "\RH_smg\inv\mac10.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";

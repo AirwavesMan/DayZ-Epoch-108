@@ -8,13 +8,15 @@
 
 class MG36;
 class DZE_Wep_MG36: MG36 {
-	displayName = "$STR_DZ_WPN_MG36_NAME";
+	displayName = "$STR_DZE_WEP_MG36_NAME";
+	descriptionShort = "$STR_DZE_WEP_MG36_DESC";
 	MG36_Magazines
 };
 
 class MG36_camo;
 class DZE_Wep_MG36_Camo: MG36_camo {
-	displayName = "$STR_DZ_WPN_MG36_CAMO_NAME";
+	displayName = "$STR_DZE_WEP_MG36_CAMO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MG36_CAMO_DESC";
 	MG36_Magazines
 };
 

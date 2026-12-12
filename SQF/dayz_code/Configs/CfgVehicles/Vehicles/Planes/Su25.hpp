@@ -13,6 +13,8 @@ class DZE_Veh_Su25_CDF: Su25_CDF {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GSh302", "DZE_WepVeh_AirBombLauncher", "DZE_WepVeh_R73Launcher_2", "DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_750Rnd_30mm_GSh301", "DZE_Mag_4Rnd_FAB_250", "DZE_Mag_2Rnd_R73", "DZE_Mag_80Rnd_S8T", "DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class Su25_Ins;
@@ -30,6 +32,8 @@ class DZE_Veh_Su25_INS: Su25_Ins {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GSh302", "DZE_WepVeh_AirBombLauncher", "DZE_WepVeh_R73Launcher_2", "DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_750Rnd_30mm_GSh301", "DZE_Mag_4Rnd_FAB_250", "DZE_Mag_2Rnd_R73", "DZE_Mag_80Rnd_S8T", "DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class Su25_TK_EP1;
@@ -47,6 +51,8 @@ class DZE_Veh_Su25_TK: Su25_TK_EP1 {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GSh302", "DZE_WepVeh_AirBombLauncher", "DZE_WepVeh_R73Launcher_2", "DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_750Rnd_30mm_GSh301", "DZE_Mag_4Rnd_FAB_250", "DZE_Mag_2Rnd_R73", "DZE_Mag_80Rnd_S8T", "DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class Su39;
@@ -64,6 +70,8 @@ class DZE_Veh_Su25_RU: Su39 {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GSh302", "DZE_WepVeh_Ch29Launcher", "DZE_WepVeh_R73Launcher_2", "DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_750Rnd_30mm_GSh301", "DZE_Mag_4Rnd_Ch29", "DZE_Mag_2Rnd_R73", "DZE_Mag_80Rnd_S8T", "DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_Su25_CDF_1: DZE_Veh_Su25_CDF {

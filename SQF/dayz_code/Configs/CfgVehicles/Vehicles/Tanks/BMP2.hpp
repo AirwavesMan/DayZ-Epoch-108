@@ -1,4 +1,8 @@
-class BMP2_HQ_CDF;
+class BMP2_HQ_Base;
+class BMP2_HQ_CDF: BMP2_HQ_Base {
+	class AnimationSources;
+	class Turrets;
+};
 class DZE_Veh_BMP2_HQ_CDF: BMP2_HQ_CDF {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_CDF";
@@ -14,12 +18,34 @@ class DZE_Veh_BMP2_HQ_CDF: BMP2_HQ_CDF {
 	supplyRadius = 1.8;
 
 
-	class Turrets; // External class reference
 	class MainTurret; // External class reference
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_HQ_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+	// External class reference
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
@@ -60,7 +86,10 @@ class DZE_Veh_BMP2_HQ_CDF_4: DZE_Veh_BMP2_HQ_CDF_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BMP2_HQ_INS;
+class BMP2_HQ_INS: BMP2_HQ_Base {
+	class AnimationSources;
+	class Turrets;
+};
 class DZE_Veh_BMP2_HQ_INS: BMP2_HQ_INS {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_INS";
@@ -76,12 +105,34 @@ class DZE_Veh_BMP2_HQ_INS: BMP2_HQ_INS {
 	supplyRadius = 1.8;
 
 
-	class Turrets; // External class reference
 	class MainTurret; // External class reference
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_HQ_INS_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+	// External class reference
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
@@ -122,7 +173,10 @@ class DZE_Veh_BMP2_HQ_INS_4: DZE_Veh_BMP2_HQ_INS_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BMP2_HQ_TK_EP1;
+class BMP2_HQ_TK_EP1: BMP2_HQ_Base {
+	class AnimationSources;
+	class Turrets;
+};
 class DZE_Veh_BMP2_HQ_TK: BMP2_HQ_TK_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_TK";
@@ -138,12 +192,34 @@ class DZE_Veh_BMP2_HQ_TK: BMP2_HQ_TK_EP1 {
 	supplyRadius = 1.8;
 
 
-	class Turrets; // External class reference
 	class MainTurret; // External class reference
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_HQ_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+	// External class reference
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
@@ -201,9 +277,18 @@ class DZE_Veh_BMP2_Ambulance_INS: BMP2_Ambul_INS {
 	attendant = 0;
 
 
+	class AnimationSources {
+		class recoil_source {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_Ambulance_INS_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_BMP2_Ambulance_INS_1: DZE_Veh_BMP2_Ambulance_INS {
@@ -264,9 +349,18 @@ class DZE_Veh_BMP2_Ambulance_CDF: BMP2_Ambul_CDF {
 	attendant = 0;
 
 
+	class AnimationSources {
+		class recoil_source {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_Ambulance_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_BMP2_Ambulance_CDF_1: DZE_Veh_BMP2_Ambulance_CDF {
@@ -318,6 +412,8 @@ class DZE_Veh_BMP2_Ambulance_Winter: DZE_Veh_BMP2_Ambulance_CDF {
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_Ambulance_Winter_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_BMP2_Ambulance_Winter_1: DZE_Veh_BMP2_Ambulance_Winter {
@@ -361,7 +457,26 @@ class DZE_Veh_BMP2_Ambulance_Winter_4: DZE_Veh_BMP2_Ambulance_Winter_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BMP2_INS;
+class Tracked_APC: Tank {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
+class BMP2_Base: Tracked_APC {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
+class BMP2_INS: BMP2_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_BMP2_Rusty: BMP2_INS {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_RUST";
@@ -371,8 +486,26 @@ class DZE_Veh_BMP2_Rusty: BMP2_INS {
 	DZE_MACRO_VEHICLE_SIDE
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\bmp\bmp2_01_wrecked_co.paa","\dayz_epoch_c\skins\bmp\bmp2_02_wrecked_co.paa"};
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A42";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_Rusty_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A42", "DZE_WepVeh_PKTBC", "DZE_WepVeh_AT5LauncherSingle"};
+			magazines[] = {"DZE_Mag_250Rnd_30mmAP_2A42", "DZE_Mag_250Rnd_30mmHE_2A42", "DZE_Mag_1500Rnd_762x54_PKT", "DZE_Mag_8Rnd_AT5_BMP2"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 
@@ -421,8 +554,26 @@ class DZE_Veh_BMP2_Winter: BMP2_INS {
 	hiddenSelectionsTextures[] = {"\dayz_epoch_c\skins\bmp\bmp2_01_winter.paa","\dayz_epoch_c\skins\bmp\bmp2_02_winter.paa"};
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A42";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_Winter_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A42", "DZE_WepVeh_PKTBC", "DZE_WepVeh_AT5LauncherSingle"};
+			magazines[] = {"DZE_Mag_250Rnd_30mmAP_2A42", "DZE_Mag_250Rnd_30mmHE_2A42", "DZE_Mag_1500Rnd_762x54_PKT", "DZE_Mag_8Rnd_AT5_BMP2"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 
@@ -463,7 +614,16 @@ class DZE_Veh_BMP2_Winter_4: DZE_Veh_BMP2_Winter_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BMP2_ACR;
+class BMP2_ACR: BMP2_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_BMP2_Woodland: BMP2_ACR {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_IFV_WOODLAND";
@@ -479,8 +639,26 @@ class DZE_Veh_BMP2_Woodland: BMP2_ACR {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A42";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_Woodland_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A42", "DZE_WepVeh_PKTBC", "DZE_WepVeh_AT5LauncherSingle"};
+			magazines[] = {"DZE_Mag_250Rnd_30mmAP_2A42", "DZE_Mag_250Rnd_30mmHE_2A42", "DZE_Mag_1500Rnd_762x54_PKT", "DZE_Mag_8Rnd_AT5_BMP2"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 
@@ -521,7 +699,16 @@ class DZE_Veh_BMP2_Woodland_4: DZE_Veh_BMP2_Woodland_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BMP2_CDF;
+class BMP2_CDF: BMP2_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_BMP2_CDF: BMP2_CDF {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_IFV_CDF";
@@ -537,8 +724,26 @@ class DZE_Veh_BMP2_CDF: BMP2_CDF {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A42";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A42", "DZE_WepVeh_PKTBC", "DZE_WepVeh_AT5LauncherSingle"};
+			magazines[] = {"DZE_Mag_250Rnd_30mmAP_2A42", "DZE_Mag_250Rnd_30mmHE_2A42", "DZE_Mag_1500Rnd_762x54_PKT", "DZE_Mag_8Rnd_AT5_BMP2"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 
@@ -579,7 +784,16 @@ class DZE_Veh_BMP2_CDF_4: DZE_Veh_BMP2_CDF_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BMP2_Des_ACR;
+class BMP2_Des_ACR: BMP2_ACR {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_BMP2_Desert: BMP2_Des_ACR {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_IFV_DESERT";
@@ -595,8 +809,26 @@ class DZE_Veh_BMP2_Desert: BMP2_Des_ACR {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A42";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_Desert_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A42", "DZE_WepVeh_PKTBC", "DZE_WepVeh_AT5LauncherSingle"};
+			magazines[] = {"DZE_Mag_250Rnd_30mmAP_2A42", "DZE_Mag_250Rnd_30mmHE_2A42", "DZE_Mag_1500Rnd_762x54_PKT", "DZE_Mag_8Rnd_AT5_BMP2"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 
@@ -637,7 +869,16 @@ class DZE_Veh_BMP2_Desert_4: DZE_Veh_BMP2_Desert_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BMP2_Gue;
+class BMP2_Gue: BMP2_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_BMP2_GUE: BMP2_Gue {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_IFV_GUE";
@@ -653,8 +894,26 @@ class DZE_Veh_BMP2_GUE: BMP2_Gue {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A42";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_GUE_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A42", "DZE_WepVeh_PKTBC", "DZE_WepVeh_AT5LauncherSingle"};
+			magazines[] = {"DZE_Mag_250Rnd_30mmAP_2A42", "DZE_Mag_250Rnd_30mmHE_2A42", "DZE_Mag_1500Rnd_762x54_PKT", "DZE_Mag_8Rnd_AT5_BMP2"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 
@@ -695,7 +954,16 @@ class DZE_Veh_BMP2_GUE_4: DZE_Veh_BMP2_GUE_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BMP2_TK_EP1;
+class BMP2_TK_EP1: BMP2_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_BMP2_TK: BMP2_TK_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_IFV_TK";
@@ -711,8 +979,26 @@ class DZE_Veh_BMP2_TK: BMP2_TK_EP1 {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A42";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A42", "DZE_WepVeh_PKTBC", "DZE_WepVeh_AT5LauncherSingle"};
+			magazines[] = {"DZE_Mag_250Rnd_30mmAP_2A42", "DZE_Mag_250Rnd_30mmHE_2A42", "DZE_Mag_1500Rnd_762x54_PKT", "DZE_Mag_8Rnd_AT5_BMP2"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 
@@ -753,7 +1039,16 @@ class DZE_Veh_BMP2_TK_4: DZE_Veh_BMP2_TK_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BMP2_UN_EP1;
+class BMP2_UN_EP1: BMP2_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_BMP2_UN: BMP2_UN_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BMP2_IFV_UN";
@@ -769,8 +1064,26 @@ class DZE_Veh_BMP2_UN: BMP2_UN_EP1 {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A42";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BMP2_UN_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A42", "DZE_WepVeh_PKTBC", "DZE_WepVeh_AT5LauncherSingle"};
+			magazines[] = {"DZE_Mag_250Rnd_30mmAP_2A42", "DZE_Mag_250Rnd_30mmHE_2A42", "DZE_Mag_1500Rnd_762x54_PKT", "DZE_Mag_8Rnd_AT5_BMP2"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 

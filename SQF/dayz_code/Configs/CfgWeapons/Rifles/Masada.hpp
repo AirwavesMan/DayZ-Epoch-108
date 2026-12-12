@@ -7,10 +7,11 @@
 };
 
 #define Masada_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_556x45_StanagSD",\
-	"DZE_Mag_30Rnd_556x45_G36SD",\
-	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
-	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+	"DZE_Mag_30Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_20Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_30Rnd_556x45_G36_SD",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped_SD",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag_SD"\
 };
 
 #define MasadaC_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
@@ -49,7 +50,8 @@ class OpticsModes {\
 }
 
 class DZE_Wep_Masada : M4A1 {
-	displayName = "$STR_DZ_WPN_Masada_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_DESC";
 	model = "\RH_hk416\RH_mas.p3d";
 	picture = "\RH_hk416\inv\mas.paa";
 	handAnim[] = {"OFP2_ManSkeleton"};
@@ -90,12 +92,13 @@ class DZE_Wep_Masada : M4A1 {
 		DZE_Item_Att_CCO = "DZE_Wep_Masada_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_Masada_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_Masada_ACOG";
-		DZE_Item_Att_Sup556 = "DZE_Wep_Masada_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Masada_SD";
 	};
 };
 
 class DZE_Wep_Masada_SD : M4A1_AIM_SD_camo {
-	displayName = "$STR_DZ_WPN_Masada_SD_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_SD_DESC";
 	model = "\RH_hk416\RH_massd.p3d";
 	picture = "\RH_hk416\inv\massd.paa";
 
@@ -143,19 +146,20 @@ class DZE_Wep_Masada_SD : M4A1_AIM_SD_camo {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Masada'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Masada'] call player_removeAttachment";
 		};
 	};
 };
 
 //CCO
 class DZE_Wep_Masada_CCO : DZE_Wep_Masada {
-	displayName = "$STR_DZ_WPN_Masada_CCO_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_CCO_DESC";
 	model = "\RH_hk416\RH_masaim.p3d";
 	picture = "\RH_hk416\inv\masaim.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_Masada_CCO_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Masada_CCO_SD";
 	};
 
 	class ItemActions {
@@ -167,7 +171,8 @@ class DZE_Wep_Masada_CCO : DZE_Wep_Masada {
 };
 
 class DZE_Wep_Masada_CCO_SD : DZE_Wep_Masada_SD {
-	displayName = "$STR_DZ_WPN_Masada_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_CCO_SD_DESC";
 	model = "\RH_hk416\RH_massdaim.p3d";
 	picture = "\RH_hk416\inv\massdaim.paa";
 
@@ -180,7 +185,7 @@ class DZE_Wep_Masada_CCO_SD : DZE_Wep_Masada_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Masada_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Masada_CCO'] call player_removeAttachment";
 		};
 	};
 };
@@ -188,12 +193,13 @@ class DZE_Wep_Masada_CCO_SD : DZE_Wep_Masada_SD {
 //Holo
 
 class DZE_Wep_Masada_Holo : DZE_Wep_Masada {
-	displayName = "$STR_DZ_WPN_Masada_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_HOLO_DESC";
 	model = "\RH_hk416\RH_maseotech.p3d";
 	picture = "\RH_hk416\inv\maseotech.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_Masada_Holo_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Masada_Holo_SD";
 	};
 
 	class ItemActions {
@@ -205,7 +211,8 @@ class DZE_Wep_Masada_Holo : DZE_Wep_Masada {
 };
 
 class DZE_Wep_Masada_Holo_SD : DZE_Wep_Masada_SD {
-	displayName = "$STR_DZ_WPN_Masada_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_HOLO_SD_DESC";
 	model = "\RH_hk416\RH_massdeotech.p3d";
 	picture = "\RH_hk416\inv\massdeotech.paa";
 
@@ -218,20 +225,21 @@ class DZE_Wep_Masada_Holo_SD : DZE_Wep_Masada_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Masada_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Masada_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Masada_ACOG : DZE_Wep_Masada {
-	displayName = "$STR_DZ_WPN_Masada_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_ACOG_DESC";
 	model = "\RH_hk416\RH_masacog.p3d";
 	picture = "\RH_hk416\inv\masacog.paa";
 
 	MasadaC_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_Masada_ACOG_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Masada_ACOG_SD";
 	};
 
 	class ItemActions {
@@ -243,7 +251,8 @@ class DZE_Wep_Masada_ACOG : DZE_Wep_Masada {
 };
 
 class DZE_Wep_Masada_ACOG_SD : DZE_Wep_Masada_SD {
-	displayName = "$STR_DZ_WPN_Masada_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_ACOG_SD_DESC";
 	model = "\RH_hk416\RH_massdacog.p3d";
 	picture = "\RH_hk416\inv\massdacog.paa";
 
@@ -258,13 +267,14 @@ class DZE_Wep_Masada_ACOG_SD : DZE_Wep_Masada_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Masada_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Masada_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Masada_BL : DZE_Wep_Masada {
-	displayName = "$STR_DZ_WPN_Masada_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_BL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_BL_DESC";
 	model = "\RH_hk416\RH_masb.p3d";
 	picture = "\RH_hk416\inv\masb.paa";
 
@@ -272,12 +282,13 @@ class DZE_Wep_Masada_BL : DZE_Wep_Masada {
 		DZE_Item_Att_CCO = "DZE_Wep_Masada_BL_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_Masada_BL_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_Masada_BL_ACOG";
-		DZE_Item_Att_Sup556 = "DZE_Wep_Masada_BL_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Masada_BL_SD";
 	};
 };
 
 class DZE_Wep_Masada_BL_SD : DZE_Wep_Masada_SD {
-	displayName = "$STR_DZ_WPN_Masada_SD_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_BL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_BL_SD_DESC";
 	model = "\RH_hk416\RH_masbsd.p3d";
 	picture = "\RH_hk416\inv\masbsd.paa";
 
@@ -290,19 +301,20 @@ class DZE_Wep_Masada_BL_SD : DZE_Wep_Masada_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Masada_BL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Masada_BL'] call player_removeAttachment";
 		};
 	};
 };
 
 //CCO
 class DZE_Wep_Masada_BL_CCO : DZE_Wep_Masada_BL {
-	displayName = "$STR_DZ_WPN_Masada_CCO_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_BL_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_BL_CCO_DESC";
 	model = "\RH_hk416\RH_masbaim.p3d";
 	picture = "\RH_hk416\inv\masbaim.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_Masada_BL_CCO_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Masada_BL_CCO_SD";
 	};
 
 	class ItemActions {
@@ -314,7 +326,8 @@ class DZE_Wep_Masada_BL_CCO : DZE_Wep_Masada_BL {
 };
 
 class DZE_Wep_Masada_BL_CCO_SD : DZE_Wep_Masada_BL_SD {
-	displayName = "$STR_DZ_WPN_Masada_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_BL_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_BL_CCO_SD_DESC";
 	model = "\RH_hk416\RH_masbsdaim.p3d";
 	picture = "\RH_hk416\inv\masbsdaim.paa";
 
@@ -327,7 +340,7 @@ class DZE_Wep_Masada_BL_CCO_SD : DZE_Wep_Masada_BL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Masada_BL_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Masada_BL_CCO'] call player_removeAttachment";
 		};
 	};
 };
@@ -335,12 +348,13 @@ class DZE_Wep_Masada_BL_CCO_SD : DZE_Wep_Masada_BL_SD {
 //Holo
 
 class DZE_Wep_Masada_BL_Holo : DZE_Wep_Masada_BL {
-	displayName = "$STR_DZ_WPN_Masada_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_BL_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_BL_HOLO_DESC";
 	model = "\RH_hk416\RH_masbeotech.p3d";
 	picture = "\RH_hk416\inv\masbeotech.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_Masada_BL_Holo_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Masada_BL_Holo_SD";
 	};
 
 	class ItemActions {
@@ -352,7 +366,8 @@ class DZE_Wep_Masada_BL_Holo : DZE_Wep_Masada_BL {
 };
 
 class DZE_Wep_Masada_BL_Holo_SD : DZE_Wep_Masada_BL_SD {
-	displayName = "$STR_DZ_WPN_Masada_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_BL_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_BL_HOLO_SD_DESC";
 	model = "\RH_hk416\RH_masbsdeotech.p3d";
 	picture = "\RH_hk416\inv\masbsdeotech.paa";
 
@@ -365,20 +380,21 @@ class DZE_Wep_Masada_BL_Holo_SD : DZE_Wep_Masada_BL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Masada_BL_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Masada_BL_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Masada_BL_ACOG : DZE_Wep_Masada_BL {
-	displayName = "$STR_DZ_WPN_Masada_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_BL_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_BL_ACOG_DESC";
 	model = "\RH_hk416\RH_masbacog.p3d";
 	picture = "\RH_hk416\inv\masbacog.paa";
 
 	MasadaC_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_Masada_BL_ACOG_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Masada_BL_ACOG_SD";
 	};
 
 	class ItemActions {
@@ -390,7 +406,8 @@ class DZE_Wep_Masada_BL_ACOG : DZE_Wep_Masada_BL {
 };
 
 class DZE_Wep_Masada_BL_ACOG_SD : DZE_Wep_Masada_BL_SD {
-	displayName = "$STR_DZ_WPN_Masada_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_MASADA_BL_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MASADA_BL_ACOG_SD_DESC";
 	model = "\RH_hk416\RH_masbsdacog.p3d";
 	picture = "\RH_hk416\inv\masbsdacog.paa";
 
@@ -405,7 +422,7 @@ class DZE_Wep_Masada_BL_ACOG_SD : DZE_Wep_Masada_BL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Masada_BL_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Masada_BL_ACOG'] call player_removeAttachment";
 		};
 	};
 };

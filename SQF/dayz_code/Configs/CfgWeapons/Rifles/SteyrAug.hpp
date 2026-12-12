@@ -22,10 +22,10 @@ class OpticsModes {\
 	};\
 }
 
-class DZE_Wep_SteyrAug_A3_Base: Rifle {
+class DZE_Wep_SteyrAUG_A3_Base: Rifle {
 	scope = 0;
-	displayName = "";
-	descriptionShort = "$STR_DZ_WPN_AUGA3_DESC";
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BASE_DESC";
 	model = "\MIDF_Weapons\Aug_a3\Aug_a3.p3d";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
 	cursoraim = "Foresight";
@@ -71,9 +71,10 @@ class DZE_Wep_SteyrAug_A3_Base: Rifle {
 	};
 };
 
-class DZE_Wep_SteyrAug_A3_Green: DZE_Wep_SteyrAug_A3_Base {
+class DZE_Wep_SteyrAUG_A3_Green: DZE_Wep_SteyrAUG_A3_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_AUGA3_NAME";
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_DESC";
 	modelOptics = "\MIDF_Weapons\optic\leupold_cqt.p3d";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_green.paa";
 	opticsPPEffects[] = {"OpticsCHAbera1","OpticsBlur1"};
@@ -86,180 +87,200 @@ class DZE_Wep_SteyrAug_A3_Green: DZE_Wep_SteyrAug_A3_Base {
 	distanceZoomMax = 300;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_SteyrAug_A3_GL_Green";
-		DZE_Item_Att_Holo = "DZE_Wep_SteyrAug_A3_Holo_Green";
-		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAug_A3_ACOG_Green";
+		DZE_Item_Att_M203 = "DZE_Wep_SteyrAUG_A3_Green_GL";
+		DZE_Item_Att_Holo = "DZE_Wep_SteyrAUG_A3_Green_Holo";
+		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAUG_A3_Green_ACOG";
 	};
 };
 
-class DZE_Wep_SteyrAug_A3_Black: DZE_Wep_SteyrAug_A3_Green {
+class DZE_Wep_SteyrAUG_A3_Black: DZE_Wep_SteyrAUG_A3_Green {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_DESC";
 	model = "\MIDF_Weapons\Aug_a3\Aug_a3_black.p3d";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_black.paa";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_SteyrAug_A3_GL_Black";
-		DZE_Item_Att_Holo = "DZE_Wep_SteyrAug_A3_Holo_Black";
-		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAug_A3_ACOG_Black";
+		DZE_Item_Att_M203 = "DZE_Wep_SteyrAUG_A3_Black_GL";
+		DZE_Item_Att_Holo = "DZE_Wep_SteyrAUG_A3_Black_Holo";
+		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAUG_A3_Black_ACOG";
 	};
 };
 
-class DZE_Wep_SteyrAug_A3_Blue: DZE_Wep_SteyrAug_A3_Green {
+class DZE_Wep_SteyrAUG_A3_Blue: DZE_Wep_SteyrAUG_A3_Green {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_DESC";
 	model = "\MIDF_Weapons\Aug_a3\Aug_a3_blue.p3d";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_blue.paa";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_SteyrAug_A3_GL_Blue";
-		DZE_Item_Att_Holo = "DZE_Wep_SteyrAug_A3_Holo_Blue";
-		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAug_A3_ACOG_Blue";
+		DZE_Item_Att_M203 = "DZE_Wep_SteyrAUG_A3_Blue_GL";
+		DZE_Item_Att_Holo = "DZE_Wep_SteyrAUG_A3_Blue_Holo";
+		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAUG_A3_Blue_ACOG";
 	};
 };
 
-class DZE_Wep_SteyrAug_A3_ACOG_Green: DZE_Wep_SteyrAug_A3_Green {
-	displayName = "$STR_DZ_WPN_AUGA3_ACOG_NAME";
+class DZE_Wep_SteyrAUG_A3_Green_ACOG: DZE_Wep_SteyrAUG_A3_Green {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_ACOG_DESC";
 	model = "\MIDF_Weapons\Aug_a3\Aug_a3_acog.p3d";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_acog_green.paa";
 	Steyr_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_SteyrAug_A3_ACOG_GL_Green";
+		DZE_Item_Att_M203 = "DZE_Wep_SteyrAUG_A3_Green_ACOG_GL";
 	};
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAug_A3_Green'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAUG_A3_Green'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_SteyrAug_A3_ACOG_Black: DZE_Wep_SteyrAug_A3_ACOG_Green {
+class DZE_Wep_SteyrAUG_A3_Black_ACOG: DZE_Wep_SteyrAUG_A3_Green_ACOG {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_ACOG_DESC";
 	model = "\MIDF_Weapons\Aug_a3\Aug_a3_acog_black.p3d";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_acog_black.paa";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_SteyrAug_A3_ACOG_GL_Black";
+		DZE_Item_Att_M203 = "DZE_Wep_SteyrAUG_A3_Black_ACOG_GL";
 	};
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAug_A3_Black'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAUG_A3_Black'] call player_removeAttachment";
 		};
 	};
 };
-class DZE_Wep_SteyrAug_A3_ACOG_Blue: DZE_Wep_SteyrAug_A3_ACOG_Green {
+class DZE_Wep_SteyrAUG_A3_Blue_ACOG: DZE_Wep_SteyrAUG_A3_Green_ACOG {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_ACOG_DESC";
 	model = "\MIDF_Weapons\Aug_a3\Aug_a3_acog_blue.p3d";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_acog_blue.paa";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_SteyrAug_A3_ACOG_GL_Blue";
+		DZE_Item_Att_M203 = "DZE_Wep_SteyrAUG_A3_Blue_ACOG_GL";
 	};
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAug_A3_Blue'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAUG_A3_Blue'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_SteyrAug_A3_Holo_Green: DZE_Wep_SteyrAug_A3_Base {
+class DZE_Wep_SteyrAUG_A3_Green_Holo: DZE_Wep_SteyrAUG_A3_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_AUGA3_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_HOLO_DESC";
 	model = "\MIDF_Weapons\Aug_a3\Aug_a3_eotech.p3d";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_eotech_green.paa";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_SteyrAug_A3_Holo_GL_Green";
+		DZE_Item_Att_M203 = "DZE_Wep_SteyrAUG_A3_Green_Holo_GL";
 	};
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAug_A3_Green'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAUG_A3_Green'] call player_removeAttachment";
 		};
 	};
 };
-class DZE_Wep_SteyrAug_A3_Holo_Black: DZE_Wep_SteyrAug_A3_Holo_Green {
+class DZE_Wep_SteyrAUG_A3_Black_Holo: DZE_Wep_SteyrAUG_A3_Green_Holo {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_HOLO_DESC";
 	model = "\MIDF_Weapons\Aug_a3\Aug_a3_eotech_black.p3d";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_eotech_black.paa";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_SteyrAug_A3_Holo_GL_Black";
+		DZE_Item_Att_M203 = "DZE_Wep_SteyrAUG_A3_Black_Holo_GL";
 	};
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAug_A3_Black'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAUG_A3_Black'] call player_removeAttachment";
 		};
 	};
 };
-class DZE_Wep_SteyrAug_A3_Holo_Blue: DZE_Wep_SteyrAug_A3_Holo_Green {
+class DZE_Wep_SteyrAUG_A3_Blue_Holo: DZE_Wep_SteyrAUG_A3_Green_Holo {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_HOLO_DESC";
 	model = "\MIDF_Weapons\Aug_a3\Aug_a3_eotech_blue.p3d";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_eotech_blue.paa";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_SteyrAug_A3_Holo_GL_Blue";
+		DZE_Item_Att_M203 = "DZE_Wep_SteyrAUG_A3_Blue_Holo_GL";
 	};
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAug_A3_Blue'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAUG_A3_Blue'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_SteyrAug_A3_GL_Green: DZE_Wep_SteyrAug_A3_Green {
+class DZE_Wep_SteyrAUG_A3_Green_GL: DZE_Wep_SteyrAUG_A3_Green {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_AUGA3_GL_NAME";
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_GL_DESC";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_gl_green.paa";
 	model = "\MIDF_Weapons\Aug_a3\aug_a3_gl.p3d";
 	muzzles[] = {this, M203Muzzle};
 	handAnim[] = {"OFP2_ManSkeleton","\MIDF_Weapons\data\anim\A3_GL.rtm"};
 
 	class Attachments {
-		DZE_Item_Att_Holo = "DZE_Wep_SteyrAug_A3_Holo_GL_Green";
-		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAug_A3_ACOG_GL_Green";
+		DZE_Item_Att_Holo = "DZE_Wep_SteyrAUG_A3_Green_Holo_GL";
+		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAUG_A3_Green_ACOG_GL";
 	};
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAug_A3_Green'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAUG_A3_Green'] call player_removeAttachment";
 		};
 	};
 };
-class DZE_Wep_SteyrAug_A3_GL_Black: DZE_Wep_SteyrAug_A3_GL_Green {
+class DZE_Wep_SteyrAUG_A3_Black_GL: DZE_Wep_SteyrAUG_A3_Green_GL {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_GL_DESC";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_gl_black.paa";
 	model = "\MIDF_Weapons\Aug_a3\aug_a3_gl_black.p3d";
 
 	class Attachments {
-		DZE_Item_Att_Holo = "DZE_Wep_SteyrAug_A3_Holo_GL_Black";
-		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAug_A3_ACOG_GL_Black";
+		DZE_Item_Att_Holo = "DZE_Wep_SteyrAUG_A3_Black_Holo_GL";
+		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAUG_A3_Black_ACOG_GL";
 	};
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAug_A3_Black'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAUG_A3_Black'] call player_removeAttachment";
 		};
 	};
 };
-class DZE_Wep_SteyrAug_A3_GL_Blue: DZE_Wep_SteyrAug_A3_GL_Green {
+class DZE_Wep_SteyrAUG_A3_Blue_GL: DZE_Wep_SteyrAUG_A3_Green_GL {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_GL_DESC";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_gl_blue.paa";
 	model = "\MIDF_Weapons\Aug_a3\aug_a3_gl_blue.p3d";
 
 	class Attachments {
-		DZE_Item_Att_Holo = "DZE_Wep_SteyrAug_A3_Holo_GL_Blue";
-		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAug_A3_ACOG_GL_Blue";
+		DZE_Item_Att_Holo = "DZE_Wep_SteyrAUG_A3_Blue_Holo_GL";
+		DZE_Item_Att_ACOG = "DZE_Wep_SteyrAUG_A3_Blue_ACOG_GL";
 	};
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAug_A3_Blue'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAUG_A3_Blue'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_SteyrAug_A3_ACOG_GL_Green: DZE_Wep_SteyrAug_A3_ACOG_Green {
-	displayName = "$STR_DZ_WPN_AUGA3_ACOG_GL_NAME";
+class DZE_Wep_SteyrAUG_A3_Green_ACOG_GL: DZE_Wep_SteyrAUG_A3_Green_ACOG {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_ACOG_GL_DESC";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_acog_gl_green.paa";
 	model = "\MIDF_Weapons\Aug_a3\aug_a3_acog_gl.p3d";
 	muzzles[] = {this, M203Muzzle};
@@ -270,48 +291,53 @@ class DZE_Wep_SteyrAug_A3_ACOG_GL_Green: DZE_Wep_SteyrAug_A3_ACOG_Green {
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAug_A3_ACOG_Green'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAUG_A3_Green_ACOG'] call player_removeAttachment";
 		};
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAug_A3_GL_Green'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAUG_A3_Green_GL'] call player_removeAttachment";
 		};
 	};
 };
-class DZE_Wep_SteyrAug_A3_ACOG_GL_Black: DZE_Wep_SteyrAug_A3_ACOG_GL_Green {
+class DZE_Wep_SteyrAUG_A3_Black_ACOG_GL: DZE_Wep_SteyrAUG_A3_Green_ACOG_GL {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_ACOG_GL_DESC";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_acog_gl_black.paa";
 	model = "\MIDF_Weapons\Aug_a3\aug_a3_acog_gl_black.p3d";
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAug_A3_ACOG_Black'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAUG_A3_Black_ACOG'] call player_removeAttachment";
 		};
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAug_A3_GL_Black'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAUG_A3_Black_GL'] call player_removeAttachment";
 		};
 	};
 };
-class DZE_Wep_SteyrAug_A3_ACOG_GL_Blue: DZE_Wep_SteyrAug_A3_ACOG_GL_Green {
+class DZE_Wep_SteyrAUG_A3_Blue_ACOG_GL: DZE_Wep_SteyrAUG_A3_Green_ACOG_GL {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_ACOG_GL_DESC";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_acog_gl_blue.paa";
 	model = "\MIDF_Weapons\Aug_a3\aug_a3_acog_gl_blue.p3d";
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAug_A3_ACOG_Blue'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAUG_A3_Blue_ACOG'] call player_removeAttachment";
 		};
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAug_A3_GL_Blue'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_SteyrAUG_A3_Blue_GL'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_SteyrAug_A3_Holo_GL_Green: DZE_Wep_SteyrAug_A3_Base {
+class DZE_Wep_SteyrAUG_A3_Green_Holo_GL: DZE_Wep_SteyrAUG_A3_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_AUGA3_HOLO_GL_NAME";
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_HOLO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_GREEN_HOLO_GL_DESC";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_eotech_gl_green.paa";
 	model = "\MIDF_Weapons\Aug_a3\aug_a3_eotech_gl.p3d";
 	muzzles[] = {this, M203Muzzle};
@@ -321,41 +347,45 @@ class DZE_Wep_SteyrAug_A3_Holo_GL_Green: DZE_Wep_SteyrAug_A3_Base {
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAug_A3_Holo_Green'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAUG_A3_Green_Holo'] call player_removeAttachment";
 		};
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAug_A3_GL_Green'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAUG_A3_Green_GL'] call player_removeAttachment";
 		};
 	};
 };
-class DZE_Wep_SteyrAug_A3_Holo_GL_Black: DZE_Wep_SteyrAug_A3_Holo_GL_Green {
+class DZE_Wep_SteyrAUG_A3_Black_Holo_GL: DZE_Wep_SteyrAUG_A3_Green_Holo_GL {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_HOLO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLACK_HOLO_GL_DESC";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_eotech_gl_black.paa";
 	model = "\MIDF_Weapons\Aug_a3\aug_a3_eotech_gl_black.p3d";
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAug_A3_Holo_Black'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAUG_A3_Black_Holo'] call player_removeAttachment";
 		};
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAug_A3_GL_Black'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAUG_A3_Black_GL'] call player_removeAttachment";
 		};
 	};
 };
-class DZE_Wep_SteyrAug_A3_Holo_GL_Blue: DZE_Wep_SteyrAug_A3_Holo_GL_Green {
+class DZE_Wep_SteyrAUG_A3_Blue_Holo_GL: DZE_Wep_SteyrAUG_A3_Green_Holo_GL {
+	displayName = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_HOLO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEYRAUG_A3_BLUE_HOLO_GL_DESC";
 	picture = "\MIDF_Weapons\Aug_a3\pictures\aug_a3_eotech_gl_blue.paa";
 	model = "\MIDF_Weapons\Aug_a3\aug_a3_eotech_gl_blue.p3d";
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAug_A3_Holo_Blue'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_SteyrAUG_A3_Blue_Holo'] call player_removeAttachment";
 		};
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAug_A3_GL_Blue'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_SteyrAUG_A3_Blue_GL'] call player_removeAttachment";
 		};
 	};
 };

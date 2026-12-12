@@ -12,7 +12,6 @@ class DZE_Jeep_Base: DZE_Car_Base {
 	fuelcapacity = 115;
 	maxSpeed = 110;
 	terraincoef	= 2.0;
-	weapons[] = {minicarhorn};
 	cargoaction[] = {"Skodovka_Cargo01"};
 	//class HitPoints;
 	hiddenselectionstextures[]=
@@ -196,18 +195,6 @@ class DZE_Veh_OldJeep_1: DZE_Veh_OldJeep {
 	maxSpeed = 150;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_OldJeep_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};

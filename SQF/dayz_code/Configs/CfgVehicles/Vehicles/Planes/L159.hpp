@@ -13,6 +13,8 @@ class DZE_Veh_L159_ALCA: L159_ACR {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_ZPL_20", "DZE_WepVeh_MaverickLauncher_ACR", "DZE_WepVeh_SidewinderLauncher_AH1Z", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_210Rnd_20mm_ZPL_20", "DZE_Mag_4Rnd_Maverick_L159", "DZE_Mag_2Rnd_Sidewinder_AH1Z", "DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class DZE_Veh_L159_ALCA_1: DZE_Veh_L159_ALCA {

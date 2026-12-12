@@ -19,14 +19,14 @@ class DZE_Veh_HMMWV_MK19_Woodland: DZE_HMMWV_Base {
 			discreteDistance[] = {100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500};
 			weapons[]=
 			{
-				"MK19BC"
+				"DZE_WepVeh_Mk19BC"
 			};
 			magazines[]=
 			{
-				"48Rnd_40mm_MK19",
-				"48Rnd_40mm_MK19",
-				"48Rnd_40mm_MK19",
-				"48Rnd_40mm_MK19"
+				"DZE_Mag_48Rnd_40mm_Mk19",
+				"DZE_Mag_48Rnd_40mm_Mk19",
+				"DZE_Mag_48Rnd_40mm_Mk19",
+				"DZE_Mag_48Rnd_40mm_Mk19"
 			};
 			soundServo[]=
 			{
@@ -43,17 +43,17 @@ class DZE_Veh_HMMWV_MK19_Woodland: DZE_HMMWV_Base {
 	accuracy = 0.32;
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
-			weapon = "MK19BC";
+			weapon = "DZE_WepVeh_Mk19BC";
 		};
 		class ReloadMagazine {
-			weapon = "MK19BC";
+			weapon = "DZE_WepVeh_Mk19BC";
 		};
 		class Revolving {
-			weapon = "MK19BC";
+			weapon = "DZE_WepVeh_Mk19BC";
 		};
 		class belt_rotation {
 			source="reload";
-			weapon = "MK19BC";
+			weapon = "DZE_WepVeh_Mk19BC";
 		};
 	};
 	class Damage {
@@ -169,6 +169,12 @@ class DZE_Veh_HMMWV_MK19_Desert: DZE_Veh_HMMWV_MK19_Woodland {
 	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_HMMWV_MK19_Desert_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_Mk19BC"};
+			magazines[] = {"DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19"};
+		};
 	};
 };
 

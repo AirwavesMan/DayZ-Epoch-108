@@ -6,7 +6,8 @@ class PK: Rifle {
 	class manual;
 };
 class DZE_Wep_PKM : PK { //Iron sight PKM
-	displayName = "$STR_DZ_WPN_PKM_NAME";
+	displayName = "$STR_DZE_WEP_PKM_NAME";
+	descriptionShort = "$STR_DZE_WEP_PKM_DESC";
 	model = "z\addons\dayz_communityweapons\pkm\pkm.p3d";
 	weaponInfoType = "RscWeaponZeroing";
 	type = 1;
@@ -25,6 +26,8 @@ class DZE_Wep_PKM : PK { //Iron sight PKM
 
 class Pecheneg;
 class DZE_Wep_PKP: Pecheneg { //PKP with long range scope
+	displayName = "$STR_DZE_WEP_PKP_NAME";
+	descriptionShort = "$STR_DZE_WEP_PKP_DESC";
 	PKM_Magazines
 
 	type = 1;

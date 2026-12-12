@@ -1,4 +1,6 @@
 class DZE_Melee_Weapon_Base : Rifle {
+	displayName = "$STR_DZE_WEP_MELEE_WEAPON_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_MELEE_WEAPON_BASE_DESC";
 	melee = true;
 	
 	distanceZoomMin = 50;

@@ -1,4 +1,13 @@
-class BAF_FV510_D;
+class BAF_FV510_D: Tank {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_FV510_Desert: BAF_FV510_D {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_FV510_DESERT";
@@ -14,8 +23,26 @@ class DZE_Veh_FV510_Desert: BAF_FV510_D {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_CTWS";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_FV510_Desert_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_CTWS", "DZE_WepVeh_L94A1_BAF"};
+			magazines[] = {"DZE_Mag_200Rnd_40mmHE_FV510", "DZE_Mag_200Rnd_40mmSABOT_FV510", "DZE_Mag_2000Rnd_762x51_L94A1"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 
@@ -56,7 +83,16 @@ class DZE_Veh_FV510_Desert_4: DZE_Veh_FV510_Desert_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BAF_FV510_W;
+class BAF_FV510_W: BAF_FV510_D {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_FV510_Woodland: BAF_FV510_W {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_FV510_WOODLAND";
@@ -72,8 +108,26 @@ class DZE_Veh_FV510_Woodland: BAF_FV510_W {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_CTWS";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_FV510_Woodland_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_CTWS", "DZE_WepVeh_L94A1_BAF"};
+			magazines[] = {"DZE_Mag_200Rnd_40mmHE_FV510", "DZE_Mag_200Rnd_40mmSABOT_FV510", "DZE_Mag_2000Rnd_762x51_L94A1"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 

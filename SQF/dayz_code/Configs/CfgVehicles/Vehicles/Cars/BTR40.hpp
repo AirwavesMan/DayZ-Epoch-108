@@ -1,4 +1,12 @@
-class BTR40_MG_base_EP1;
+class Wheeled_APC: Car {
+	class Turrets;
+};
+class BTR40_MG_base_EP1: Wheeled_APC {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_BTR40_DShKM_Green: BTR40_MG_base_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BTR40_DSHKM_GREEN";
@@ -18,8 +26,28 @@ class DZE_Veh_BTR40_DShKM_Green: BTR40_MG_base_EP1 {
 	hiddenSelectionsTextures[] = {"\ca\wheeled_e\btr40\data\btr40ext_co.paa"};
 	supplyRadius = 1.3;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_DSHKM";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_DSHKM";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_DSHKM";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_BTR40_DShKM_Green_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_DSHKM"};
+			magazines[] = {"DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM"};
+		};
 	};
 };
 
@@ -85,6 +113,12 @@ class DZE_Veh_BTR40_DShKM_Woodland: DZE_Veh_BTR40_DShKM_Green {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_BTR40_DShKM_Woodland_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_DSHKM"};
+			magazines[] = {"DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM"};
+		};
 	};
 };
 
@@ -164,6 +198,88 @@ class DZE_Veh_BTR40_Green: BTR40_base_EP1 {
 	hiddenSelectionsTextures[] = {"\ca\wheeled_e\btr40\data\btr40ext_co.paa"};
 	supplyRadius = 1.3;
 
+	class AnimationSources {
+		class HitLFWheel {
+			source = "Hit";
+			hitpoint = "HitLFWheel";
+			raw = 1;
+		};
+		class HitRFWheel {
+			source = "Hit";
+			hitpoint = "HitRFWheel";
+			raw = 1;
+		};
+		class HitLBWheel {
+			source = "Hit";
+			hitpoint = "HitLBWheel";
+			raw = 1;
+		};
+		class HitRBWheel {
+			source = "Hit";
+			hitpoint = "HitRBWheel";
+			raw = 1;
+		};
+		class HitLF2Wheel {
+			source = "Hit";
+			hitpoint = "HitLF2Wheel";
+			raw = 1;
+		};
+		class HitRF2Wheel {
+			source = "Hit";
+			hitpoint = "HitRF2Wheel";
+			raw = 1;
+		};
+		class HitLMWheel {
+			source = "Hit";
+			hitpoint = "HitLMWheel";
+			raw = 1;
+		};
+		class HitRMWheel {
+			source = "Hit";
+			hitpoint = "HitRMWheel";
+			raw = 1;
+		};
+		class HitGlass1 {
+			source = "Hit";
+			hitpoint = "HitGlass1";
+			raw = 1;
+		};
+		class HitGlass2 {
+			source = "Hit";
+			hitpoint = "HitGlass2";
+			raw = 1;
+		};
+		class HitGlass3 {
+			source = "Hit";
+			hitpoint = "HitGlass3";
+			raw = 1;
+		};
+		class HitGlass4 {
+			source = "Hit";
+			hitpoint = "HitGlass4";
+			raw = 1;
+		};
+		class ReloadAnim {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class HatchAction {
+			source = "user";
+			animPeriod = 1;
+			initPhase = 1;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_BTR40_Green_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
 	};

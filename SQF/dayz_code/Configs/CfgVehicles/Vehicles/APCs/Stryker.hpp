@@ -1,4 +1,15 @@
-class M1126_ICV_M2_EP1;
+class StrykerBase_EP1: Wheeled_APC {
+	class Turrets;
+};
+class M1126_ICV_BASE_EP1: StrykerBase_EP1 {
+	class Turrets;
+};
+class M1126_ICV_M2_EP1: M1126_ICV_BASE_EP1 {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class ObsTurret;
+	};
+};
 class DZE_Veh_M1126_ICV_M2: M1126_ICV_M2_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_M1126_ICV_M2";
@@ -17,8 +28,28 @@ class DZE_Veh_M1126_ICV_M2: M1126_ICV_M2_EP1 {
 
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M1126_ICV_M2_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class ObsTurret: ObsTurret {
+			weapons[] = {"DZE_WepVeh_M2BC", "DZE_WepVeh_Launcher_Smoke"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+		};
 	};
 };
 
@@ -60,7 +91,12 @@ class DZE_Veh_M1126_ICV_M2_4: DZE_Veh_M1126_ICV_M2_3 {
 	fuelCapacity = 550; // base 246
 };
 
-class M1126_ICV_mk19_EP1;
+class M1126_ICV_mk19_EP1: M1126_ICV_BASE_EP1 {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class ObsTurret;
+	};
+};
 class DZE_Veh_M1126_ICV_MK19: M1126_ICV_mk19_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_M1126_ICV_MK19";
@@ -79,8 +115,28 @@ class DZE_Veh_M1126_ICV_MK19: M1126_ICV_mk19_EP1 {
 
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_Mk19BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_Mk19BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_Mk19BC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M1126_ICV_MK19_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class ObsTurret: ObsTurret {
+			weapons[] = {"DZE_WepVeh_Mk19BC", "DZE_WepVeh_Launcher_Smoke"};
+			magazines[] = {"DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+		};
 	};
 };
 
@@ -122,7 +178,12 @@ class DZE_Veh_M1126_ICV_MK19_4: DZE_Veh_M1126_ICV_MK19_3 {
 	fuelCapacity = 550; // base 246
 };
 
-class M1128_MGS_EP1;
+class M1128_MGS_EP1: StrykerBase_EP1 {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_M1128_MGS: M1128_MGS_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_M1128_MGS";
@@ -141,8 +202,32 @@ class DZE_Veh_M1128_MGS: M1128_MGS_EP1 {
 
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_M68";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M1128_MGS_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M68", "DZE_WepVeh_M2BC", "DZE_WepVeh_Launcher_Smoke"};
+			magazines[] = {"DZE_Mag_6Rnd_105mm_APDS", "DZE_Mag_12Rnd_105mm_HESH", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+		};
 	};
 };
 
@@ -184,7 +269,13 @@ class DZE_Veh_M1128_MGS_4: DZE_Veh_M1128_MGS_3 {
 	fuelCapacity = 550; // base 246
 };
 
-class M1129_MC_EP1;
+class M1129_MC_EP1: M1126_ICV_mk19_EP1 {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+		class ObsTurret;
+	};
+};
 class DZE_Veh_M1129_MC: M1129_MC_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_M1129_MC";
@@ -203,8 +294,32 @@ class DZE_Veh_M1129_MC: M1129_MC_EP1 {
 
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_Mk19BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_Mk19BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_Mk19BC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M1129_MC_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M120"};
+			magazines[] = {"DZE_Mag_24Rnd_120mmHE_M120_02"};
+		};
+		class ObsTurret: ObsTurret {
+			weapons[] = {"DZE_WepVeh_Mk19BC", "DZE_WepVeh_Launcher_Smoke"};
+			magazines[] = {"DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+		};
 	};
 };
 
@@ -246,7 +361,12 @@ class DZE_Veh_M1129_MC_4: DZE_Veh_M1129_MC_3 {
 	fuelCapacity = 550; // base 246
 };
 
-class M1130_CV_EP1;
+class M1130_CV_EP1: M1126_ICV_M2_EP1 {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class ObsTurret;
+	};
+};
 class DZE_Veh_M1130_CV: M1130_CV_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_M1130_CV";
@@ -265,8 +385,28 @@ class DZE_Veh_M1130_CV: M1130_CV_EP1 {
 
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M1130_CV_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class ObsTurret: ObsTurret {
+			weapons[] = {"DZE_WepVeh_M2BC", "DZE_WepVeh_Launcher_Smoke"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+		};
 	};
 };
 
@@ -371,7 +511,11 @@ class DZE_Veh_M1133_MEV_4: DZE_Veh_M1133_MEV_3 {
 	fuelCapacity = 550; // base 246
 };
 
-class M1135_ATGMV_EP1;
+class M1135_ATGMV_EP1: StrykerBase_EP1 {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_M1135_ATGMV: M1135_ATGMV_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_M1135_ATGMV";
@@ -392,6 +536,12 @@ class DZE_Veh_M1135_ATGMV: M1135_ATGMV_EP1 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M1135_ATGMV_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_TOWLauncher", "DZE_WepVeh_Launcher_Smoke"};
+			magazines[] = {"DZE_Mag_2Rnd_TOW", "DZE_Mag_2Rnd_TOW", "DZE_Mag_2Rnd_TOW", "DZE_Mag_2Rnd_TOW", "DZE_Mag_2Rnd_TOW", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+		};
 	};
 };
 

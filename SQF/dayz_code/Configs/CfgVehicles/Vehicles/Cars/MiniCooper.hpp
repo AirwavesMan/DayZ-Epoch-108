@@ -18,7 +18,6 @@ class DZE_MiniCooper_Base: DZE_Car_Base {
 	class HitGlass3;
 	class HitGlass4;
 	maxSpeed = 110;
-	weapons[] = {"SportCarHorn"};
 	cargoaction[] = {"Hatchback_Cargo01"};
 
 	DZE_MACRO_VEHICLE_CLEAR_CARGO

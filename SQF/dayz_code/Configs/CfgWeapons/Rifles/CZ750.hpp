@@ -4,8 +4,8 @@
 
 class CZ_750_S1_ACR;
 class DZE_Wep_CZ750: CZ_750_S1_ACR {
-	displayName = "$STR_DZ_WPN_CZ750_NAME";
-	descriptionShort = "$STR_DZ_WPN_CZ750_DESC";
+	displayName = "$STR_DZE_WEP_CZ750_NAME";
+	descriptionShort = "$STR_DZE_WEP_CZ750_DESC";
 	CZ750_Magazines
 };
 

@@ -106,13 +106,13 @@ class DZE_Melee_Machete {
 class DZE_Melee_FishingPole {
 	weight = 1;
 };
-class DZE_Melee_BaseBallBat {
+class DZE_Melee_BaseballBat {
 	weight = 1;
 };
-class DZE_Melee_BaseBallBatBarbed {
+class DZE_Melee_BaseballBatBarbed {
 	weight = 1.05;
 };
-class DZE_Melee_BaseBallBatNails {
+class DZE_Melee_BaseballBatNails {
 	weight = 1.05;
 };
 class DZE_Tool_Hatchet {

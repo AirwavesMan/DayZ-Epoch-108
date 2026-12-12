@@ -16,7 +16,7 @@ class DZE_Tool_ChainSaw: Rifle {
 		"\z\addons\dayz_code\anim\saw_idle.rtm"
 	};
 	class manual: Mode_FullAuto {
-		displayName = "$STR_EPOCH_CHAINSAW_GAS";
+		displayName = "$STR_DZE_TOOL_CHAINSAW_MANUAL_NAME";
 		recoil = "recoil_auto_machinegun_10outof10";
 		recoilProne = "recoil_auto_machinegun_prone_10outof10";
 		UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";

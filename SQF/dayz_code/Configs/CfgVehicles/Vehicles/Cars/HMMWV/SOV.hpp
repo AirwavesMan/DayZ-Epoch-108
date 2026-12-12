@@ -161,8 +161,8 @@ class DZE_Veh_HMMWV_SOV_Desert: DZE_HMMWV_Base {
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			gunnerAction = "HMMWV_Gunner03_EP1";
-			weapons[] = {"MK19"};
-			magazines[] = {"48Rnd_40mm_MK19"};
+			weapons[] = {"DZE_WepVeh_Mk19"};
+			magazines[] = {"DZE_Mag_48Rnd_40mm_Mk19"};
 			soundServo[] = {"\Ca\sounds\Vehicles\Servos\turret-1",0.01,1,10};
 			class GunFire: WeaponCloudsMGun {
 				interval = 0.01;
@@ -183,7 +183,7 @@ class DZE_Veh_HMMWV_SOV_Desert: DZE_HMMWV_Base {
 			memoryPointGunnerOptics = "gunnerview_2";
 			animationSourceBody = "SideTurret";
 			animationSourceGun = "SideGun";
-			weapons[] = {"M240_veh"};
+			weapons[] = {"DZE_WepVeh_M240"};
 			magazines[] = {"DZE_Mag_100Rnd_762x51_M240"};
 			soundServo[] = {"\ca\wheeled\Data\Sound\servo3",0.0001,1.1};
 			commanding = 1;
@@ -201,15 +201,15 @@ class DZE_Veh_HMMWV_SOV_Desert: DZE_HMMWV_Base {
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
-			weapon = "M240_veh";
+			weapon = "DZE_WepVeh_M240";
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "M240_veh";
+			weapon = "DZE_WepVeh_M240";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "M240_veh";
+			weapon = "DZE_WepVeh_M240";
 		};
 	};
 

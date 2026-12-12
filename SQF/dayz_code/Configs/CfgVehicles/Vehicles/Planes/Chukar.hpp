@@ -13,6 +13,8 @@ class DZE_Veh_BQM74_USMC: Chukar {
 	DZE_MACRO_VEHICLE_SIDE
 	class TransportMagazines {};
 	class TransportWeapons {};
+	weapons[] = {};
+	magazines[] = {};
 };
 
 class Chukar_EP1;
@@ -30,6 +32,8 @@ class DZE_Veh_BQM74_US: Chukar_EP1 {
 	DZE_MACRO_VEHICLE_SIDE
 	class TransportMagazines {};
 	class TransportWeapons {};
+	weapons[] = {};
+	magazines[] = {};
 };
 
 class DZE_Veh_BQM74_USMC_1: DZE_Veh_BQM74_USMC {

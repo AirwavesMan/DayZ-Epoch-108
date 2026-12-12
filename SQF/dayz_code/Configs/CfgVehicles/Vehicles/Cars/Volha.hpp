@@ -27,7 +27,7 @@ class DZE_Veh_Volha_Black: VolhaLimo_TK_CIV_EP1 {
 class DZE_Veh_Volha_Black_1: DZE_Veh_Volha_Black {
 	displayname = "$STR_VEH_NAME_GAZ_BLUE+";
 	original = "DZE_Veh_Volha_Black";
-	maxSpeed = 150; // max engine limit 125-130
+	// Inherited maxSpeed is 150. Observed engine limit: 125-130.
 	terrainCoef = 2.5;
 
 	class Upgrades {
@@ -122,7 +122,7 @@ class DZE_Veh_Volha_Blue: Volha_1_TK_CIV_EP1 {
 class DZE_Veh_Volha_Blue_1: DZE_Veh_Volha_Blue {
 	displayname = "$STR_VEH_NAME_GAZ_GREY+";
 	original = "DZE_Veh_Volha_Blue";
-	maxSpeed = 150; // car 100
+	// Inherits maxSpeed = 150 from Volha_TK_CIV_Base_EP1.
 	terrainCoef = 2.5;
 
 	class Upgrades {
@@ -217,7 +217,7 @@ class DZE_Veh_Volha_Grey: Volha_2_TK_CIV_EP1 {
 class DZE_Veh_Volha_Grey_1: DZE_Veh_Volha_Grey {
 	displayname = "$STR_VEH_NAME_GAZ_BLACK+";
 	original = "DZE_Veh_Volha_Grey";
-	maxSpeed = 150; // car 100
+	// Inherits maxSpeed = 150 from Volha_TK_CIV_Base_EP1.
 	terrainCoef = 2.5;
 
 	class Upgrades {

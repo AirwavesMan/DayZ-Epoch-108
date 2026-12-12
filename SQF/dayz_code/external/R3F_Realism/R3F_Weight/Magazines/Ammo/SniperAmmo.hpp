@@ -69,7 +69,7 @@ class DZE_Mag_6Rnd_762x51_WA2000 {
 class DZE_Mag_10Rnd_86x70_MRAD {
 	weight = 0.43;
 };
-class DZE_Mag_20Rnd_762x51_DMRSD {
+class DZE_Mag_20Rnd_762x51_DMR_SD {
 	weight = 0.66; 
 };
 class DZE_Mag_20Rnd_762x51_RSASS {

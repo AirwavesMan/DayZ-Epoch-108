@@ -951,7 +951,7 @@ class DZE_Item_Bulk_15Rnd_9x19_M9SD: DZE_Item_Bulk_Base {
 		class CreateMags {
 			text = "$STR_EPOCH_ACTIONS_OPEN";
 			script = "spawn player_loadCrate;";
-			output[] = {"DZE_Mag_15Rnd_9x19_M9SD",12,"magazine"};
+			output[] = {"DZE_Mag_15Rnd_9x19_M9_SD",12,"magazine"};
 		};
 	};
 };
@@ -963,7 +963,7 @@ class DZE_Item_Bulk_30Rnd_9x19_MP5SD: DZE_Item_Bulk_Base {
 		class CreateMags {
 			text = "$STR_EPOCH_ACTIONS_OPEN";
 			script = "spawn player_loadCrate;";
-			output[] = {"DZE_Mag_30Rnd_9x19_MP5SD",12,"magazine"};
+			output[] = {"DZE_Mag_30Rnd_9x19_MP5_SD",12,"magazine"};
 		};
 	};
 };
@@ -975,7 +975,7 @@ class DZE_Item_Bulk_30Rnd_556x45_StanagSD: DZE_Item_Bulk_Base {
 		class CreateMags {
 			text = "$STR_EPOCH_ACTIONS_OPEN";
 			script = "spawn player_loadCrate;";
-			output[] = {"DZE_Mag_30Rnd_556x45_StanagSD",12,"magazine"};
+			output[] = {"DZE_Mag_30Rnd_556x45_Stanag_SD",12,"magazine"};
 		};
 	};
 };

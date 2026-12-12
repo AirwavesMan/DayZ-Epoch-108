@@ -4,8 +4,8 @@
 
 class Anzio_20;
 class DZE_Wep_Anzio_20 : Anzio_20 {
-	displayName = "$STR_DZ_WPN_ANZIO_NAME";
-	descriptionShort = "$STR_DZ_WPN_ANZIO_DESC";
+	displayName = "$STR_DZE_WEP_ANZIO_20_NAME";
+	descriptionShort = "$STR_DZE_WEP_ANZIO_20_DESC";
 	Anzio_20_Magazines
 
 	type = 1;

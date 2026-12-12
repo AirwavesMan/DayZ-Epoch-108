@@ -26,8 +26,8 @@ class DZE_Veh_HMMWV_GPK_Desert: DZE_HMMWV_Base  {
 			gun = "mainGun";
 			gunnerAction = "HMMWV_Gunner_EP1";
 			stabilizedInAxes = "StabilizedInAxesBoth";
-			weapons[] = {"M2"};
-			magazines[] = {"100Rnd_127x99_M2","100Rnd_127x99_M2","100Rnd_127x99_M2","100Rnd_127x99_M2","100Rnd_127x99_M2","100Rnd_127x99_M2"};
+			weapons[] = {"DZE_WepVeh_M2"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2"};
 			soundServo[] = {"\Ca\sounds\Vehicles\Servos\turret-1",0.01,1,10};
 			minElev = -25;
 			maxElev = 60;
@@ -49,15 +49,15 @@ class DZE_Veh_HMMWV_GPK_Desert: DZE_HMMWV_Base  {
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
-			weapon = "M2";
+			weapon = "DZE_WepVeh_M2";
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "M2";
+			weapon = "DZE_WepVeh_M2";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "M2";
+			weapon = "DZE_WepVeh_M2";
 		};
 	};
 	class Damage {
@@ -150,6 +150,12 @@ class DZE_Veh_HMMWV_GPK_Winter: DZE_Veh_HMMWV_GPK_Desert {
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_HMMWV_GPK_Winter_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
 	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M2"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2"};
+		};
+	};
 };
 
 class DZE_Veh_HMMWV_GPK_Winter_1: DZE_Veh_HMMWV_GPK_Winter  {
@@ -230,8 +236,8 @@ class DZE_Veh_HMMWV_AGS30_Desert: DZE_Veh_HMMWV_GPK_Desert {
 		class MainTurret: MainTurret {
 			gunnerAction = "LR_Gunner01_EP1";
 			gunnerOpticsModel = "\ca\weapons\optika_AGS30.p3d";
-			weapons[] = {"AGS30"};
-			magazines[] = {"29Rnd_30mm_AGS30","29Rnd_30mm_AGS30","29Rnd_30mm_AGS30","29Rnd_30mm_AGS30","29Rnd_30mm_AGS30","29Rnd_30mm_AGS30"};
+			weapons[] = {"DZE_WepVeh_AGS30"};
+			magazines[] = {"DZE_Mag_30Rnd_30mm_AGS30","DZE_Mag_30Rnd_30mm_AGS30","DZE_Mag_30Rnd_30mm_AGS30","DZE_Mag_30Rnd_30mm_AGS30","DZE_Mag_30Rnd_30mm_AGS30","DZE_Mag_30Rnd_30mm_AGS30"};
 			class GunFire: WeaponCloudsMGun {
 				interval = 0.01;
 			};
@@ -245,15 +251,15 @@ class DZE_Veh_HMMWV_AGS30_Desert: DZE_Veh_HMMWV_GPK_Desert {
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
-			weapon = "AGS30";
+			weapon = "DZE_WepVeh_AGS30";
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "AGS30";
+			weapon = "DZE_WepVeh_AGS30";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "AGS30";
+			weapon = "DZE_WepVeh_AGS30";
 		};
 	};
 
@@ -339,22 +345,22 @@ class DZE_Veh_HMMWV_DShKM_Desert: DZE_Veh_HMMWV_GPK_Desert {
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			gunnerOpticsModel = "\ca\Weapons\optika_empty.p3d";
-			weapons[] = {"DShKM"};
-			magazines[] = {"50Rnd_127x107_DSHKM","50Rnd_127x107_DSHKM","50Rnd_127x107_DSHKM","50Rnd_127x107_DSHKM","50Rnd_127x107_DSHKM","50Rnd_127x107_DSHKM"};
+			weapons[] = {"DZE_WepVeh_DSHKM"};
+			magazines[] = {"DZE_Mag_50Rnd_127x107_DSHKM","DZE_Mag_50Rnd_127x107_DSHKM","DZE_Mag_50Rnd_127x107_DSHKM","DZE_Mag_50Rnd_127x107_DSHKM","DZE_Mag_50Rnd_127x107_DSHKM","DZE_Mag_50Rnd_127x107_DSHKM"};
 		};
 	};
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
-			weapon = "DShKM";
+			weapon = "DZE_WepVeh_DSHKM";
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "DShKM";
+			weapon = "DZE_WepVeh_DSHKM";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "DShKM";
+			weapon = "DZE_WepVeh_DSHKM";
 		};
 	};
 

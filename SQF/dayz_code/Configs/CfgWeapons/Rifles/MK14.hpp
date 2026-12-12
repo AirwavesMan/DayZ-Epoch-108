@@ -3,7 +3,7 @@
 };
 
 #define MK14_SD_Magazines magazines[] = {\
-	"DZE_Mag_20Rnd_762x51_DMRSD"\
+	"DZE_Mag_20Rnd_762x51_DMR_SD"\
 };
 
 #define MK14_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
@@ -41,8 +41,9 @@ class OpticsModes {\
 	};\
 }
 
-class DZE_Wep_MK14: M14_EP1 {
-	displayName = "$STR_DZ_WPN_MK14_NAME";
+class DZE_Wep_Mk14: M14_EP1 {
+	displayName = "$STR_DZE_WEP_MK14_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_DESC";
 	model = "\RH_mgswp\RH_mk14.p3d";
 	picture = "\RH_mgswp\inv\mk14.paa";
 	MK14_Magazines
@@ -73,15 +74,16 @@ class DZE_Wep_MK14: M14_EP1 {
 	};
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_MK14_CCO";
-		DZE_Item_Att_Holo = "DZE_Wep_MK14_Holo";
-		DZE_Item_Att_ACOG = "DZE_Wep_MK14_ACOG";
-		DZE_Item_Att_Sup762 = "DZE_Wep_MK14_SD";
+		DZE_Item_Att_CCO = "DZE_Wep_Mk14_CCO";
+		DZE_Item_Att_Holo = "DZE_Wep_Mk14_Holo";
+		DZE_Item_Att_ACOG = "DZE_Wep_Mk14_ACOG";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_Mk14_SD";
 	};
 };
 
-class DZE_Wep_MK14_CCO: DZE_Wep_MK14 {
-	displayName = "$STR_DZ_WPN_MK14_CCO_NAME";
+class DZE_Wep_Mk14_CCO: DZE_Wep_Mk14 {
+	displayName = "$STR_DZE_WEP_MK14_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_CCO_DESC";
 	model = "\RH_mgswp\RH_mk14aim.p3d";
 	picture = "\RH_mgswp\inv\mk14aim.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
@@ -89,35 +91,37 @@ class DZE_Wep_MK14_CCO: DZE_Wep_MK14 {
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_MK14'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_Mk14'] call player_removeAttachment";
 		};
 	};
 
 	class Attachments {
-		DZE_Item_Att_Sup762 = "DZE_Wep_MK14_CCO_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_Mk14_CCO_SD";
 	};
 };
 
-class DZE_Wep_MK14_Holo: DZE_Wep_MK14 {
-	displayName = "$STR_DZ_WPN_MK14_HOLO_NAME";
+class DZE_Wep_Mk14_Holo: DZE_Wep_Mk14 {
+	displayName = "$STR_DZE_WEP_MK14_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_HOLO_DESC";
 	model = "\RH_mgswp\RH_mk14eotech.p3d";
 	picture = "\RH_mgswp\inv\mk14eotech.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
 
 	class Attachments {
-		DZE_Item_Att_Sup762 = "DZE_Wep_MK14_Holo_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_Mk14_Holo_SD";
 	};
 
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_MK14'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_Mk14'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK14_ACOG: DZE_Wep_MK14 {
-	displayName = "$STR_DZ_WPN_MK14_ACOG_NAME";
+class DZE_Wep_Mk14_ACOG: DZE_Wep_Mk14 {
+	displayName = "$STR_DZE_WEP_MK14_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_ACOG_DESC";
 	model = "\RH_mgswp\RH_mk14acog.p3d";
 	picture = "\RH_mgswp\inv\mk14acog.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
@@ -125,19 +129,20 @@ class DZE_Wep_MK14_ACOG: DZE_Wep_MK14 {
 	MK14_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup762 = "DZE_Wep_MK14_ACOG_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_Mk14_ACOG_SD";
 	};
 
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_MK14'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_Mk14'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK14_Sniper: DZE_Wep_MK14 {
-	displayName = "$STR_DZ_WPN_MK14_SNIPER_NAME";
+class DZE_Wep_Mk14_DMR: DZE_Wep_Mk14 {
+	displayName = "$STR_DZE_WEP_MK14_DMR_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_DMR_DESC";
 	model = "\RH_mgswp\RH_m14ebrsp.p3d";
 	picture = "\RH_mgswp\inv\m14ebrsp.paa";
 	uipicture = "\ca\weapons\data\ico\i_sniper_ca.paa";
@@ -176,9 +181,9 @@ class DZE_Wep_MK14_Sniper: DZE_Wep_MK14 {
 	class Attachments {};
 };
 
-class DZE_Wep_MK14_SD: M14_EP1 {
-	displayName = "$STR_DZ_WPN_MK14_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_MK14SD_DESC";
+class DZE_Wep_Mk14_SD: M14_EP1 {
+	displayName = "$STR_DZE_WEP_MK14_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_SD_DESC";
 	model = "\RH_mgswp\RH_mk14sd.p3d";
 	picture = "\RH_mgswp\inv\mk14sd.paa";
 	MK14_SD_Magazines
@@ -211,21 +216,22 @@ class DZE_Wep_MK14_SD: M14_EP1 {
 	};
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_MK14_CCO_SD";
-		DZE_Item_Att_Holo = "DZE_Wep_MK14_Holo_SD";
-		DZE_Item_Att_ACOG = "DZE_Wep_MK14_ACOG_SD";
+		DZE_Item_Att_CCO = "DZE_Wep_Mk14_CCO_SD";
+		DZE_Item_Att_Holo = "DZE_Wep_Mk14_Holo_SD";
+		DZE_Item_Att_ACOG = "DZE_Wep_Mk14_ACOG_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_MK14'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_Mk14'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK14_CCO_SD: DZE_Wep_MK14_SD {
-	displayName = "$STR_DZ_WPN_MK14_CCO_SD_NAME";
+class DZE_Wep_Mk14_CCO_SD: DZE_Wep_Mk14_SD {
+	displayName = "$STR_DZE_WEP_MK14_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_CCO_SD_DESC";
 	model = "\RH_mgswp\RH_mk14sdaim.p3d";
 	picture = "\RH_mgswp\inv\mk14sdaim.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
@@ -235,17 +241,18 @@ class DZE_Wep_MK14_CCO_SD: DZE_Wep_MK14_SD {
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_MK14_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_Mk14_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_MK14_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_Mk14_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK14_Holo_SD: DZE_Wep_MK14_SD {
-	displayName = "$STR_DZ_WPN_MK14_HOLO_SD_NAME";
+class DZE_Wep_Mk14_Holo_SD: DZE_Wep_Mk14_SD {
+	displayName = "$STR_DZE_WEP_MK14_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_HOLO_SD_DESC";
 	model = "\RH_mgswp\RH_mk14sdeotech.p3d";
 	picture = "\RH_mgswp\inv\mk14sdeotech.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
@@ -255,18 +262,18 @@ class DZE_Wep_MK14_Holo_SD: DZE_Wep_MK14_SD {
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_MK14_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_Mk14_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_MK14_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_Mk14_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK14_ACOG_SD: DZE_Wep_MK14_SD {
-	displayName = "$STR_DZ_WPN_MK14_ACOG_SD_NAME";
-	descriptionShort = "Suppressed assault rifle<br/>Caliber: 7.62x51mm NATO<br/>Scope power: 4X<br/>Vertical grip";
+class DZE_Wep_Mk14_ACOG_SD: DZE_Wep_Mk14_SD {
+	displayName = "$STR_DZE_WEP_MK14_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_ACOG_SD_DESC";
 	model = "\RH_mgswp\RH_mk14sdacog.p3d";
 	picture = "\RH_mgswp\inv\mk14sdacog.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
@@ -278,17 +285,18 @@ class DZE_Wep_MK14_ACOG_SD: DZE_Wep_MK14_SD {
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_MK14_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_Mk14_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_MK14_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_Mk14_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK14_Sniper_SD: DZE_Wep_MK14_SD {
-	displayName = "$STR_DZ_WPN_MK14_SNIPER_SD_NAME";
+class DZE_Wep_Mk14_DMR_SD: DZE_Wep_Mk14_SD {
+	displayName = "$STR_DZE_WEP_MK14_DMR_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK14_DMR_SD_DESC";
 	model = "\RH_mgswp\RH_m14ebrsp_sd.p3d";
 	picture = "\RH_mgswp\inv\m14ebrsp_sd.paa";
 	uipicture = "\ca\weapons\data\ico\i_sniper_ca.paa";

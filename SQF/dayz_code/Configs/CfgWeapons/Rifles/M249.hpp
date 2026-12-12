@@ -11,7 +11,8 @@
 
 class M249;
 class DZE_Wep_M249_SAW_CCO : M249 {
-	displayName = "$STR_DZ_WPN_M249_CCO_NAME";
+	displayName = "$STR_DZE_WEP_M249_SAW_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_M249_SAW_CCO_DESC";
 	model = "z\addons\dayz_communityweapons\m249\m249_cco.p3d";
 	picture = "\z\addons\dayz_communityweapons\m249\data\w_m249_cco_ca.paa";
 	type = 1;
@@ -27,7 +28,8 @@ class DZE_Wep_M249_SAW_CCO : M249 {
 };
 
 class DZE_Wep_M249_SAW : DZE_Wep_M249_SAW_CCO {
-	displayName = "$STR_DZ_WPN_M249_NAME";
+	displayName = "$STR_DZE_WEP_M249_SAW_NAME";
+	descriptionShort = "$STR_DZE_WEP_M249_SAW_DESC";
 	model = "ca\weapons\m249.p3d";
 	picture = "\z\addons\dayz_communityweapons\m249\data\w_m249_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -46,7 +48,8 @@ class DZE_Wep_M249_SAW : DZE_Wep_M249_SAW_CCO {
 };
 
 class DZE_Wep_M249_SAW_Holo : DZE_Wep_M249_SAW_CCO {
-	displayName = "$STR_DZ_WPN_M249_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_M249_SAW_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_M249_SAW_HOLO_DESC";
 	model = "z\addons\dayz_communityweapons\m249\m249_holo.p3d";
 	picture = "\z\addons\dayz_communityweapons\m249\data\w_m249_holo_ca.paa";
 
@@ -60,6 +63,8 @@ class DZE_Wep_M249_SAW_Holo : DZE_Wep_M249_SAW_CCO {
 
 class M249_EP1;
 class DZE_Wep_M249: M249_EP1 { //Iron sight with shorter stock (slightly different look from DZE_Wep_M249_SAW) can also fire MG36 mags
+	displayName = "$STR_DZE_WEP_M249_NAME";
+	descriptionShort = "$STR_DZE_WEP_M249_DESC";
 	type = 1;
 
 	M249_Magazines
@@ -67,6 +72,8 @@ class DZE_Wep_M249: M249_EP1 { //Iron sight with shorter stock (slightly differe
 
 class M249_m145_EP1;
 class DZE_Wep_M249_M145: M249_m145_EP1 {
+	displayName = "$STR_DZE_WEP_M249_M145_NAME";
+	descriptionShort = "$STR_DZE_WEP_M249_M145_DESC";
 	type = 1;
 
 	M249_Magazines
@@ -74,6 +81,8 @@ class DZE_Wep_M249_M145: M249_m145_EP1 {
 
 class M249_TWS_EP1;
 class DZE_Wep_M249_TWS: M249_TWS_EP1 {
+	displayName = "$STR_DZE_WEP_M249_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_M249_TWS_DESC";
 	type = 1;
 
 	M249_Magazines

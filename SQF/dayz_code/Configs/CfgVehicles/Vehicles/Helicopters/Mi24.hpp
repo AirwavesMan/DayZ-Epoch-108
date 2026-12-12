@@ -1,4 +1,13 @@
-class Mi24_D;
+class Mi24_Base;
+class Mi24_Base_CDF: Mi24_Base {
+	class Turrets;
+};
+class Mi24_D: Mi24_Base_CDF {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Mi24D_CDF: Mi24_D {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_MI24D_CDF";
@@ -10,8 +19,22 @@ class DZE_Veh_Mi24D_CDF: Mi24_D {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_YakB";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24D_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_57mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_128Rnd_57mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_YakB", "DZE_WepVeh_AT2Launcher"};
+			magazines[] = {"DZE_Mag_1470Rnd_127x108_YakB", "DZE_Mag_4Rnd_AT2_Mi24D"};
+		};
 	};
 };
 
@@ -42,7 +65,16 @@ class DZE_Veh_Mi24D_CDF_3: DZE_Veh_Mi24D_CDF_2 {
 	fuelCapacity = 2000; // base 1000
 };
 
-class Mi24_D_CZ_ACR;
+class Mi24_Base_CZ_ACR;
+class Mi24_D_Base_CZ_ACR: Mi24_Base_CZ_ACR {
+	class Turrets;
+};
+class Mi24_D_CZ_ACR: Mi24_D_Base_CZ_ACR {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Mi24V_Woodland: Mi24_D_CZ_ACR {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_MI24V_WOODLAND";
@@ -54,8 +86,22 @@ class DZE_Veh_Mi24V_Woodland: Mi24_D_CZ_ACR {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_YakB";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24V_Woodland_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_40Rnd_80mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_YakB", "DZE_WepVeh_AT9Launcher"};
+			magazines[] = {"DZE_Mag_1470Rnd_127x108_YakB", "DZE_Mag_8Rnd_AT9_Mi24V"};
+		};
 	};
 };
 
@@ -86,7 +132,16 @@ class DZE_Veh_Mi24V_Woodland_3: DZE_Veh_Mi24V_Woodland_2 {
 	fuelCapacity = 2000; // base 1000
 };
 
-class Mi24_D_TK_EP1;
+class Mi24_Base_TK_EP1;
+class Mi24_D_Base_TK_EP1: Mi24_Base_TK_EP1 {
+	class Turrets;
+};
+class Mi24_D_TK_EP1: Mi24_D_Base_TK_EP1 {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Mi24D_TK: Mi24_D_TK_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_MI24D_TK";
@@ -98,8 +153,22 @@ class DZE_Veh_Mi24D_TK: Mi24_D_TK_EP1 {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_YakB";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24D_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_57mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_128Rnd_57mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_YakB", "DZE_WepVeh_AT2Launcher"};
+			magazines[] = {"DZE_Mag_1470Rnd_127x108_YakB", "DZE_Mag_4Rnd_AT2_Mi24D"};
+		};
 	};
 };
 
@@ -130,7 +199,14 @@ class DZE_Veh_Mi24D_TK_3: DZE_Veh_Mi24D_TK_2 {
 	fuelCapacity = 2000; // base 1000
 };
 
-class Mi24_P;
+class Mi24_Base_RU: Mi24_Base {
+	class Turrets;
+};
+class Mi24_P: Mi24_Base_RU {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Mi24P: Mi24_P {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_MI24P";
@@ -144,6 +220,14 @@ class DZE_Veh_Mi24P: Mi24_P {
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24P_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_GSh302K", "DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare", "DZE_WepVeh_HeliBombLauncher"};
+	magazines[] = {"DZE_Mag_750Rnd_30mm_GSh301", "DZE_Mag_40Rnd_80mm", "DZE_Mag_120Rnd_CMFlareMagazine", "DZE_Mag_2Rnd_FAB_250"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AT9Launcher"};
+			magazines[] = {"DZE_Mag_4Rnd_AT9_Mi24P"};
+		};
 	};
 };
 
@@ -174,7 +258,12 @@ class DZE_Veh_Mi24P_3: DZE_Veh_Mi24P_2 {
 	fuelCapacity = 2000; // base 1000
 };
 
-class Mi24_V;
+class Mi24_V: Mi24_Base_RU {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Mi24V_RU: Mi24_V {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_MI24V_RU";
@@ -186,8 +275,22 @@ class DZE_Veh_Mi24V_RU: Mi24_V {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_YakB";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24V_RU_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_80Rnd_80mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_YakB", "DZE_WepVeh_AT6Launcher"};
+			magazines[] = {"DZE_Mag_1470Rnd_127x108_YakB", "DZE_Mag_4Rnd_AT6_Mi24V"};
+		};
 	};
 };
 

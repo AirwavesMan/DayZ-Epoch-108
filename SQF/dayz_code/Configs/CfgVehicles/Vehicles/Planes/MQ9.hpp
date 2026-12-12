@@ -1,4 +1,9 @@
-class MQ9PredatorB;
+class UAV;
+class MQ9PredatorB: UAV {
+	class Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_MQ9_USMC: MQ9PredatorB {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_MQ9_USMC";
@@ -13,9 +18,21 @@ class DZE_Veh_MQ9_USMC: MQ9PredatorB {
 	DZE_MACRO_VEHICLE_SIDE
 	class TransportMagazines {};
 	class TransportWeapons {};
+	weapons[] = {};
+	magazines[] = {};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"Laserdesignator_mounted", "DZE_WepVeh_HellfireLauncher"};
+			magazines[] = {"Laserbatteries", "DZE_Mag_8Rnd_Hellfire"};
+		};
+	};
 };
 
-class MQ9PredatorB_US_EP1;
+class MQ9PredatorB_US_EP1: MQ9PredatorB {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_MQ9_US: MQ9PredatorB_US_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_MQ9_US";
@@ -30,6 +47,14 @@ class DZE_Veh_MQ9_US: MQ9PredatorB_US_EP1 {
 	DZE_MACRO_VEHICLE_SIDE
 	class TransportMagazines {};
 	class TransportWeapons {};
+	weapons[] = {};
+	magazines[] = {};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"Laserdesignator_mounted", "DZE_WepVeh_HellfireLauncher"};
+			magazines[] = {"Laserbatteries", "DZE_Mag_8Rnd_Hellfire"};
+		};
+	};
 };
 
 class DZE_Veh_MQ9_USMC_1: DZE_Veh_MQ9_USMC {

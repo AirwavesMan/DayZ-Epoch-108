@@ -1,4 +1,11 @@
-class Ka137_MG_PMC;
+class Ka137_Base_PMC: Helicopter {
+	class Turrets;
+};
+class Ka137_MG_PMC: Ka137_Base_PMC {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Ka137_PK: Ka137_MG_PMC {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_KA137_PK";
@@ -12,6 +19,12 @@ class DZE_Veh_Ka137_PK: Ka137_MG_PMC {
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Ka137_PK_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT_High_AI_Dispersion"};
+			magazines[] = {"DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT"};
+		};
 	};
 };
 

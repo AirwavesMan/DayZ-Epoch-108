@@ -3,7 +3,8 @@
 };
 
 class DZE_Wep_UK59_Base : DZE_Wep_PKM {
-	descriptionShort = "$STR_DZ_WPN_UK59_DESC";
+	displayName = "$STR_DZE_WEP_UK59_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_UK59_BASE_DESC";
 
 	UK59_Magazines
 
@@ -15,7 +16,8 @@ class DZE_Wep_UK59_Base : DZE_Wep_PKM {
 };
 
 class DZE_Wep_UK59 : DZE_Wep_UK59_Base {
-	displayName = "$STR_DZ_WPN_UK59_NAME";
+	displayName = "$STR_DZE_WEP_UK59_NAME";
+	descriptionShort = "$STR_DZE_WEP_UK59_DESC";
 	model = "z\addons\dayz_communityweapons\uk59\uk59.p3d";
 	picture = "\z\addons\dayz_communityweapons\uk59\data\w_uk59_ca.paa";
 

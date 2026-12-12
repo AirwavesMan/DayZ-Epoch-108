@@ -7,9 +7,49 @@ class DZE_Veh_AH6J_M134: AH6J_EP1 {
 	DZE_MACRO_VEHICLE_SIDE
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
-	weapons[] = {"TwinM134","CMFlareLauncher"};
-	magazines[] = {"4000Rnd_762x51_M134","60Rnd_CMFlareMagazine","60Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_TwinM134","DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_4000Rnd_762x51_M134","DZE_Mag_60Rnd_CMFlareMagazine","DZE_Mag_60Rnd_CMFlareMagazine"};
 
+	class AnimationSources {
+		class HitGlass1 {
+			source = "Hit";
+			hitpoint = "HitGlass1";
+			raw = 1;
+		};
+		class HitGlass2 {
+			source = "Hit";
+			hitpoint = "HitGlass2";
+			raw = 1;
+		};
+		class HitGlass3 {
+			source = "Hit";
+			hitpoint = "HitGlass3";
+			raw = 1;
+		};
+		class HitGlass4 {
+			source = "Hit";
+			hitpoint = "HitGlass4";
+			raw = 1;
+		};
+		class HitGlass5 {
+			source = "Hit";
+			hitpoint = "HitGlass5";
+			raw = 1;
+		};
+		class HitGlass6 {
+			source = "Hit";
+			hitpoint = "HitGlass6";
+			raw = 1;
+		};
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_TwinM134";
+		};
+		class Gatling_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_TwinM134";
+		};
+	};
 	class Turrets {};
 	transportMaxWeapons = 10;
 	transportMaxMagazines = 40;
@@ -66,9 +106,51 @@ class DZE_Veh_AH6J_FFAR: AH6J_EP1 {
 	supplyRadius = 1.3;
 
 
+	class AnimationSources {
+		class HitGlass1 {
+			source = "Hit";
+			hitpoint = "HitGlass1";
+			raw = 1;
+		};
+		class HitGlass2 {
+			source = "Hit";
+			hitpoint = "HitGlass2";
+			raw = 1;
+		};
+		class HitGlass3 {
+			source = "Hit";
+			hitpoint = "HitGlass3";
+			raw = 1;
+		};
+		class HitGlass4 {
+			source = "Hit";
+			hitpoint = "HitGlass4";
+			raw = 1;
+		};
+		class HitGlass5 {
+			source = "Hit";
+			hitpoint = "HitGlass5";
+			raw = 1;
+		};
+		class HitGlass6 {
+			source = "Hit";
+			hitpoint = "HitGlass6";
+			raw = 1;
+		};
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_TwinM134";
+		};
+		class Gatling_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_TwinM134";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AH6J_FFAR_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_FFARLauncher_14", "DZE_WepVeh_TwinM134", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_14Rnd_FFAR", "DZE_Mag_4000Rnd_762x51_M134", "DZE_Mag_60Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_AH6J_FFAR_1: DZE_Veh_AH6J_FFAR {
@@ -107,8 +189,8 @@ class DZE_Veh_AH6X: AH6X_EP1 {
 	DZE_MACRO_VEHICLE_SIDE
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
-	weapons[] = {"CMFlareLauncher"};
-	magazines[] = {"60Rnd_CMFlareMagazine","60Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_60Rnd_CMFlareMagazine","DZE_Mag_60Rnd_CMFlareMagazine"};
 	transportMaxWeapons = 10;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 4;

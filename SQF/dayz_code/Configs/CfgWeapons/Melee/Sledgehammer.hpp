@@ -1,7 +1,7 @@
 class DZE_Melee_Sledge: DZE_Melee_Weapon_Base {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_SledgeHammer";
-	descriptionShort = "$STR_EQUIP_SLEDGE_DESC";
+	displayName = "$STR_DZE_WEP_MELEE_SLEDGE_NAME";
+	descriptionShort = "$STR_DZE_WEP_MELEE_SLEDGE_DESC";
 	model = "\z\addons\dayz_epoch\models\sledge_weaponized";
 	picture = "\z\addons\dayz_epoch\pictures\equip_sledge_CA.paa"; // todo icon
 	droppeditem = "DZE_Tool_Sledge";

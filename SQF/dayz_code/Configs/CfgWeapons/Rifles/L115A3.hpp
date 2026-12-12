@@ -4,7 +4,8 @@
 
 class DZE_Wep_L115A3_Base : Rifle {
 	scope = 2;
-	descriptionShort = "$STR_DZ_WPN_L115A3_DESC";
+	displayName = "$STR_DZE_WEP_L115A3_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_L115A3_BASE_DESC";
 	modelOptics = "\ca\Weapons_baf\LRR_optic";
 	weaponInfoType = "RscWeaponZeroing";
 
@@ -48,13 +49,15 @@ class DZE_Wep_L115A3_Base : Rifle {
 };
 
 class DZE_Wep_L115A3 : DZE_Wep_L115A3_Base {
-	displayname = "$STR_DZ_WPN_L115A3_NAME";
+	displayName = "$STR_DZE_WEP_L115A3_NAME";
+	descriptionShort = "$STR_DZE_WEP_L115A3_DESC";
 	model = "\ca\weapons_BAF\LRR_scoped_BAF";
 	picture = "\dayz_epoch_c\icons\weapons\L115Tan.paa";
 };
 
 class DZE_Wep_L115A3_2 : DZE_Wep_L115A3 {
-    displayname = "$STR_BAF_CFGWEAPONS_BAF_LRR_SCOPED_W0";
+	displayName = "$STR_DZE_WEP_L115A3_2_NAME";
+	descriptionShort = "$STR_DZE_WEP_L115A3_2_DESC";
     model = "\ca\weapons_BAF\LRR_scoped_w_BAF";
 	picture = "\dayz_epoch_c\icons\weapons\L115Green.paa";
 };

@@ -1,7 +1,7 @@
-class DZE_Item_Att_SCOPED : CA_Magazine {
+class DZE_Item_Att_Scope : CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ATTACHMENT_NAME_SCOPE";
-	descriptionShort = "$STR_ATTACHMENT_DESC_SCOPE";
+	displayName = "$STR_DZE_ATT_SCOPE_NAME";
+	descriptionShort = "$STR_DZE_ATT_SCOPE_DESC";
 	model = "z\addons\dayz_communityweapons\models\attachments\SCOPE";
 	picture = "\z\addons\dayz_communityweapons\models\attachments\SCOPE.paa";
 	count = 1;

@@ -1,8 +1,31 @@
-class RHIB;
+class Ship;
+class Boat: Ship {
+	class Turrets;
+};
+class RHIB: Boat {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_RHIB_M2: RHIB {
 	displayName = "$STR_VEH_NAME_RHIB_M2";
 	vehicleClass = "DZE Vehicles Boats";
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_RHIB_M2_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1},{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
 	};
@@ -14,13 +37,39 @@ class DZE_Veh_RHIB_M2: RHIB {
 	enableManualFire = 0;
 	supplyRadius = 3;
 
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M2BC"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2"};
+		};
+	};
 };
 
-class RHIB2Turret;
+class RHIB2Turret: RHIB {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+		class BackTurret;
+	};
+};
 class DZE_Veh_RHIB_MK19: RHIB2Turret {
 	displayName = "$STR_VEH_NAME_RHIB_MK19";
 	vehicleClass = "DZE Vehicles Boats";
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_RHIB_MK19_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1},{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
 	};
@@ -32,6 +81,16 @@ class DZE_Veh_RHIB_MK19: RHIB2Turret {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_NORMAL
 
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M2BC"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2"};
+		};
+		class BackTurret: BackTurret {
+			weapons[] = {"DZE_WepVeh_Mk19BC"};
+			magazines[] = {"DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19"};
+		};
+	};
 };
 
 class DZE_Veh_RHIB_M2_1: DZE_Veh_RHIB_M2 {

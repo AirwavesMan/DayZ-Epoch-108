@@ -122,10 +122,10 @@ if (_enoughMoney) then {
 			_magazines = getArray (configFile >> "CfgWeapons" >> _weaponType >> "magazines");
 			_ammo = _magazines select 0;
 
-			if (_weaponType == "CMFlareLauncher") then {
-				_vehicle removeWeaponTurret ["CMFlareLauncher",_turret];
+			if (_weaponType in ['CMFlareLauncher', 'DZE_WepVeh_Launcher_Flare']) then {
+				_vehicle removeWeaponTurret [_weaponType,_turret];
 				for "_i" from 1 to _magazineCount do {_vehicle addMagazineTurret [_ammo,_turret];};
-				_vehicle addWeaponTurret ["CMFlareLauncher",_turret];
+				_vehicle addWeaponTurret [_weaponType,_turret];
 			} else {
 				{_vehicle removeMagazinesTurret [_x,_turret];} forEach _magazines;
 

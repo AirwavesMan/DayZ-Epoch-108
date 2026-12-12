@@ -3,7 +3,8 @@
 };
 
 class DZE_Wep_SVU_PSO1: DZE_Wep_SVD_PSO1 {
-	displayName = "$STR_DZ_WPN_SVU_NAME";
+	displayName = "$STR_DZE_WEP_SVU_PSO1_NAME";
+	descriptionShort = "$STR_DZE_WEP_SVU_PSO1_DESC";
 	model = "\RH_aks\RH_svu.p3d";
 	picture = "\RH_aks\inv\svu.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\CA\weapons\Data\Anim\Bizon.rtm"};

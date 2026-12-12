@@ -8,6 +8,8 @@
 
 class M4SPR;
 class DZE_Wep_M4SPR: M4SPR { // Works with NVG
+	displayName = "$STR_DZE_WEP_M4SPR_NAME";
+	descriptionShort = "$STR_DZE_WEP_M4SPR_DESC";
 	//Moved 30Rnd Stanag to first in array
 	M4SPR_Magazines
 
@@ -16,6 +18,8 @@ class DZE_Wep_M4SPR: M4SPR { // Works with NVG
 };
 
 class DZE_Wep_M4SPR_NoNVG: DZE_Wep_M4SPR { // Does not work with NVG
+	displayName = "$STR_DZE_WEP_M4SPR_NONVG_NAME";
+	descriptionShort = "$STR_DZE_WEP_M4SPR_NONVG_DESC";
 	visionMode[] = {"Normal"};
 };
 

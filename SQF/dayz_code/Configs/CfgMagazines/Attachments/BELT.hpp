@@ -1,7 +1,7 @@
-class DZE_Item_Att_BELT : CA_Magazine {
+class DZE_Item_Att_Belt : CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ATTACHMENT_NAME_BELT";
-	descriptionShort = "$STR_ATTACHMENT_DESC_BELT";
+	displayName = "$STR_DZE_ATT_BELT_NAME";
+	descriptionShort = "$STR_DZE_ATT_BELT_DESC";
 	model = "\z\addons\dayz_communityweapons\models\attachments\BELT";
 	picture = "\z\addons\dayz_communityweapons\models\attachments\BELT.paa";
 	count = 1;

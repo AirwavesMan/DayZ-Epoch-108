@@ -1,7 +1,7 @@
-class DZE_Item_Att_MFL_Pist : CA_Magazine {
+class DZE_Item_Att_MFL_Pistol : CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DZ_ATT_MFL_PST_NAME";
-	descriptionShort = "$STR_DZ_ATT_MFL_PST_DESC";
+	displayName = "$STR_DZE_ATT_MFL_PISTOL_NAME";
+	descriptionShort = "$STR_DZE_ATT_MFL_PISTOL_DESC";
 	model = "\z\addons\dayz_communityweapons\attachments\flashlight_pistol\flashlight_pistol.p3d";
 	picture = "\z\addons\dayz_communityweapons\attachments\flashlight_pistol\data\m_flashlight_pistol_ca.paa";
 	count = 1;

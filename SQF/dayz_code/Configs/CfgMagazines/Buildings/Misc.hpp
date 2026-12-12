@@ -364,8 +364,18 @@ class DZE_Item_Kit_M240_Nest: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_M240Nest";
+			create = "DZE_Static_M240Nest";
 			require[] = {"DZE_Tool_Etool","DZE_Tool_Toolbox"};
+		};
+	};
+};
+
+class DZE_Item_Kit_PK_Nest: DZE_Item_Kit_M240_Nest {
+	displayName = "$STR_EPOCH_PKNEST";
+	descriptionShort = "$STR_EPOCH_PKNEST";
+	class ItemActions: ItemActions {
+		class Build: Build {
+			create = "DZE_Static_PKNest";
 		};
 	};
 };

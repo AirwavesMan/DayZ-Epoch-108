@@ -4,8 +4,8 @@
 
 class DZE_Wep_M31: MP5A5 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_M31_NAME";
-	descriptionShort = "$STR_DZ_WPN_M31_DESC";
+	displayName = "$STR_DZE_WEP_M31_NAME";
+	descriptionShort = "$STR_DZE_WEP_M31_DESC";
 	model = "z\addons\dayz_epoch_w\suomi\suomikp31.p3d";
 	picture	= "\z\addons\dayz_epoch_w\suomi\data\W_suomi_CA.paa";
 	M31_Magazines

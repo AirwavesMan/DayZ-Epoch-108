@@ -16,6 +16,8 @@ class DZE_Veh_C130J: C130J_US_EP1 {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class DZE_Veh_C130J_1: DZE_Veh_C130J {

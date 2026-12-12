@@ -4,7 +4,8 @@
 
 class DZE_Wep_Winchester1866_Base : Rifle {
 	scope = 2;
-	descriptionShort = "$STR_DZ_WPN_W1866_DESC";
+	displayName = "$STR_DZE_WEP_WINCHESTER1866_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_WINCHESTER1866_BASE_DESC";
 
 	Winchester1866_Magazines
 
@@ -29,7 +30,8 @@ class DZE_Wep_Winchester1866_Base : Rifle {
 };
 
 class DZE_Wep_Winchester1866 : DZE_Wep_Winchester1866_Base {
-	displayname = "$STR_DZ_WPN_W1866_NAME";
+	displayName = "$STR_DZE_WEP_WINCHESTER1866_NAME";
+	descriptionShort = "$STR_DZE_WEP_WINCHESTER1866_DESC";
 	model = "\dayz_weapons\models\Winchester1866.p3d";
 	picture = "\dayz_weapons\textures\equip_winchester1866_CA.paa";
 };

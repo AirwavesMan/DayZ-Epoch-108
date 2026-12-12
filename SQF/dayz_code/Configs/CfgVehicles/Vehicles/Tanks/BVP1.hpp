@@ -1,4 +1,12 @@
-class BVP1_TK_ACR;
+class BVP1_BASE: BMP2_Base {
+	class Turrets;
+};
+class BVP1_TK_ACR: BVP1_BASE {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_BVP1_TK: BVP1_TK_ACR {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BVP1_TK";
@@ -14,8 +22,20 @@ class DZE_Veh_BVP1_TK: BVP1_TK_ACR {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A28";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BVP1_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A28", "DZE_WepVeh_AT3Launcher", "DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_40Rnd_PG15V", "DZE_Mag_4Rnd_AT3", "DZE_Mag_1500Rnd_762x54_PKT"};
+		};
 	};
 };
 
@@ -56,7 +76,12 @@ class DZE_Veh_BVP1_TK_4: DZE_Veh_BVP1_TK_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class BVP1_TK_GUE_ACR;
+class BVP1_TK_GUE_ACR: BVP1_BASE {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_BVP1_TK_GUE: BVP1_TK_GUE_ACR {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BVP1_TK_GUE";
@@ -72,8 +97,20 @@ class DZE_Veh_BVP1_TK_GUE: BVP1_TK_GUE_ACR {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A28";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BVP1_TK_GUE_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A28", "DZE_WepVeh_AT3Launcher", "DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_40Rnd_PG15V", "DZE_Mag_4Rnd_AT3", "DZE_Mag_1500Rnd_762x54_PKT"};
+		};
 	};
 };
 

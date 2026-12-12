@@ -35,8 +35,8 @@ class DZE_Veh_HMMWV_Avenger_Woodland: DZE_HMMWV_Base {
 			gunnerCompartments = "Compartment2";
 			stabilizedInAxes = "StabilizedInAxesBoth";
 			turretInfoType = "RscWeaponRangeZeroing";
-			weapons[] = {"StingerLaucher", "M3P"};
-			magazines[] = {"8Rnd_Stinger", "250Rnd_127x99_M3P", "250Rnd_127x99_M3P"};
+			weapons[] = {"DZE_WepVeh_StingerLauncher", "DZE_WepVeh_M3P"};
+			magazines[] = {"DZE_Mag_8Rnd_Stinger", "DZE_Mag_250Rnd_127x99_M3P", "DZE_Mag_250Rnd_127x99_M3P"};
 			minElev = -10;
 			maxElev = 70;
 			initElev = 0;
@@ -195,8 +195,8 @@ class DZE_Veh_HMMWV_Avenger_Desert: DZE_HMMWV_Base {
 			gunnerCompartments = "Compartment2";
 			stabilizedInAxes = "StabilizedInAxesBoth";
 			turretInfoType = "RscWeaponRangeZeroing";
-			weapons[] = {"StingerLaucher", "M3P"};
-			magazines[] = {"8Rnd_Stinger", "250Rnd_127x99_M3P", "250Rnd_127x99_M3P"};
+			weapons[] = {"DZE_WepVeh_StingerLauncher", "DZE_WepVeh_M3P"};
+			magazines[] = {"DZE_Mag_8Rnd_Stinger", "DZE_Mag_250Rnd_127x99_M3P", "DZE_Mag_250Rnd_127x99_M3P"};
 			minElev = -10;
 			maxElev = 70;
 			initElev = 0;

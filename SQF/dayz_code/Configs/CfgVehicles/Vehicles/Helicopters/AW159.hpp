@@ -1,12 +1,14 @@
 class AW159_Lynx_BAF: Helicopter {
-	class Turrets;
-	class MainTurret;
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
 };
 class DZE_Veh_AW159_M240: AW159_Lynx_BAF {
 	displayName = "$STR_VEH_NAME_AW159";
 	vehicleClass = "DZE Vehicles Helicopters";
-	weapons[] = {"CMFlareLauncher"};
-	magazines[] = {"120Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 	enablemanualfire = 0;
 
 	DZE_MACRO_VEHICLE_SIDE
@@ -21,6 +23,13 @@ class DZE_Veh_AW159_M240: AW159_Lynx_BAF {
 	armor = 30;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadMGAnim {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			body = "obsTurret";
@@ -37,7 +46,6 @@ class DZE_Veh_AW159_M240: AW159_Lynx_BAF {
 			gunnerGetInAction = "GetInLow";
 			gunnerGetOutAction = "GetOutLow";
 			gunnerOpticsModel = "\ca\air_e\gunnerOptics_ah64";
-			gunnerCompartments = "compartment3";
 			minElev = -40;
 			maxElev = 20;
 			initElev = 0;
@@ -46,7 +54,7 @@ class DZE_Veh_AW159_M240: AW159_Lynx_BAF {
 			initTurn = 0;
 			discreteDistance[] = {300,400,500,600,700,800};
 			discreteDistanceInitIndex = 1;
-			weapons[] = {"M240BC_veh"};
+			weapons[] = {"DZE_WepVeh_M240BC"};
 			soundServo[] = {"\ca\sounds\vehicles\servos\turret-1",0.01,1.0,30};
 			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 			inGunnerMayFire = 1;
@@ -102,7 +110,6 @@ class DZE_Veh_AW159_M240: AW159_Lynx_BAF {
 
 		};
 	};
-	cargoCompartments[] = {"Compartment1","Compartment2","Compartment3"};
 
 
 	class Upgrades {
@@ -152,8 +159,22 @@ class DZE_Veh_AW159_CRV7: AW159_Lynx_BAF {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadMGAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M621_BAF";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AW159_CRV7_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_M621_BAF", "DZE_WepVeh_CRV7_PG", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_400Rnd_20mm_M621", "DZE_Mag_12Rnd_CRV7", "DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"Laserdesignator_mounted"};
+			magazines[] = {"Laserbatteries"};
+		};
 	};
 };
 

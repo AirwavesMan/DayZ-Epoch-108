@@ -3,13 +3,13 @@
 };
 
 #define M21_SD_Magazines magazines[] = {\
-	"DZE_Mag_20Rnd_762x51_DMRSD"\
+	"DZE_Mag_20Rnd_762x51_DMR_SD"\
 };
 
 class DZE_Wep_M21: M14_EP1 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_M21_NAME";
-	descriptionShort = "$STR_DZ_WPN_M21_DESC";
+	displayName = "$STR_DZE_WEP_M21_NAME";
+	descriptionShort = "$STR_DZE_WEP_M21_DESC";
 	M21_Magazines
 
 	model = "\RH_m14\RH_m21.p3d";
@@ -47,7 +47,8 @@ class DZE_Wep_M21: M14_EP1 {
 };
 
 class DZE_Wep_M21A5: DZE_Wep_M21 {
-	displayName = "$STR_DZ_WPN_M21A5_NAME";
+	displayName = "$STR_DZE_WEP_M21A5_NAME";
+	descriptionShort = "$STR_DZE_WEP_M21A5_DESC";
 	model = "\RH_mgswp\RH_mk21a5.p3d";
 	picture = "\RH_mgswp\inv\mk21a5.paa";
 	modelOptics = "\ca\weapons\2Dscope_MilDot_10";
@@ -66,8 +67,8 @@ class DZE_Wep_M21A5: DZE_Wep_M21 {
 };
 
 class DZE_Wep_M21A5_SD: DZE_Wep_M21A5 {
-	displayName = "$STR_DZ_WPN_M21A5_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_M21SD_DESC";
+	displayName = "$STR_DZE_WEP_M21A5_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_M21A5_SD_DESC";
 	model = "\RH_mgswp\RH_mk21a5sd.p3d";
 	picture = "\RH_mgswp\inv\mk21a5sd.paa";
 	M21_SD_Magazines

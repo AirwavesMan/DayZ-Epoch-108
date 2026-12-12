@@ -7,15 +7,16 @@
 };
 
 #define Famas_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_556x45_StanagSD",\
-	"DZE_Mag_30Rnd_556x45_G36SD",\
-	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
-	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+	"DZE_Mag_30Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_20Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_30Rnd_556x45_G36_SD",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped_SD",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag_SD"\
 };
 
 class DZE_Wep_Famas: M4A1 {
-	displayName = "$STR_DZ_WPN_FAMAS_NAME";
-	descriptionShort = "$STR_DZ_WPN_CZ_805A_DESC";
+	displayName = "$STR_DZE_WEP_FAMAS_NAME";
+	descriptionShort = "$STR_DZE_WEP_FAMAS_DESC";
 	model = "\C1987_Famas\Famas_f1.p3d";
 	picture = "\C1987_Famas\equip\famas_f1.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\CA\weapons\Data\Anim\Bizon.rtm"};
@@ -51,17 +52,18 @@ class DZE_Wep_Famas: M4A1 {
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_Famas_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_Famas_Holo";
-		DZE_Item_Att_Sup556 = "DZE_Wep_Famas_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Famas_SD";
 	};
 };
 
 class DZE_Wep_Famas_CCO: DZE_Wep_Famas {
-	displayName = "$STR_DZ_WPN_FAMAS_COO_NAME";
+	displayName = "$STR_DZE_WEP_FAMAS_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_FAMAS_CCO_DESC";
 	model = "\C1987_Famas\Famas_f1_aim.p3d";
 	picture = "\C1987_Famas\equip\famas_f1_aim.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_Famas_CCO_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Famas_CCO_SD";
 	};
 
 	class ItemActions {
@@ -73,12 +75,13 @@ class DZE_Wep_Famas_CCO: DZE_Wep_Famas {
 };
 
 class DZE_Wep_Famas_Holo: DZE_Wep_Famas {
-	displayName = "$STR_DZ_WPN_FAMAS_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_FAMAS_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_FAMAS_HOLO_DESC";
 	model = "\C1987_Famas\Famas_f1_eot.p3d";
 	picture = "\C1987_Famas\equip\famas_f1_eot.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_Famas_Holo_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_Famas_Holo_SD";
 	};
 
 	class ItemActions {
@@ -90,8 +93,8 @@ class DZE_Wep_Famas_Holo: DZE_Wep_Famas {
 };
 
 class DZE_Wep_Famas_SD: M4A1_AIM_SD_camo {
-	displayName = "$STR_DZ_WPN_FAMAS_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_CZ_805A_SD_DESC";
+	displayName = "$STR_DZE_WEP_FAMAS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_FAMAS_SD_DESC";
 	model = "\C1987_Famas\Famas_f1_sd.p3d";
 	picture = "\C1987_Famas\equip\famas_f1_sd.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\CA\weapons\Data\Anim\Bizon.rtm"};
@@ -134,13 +137,14 @@ class DZE_Wep_Famas_SD: M4A1_AIM_SD_camo {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Famas'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Famas'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Famas_CCO_SD: DZE_Wep_Famas_SD {
-	displayName = "$STR_DZ_WPN_FAMAS_COO_SD_NAME";
+	displayName = "$STR_DZE_WEP_FAMAS_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_FAMAS_CCO_SD_DESC";
 	model = "\C1987_Famas\Famas_f1_aim_sd.p3d";
 	picture = "\C1987_Famas\equip\famas_f1_aim_sd.paa";
 
@@ -153,13 +157,14 @@ class DZE_Wep_Famas_CCO_SD: DZE_Wep_Famas_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Famas_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Famas_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Famas_Holo_SD: DZE_Wep_Famas_SD {
-	displayName = "$STR_DZ_WPN_FAMAS_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_FAMAS_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_FAMAS_HOLO_SD_DESC";
 	model = "\C1987_Famas\Famas_f1_eot_sd.p3d";
 	picture = "\C1987_Famas\equip\famas_f1_eot_sd.paa";
 
@@ -172,7 +177,7 @@ class DZE_Wep_Famas_Holo_SD: DZE_Wep_Famas_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_Famas_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_Famas_Holo'] call player_removeAttachment";
 		};
 	};
 };

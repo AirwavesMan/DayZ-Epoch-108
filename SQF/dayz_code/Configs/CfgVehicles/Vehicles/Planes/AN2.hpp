@@ -13,8 +13,6 @@ class DZE_Veh_AN2_Green: An2_Base_EP1 {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 	hiddenSelections[] = {};
-	weapons[] = {};
-	magazines[] = {};
 	gunnerHasFlares = false;
 	transportMaxWeapons = 10;
 	transportMaxMagazines = 80;
@@ -29,8 +27,8 @@ class DZE_Veh_AN2_Vickers: DZE_Veh_AN2_Green {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AN2_Vickers_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
-	weapons[] = {"TwinVickers"};
-	magazines[] = {"500Rnd_TwinVickers","500Rnd_TwinVickers"};
+	weapons[] = {"DZE_WepVeh_TwinVickers"};
+	magazines[] = {"DZE_Mag_500Rnd_TwinVickers","DZE_Mag_500Rnd_TwinVickers"};
 
 };
 
@@ -56,8 +54,8 @@ class DZE_Veh_AN2_M134: DZE_Veh_AN2_WhiteRed {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AN2_M134_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
-	weapons[] = {"TwinM134"};
-	magazines[] = {"2000Rnd_762x51_M134"};
+	weapons[] = {"DZE_WepVeh_TwinM134"};
+	magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
 
 };
 
@@ -75,8 +73,6 @@ class DZE_Veh_AN2_WhiteGreen: An2_2_TK_CIV_EP1 {
 	DZE_MACRO_VEHICLE_SIDE
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
-	weapons[] = {};
-	magazines[] = {};
 	gunnerHasFlares = false;
 	transportMaxWeapons = 10;
 	transportMaxMagazines = 80;

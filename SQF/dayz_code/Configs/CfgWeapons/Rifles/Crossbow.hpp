@@ -26,6 +26,8 @@
 };
 
 class DZE_Wep_Crossbow_Base : Rifle {
+	displayName = "$STR_DZE_WEP_CROSSBOW_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_BASE_DESC";
 	Crossbow_Magazines
 
 	dexterity = 1.6;
@@ -50,8 +52,8 @@ class DZE_Wep_Crossbow_Base : Rifle {
 
 class DZE_Wep_Crossbow : DZE_Wep_Crossbow_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_CROSSBOW_NAME";
-	descriptionShort = "$STR_WPN_DESC_4";
+	displayName = "$STR_DZE_WEP_CROSSBOW_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_DESC";
 	model = "z\addons\community_crossbow\models\crossbow.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_icon.paa";
 
@@ -59,12 +61,13 @@ class DZE_Wep_Crossbow : DZE_Wep_Crossbow_Base {
 		DZE_Item_Att_CCO = "DZE_Wep_Crossbow_CCO";
 		DZE_Item_Att_FL = "DZE_Wep_Crossbow_FL";
 		DZE_Item_Att_MFL = "DZE_Wep_Crossbow_MFL";
-		DZE_Item_Att_SCOPED = "DZE_Wep_Crossbow_Scope";
+		DZE_Item_Att_Scope = "DZE_Wep_Crossbow_Scope";
 	};
 };
 
 class DZE_Wep_Crossbow_FL : DZE_Wep_Crossbow {
-	displayName = "$STR_DZ_WPN_CROSSBOW_FL_NAME";
+	displayName = "$STR_DZE_WEP_CROSSBOW_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_FL_DESC";
 	model = "z\addons\community_crossbow\models\crossbow_fl.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_fl.paa";
 
@@ -72,7 +75,7 @@ class DZE_Wep_Crossbow_FL : DZE_Wep_Crossbow {
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_Crossbow_CCO_FL";
-		DZE_Item_Att_SCOPED = "DZE_Wep_Crossbow_Scope_FL";
+		DZE_Item_Att_Scope = "DZE_Wep_Crossbow_Scope_FL";
 	};
 
 	class ItemActions {
@@ -84,7 +87,8 @@ class DZE_Wep_Crossbow_FL : DZE_Wep_Crossbow {
 };
 
 class DZE_Wep_Crossbow_MFL : DZE_Wep_Crossbow {
-	displayName = "$STR_DZ_WPN_CROSSBOW_MFL_NAME";
+	displayName = "$STR_DZE_WEP_CROSSBOW_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_MFL_DESC";
 	model = "z\addons\community_crossbow\models\crossbow_fl.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_fl.paa";
 
@@ -92,7 +96,7 @@ class DZE_Wep_Crossbow_MFL : DZE_Wep_Crossbow {
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_Crossbow_CCO_MFL";
-		DZE_Item_Att_SCOPED = "DZE_Wep_Crossbow_Scope_MFL";
+		DZE_Item_Att_Scope = "DZE_Wep_Crossbow_Scope_MFL";
 	};
 
 	class ItemActions {
@@ -106,7 +110,8 @@ class DZE_Wep_Crossbow_MFL : DZE_Wep_Crossbow {
 /*CCO*/
 
 class DZE_Wep_Crossbow_CCO : DZE_Wep_Crossbow {
-	displayName = "$STR_DZ_WPN_CROSSBOW_CCO_NAME";
+	displayName = "$STR_DZE_WEP_CROSSBOW_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_CCO_DESC";
 	model = "z\addons\community_crossbow\models\crossbow_cco.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_cco.paa";
 
@@ -124,7 +129,8 @@ class DZE_Wep_Crossbow_CCO : DZE_Wep_Crossbow {
 };
 
 class DZE_Wep_Crossbow_CCO_FL : DZE_Wep_Crossbow_CCO {
-	displayName = "$STR_DZ_WPN_CROSSBOW_CCO_FL_NAME";
+	displayName = "$STR_DZE_WEP_CROSSBOW_CCO_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_CCO_FL_DESC";
 	model = "z\addons\community_crossbow\models\crossbow_cco_fl.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_scoped.paa";
 
@@ -146,7 +152,8 @@ class DZE_Wep_Crossbow_CCO_FL : DZE_Wep_Crossbow_CCO {
 };
 
 class DZE_Wep_Crossbow_CCO_MFL : DZE_Wep_Crossbow_CCO {
-	displayName = "$STR_DZ_WPN_CROSSBOW_CCO_MFL_NAME";
+	displayName = "$STR_DZE_WEP_CROSSBOW_CCO_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_CCO_MFL_DESC";
 	model = "z\addons\community_crossbow\models\crossbow_cco_fl.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_scoped.paa";
 
@@ -170,7 +177,8 @@ class DZE_Wep_Crossbow_CCO_MFL : DZE_Wep_Crossbow_CCO {
 /*Scope*/
 
 class DZE_Wep_Crossbow_Scope : DZE_Wep_Crossbow {
-	displayName = "$STR_DZ_WPN_CROSSBOW_SCOPE_NAME";
+	displayName = "$STR_DZE_WEP_CROSSBOW_SCOPE_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_SCOPE_DESC";
 	model = "z\addons\community_crossbow\models\crossbow_scoped.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_cco.paa";
 
@@ -189,13 +197,14 @@ class DZE_Wep_Crossbow_Scope : DZE_Wep_Crossbow {
 	class ItemActions {
 		class RemoveScope {
 			text = "$STR_DZ_ATT_PU_RMVE";
-			script = "; ['DZE_Item_Att_SCOPED',_id,'DZE_Wep_Crossbow'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Scope',_id,'DZE_Wep_Crossbow'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_Crossbow_Scope_FL : DZE_Wep_Crossbow_Scope {
-	displayName = "$STR_DZ_WPN_CROSSBOW_SCOPE_FL_NAME";
+	displayName = "$STR_DZE_WEP_CROSSBOW_SCOPE_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_SCOPE_FL_DESC";
 	model = "z\addons\community_crossbow\models\crossbow_scoped_fl.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_scoped_fl.paa";
 
@@ -206,7 +215,7 @@ class DZE_Wep_Crossbow_Scope_FL : DZE_Wep_Crossbow_Scope {
 	class ItemActions {
 		class RemoveScope {
 			text = "$STR_DZ_ATT_PU_RMVE";
-			script = "; ['DZE_Item_Att_SCOPED',_id,'DZE_Wep_Crossbow_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Scope',_id,'DZE_Wep_Crossbow_FL'] call player_removeAttachment";
 		};
 
 		class RemoveFlashlight {
@@ -217,7 +226,8 @@ class DZE_Wep_Crossbow_Scope_FL : DZE_Wep_Crossbow_Scope {
 };
 
 class DZE_Wep_Crossbow_Scope_MFL : DZE_Wep_Crossbow_Scope {
-	displayName = "$STR_DZ_WPN_CROSSBOW_SCOPE_MFL_NAME";
+	displayName = "$STR_DZE_WEP_CROSSBOW_SCOPE_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_CROSSBOW_SCOPE_MFL_DESC";
 	model = "z\addons\community_crossbow\models\crossbow_scoped_fl.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_scoped_fl.paa";
 
@@ -228,7 +238,7 @@ class DZE_Wep_Crossbow_Scope_MFL : DZE_Wep_Crossbow_Scope {
 	class ItemActions {
 		class RemoveScope {
 			text = "$STR_DZ_ATT_PU_RMVE";
-			script = "; ['DZE_Item_Att_SCOPED',_id,'DZE_Wep_Crossbow_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Scope',_id,'DZE_Wep_Crossbow_MFL'] call player_removeAttachment";
 		};
 
 		class RemoveFlashlight {

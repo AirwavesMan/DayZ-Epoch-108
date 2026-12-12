@@ -5,7 +5,8 @@
 /* Iron sight */
 
 class DZE_Wep_M14 : M14_EP1 {
-	displayName = "$STR_DZ_WPN_M14_NAME";
+	displayName = "$STR_DZE_WEP_M14_NAME";
+	descriptionShort = "$STR_DZE_WEP_M14_DESC";
 	model = "z\addons\dayz_communityweapons\m14\m14.p3d";
 	picture = "\z\addons\dayz_communityweapons\m14\data\w_m14_ca.paa";
 
@@ -24,7 +25,8 @@ class DZE_Wep_M14 : M14_EP1 {
 };
 
 class DZE_Wep_M14_Gh : DZE_Wep_M14 {
-	displayName = "$STR_DZ_WPN_M14_GH_NAME";
+	displayName = "$STR_DZE_WEP_M14_GH_NAME";
+	descriptionShort = "$STR_DZE_WEP_M14_GH_DESC";
 	model = "z\addons\dayz_communityweapons\m14\m14_ghillie.p3d";
 	picture = "\z\addons\dayz_communityweapons\m14\data\w_m14_ghillie_ca.paa";
 
@@ -44,7 +46,8 @@ class DZE_Wep_M14_Gh : DZE_Wep_M14 {
 /* CCO */
 
 class DZE_Wep_M14_CCO : DZE_Wep_M14 {
-	displayName = "$STR_DZ_WPN_M14_CCO_NAME";
+	displayName = "$STR_DZE_WEP_M14_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_M14_CCO_DESC";
 	model = "ca\weapons_e\m14\m14.p3d";
 	picture = "\z\addons\dayz_communityweapons\m14\data\w_m14_cco_ca.paa";
 
@@ -61,7 +64,8 @@ class DZE_Wep_M14_CCO : DZE_Wep_M14 {
 };
 
 class DZE_Wep_M14_CCO_Gh : DZE_Wep_M14_CCO {
-	displayName = "$STR_DZ_WPN_M14_CCO_GH_NAME";
+	displayName = "$STR_DZE_WEP_M14_CCO_GH_NAME";
+	descriptionShort = "$STR_DZE_WEP_M14_CCO_GH_DESC";
 	model = "z\addons\dayz_communityweapons\m14\m14_ghillie_cco.p3d";
 	picture = "\z\addons\dayz_communityweapons\m14\data\w_m14_ghillie_cco_ca.paa";
 
@@ -82,7 +86,8 @@ class DZE_Wep_M14_CCO_Gh : DZE_Wep_M14_CCO {
 /* Holo */
 
 class DZE_Wep_M14_Holo : DZE_Wep_M14 {
-	displayName = "$STR_DZ_WPN_M14_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_M14_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_M14_HOLO_DESC";
 	model = "z\addons\dayz_communityweapons\m14\m14_holo.p3d";
 	picture = "\z\addons\dayz_communityweapons\m14\data\w_m14_holo_ca.paa";
 
@@ -99,7 +104,8 @@ class DZE_Wep_M14_Holo : DZE_Wep_M14 {
 };
 
 class DZE_Wep_M14_Holo_Gh : DZE_Wep_M14_Holo {
-	displayName = "$STR_DZ_WPN_M14_HOLO_GH_NAME";
+	displayName = "$STR_DZE_WEP_M14_HOLO_GH_NAME";
+	descriptionShort = "$STR_DZE_WEP_M14_HOLO_GH_DESC";
 	model = "z\addons\dayz_communityweapons\m14\m14_ghillie_holo.p3d";
 	picture = "\z\addons\dayz_communityweapons\m14\data\w_m14_ghillie_holo_ca.paa";
 

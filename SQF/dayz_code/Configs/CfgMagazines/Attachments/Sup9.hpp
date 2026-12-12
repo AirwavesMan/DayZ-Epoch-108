@@ -1,7 +1,7 @@
-class DZE_Item_Att_Sup9 : CA_Magazine {
+class DZE_Item_Att_Sup_9 : CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DZ_ATT_SUP9_NAME";
-	descriptionShort = "$STR_DZ_ATT_SUP9_DESC";
+	displayName = "$STR_DZE_ATT_SUP_9_NAME";
+	descriptionShort = "$STR_DZE_ATT_SUP_9_DESC";
 	model = "\z\addons\dayz_communityweapons\attachments\suppressor9\suppressor9.p3d";
 	picture = "\z\addons\dayz_communityweapons\attachments\suppressor9\data\m_suppressor9_ca.paa";
 	count = 1;

@@ -7,14 +7,16 @@
 };
 
 #define G36_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_556x45_G36SD",\
-	"DZE_Mag_30Rnd_556x45_StanagSD",\
-	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
-	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+	"DZE_Mag_30Rnd_556x45_G36_SD",\
+	"DZE_Mag_30Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_20Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped_SD",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag_SD"\
 };
 
 class DZE_Wep_G36K_Camo : G36C {
-	displayName = "$STR_DZ_WPN_G36K_CAMO_NAME";
+	displayName = "$STR_DZE_WEP_G36K_CAMO_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36K_CAMO_DESC";
 	model = "z\addons\dayz_communityweapons\g36\g36k_camo.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36\data\w_g36k_camo_ca.paa";
 	modelOptics = "z\addons\dayz_communityweapons\g36\2dscope_g36.p3d";
@@ -76,12 +78,13 @@ class DZE_Wep_G36K_Camo : G36C {
 	//G36 Optic end
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_G36K_Camo_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_G36K_Camo_SD";
 	};
 };
 
 class DZE_Wep_G36K_Camo_SD : G36_C_SD_eotech {
-	displayName = "$STR_DZ_WPN_G36K_CAMO_SD_NAME";
+	displayName = "$STR_DZE_WEP_G36K_CAMO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36K_CAMO_SD_DESC";
 	model = "z\addons\dayz_communityweapons\g36\g36k_camo_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36\data\w_g36k_camo_sd_ca.paa";
 	modelOptics = "z\addons\dayz_communityweapons\g36\2dscope_g36_noflash.p3d";
@@ -147,20 +150,22 @@ class DZE_Wep_G36K_Camo_SD : G36_C_SD_eotech {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_G36K_Camo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_G36K_Camo'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_G36K : DZE_Wep_G36K_Camo {
-	displayName = "$STR_DZ_WPN_G36K_NAME";
+	displayName = "$STR_DZE_WEP_G36K_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36K_DESC";
     model = "\ca\weapons\G36\G36_K";
     picture = "\ca\weapons\G36\Data\Equip\w_g36k_ca.paa";
 	class Attachments {};
 };
 
 class DZE_Wep_G36A_Camo : DZE_Wep_G36K_Camo {
-	displayName = "$STR_DZ_WPN_G36A_CAMO_NAME";
+	displayName = "$STR_DZE_WEP_G36A_CAMO_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36A_CAMO_DESC";
 	model = "z\addons\dayz_communityweapons\g36\g36a_camo.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36\data\w_g36a_camo_ca.paa";
 
@@ -179,25 +184,27 @@ class DZE_Wep_G36A_Camo : DZE_Wep_G36K_Camo {
 	};
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_G36A_Camo_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_G36A_Camo_SD";
 	};
 };
 
 class DZE_Wep_G36A_Camo_SD : DZE_Wep_G36K_Camo_SD {
-	displayName = "$STR_DZ_WPN_G36A_CAMO_SD_NAME";
+	displayName = "$STR_DZE_WEP_G36A_CAMO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36A_CAMO_SD_DESC";
 	model = "z\addons\dayz_communityweapons\g36\g36a_camo_sd";
 	picture = "\dayz_epoch_c\icons\weapons\G36A_Camo_SD.paa";
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_G36A_Camo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_G36A_Camo'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_G36A : DZE_Wep_G36A_Camo {
-	displayName = "$STR_DZ_WPN_G36A_NAME";
+	displayName = "$STR_DZE_WEP_G36A_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36A_DESC";
     model = "\ca\weapons\G36\G36";
     picture = "\ca\weapons\G36\Data\Equip\w_g36_ca.paa";
 	class Attachments {};

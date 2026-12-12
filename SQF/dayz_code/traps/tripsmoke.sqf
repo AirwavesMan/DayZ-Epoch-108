@@ -21,7 +21,7 @@ _arm = {
 				_exit = false;
 				_trap setVariable ["fullRefund",true,true];
 			};
-		} count ["SmokeShell","SmokeShellRed","SmokeShellGreen"];
+		} count ['DZE_Mag_Grenade_Smoke_White','DZE_Mag_Grenade_Smoke_Red','DZE_Mag_Grenade_Smoke_Green'];
 	};
 	
 	if (_exit) exitWith {

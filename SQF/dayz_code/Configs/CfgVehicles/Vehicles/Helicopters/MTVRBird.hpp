@@ -31,8 +31,8 @@ class DZE_MTVRBird_Base: Helicopter {
 	transportMaxMagazines = 45;
 	transportMaxBackpacks = 5;
 	fuelCapacity = 500;
-	weapons[] = {"CMFlareLauncher"};
-	magazines[] = {"60Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_60Rnd_CMFlareMagazine"};
 	LockDetectionSystem = 0;
 	IncommingMisslieDetectionSystem = 0;
 	radartype = 0;
@@ -139,6 +139,8 @@ class DZE_Veh_MTVRBird: DZE_MTVRBird_Base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_MTVRBird_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_60Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_MTVRBird_1: DZE_Veh_MTVRBird {

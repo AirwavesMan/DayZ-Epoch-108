@@ -5,14 +5,15 @@
 };
 
 #define AK74_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_545x39_AKSD",\
-	"DZE_Mag_60Rnd_545x39_AKSD_Taped"\
+	"DZE_Mag_30Rnd_545x39_AK_SD",\
+	"DZE_Mag_60Rnd_545x39_AK_Taped_SD"\
 };
 
 /* Kobra */
 
 class DZE_Wep_AK74_Kobra : AK_74 {
-	displayName = "$STR_DZ_WPN_AK74_KOBRA_NAME";
+	displayName = "$STR_DZE_WEP_AK74_KOBRA_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_KOBRA_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_kobra.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_kobra_ca.paa";
 	modes[] = {"Single","Burst","FullAuto"};
@@ -20,8 +21,8 @@ class DZE_Wep_AK74_Kobra : AK_74 {
 	AK74_Magazines
 
 	class Attachments {
-		DZE_Item_Att_GP25 = "DZE_Wep_AK74_GL_Kobra";
-		DZE_Item_Att_Sup545 = "DZE_Wep_AK74_Kobra_SD";
+		DZE_Item_Att_GP25 = "DZE_Wep_AK74_Kobra_GL";
+		DZE_Item_Att_Sup_545 = "DZE_Wep_AK74_Kobra_SD";
 	};
 
 	class ItemActions {
@@ -33,7 +34,8 @@ class DZE_Wep_AK74_Kobra : AK_74 {
 };
 
 class DZE_Wep_AK74_Kobra_SD : AKS_74_UN_kobra {
-	displayName = "$STR_DZ_WPN_AK74_KOBRA_SD_NAME";
+	displayName = "$STR_DZE_WEP_AK74_KOBRA_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_KOBRA_SD_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_kobra_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_kobra_sd_ca.paa";
 	modes[] = {"Single","Burst","FullAuto"};
@@ -41,7 +43,7 @@ class DZE_Wep_AK74_Kobra_SD : AKS_74_UN_kobra {
 	AK74_SD_Magazines
 
 	class Attachments {
-		DZE_Item_Att_GP25 = "DZE_Wep_AK74_GL_Kobra_SD";
+		DZE_Item_Att_GP25 = "DZE_Wep_AK74_Kobra_GL_SD";
 	};
 
 	class ItemActions {
@@ -51,13 +53,14 @@ class DZE_Wep_AK74_Kobra_SD : AKS_74_UN_kobra {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup545',_id,'DZE_Wep_AK74_Kobra'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_545',_id,'DZE_Wep_AK74_Kobra'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_AK74_GL_Kobra : DZE_Wep_AK74_Kobra {
-	displayName = "$STR_DZ_WPN_AK74_GL_KOBRA_NAME";
+class DZE_Wep_AK74_Kobra_GL : DZE_Wep_AK74_Kobra {
+	displayName = "$STR_DZE_WEP_AK74_KOBRA_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_KOBRA_GL_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_gl_kobra.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_gl_kobra_ca.paa";
 
@@ -66,7 +69,7 @@ class DZE_Wep_AK74_GL_Kobra : DZE_Wep_AK74_Kobra {
 	handAnim[]={"OFP2_ManSkeleton","\Ca\weapons\data\Anim\M16GL.rtm"};
 
 	class Attachments {
-		DZE_Item_Att_Sup545 = "DZE_Wep_AK74_GL_Kobra_SD";
+		DZE_Item_Att_Sup_545 = "DZE_Wep_AK74_Kobra_GL_SD";
 	};
 
 	class ItemActions {
@@ -81,8 +84,9 @@ class DZE_Wep_AK74_GL_Kobra : DZE_Wep_AK74_Kobra {
 	};
 };
 
-class DZE_Wep_AK74_GL_Kobra_SD : DZE_Wep_AK74_Kobra_SD {
-	displayName = "$STR_DZ_WPN_AK74_GL_KOBRA_SD_NAME";
+class DZE_Wep_AK74_Kobra_GL_SD : DZE_Wep_AK74_Kobra_SD {
+	displayName = "$STR_DZE_WEP_AK74_KOBRA_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_KOBRA_GL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_gl_kobra_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_gl_kobra_sd_ca.paa";
 
@@ -103,7 +107,7 @@ class DZE_Wep_AK74_GL_Kobra_SD : DZE_Wep_AK74_Kobra_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup545',_id,'DZE_Wep_AK74_GL_Kobra'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_545',_id,'DZE_Wep_AK74_Kobra_GL'] call player_removeAttachment";
 		};
 	};
 };
@@ -111,7 +115,8 @@ class DZE_Wep_AK74_GL_Kobra_SD : DZE_Wep_AK74_Kobra_SD {
 /* Iron sight */
 
 class DZE_Wep_AK74 : DZE_Wep_AK74_Kobra {
-	displayName = "$STR_DZ_WPN_AK74_NAME";
+	displayName = "$STR_DZE_WEP_AK74_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -125,14 +130,15 @@ class DZE_Wep_AK74 : DZE_Wep_AK74_Kobra {
 		DZE_Item_Att_Kobra = "DZE_Wep_AK74_Kobra";
 		DZE_Item_Att_PSO1 = "DZE_Wep_AK74_PSO1";
 		DZE_Item_Att_GP25 = "DZE_Wep_AK74_GL";
-		DZE_Item_Att_Sup545 = "DZE_Wep_AK74_SD";
+		DZE_Item_Att_Sup_545 = "DZE_Wep_AK74_SD";
 	};
 
 	class ItemActions {};
 };
 
 class DZE_Wep_AK74_SD : DZE_Wep_AK74_Kobra_SD {
-	displayName = "$STR_DZ_WPN_AK74_SD_NAME";
+	displayName = "$STR_DZE_WEP_AK74_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_SD_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_sd_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -151,13 +157,14 @@ class DZE_Wep_AK74_SD : DZE_Wep_AK74_Kobra_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup545',_id,'DZE_Wep_AK74'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_545',_id,'DZE_Wep_AK74'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_AK74_GL : DZE_Wep_AK74_GL_Kobra {
-	displayName = "$STR_DZ_WPN_AK74_GL_NAME";
+class DZE_Wep_AK74_GL : DZE_Wep_AK74_Kobra_GL {
+	displayName = "$STR_DZE_WEP_AK74_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_GL_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_gl.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_gl_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -168,9 +175,9 @@ class DZE_Wep_AK74_GL : DZE_Wep_AK74_GL_Kobra {
 	//iron sight zeroing end
 
 	class Attachments {
-		DZE_Item_Att_Kobra = "DZE_Wep_AK74_GL_Kobra";
-		DZE_Item_Att_PSO1 = "DZE_Wep_AK74_GL_PSO1";
-		DZE_Item_Att_Sup545 = "DZE_Wep_AK74_GL_SD";
+		DZE_Item_Att_Kobra = "DZE_Wep_AK74_Kobra_GL";
+		DZE_Item_Att_PSO1 = "DZE_Wep_AK74_PSO1_GL";
+		DZE_Item_Att_Sup_545 = "DZE_Wep_AK74_GL_SD";
 	};
 
 	class ItemActions {
@@ -181,8 +188,9 @@ class DZE_Wep_AK74_GL : DZE_Wep_AK74_GL_Kobra {
 	};
 };
 
-class DZE_Wep_AK74_GL_SD : DZE_Wep_AK74_GL_Kobra_SD {
-	displayName = "$STR_DZ_WPN_AK74_GL_SD_NAME";
+class DZE_Wep_AK74_GL_SD : DZE_Wep_AK74_Kobra_GL_SD {
+	displayName = "$STR_DZE_WEP_AK74_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_GL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_gl_SD.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_gl_sd_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -193,8 +201,8 @@ class DZE_Wep_AK74_GL_SD : DZE_Wep_AK74_GL_Kobra_SD {
 	//iron sight zeroing end
 
 	class Attachments {
-		DZE_Item_Att_Kobra = "DZE_Wep_AK74_GL_Kobra_SD";
-		DZE_Item_Att_PSO1 = "DZE_Wep_AK74_GL_PSO1_SD";
+		DZE_Item_Att_Kobra = "DZE_Wep_AK74_Kobra_GL_SD";
+		DZE_Item_Att_PSO1 = "DZE_Wep_AK74_PSO1_GL_SD";
 	};
 
 	class ItemActions {
@@ -204,7 +212,7 @@ class DZE_Wep_AK74_GL_SD : DZE_Wep_AK74_GL_Kobra_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup545',_id,'DZE_Wep_AK74_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_545',_id,'DZE_Wep_AK74_GL'] call player_removeAttachment";
 		};
 	};
 };
@@ -212,7 +220,8 @@ class DZE_Wep_AK74_GL_SD : DZE_Wep_AK74_GL_Kobra_SD {
 /* PSO */
 
 class DZE_Wep_AK74_PSO1 : DZE_Wep_AK74_Kobra {
-	displayName = "$STR_DZ_WPN_AK74_PSO1_NAME";
+	displayName = "$STR_DZE_WEP_AK74_PSO1_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_PSO1_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_pso.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_pso_ca.paa";
 	modelOptics = "\ca\weapons\optika_snpiere";
@@ -260,8 +269,8 @@ class DZE_Wep_AK74_PSO1 : DZE_Wep_AK74_Kobra {
 	//PSO-1 end
 
 	class Attachments {
-		DZE_Item_Att_GP25 = "DZE_Wep_AK74_GL_PSO1";
-		DZE_Item_Att_Sup545 = "DZE_Wep_AK74_PSO1_SD";
+		DZE_Item_Att_GP25 = "DZE_Wep_AK74_PSO1_GL";
+		DZE_Item_Att_Sup_545 = "DZE_Wep_AK74_PSO1_SD";
 	};
 
 	class ItemActions {
@@ -273,7 +282,8 @@ class DZE_Wep_AK74_PSO1 : DZE_Wep_AK74_Kobra {
 };
 
 class DZE_Wep_AK74_PSO1_SD : DZE_Wep_AK74_Kobra_SD {
-	displayName = "$STR_DZ_WPN_AK74_PSO1_SD_NAME";
+	displayName = "$STR_DZE_WEP_AK74_PSO1_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_PSO1_SD_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_pso_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_pso_sd_ca.paa";
 	modelOptics = "\ca\weapons\optika_snpiere";
@@ -321,7 +331,7 @@ class DZE_Wep_AK74_PSO1_SD : DZE_Wep_AK74_Kobra_SD {
 	//PSO-1 end
 
 	class Attachments {
-		DZE_Item_Att_GP25 = "DZE_Wep_AK74_GL_PSO1_SD";
+		DZE_Item_Att_GP25 = "DZE_Wep_AK74_PSO1_GL_SD";
 	};
 
 	class ItemActions {
@@ -331,13 +341,14 @@ class DZE_Wep_AK74_PSO1_SD : DZE_Wep_AK74_Kobra_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup545',_id,'DZE_Wep_AK74_PSO1'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_545',_id,'DZE_Wep_AK74_PSO1'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_AK74_GL_PSO1 : DZE_Wep_AK74_GL_Kobra {
-	displayName = "$STR_DZ_WPN_AK74_GL_PSO1_NAME";
+class DZE_Wep_AK74_PSO1_GL : DZE_Wep_AK74_Kobra_GL {
+	displayName = "$STR_DZE_WEP_AK74_PSO1_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_PSO1_GL_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_gl_pso.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_gl_pso_ca.paa";
 	modelOptics = "\ca\weapons\optika_snpiere";
@@ -385,7 +396,7 @@ class DZE_Wep_AK74_GL_PSO1 : DZE_Wep_AK74_GL_Kobra {
 	//PSO-1 end
 
 	class Attachments {
-		DZE_Item_Att_Sup545 = "DZE_Wep_AK74_GL_PSO1_SD";
+		DZE_Item_Att_Sup_545 = "DZE_Wep_AK74_PSO1_GL_SD";
 	};
 
 	class ItemActions {
@@ -400,8 +411,9 @@ class DZE_Wep_AK74_GL_PSO1 : DZE_Wep_AK74_GL_Kobra {
 	};
 };
 
-class DZE_Wep_AK74_GL_PSO1_SD : DZE_Wep_AK74_GL_Kobra_SD {
-	displayName = "$STR_DZ_WPN_AK74_GL_PSO1_SD_NAME";
+class DZE_Wep_AK74_PSO1_GL_SD : DZE_Wep_AK74_Kobra_GL_SD {
+	displayName = "$STR_DZE_WEP_AK74_PSO1_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK74_PSO1_GL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\ak74\ak74_gl_pso_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\ak74\data\w_ak74_gl_pso_sd_ca.paa";
 	modelOptics = "\ca\weapons\optika_snpiere";
@@ -461,14 +473,15 @@ class DZE_Wep_AK74_GL_PSO1_SD : DZE_Wep_AK74_GL_Kobra_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup545',_id,'DZE_Wep_AK74_GL_PSO1'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_545',_id,'DZE_Wep_AK74_PSO1_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 class AKS_74;
 class DZE_Wep_AKS74: AKS_74 {
-	displayName = "$STR_DZ_WPN_AKS74_NAME";
+	displayName = "$STR_DZE_WEP_AKS74_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS74_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK74_Magazines
@@ -476,7 +489,7 @@ class DZE_Wep_AKS74: AKS_74 {
 		DZE_Item_Att_Kobra = "DZE_Wep_AKS74_Kobra";
 		DZE_Item_Att_PSO1 = "DZE_Wep_AKS74_PSO1";
 		DZE_Item_Att_NSPU = "DZE_Wep_AKS74_NSPU";
-		DZE_Item_Att_Tws = "DZE_Wep_AKS74_TWS";
+		DZE_Item_Att_TWS = "DZE_Wep_AKS74_TWS";
 	};
 
 	class ItemActions {};
@@ -484,7 +497,8 @@ class DZE_Wep_AKS74: AKS_74 {
 
 class AKS_74_kobra;
 class DZE_Wep_AKS74_Kobra: AKS_74_kobra {
-	displayName = "$STR_DZ_WPN_AKS74_KOBRA_NAME";
+	displayName = "$STR_DZE_WEP_AKS74_KOBRA_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS74_KOBRA_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK74_Magazines
@@ -501,7 +515,8 @@ class DZE_Wep_AKS74_Kobra: AKS_74_kobra {
 
 class AKS_74_pso;
 class DZE_Wep_AKS74_PSO1: AKS_74_pso {
-	displayName = "$STR_DZ_WPN_AKS74_PSO1_NAME";
+	displayName = "$STR_DZE_WEP_AKS74_PSO1_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS74_PSO1_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK74_Magazines
@@ -518,7 +533,8 @@ class DZE_Wep_AKS74_PSO1: AKS_74_pso {
 
 class AKS_74_NSPU;
 class DZE_Wep_AKS74_NSPU: AKS_74_NSPU {
-	displayName = "$STR_DZ_WPN_AKS74_NSPU_NAME";
+	displayName = "$STR_DZE_WEP_AKS74_NSPU_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS74_NSPU_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK74_Magazines
@@ -535,7 +551,8 @@ class DZE_Wep_AKS74_NSPU: AKS_74_NSPU {
 
 class AKS_74_GOSHAWK;
 class DZE_Wep_AKS74_TWS: AKS_74_GOSHAWK {
-	displayName = "$STR_DZ_WPN_AKS74_TWS_NAME";
+	displayName = "$STR_DZE_WEP_AKS74_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS74_TWS_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK74_Magazines
@@ -545,7 +562,7 @@ class DZE_Wep_AKS74_TWS: AKS_74_GOSHAWK {
 	class ItemActions {
 		class RemoveNSPU {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_AKS74'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_AKS74'] call player_removeAttachment";
 		};
 	};
 };

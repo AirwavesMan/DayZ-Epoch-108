@@ -7,10 +7,11 @@
 };
 
 #define L85A2_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_556x45_StanagSD",\
-	"DZE_Mag_30Rnd_556x45_G36SD",\
-	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
-	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+	"DZE_Mag_30Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_20Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_30Rnd_556x45_G36_SD",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped_SD",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag_SD"\
 };
 
 #define L85A2_FLASHLIGHT class FlashLight {\
@@ -72,7 +73,8 @@ class OpticsModes {\
 
 class BAF_L85A2_RIS_Holo;
 class DZE_Wep_L85A2 : BAF_L85A2_RIS_Holo {
-	displayName = "$STR_DZ_WPN_L85A2_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_ca.paa";
 
@@ -86,14 +88,15 @@ class DZE_Wep_L85A2 : BAF_L85A2_RIS_Holo {
 		DZE_Item_Att_CCO = "DZE_Wep_L85A2_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_L85A2_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_L85A2_ACOG";
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_SD";
 		DZE_Item_Att_FL = "DZE_Wep_L85A2_FL";
 		DZE_Item_Att_MFL = "DZE_Wep_L85A2_MFL";
 	};
 };
 
 class DZE_Wep_L85A2_FL : DZE_Wep_L85A2 {
-	displayName = "$STR_DZ_WPN_L85A2_FL_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_FL_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_FL.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_fl_ca.paa";
 
@@ -103,7 +106,7 @@ class DZE_Wep_L85A2_FL : DZE_Wep_L85A2 {
 		DZE_Item_Att_CCO = "DZE_Wep_L85A2_CCO_FL";
 		DZE_Item_Att_Holo = "DZE_Wep_L85A2_Holo_FL";
 		DZE_Item_Att_ACOG = "DZE_Wep_L85A2_ACOG_FL";
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_SD_FL";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_FL_SD";
 	};
 
 	class ItemActions {
@@ -115,7 +118,8 @@ class DZE_Wep_L85A2_FL : DZE_Wep_L85A2 {
 };
 
 class DZE_Wep_L85A2_MFL : DZE_Wep_L85A2 {
-	displayName = "$STR_DZ_WPN_L85A2_MFL_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_MFL_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_FL.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_fl_ca.paa";
 
@@ -125,7 +129,7 @@ class DZE_Wep_L85A2_MFL : DZE_Wep_L85A2 {
 		DZE_Item_Att_CCO = "DZE_Wep_L85A2_CCO_MFL";
 		DZE_Item_Att_Holo = "DZE_Wep_L85A2_Holo_MFL";
 		DZE_Item_Att_ACOG = "DZE_Wep_L85A2_ACOG_MFL";
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_SD_MFL";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_MFL_SD";
 	};
 
 	class ItemActions {
@@ -137,6 +141,8 @@ class DZE_Wep_L85A2_MFL : DZE_Wep_L85A2 {
 };
 
 class DZE_Wep_L85A2_SD_Base : DZE_Wep_L85A2 {
+	displayName = "$STR_DZE_WEP_L85A2_SD_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_SD_BASE_DESC";
 	L85A2_SD_Magazines
 	fireLightDuration = 0;
 	fireLightIntensity = 0;
@@ -165,10 +171,13 @@ class DZE_Wep_L85A2_SD_Base : DZE_Wep_L85A2 {
 		maxRange = 40;
 		maxRangeProbab = 0.05;
 	};
+
+	class Attachments {};
 };
 
 class DZE_Wep_L85A2_SD : DZE_Wep_L85A2_SD_Base {
-	displayName = "$STR_DZ_WPN_L85A2_SD_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_SD.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_SD_ca.paa";
 
@@ -176,35 +185,36 @@ class DZE_Wep_L85A2_SD : DZE_Wep_L85A2_SD_Base {
 		DZE_Item_Att_CCO = "DZE_Wep_L85A2_CCO_SD";
 		DZE_Item_Att_Holo = "DZE_Wep_L85A2_Holo_SD";
 		DZE_Item_Att_ACOG = "DZE_Wep_L85A2_ACOG_SD";
-		DZE_Item_Att_FL = "DZE_Wep_L85A2_SD_FL";
-		DZE_Item_Att_MFL = "DZE_Wep_L85A2_SD_MFL";
+		DZE_Item_Att_FL = "DZE_Wep_L85A2_FL_SD";
+		DZE_Item_Att_MFL = "DZE_Wep_L85A2_MFL_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_L85A2_SD_FL : DZE_Wep_L85A2_SD {
-	displayName = "$STR_DZ_WPN_L85A2_sd_FL_NAME";
+class DZE_Wep_L85A2_FL_SD : DZE_Wep_L85A2_SD {
+	displayName = "$STR_DZE_WEP_L85A2_FL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_FL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_SD_FL.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_sd_fl_ca.paa";
 
 	L85A2_FLASHLIGHT;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_L85A2_CCO_SD_FL";
-		DZE_Item_Att_Holo = "DZE_Wep_L85A2_Holo_SD_FL";
-		DZE_Item_Att_ACOG = "DZE_Wep_L85A2_ACOG_SD_FL";
+		DZE_Item_Att_CCO = "DZE_Wep_L85A2_CCO_FL_SD";
+		DZE_Item_Att_Holo = "DZE_Wep_L85A2_Holo_FL_SD";
+		DZE_Item_Att_ACOG = "DZE_Wep_L85A2_ACOG_FL_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_FL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
@@ -213,23 +223,24 @@ class DZE_Wep_L85A2_SD_FL : DZE_Wep_L85A2_SD {
 	};
 };
 
-class DZE_Wep_L85A2_SD_MFL : DZE_Wep_L85A2_SD {
-	displayName = "$STR_DZ_WPN_L85A2_sd_MFL_NAME";
+class DZE_Wep_L85A2_MFL_SD : DZE_Wep_L85A2_SD {
+	displayName = "$STR_DZE_WEP_L85A2_MFL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_MFL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_SD_FL.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_sd_fl_ca.paa";
 
 	L85A2_MFLASHLIGHT;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_L85A2_CCO_SD_MFL";
-		DZE_Item_Att_Holo = "DZE_Wep_L85A2_Holo_SD_MFL";
-		DZE_Item_Att_ACOG = "DZE_Wep_L85A2_ACOG_SD_MFL";
+		DZE_Item_Att_CCO = "DZE_Wep_L85A2_CCO_MFL_SD";
+		DZE_Item_Att_Holo = "DZE_Wep_L85A2_Holo_MFL_SD";
+		DZE_Item_Att_ACOG = "DZE_Wep_L85A2_ACOG_MFL_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_MFL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
@@ -241,12 +252,13 @@ class DZE_Wep_L85A2_SD_MFL : DZE_Wep_L85A2_SD {
 //CCO
 
 class DZE_Wep_L85A2_CCO : DZE_Wep_L85A2 {
-	displayName = "$STR_DZ_WPN_L85A2_CCO_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_CCO_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_CCO.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_cco_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_CCO_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_CCO_SD";
 		DZE_Item_Att_FL = "DZE_Wep_L85A2_CCO_FL";
 		DZE_Item_Att_MFL = "DZE_Wep_L85A2_CCO_MFL";
 	};
@@ -260,12 +272,13 @@ class DZE_Wep_L85A2_CCO : DZE_Wep_L85A2 {
 };
 
 class DZE_Wep_L85A2_CCO_FL : DZE_Wep_L85A2_FL {
-	displayName = "$STR_DZ_WPN_L85A2_CCO_FL_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_CCO_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_CCO_FL_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_cco_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_cco_fl_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_CCO_SD_FL";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_CCO_FL_SD";
 	};
 
 	class ItemActions {
@@ -281,12 +294,13 @@ class DZE_Wep_L85A2_CCO_FL : DZE_Wep_L85A2_FL {
 };
 
 class DZE_Wep_L85A2_CCO_MFL : DZE_Wep_L85A2_MFL {
-	displayName = "$STR_DZ_WPN_L85A2_CCO_MFL_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_CCO_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_CCO_MFL_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_cco_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_cco_fl_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_CCO_SD_MFL";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_CCO_MFL_SD";
 	};
 
 	class ItemActions {
@@ -302,13 +316,14 @@ class DZE_Wep_L85A2_CCO_MFL : DZE_Wep_L85A2_MFL {
 };
 
 class DZE_Wep_L85A2_CCO_SD : DZE_Wep_L85A2_SD {
-	displayName = "$STR_DZ_WPN_L85A2_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_CCO_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_cco_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_cco_sd_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_FL = "DZE_Wep_L85A2_CCO_SD_FL";
-		DZE_Item_Att_MFL = "DZE_Wep_L85A2_CCO_SD_MFL";
+		DZE_Item_Att_FL = "DZE_Wep_L85A2_CCO_FL_SD";
+		DZE_Item_Att_MFL = "DZE_Wep_L85A2_CCO_MFL_SD";
 	};
 
 	class ItemActions {
@@ -318,24 +333,27 @@ class DZE_Wep_L85A2_CCO_SD : DZE_Wep_L85A2_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_L85A2_CCO_SD_FL : DZE_Wep_L85A2_SD_FL {
-	displayName = "$STR_DZ_WPN_L85A2_CCO_SD_FL_NAME";
+class DZE_Wep_L85A2_CCO_FL_SD : DZE_Wep_L85A2_FL_SD {
+	displayName = "$STR_DZE_WEP_L85A2_CCO_FL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_CCO_FL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_cco_sd_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_cco_sd_fl_ca.paa";
+
+	class Attachments {};
 
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_L85A2_SD_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_L85A2_FL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_CCO_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_CCO_FL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
@@ -344,19 +362,22 @@ class DZE_Wep_L85A2_CCO_SD_FL : DZE_Wep_L85A2_SD_FL {
 	};
 };
 
-class DZE_Wep_L85A2_CCO_SD_MFL : DZE_Wep_L85A2_SD_MFL {
-	displayName = "$STR_DZ_WPN_L85A2_CCO_SD_MFL_NAME";
+class DZE_Wep_L85A2_CCO_MFL_SD : DZE_Wep_L85A2_MFL_SD {
+	displayName = "$STR_DZE_WEP_L85A2_CCO_MFL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_CCO_MFL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_cco_sd_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_cco_sd_fl_ca.paa";
+
+	class Attachments {};
 
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_L85A2_SD_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_L85A2_MFL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_CCO_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_CCO_MFL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
@@ -368,12 +389,13 @@ class DZE_Wep_L85A2_CCO_SD_MFL : DZE_Wep_L85A2_SD_MFL {
 //Holo
 
 class DZE_Wep_L85A2_Holo : DZE_Wep_L85A2 {
-	displayName = "$STR_DZ_WPN_L85A2_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_HOLO_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_holo.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_holo_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_Holo_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_Holo_SD";
 		DZE_Item_Att_FL = "DZE_Wep_L85A2_Holo_FL";
 		DZE_Item_Att_MFL = "DZE_Wep_L85A2_Holo_MFL";
 	};
@@ -387,12 +409,13 @@ class DZE_Wep_L85A2_Holo : DZE_Wep_L85A2 {
 };
 
 class DZE_Wep_L85A2_Holo_FL : DZE_Wep_L85A2_FL {
-	displayName = "$STR_DZ_WPN_L85A2_HOLO_FL_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_HOLO_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_HOLO_FL_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_holo_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_holo_fl_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_Holo_SD_FL";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_Holo_FL_SD";
 	};
 
 	class ItemActions {
@@ -408,12 +431,13 @@ class DZE_Wep_L85A2_Holo_FL : DZE_Wep_L85A2_FL {
 };
 
 class DZE_Wep_L85A2_Holo_MFL : DZE_Wep_L85A2_MFL {
-	displayName = "$STR_DZ_WPN_L85A2_HOLO_MFL_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_HOLO_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_HOLO_MFL_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_holo_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_holo_fl_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_Holo_SD_MFL";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_Holo_MFL_SD";
 	};
 
 	class ItemActions {
@@ -429,13 +453,14 @@ class DZE_Wep_L85A2_Holo_MFL : DZE_Wep_L85A2_MFL {
 };
 
 class DZE_Wep_L85A2_Holo_SD : DZE_Wep_L85A2_SD {
-	displayName = "$STR_DZ_WPN_L85A2_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_HOLO_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_holo_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_holo_sd_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_FL = "DZE_Wep_L85A2_Holo_SD_FL";
-		DZE_Item_Att_MFL = "DZE_Wep_L85A2_Holo_SD_MFL";
+		DZE_Item_Att_FL = "DZE_Wep_L85A2_Holo_FL_SD";
+		DZE_Item_Att_MFL = "DZE_Wep_L85A2_Holo_MFL_SD";
 	};
 
 	class ItemActions {
@@ -445,24 +470,27 @@ class DZE_Wep_L85A2_Holo_SD : DZE_Wep_L85A2_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_L85A2_Holo_SD_FL : DZE_Wep_L85A2_SD_FL {
-	displayName = "$STR_DZ_WPN_L85A2_HOLO_SD_FL_NAME";
+class DZE_Wep_L85A2_Holo_FL_SD : DZE_Wep_L85A2_FL_SD {
+	displayName = "$STR_DZE_WEP_L85A2_HOLO_FL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_HOLO_FL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_holo_sd_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_holo_sd_fl_ca.paa";
+
+	class Attachments {};
 
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_L85A2_SD_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_L85A2_FL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_Holo_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_Holo_FL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
@@ -471,19 +499,22 @@ class DZE_Wep_L85A2_Holo_SD_FL : DZE_Wep_L85A2_SD_FL {
 	};
 };
 
-class DZE_Wep_L85A2_Holo_SD_MFL : DZE_Wep_L85A2_SD_MFL {
-	displayName = "$STR_DZ_WPN_L85A2_HOLO_SD_MFL_NAME";
+class DZE_Wep_L85A2_Holo_MFL_SD : DZE_Wep_L85A2_MFL_SD {
+	displayName = "$STR_DZE_WEP_L85A2_HOLO_MFL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_HOLO_MFL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_holo_sd_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_holo_sd_fl_ca.paa";
+
+	class Attachments {};
 
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_L85A2_SD_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_L85A2_MFL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_Holo_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_Holo_MFL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
@@ -495,14 +526,15 @@ class DZE_Wep_L85A2_Holo_SD_MFL : DZE_Wep_L85A2_SD_MFL {
 //ACOG
 
 class DZE_Wep_L85A2_ACOG : DZE_Wep_L85A2 {
-	displayName = "$STR_DZ_WPN_L85A2_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_ACOG_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_acog.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_acog_ca.paa";
 
 	L85A2_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_ACOG_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_ACOG_SD";
 		DZE_Item_Att_FL = "DZE_Wep_L85A2_ACOG_FL";
 		DZE_Item_Att_MFL = "DZE_Wep_L85A2_ACOG_MFL";
 	};
@@ -516,14 +548,15 @@ class DZE_Wep_L85A2_ACOG : DZE_Wep_L85A2 {
 };
 
 class DZE_Wep_L85A2_ACOG_FL : DZE_Wep_L85A2_FL {
-	displayName = "$STR_DZ_WPN_L85A2_ACOG_FL_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_ACOG_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_ACOG_FL_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_acog_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_acog_fl_ca.paa";
 
 	L85A2_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_ACOG_SD_FL";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_ACOG_FL_SD";
 	};
 
 	class ItemActions {
@@ -539,14 +572,15 @@ class DZE_Wep_L85A2_ACOG_FL : DZE_Wep_L85A2_FL {
 };
 
 class DZE_Wep_L85A2_ACOG_MFL : DZE_Wep_L85A2_MFL {
-	displayName = "$STR_DZ_WPN_L85A2_ACOG_MFL_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_ACOG_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_ACOG_MFL_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_acog_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_acog_fl_ca.paa";
 
 	L85A2_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_L85A2_ACOG_SD_MFL";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_L85A2_ACOG_MFL_SD";
 	};
 
 	class ItemActions {
@@ -562,15 +596,16 @@ class DZE_Wep_L85A2_ACOG_MFL : DZE_Wep_L85A2_MFL {
 };
 
 class DZE_Wep_L85A2_ACOG_SD : DZE_Wep_L85A2_SD {
-	displayName = "$STR_DZ_WPN_L85A2_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_L85A2_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_ACOG_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_acog_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_acog_sd_ca.paa";
 
 	L85A2_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_FL = "DZE_Wep_L85A2_ACOG_SD_FL";
-		DZE_Item_Att_MFL = "DZE_Wep_L85A2_ACOG_SD_MFL";
+		DZE_Item_Att_FL = "DZE_Wep_L85A2_ACOG_FL_SD";
+		DZE_Item_Att_MFL = "DZE_Wep_L85A2_ACOG_MFL_SD";
 	};
 
 	class ItemActions {
@@ -580,26 +615,29 @@ class DZE_Wep_L85A2_ACOG_SD : DZE_Wep_L85A2_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_L85A2_ACOG_SD_FL : DZE_Wep_L85A2_SD_FL {
-	displayName = "$STR_DZ_WPN_L85A2_ACOG_SD_FL_NAME";
+class DZE_Wep_L85A2_ACOG_FL_SD : DZE_Wep_L85A2_FL_SD {
+	displayName = "$STR_DZE_WEP_L85A2_ACOG_FL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_ACOG_FL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_acog_sd_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_acog_sd_fl_ca.paa";
 
 	L85A2_ACOG;
 
+	class Attachments {};
+
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_L85A2_SD_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_L85A2_FL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_ACOG_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_ACOG_FL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
@@ -608,21 +646,24 @@ class DZE_Wep_L85A2_ACOG_SD_FL : DZE_Wep_L85A2_SD_FL {
 	};
 };
 
-class DZE_Wep_L85A2_ACOG_SD_MFL : DZE_Wep_L85A2_SD_MFL {
-	displayName = "$STR_DZ_WPN_L85A2_ACOG_SD_MFL_NAME";
+class DZE_Wep_L85A2_ACOG_MFL_SD : DZE_Wep_L85A2_MFL_SD {
+	displayName = "$STR_DZE_WEP_L85A2_ACOG_MFL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_L85A2_ACOG_MFL_SD_DESC";
 	model = "z\addons\dayz_communityweapons\L85A2\L85A2_acog_sd_fl.p3d";
 	picture = "\z\addons\dayz_communityweapons\L85A2\data\w_L85A2_acog_sd_fl_ca.paa";
 
 	L85A2_ACOG;
 
+	class Attachments {};
+
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_L85A2_SD_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_L85A2_MFL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_L85A2_ACOG_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_L85A2_ACOG_MFL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
@@ -633,7 +674,8 @@ class DZE_Wep_L85A2_ACOG_SD_MFL : DZE_Wep_L85A2_SD_MFL {
 
 class BAF_L85A2_RIS_CWS;
 class DZE_Wep_BAF_L85A2_RIS_TWS : BAF_L85A2_RIS_CWS {
-	displayName = "L85A2 TWS";
+	displayName = "$STR_DZE_WEP_BAF_L85A2_RIS_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_BAF_L85A2_RIS_TWS_DESC";
 	visionMode[] = {"Normal","NVG","Ti"};
 	thermalMode[] = {6};
 	discretefov[] = {0.0755,0.0249};

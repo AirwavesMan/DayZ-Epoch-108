@@ -1,7 +1,7 @@
 class DZE_Wep_P226: M9 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_P226_NAME";
-	descriptionShort = "$STR_DZ_WPN_P226_DESC";
+	displayName = "$STR_DZE_WEP_P226_NAME";
+	descriptionShort = "$STR_DZE_WEP_P226_DESC";
 	model = "\RH_de\RH_p226.p3d";
 	picture = "\RH_de\inv\p226.paa";
 	begin1[] = {"\RH_de\sound\p226.wss",0.794328,1,700};
@@ -12,7 +12,8 @@ class DZE_Wep_P226: M9 {
 };
 
 class DZE_Wep_P226_Silver: DZE_Wep_P226 {
-	displayName = "$STR_DZ_WPN_P226_SILVER_NAME";
+	displayName = "$STR_DZE_WEP_P226_SILVER_NAME";
+	descriptionShort = "$STR_DZE_WEP_P226_SILVER_DESC";
 	model = "\RH_de\RH_p226s.p3d";
 	picture = "\RH_de\inv\p226s.paa";
 };

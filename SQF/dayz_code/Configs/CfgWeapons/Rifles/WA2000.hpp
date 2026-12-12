@@ -4,8 +4,8 @@
 
 class DZE_Wep_WA2000: m107 {
 	scope = 2;
-	displayname = "$STR_DZ_WPN_WA2000_NAME";
-	descriptionShort = "$STR_DZ_WPN_WA2000_DESC";
+	displayName = "$STR_DZE_WEP_WA2000_NAME";
+	descriptionShort = "$STR_DZE_WEP_WA2000_DESC";
 	model = "z\addons\dayz_epoch_w\wa2000\h4_wa2000.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\w_wa2000_ca.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_sniper_CA.paa";

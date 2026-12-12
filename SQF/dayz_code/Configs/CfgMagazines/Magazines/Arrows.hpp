@@ -1,7 +1,7 @@
 class DZE_Mag_1Rnd_Arrow_Wood : CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEMWOODENARROW_CODE_NAME";
-	descriptionShort = "$STR_ITEMWOODENARROW_CODE_DESC";
+	displayName = "$STR_DZE_MAG_1RND_ARROW_WOOD_NAME";
+	descriptionShort = "$STR_DZE_MAG_1RND_ARROW_WOOD_DESC";
 	model = "\dayz_weapons\models\bolt_gear";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_warrow_ca.paa";
 	ammo = "WoodenArrow";
@@ -17,8 +17,8 @@ class DZE_Mag_1Rnd_Arrow_Wood : CA_Magazine {
 };
 
 class DZE_Mag_12Rnd_Quiver_Wood : DZE_Mag_1Rnd_Arrow_Wood {
-	displayName = "$STR_ITEMQUIVER_CODE_NAME";
-	descriptionShort = "$STR_ITEMQUIVER_CODE_DESC";
+	displayName = "$STR_DZE_MAG_12RND_QUIVER_WOOD_NAME";
+	descriptionShort = "$STR_DZE_MAG_12RND_QUIVER_WOOD_DESC";
 	model = "\z\addons\dayz_communityassets\models\quiver";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_quiver_ca.paa";
 	type = 256;
@@ -35,8 +35,8 @@ class DZE_Mag_12Rnd_Quiver_Wood : DZE_Mag_1Rnd_Arrow_Wood {
 
 class DZE_Mag_1Rnd_Bolt_Tranquilizer : CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DZ_MAG_BOLT_TRQ_NAME";
-	descriptionShort = "$STR_DZ_MAG_BOLT_TRQ_DESC";
+	displayName = "$STR_DZE_MAG_1RND_BOLT_TRANQUILIZER_NAME";
+	descriptionShort = "$STR_DZE_MAG_1RND_BOLT_TRANQUILIZER_DESC";
 	model = "z\addons\community_crossbow\models\ammo.p3d";
 	picture = "\z\addons\community_crossbow\textures\bolt_tranq.paa";
 	ammo = "tranquiliser_bolt";
@@ -46,8 +46,8 @@ class DZE_Mag_1Rnd_Bolt_Tranquilizer : CA_Magazine {
 
 class DZE_Mag_1Rnd_Bolt_Explosive : CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DZ_MAG_BOLT_EXP_NAME";
-	descriptionShort = "$STR_DZ_MAG_BOLT_EXP_DESC";
+	displayName = "$STR_DZE_MAG_1RND_BOLT_EXPLOSIVE_NAME";
+	descriptionShort = "$STR_DZE_MAG_1RND_BOLT_EXPLOSIVE_DESC";
 	picture = "\z\addons\community_crossbow\textures\bolt_expl.paa";
 	model = "z\addons\community_crossbow\models\ammo.p3d";
 	ammo = "explosive_bolt";

@@ -11,7 +11,6 @@ class DZE_Nissan350Z_Base: DZE_Car_Base {
 	transportMaxBackpacks = 4;
 	fuelcapacity = 100;
 	maxSpeed = 120;
-	weapons[] = {minicarhorn};
 	driveraction = suv_driver_ep1;
 	cargoaction[] = {suv_cargo_ep1,suv_cargo02_ep1,suv_cargo01_ep1,suv_cargo02_ep1,suv_cargo01_ep1};
 
@@ -239,18 +238,6 @@ class DZE_Veh_Nissan350Z_Orange_1: DZE_Veh_Nissan350Z_Orange {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Orange_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -333,18 +320,6 @@ class DZE_Veh_Nissan350Z_Blue_1: DZE_Veh_Nissan350Z_Blue {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Blue_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -427,18 +402,6 @@ class DZE_Veh_Nissan350Z_Mod_1: DZE_Veh_Nissan350Z_Mod {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Mod_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -521,18 +484,6 @@ class DZE_Veh_Nissan350Z_Gold_1: DZE_Veh_Nissan350Z_Gold {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Gold_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -615,18 +566,6 @@ class DZE_Veh_Nissan350Z_Green_1: DZE_Veh_Nissan350Z_Green {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Green_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -709,18 +648,6 @@ class DZE_Veh_Nissan350Z_Black_1: DZE_Veh_Nissan350Z_Black {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Black_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -803,18 +730,6 @@ class DZE_Veh_Nissan350Z_Pink_1: DZE_Veh_Nissan350Z_Pink {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Pink_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -897,18 +812,6 @@ class DZE_Veh_Nissan350Z_Red_1: DZE_Veh_Nissan350Z_Red {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Red_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -991,18 +894,6 @@ class DZE_Veh_Nissan350Z_Ruben_1: DZE_Veh_Nissan350Z_Ruben {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Ruben_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -1085,18 +976,6 @@ class DZE_Veh_Nissan350Z_V_1: DZE_Veh_Nissan350Z_V {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_V_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};
@@ -1179,18 +1058,6 @@ class DZE_Veh_Nissan350Z_Yellow_1: DZE_Veh_Nissan350Z_Yellow {
 	maxSpeed = 250;
 	terrainCoef = 1.0;
 
-	class HitPoints: HitPoints {
-		class HitLFWheel;
-		class HitLBWheel;
-		class HitRFWheel;
-		class HitRBWheel;
-		class HitFuel;
-		class HitEngine;
-		class HitGlass1;
-		class HitGlass2;
-		class HitGlass3;
-		class HitGlass4;
-	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarAVE[] = {"DZE_Veh_Nissan350Z_Yellow_2",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarAVE",1 },{"DZE_Item_Metal_Parts",6},{"DZE_Item_Metal_Screws",4}}};

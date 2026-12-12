@@ -8,7 +8,8 @@
 
 class DZE_Wep_HK53A3: M4A1 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_HK53A3_NAME";
+	displayName = "$STR_DZE_WEP_HK53A3_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK53A3_DESC";
 	model = "\RH_smg\RH_HK53.p3d";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
 	picture = "\RH_smg\inv\hk53.paa";
@@ -54,7 +55,8 @@ class DZE_Wep_HK53A3: M4A1 {
 };
 
 class DZE_Wep_HK53A3_CCO: DZE_Wep_HK53A3 {
-	displayName = "$STR_DZ_WPN_HK53A3_CCO_NAME";
+	displayName = "$STR_DZE_WEP_HK53A3_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK53A3_CCO_DESC";
 	model = "\RH_smg\RH_HK53aim.p3d";
 	picture = "\RH_smg\inv\HK53aim.paa";
 	opticsDisablePeripherialVision = 1;
@@ -72,7 +74,8 @@ class DZE_Wep_HK53A3_CCO: DZE_Wep_HK53A3 {
 };
 
 class DZE_Wep_HK53A3_Holo: DZE_Wep_HK53A3 {
-	displayName = "$STR_DZ_WPN_HK53A3_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_HK53A3_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK53A3_HOLO_DESC";
 	model = "\RH_smg\RH_HK53eot.p3d";
 	picture = "\RH_smg\inv\HK53eot.paa";
 	opticsDisablePeripherialVision = 1;

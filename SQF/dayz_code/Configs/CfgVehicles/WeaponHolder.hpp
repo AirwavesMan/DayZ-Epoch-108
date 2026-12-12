@@ -4,7 +4,7 @@ class WeaponHolderBase: ReammoBox {
 
 class WoodenArrowF: WeaponHolderBase {
 	scope = 2;
-	displayName = "$STR_ITEMWOODENARROW_CODE_NAME";
+	displayName = "$STR_DZE_VEH_WOODENARROWF_NAME";
 	model = "\dayz_weapons\models\bolt";
 	destrType = "DestructNo";
 

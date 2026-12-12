@@ -8,21 +8,20 @@ class DZE_Veh_HMMWV_M2_Woodland: DZE_HMMWV_Base {
 	transportMaxBackpacks = 4;
 	damageResistance = 0.00581;
 
-	class Turrets; // External class reference
 	class MainTurret; // External class reference
 	accuracy = 0.32;
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
-			weapon = "M2";
+			weapon = "DZE_WepVeh_M2";
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "M2";
+			weapon = "DZE_WepVeh_M2";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "M2";
+			weapon = "DZE_WepVeh_M2";
 		};
 	};
 	hiddenSelections[] = {"Camo1"};
@@ -30,6 +29,13 @@ class DZE_Veh_HMMWV_M2_Woodland: DZE_HMMWV_Base {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_HMMWV_M2_Woodland_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	// External class reference
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M2"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2"};
+		};
 	};
 };
 

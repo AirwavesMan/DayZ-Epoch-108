@@ -1,5 +1,4 @@
-class ship;
-class Submarine: ship {
+class Submarine: Ship {
 	scope	= 0;
 	class HitPoints;
 	class ViewPilot;
@@ -34,8 +33,6 @@ class DZE_Veh_Submarine_Base: Submarine {
 	fuelCapacity = 150;
 	hasGunner = 0;
 	enableManualFire = 0;
-	weapons[] = {};
-	magazines[] = {};
 	precision = 10;
 //need to remove the spray, submarine is not a speedboat
 	destrType = DestructWreck;

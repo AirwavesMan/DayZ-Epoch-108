@@ -21,7 +21,7 @@ _arm = {
 				_exit = false;
 				_trap setVariable ["fullRefund",true,true];
 			};
-		} count ["HandGrenade_West","HandGrenade_East"];
+		} count ['DZE_Mag_Grenade_Frag_West','DZE_Mag_Grenade_Frag_East'];
 	};
 	
 	if (_exit) exitWith {

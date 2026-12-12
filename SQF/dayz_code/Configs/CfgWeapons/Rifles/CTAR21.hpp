@@ -8,7 +8,8 @@
 
 class DZE_Wep_CTAR21: M4A1 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_CTAR21_NAME";
+	displayName = "$STR_DZE_WEP_CTAR21_NAME";
+	descriptionShort = "$STR_DZE_WEP_CTAR21_DESC";
 	model = "\RH_hk416\RH_ctar21.p3d";
 	picture = "\RH_hk416\inv\ctar21.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\CA\weapons\Data\Anim\Bizon.rtm"};
@@ -53,7 +54,8 @@ class DZE_Wep_CTAR21: M4A1 {
 };
 
 class DZE_Wep_CTAR21_CCO: DZE_Wep_CTAR21 {
-	displayName = "$STR_DZ_WPN_CTAR21_CCO_NAME";
+	displayName = "$STR_DZE_WEP_CTAR21_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_CTAR21_CCO_DESC";
 	model = "\RH_hk416\RH_ctar21m.p3d";
 	picture = "\RH_hk416\inv\ctar21m.paa";
 
@@ -68,7 +70,8 @@ class DZE_Wep_CTAR21_CCO: DZE_Wep_CTAR21 {
 };
 
 class DZE_Wep_CTAR21_ACOG: DZE_Wep_CTAR21 {
-	displayName = "$STR_DZ_WPN_CTAR21_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_CTAR21_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_CTAR21_ACOG_DESC";
 	model = "\RH_hk416\RH_star21.p3d";
 	picture = "\RH_hk416\inv\star21.paa";
 	modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";

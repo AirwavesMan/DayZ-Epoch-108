@@ -1,7 +1,7 @@
 class DZE_Item_Att_GP25 : CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DZ_ATT_GP25_NAME";
-	descriptionShort = "$STR_DZ_ATT_GP25_DESC";
+	displayName = "$STR_DZE_ATT_GP25_NAME";
+	descriptionShort = "$STR_DZE_ATT_GP25_DESC";
 	model = "\z\addons\dayz_communityweapons\attachments\gp25\gp25.p3d";
 	picture = "\z\addons\dayz_communityweapons\attachments\gp25\data\m_gp25_ca.paa";
 	count = 1;

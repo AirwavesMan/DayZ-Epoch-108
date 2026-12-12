@@ -1,7 +1,7 @@
 class DZE_Wep_BrowningHP: M9 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_BROWNING_HP_NAME";
-	descriptionShort = "$STR_DZ_WPN_BROWNING_HP_DESC";
+	displayName = "$STR_DZE_WEP_BROWNINGHP_NAME";
+	descriptionShort = "$STR_DZE_WEP_BROWNINGHP_DESC";
 	model = "\RH_de\RH_browninghp.p3d";
 	picture = "\RH_de\inv\browninghp.paa";
 	begin1[] = {"\RH_de\sound\browninghp.wss",0.794328,1,700};

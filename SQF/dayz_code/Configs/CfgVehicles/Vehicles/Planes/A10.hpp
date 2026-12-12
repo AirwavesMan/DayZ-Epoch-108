@@ -13,6 +13,8 @@ class DZE_Veh_A10_USMC: A10 {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GAU8", "DZE_WepVeh_MaverickLauncher", "DZE_WepVeh_SidewinderLauncher_AH1Z", "DZE_WepVeh_BombLauncherA10", "DZE_WepVeh_FFARLauncher_14", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_1350Rnd_30mmAP_A10", "DZE_Mag_2Rnd_Maverick_A10", "DZE_Mag_2Rnd_Sidewinder_AH1Z", "DZE_Mag_4Rnd_GBU12", "DZE_Mag_14Rnd_FFAR", "DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class A10_US_EP1;
@@ -30,6 +32,8 @@ class DZE_Veh_A10_US: A10_US_EP1 {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GAU8", "DZE_WepVeh_MaverickLauncher", "DZE_WepVeh_SidewinderLauncher_AH1Z", "DZE_WepVeh_BombLauncherA10", "DZE_WepVeh_FFARLauncher_14", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_1350Rnd_30mmAP_A10", "DZE_Mag_2Rnd_Maverick_A10", "DZE_Mag_2Rnd_Sidewinder_AH1Z", "DZE_Mag_4Rnd_GBU12", "DZE_Mag_14Rnd_FFAR", "DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class DZE_Veh_A10_USMC_1: DZE_Veh_A10_USMC {

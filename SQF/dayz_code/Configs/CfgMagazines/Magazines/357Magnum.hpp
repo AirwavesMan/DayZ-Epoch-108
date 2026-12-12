@@ -1,7 +1,7 @@
 class DZE_Mag_6Rnd_357Magnum: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DZ_MAG_6RND_357MAGNUM_NAME";
-	descriptionShort = "$STR_DZ_MAG_6RND_357MAGNUM_DESC";
+	displayName = "$STR_DZE_MAG_6RND_357MAGNUM_NAME";
+	descriptionShort = "$STR_DZE_MAG_6RND_357MAGNUM_DESC";
 	picture = "\RH_de\inv\m_44m.paa";
 	model = "\dayz_equip\models\ammo_acp45.p3d";
 	ammo = "B_357mag_Ball";

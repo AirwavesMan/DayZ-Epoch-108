@@ -1,7 +1,7 @@
 class DZE_Wep_P38: M9 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_P38_NAME";
-	descriptionShort = "$STR_DZ_WPN_P38_DESC";
+	displayName = "$STR_DZE_WEP_P38_NAME";
+	descriptionShort = "$STR_DZE_WEP_P38_DESC";
 	model = "\RH_de\RH_p38.p3d";
 	picture = "\RH_de\inv\p38.paa";
 	begin1[] = {"\RH_de\sound\p38.wss",0.794328,1,700};

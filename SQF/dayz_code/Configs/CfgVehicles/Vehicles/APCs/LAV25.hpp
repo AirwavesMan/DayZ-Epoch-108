@@ -1,4 +1,18 @@
-class LAV25;
+class LAV25_Base: Wheeled_APC {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
+class LAV25: LAV25_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_LAV25: LAV25 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_LAV25";
@@ -17,8 +31,26 @@ class DZE_Veh_LAV25: LAV25 {
 
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_M242";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_LAV25_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M242", "DZE_WepVeh_M240"};
+			magazines[] = {"DZE_Mag_210Rnd_25mm_M242_APDS", "DZE_Mag_210Rnd_25mm_M242_HEI", "DZE_Mag_1200Rnd_762x51_M240"};
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 
@@ -60,7 +92,12 @@ class DZE_Veh_LAV25_4: DZE_Veh_LAV25_3 {
 	fuelCapacity = 550; // base 300
 };
 
-class LAV25_HQ;
+class LAV25_HQ: LAV25_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_LAV25_HQ: LAV25_HQ {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_LAV25_HQ";
@@ -79,8 +116,30 @@ class DZE_Veh_LAV25_HQ: LAV25_HQ {
 
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M240BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M240BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M240BC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_LAV25_HQ_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M240BC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240"};
+		};
 	};
 };
 

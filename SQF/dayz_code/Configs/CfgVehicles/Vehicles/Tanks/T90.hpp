@@ -1,4 +1,13 @@
-class T90;
+class T90: Tank {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			class Turrets: Turrets {
+				class CommanderOptics;
+			};
+		};
+	};
+};
 class DZE_Veh_T90: T90 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_T90";
@@ -14,8 +23,39 @@ class DZE_Veh_T90: T90 {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_KORD";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_KORD";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_KORD";
+		};
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A46M";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_T90_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A46M", "DZE_WepVeh_2A46MRocket", "DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_23Rnd_125mmSABOT_T72", "DZE_Mag_22Rnd_125mmHE_T72", "DZE_Mag_5Rnd_AT11_T90", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT"};
+			
+			class Turrets: Turrets {
+				class CommanderOptics: CommanderOptics {
+					weapons[] = {"DZE_WepVeh_KORD", "DZE_WepVeh_Launcher_Smoke"};
+					magazines[] = {"DZE_Mag_150Rnd_127x108_KORD", "DZE_Mag_150Rnd_127x108_KORD", "DZE_Mag_150Rnd_127x108_KORD", "DZE_Mag_150Rnd_127x108_KORD", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+				};
+			};
+		};
 	};
 };
 

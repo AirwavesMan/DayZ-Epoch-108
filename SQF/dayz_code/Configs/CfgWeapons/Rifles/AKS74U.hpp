@@ -5,13 +5,14 @@
 };
 
 #define AKS74U_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_545x39_AKSD",\
-	"DZE_Mag_60Rnd_545x39_AKSD_Taped"\
+	"DZE_Mag_30Rnd_545x39_AK_SD",\
+	"DZE_Mag_60Rnd_545x39_AK_Taped_SD"\
 };
 
 class AKS_74_U;
 class DZE_Wep_AKS74U_Kobra : AKS_74_U {
-	displayName = "$STR_DZ_WPN_AKS74U_KOBRA_NAME";
+	displayName = "$STR_DZE_WEP_AKS74U_KOBRA_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS74U_KOBRA_DESC";
 	model = "z\addons\dayz_communityweapons\aks74u\aks74u_kobra.p3d";
 	picture = "\z\addons\dayz_communityweapons\aks74u\data\w_aks74u_kobra_ca.paa";
 	modes[] = {"Single","Burst","FullAuto"};
@@ -19,7 +20,7 @@ class DZE_Wep_AKS74U_Kobra : AKS_74_U {
 	AKS74U_Magazines
 
 	class Attachments {
-		DZE_Item_Att_Sup545 = "DZE_Wep_AKS74U_Kobra_SD";
+		DZE_Item_Att_Sup_545 = "DZE_Wep_AKS74U_Kobra_SD";
 	};
 
 	class ItemActions {
@@ -31,7 +32,8 @@ class DZE_Wep_AKS74U_Kobra : AKS_74_U {
 };
 
 class DZE_Wep_AKS74U_Kobra_SD : AKS_74_UN_kobra {
-	displayName = "$STR_DZ_WPN_AKS74U_KOBRA_SD_NAME";
+	displayName = "$STR_DZE_WEP_AKS74U_KOBRA_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS74U_KOBRA_SD_DESC";
 	model = "z\addons\dayz_communityweapons\aks74u\aks74u_kobra_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\aks74u\data\w_aks74u_kobra_sd_ca.paa";
 	modes[] = {"Single","Burst","FullAuto"};
@@ -46,13 +48,14 @@ class DZE_Wep_AKS74U_Kobra_SD : AKS_74_UN_kobra {
 
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup545',_id,'DZE_Wep_AKS74U_Kobra'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_545',_id,'DZE_Wep_AKS74U_Kobra'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_AKS74U : DZE_Wep_AKS74U_Kobra {
-	displayName = "$STR_DZ_WPN_AKS74U_NAME";
+	displayName = "$STR_DZE_WEP_AKS74U_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS74U_DESC";
 	model = "z\addons\dayz_communityweapons\aks74u\aks74u.p3d";
 	picture = "\z\addons\dayz_communityweapons\aks74u\data\w_aks74u_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -62,14 +65,15 @@ class DZE_Wep_AKS74U : DZE_Wep_AKS74U_Kobra {
 
 	class Attachments {
 		DZE_Item_Att_Kobra = "DZE_Wep_AKS74U_Kobra";
-		DZE_Item_Att_Sup545 = "DZE_Wep_AKS74U_SD";
+		DZE_Item_Att_Sup_545 = "DZE_Wep_AKS74U_SD";
 	};
 
 	class ItemActions {};
 };
 
 class DZE_Wep_AKS74U_SD : DZE_Wep_AKS74U_Kobra_SD {
-	displayName = "$STR_DZ_WPN_AKS74U_SD_NAME";
+	displayName = "$STR_DZE_WEP_AKS74U_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKS74U_SD_DESC";
 	model = "z\addons\dayz_communityweapons\aks74u\aks74u_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\aks74u\data\w_aks74u_sd_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -84,7 +88,7 @@ class DZE_Wep_AKS74U_SD : DZE_Wep_AKS74U_Kobra_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup545',_id,'DZE_Wep_AKS74U'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_545',_id,'DZE_Wep_AKS74U'] call player_removeAttachment";
 		};
 	};
 };

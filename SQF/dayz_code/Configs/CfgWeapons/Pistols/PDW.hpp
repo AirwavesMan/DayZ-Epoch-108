@@ -1,5 +1,7 @@
 class UZI_EP1;
 class DZE_Wep_PDW : UZI_EP1 {
+	displayName = "$STR_DZE_WEP_PDW_NAME";
+	descriptionShort = "$STR_DZE_WEP_PDW_DESC";
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_pistol_2outof3";
 		recoilProne = "recoil_single_pistol_prone_2outof3";
@@ -31,12 +33,14 @@ class DZE_Wep_PDW : UZI_EP1 {
 	magazines[] = {"DZE_Mag_30Rnd_9x19_UZI"};
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_PDW_SD";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_PDW_SD";
 	};
 };
 
 class UZI_SD_EP1;
 class DZE_Wep_PDW_SD : UZI_SD_EP1 {
+	displayName = "$STR_DZE_WEP_PDW_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_PDW_SD_DESC";
 	class Single: Mode_SemiAuto {
 		recoil = "recoil_single_pistol_2outof3";
 		recoilProne = "recoil_single_pistol_prone_2outof3";
@@ -70,7 +74,7 @@ class DZE_Wep_PDW_SD : UZI_SD_EP1 {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_PDW'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_PDW'] call player_removeAttachment";
 		};
 	};
 };

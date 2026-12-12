@@ -4,8 +4,8 @@
 
 class DZE_Wep_Sten_MK: MP5A5 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_STEN_MK_NAME";
-	descriptionShort = "$STR_DZ_WPN_STEN_MK_DESC";
+	displayName = "$STR_DZE_WEP_STEN_MK_NAME";
+	descriptionShort = "$STR_DZE_WEP_STEN_MK_DESC";
 	model = "z\addons\dayz_epoch_w\sten\h4_sten.p3d";
 	picture	= "\z\addons\dayz_epoch_w\sten\data\W_sten_CA.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";

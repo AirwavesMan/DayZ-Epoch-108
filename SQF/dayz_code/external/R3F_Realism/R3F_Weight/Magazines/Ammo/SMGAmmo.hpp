@@ -7,37 +7,37 @@ class DZE_Mag_10Rnd_B_765x17_Ball {
 class DZE_Mag_30Rnd_9x19_MP5 {
 	weight =  0.4;
 };
-class DZE_Mag_30Rnd_9x19_MP5SD {
+class DZE_Mag_30Rnd_9x19_MP5_SD {
 	weight =  0.4;
 };
 class DZE_Mag_64Rnd_9x19_Bizon {
 	weight =  0.68;
 };
-class DZE_Mag_64Rnd_9x19_SD_Bizon {
+class DZE_Mag_64Rnd_9x19_Bizon_SD {
 	weight =  0.68;
 };
 class DZE_Mag_33Rnd_45ACP_KRISS {
 	weight =  0.72;
 };
-class DZE_Mag_33Rnd_45ACP_KRISSSD {
+class DZE_Mag_33Rnd_45ACP_KRISS_SD {
 	weight =  0.72;
 };
 class DZE_Mag_30Rnd_9x19_TMP {
 	weight =  0.4;
 };
-class DZE_Mag_30Rnd_9x19_TMPSD {
+class DZE_Mag_30Rnd_9x19_TMP_SD {
 	weight =  0.4;
 };
 class DZE_Mag_25Rnd_45ACP_UMP {
 	weight =  0.59;
 };
-class DZE_Mag_25Rnd_45ACP_UMPSD {
+class DZE_Mag_25Rnd_45ACP_UMP_SD {
 	weight =  0.59;
 };
 class DZE_Mag_50Rnd_57x28_P90 {
 	weight =  0.5;
 };
-class DZE_Mag_50Rnd_57x28_P90SD {
+class DZE_Mag_50Rnd_57x28_P90_SD {
 	weight =  0.5;
 };
 class DZE_Mag_32Rnd_9x19_STEN {
@@ -60,6 +60,6 @@ class 20Rnd_9x19_EVO
 class DZE_Mag_40Rnd_46x30_MP7 {
 	weight = 0.31; 
 };
-class DZE_Mag_40Rnd_46x30_SD_MP7 {
+class DZE_Mag_40Rnd_46x30_MP7_SD {
 	weight = 0.31; 
 };

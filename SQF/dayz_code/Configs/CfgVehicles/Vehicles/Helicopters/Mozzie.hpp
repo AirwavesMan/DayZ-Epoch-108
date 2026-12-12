@@ -43,8 +43,8 @@ class DZE_Mozzie_Base: Helicopter {
 	soundEngineOnExt[] = {"\z\addons\dayz_code\Configs\CfgVehicles\Vehicles\Helicopters\UH1_v1int",1,1,800};
 	soundEngineOffInt[] = {"\z\addons\dayz_code\Configs\CfgVehicles\Vehicles\Helicopters\UH1_v1stop",1,1};
 	soundEngineOffExt[] = {"\z\addons\dayz_code\Configs\CfgVehicles\Vehicles\Helicopters\UH1_v1stop",1,1,800};
-	weapons[] = {"GyroGrenadeLauncher"};
-	magazines[] = {"3Rnd_GyroGrenade"};
+	weapons[] = {"DZE_WepVeh_GyroGrenadeLauncher"};
+	magazines[] = {"DZE_Mag_3Rnd_GyroGrenade"};
 	transportMaxMagazines = 0;
 	transportMaxWeapons = 0;
 	forceHideDriver = 1;
@@ -103,6 +103,8 @@ class DZE_Veh_Mozzie: DZE_Mozzie_Base {
 	fuelCapacity = 200;
 
 	DZE_MACRO_VEHICLE_SIDE
+	weapons[] = {"DZE_WepVeh_GyroGrenadeLauncher"};
+	magazines[] = {"DZE_Mag_3Rnd_GyroGrenade"};
 };
 
 class DZE_Veh_Mozzie_1: DZE_Veh_Mozzie {

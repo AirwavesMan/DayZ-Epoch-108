@@ -76,8 +76,8 @@ class DZE_AutoGyro_Base: Plane {
 	};
 	class AnimationSources: AnimationSources{};
 	class Reflectors{};
-	weapons[] = {"GyroGrenadeLauncher"};
-	magazines[] = {"3Rnd_GyroGrenade"};
+	weapons[] = {"DZE_WepVeh_GyroGrenadeLauncher"};
+	magazines[] = {"DZE_Mag_3Rnd_GyroGrenade"};
 	class UserActions {
 		class rotateLeft {
 			displayName = "rotate aircraft left";
@@ -132,6 +132,8 @@ class DZE_Veh_AutoGyro: DZE_AutoGyro_Base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AutoGyro_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_GyroGrenadeLauncher"};
+	magazines[] = {"DZE_Mag_3Rnd_GyroGrenade"};
 };
 
 class DZE_Veh_AutoGyro_Enclosed: DZE_AutoGyro_Base {
@@ -146,6 +148,8 @@ class DZE_Veh_AutoGyro_Enclosed: DZE_AutoGyro_Base {
 	class Library {
 		libTextDesc = "Auto_Gyro Enclosed(CSJ)";
 	};
+	weapons[] = {"DZE_WepVeh_GyroGrenadeLauncher"};
+	magazines[] = {"DZE_Mag_3Rnd_GyroGrenade"};
 };
 
 class DZE_Veh_AutoGyro_1: DZE_Veh_AutoGyro {

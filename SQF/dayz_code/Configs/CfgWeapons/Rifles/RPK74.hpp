@@ -6,7 +6,8 @@
 
 class RPK_74;
 class DZE_Wep_RPK74_Kobra : RPK_74 {
-	displayName = "$STR_DZ_WPN_RPK74_KOBRA_NAME";
+	displayName = "$STR_DZE_WEP_RPK74_KOBRA_NAME";
+	descriptionShort = "$STR_DZE_WEP_RPK74_KOBRA_DESC";
 	model = "z\addons\dayz_communityweapons\rpk74\rpk74_kobra.p3d";
 	picture = "\z\addons\dayz_communityweapons\rpk74\data\w_rpk74_kobra_ca.paa";
 
@@ -23,7 +24,8 @@ class DZE_Wep_RPK74_Kobra : RPK_74 {
 };
 
 class DZE_Wep_RPK74 : DZE_Wep_RPK74_Kobra {
-	displayName = "$STR_DZ_WPN_RPK74_NAME";
+	displayName = "$STR_DZE_WEP_RPK74_NAME";
+	descriptionShort = "$STR_DZE_WEP_RPK74_DESC";
 	model = "z\addons\dayz_communityweapons\rpk74\rpk74.p3d";
 	picture = "\z\addons\dayz_communityweapons\rpk74\data\w_rpk74_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -42,7 +44,8 @@ class DZE_Wep_RPK74 : DZE_Wep_RPK74_Kobra {
 };
 
 class DZE_Wep_RPK74_PSO1 : DZE_Wep_RPK74_Kobra {
-	displayName = "$STR_DZ_WPN_RPK74_PSO1_NAME";
+	displayName = "$STR_DZE_WEP_RPK74_PSO1_NAME";
+	descriptionShort = "$STR_DZE_WEP_RPK74_PSO1_DESC";
 	model = "z\addons\dayz_communityweapons\rpk74\rpk74_pso.p3d";
 	picture = "\z\addons\dayz_communityweapons\rpk74\data\w_rpk74_pso_ca.paa";
 	modelOptics = "\ca\weapons\optika_snpiere";

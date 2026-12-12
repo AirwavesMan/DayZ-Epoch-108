@@ -4,6 +4,8 @@
 
 class huntingrifle: M24 {};
 class DZE_Wep_CZ550 : Huntingrifle {
+	displayName = "$STR_DZE_WEP_CZ550_NAME";
+	descriptionShort = "$STR_DZE_WEP_CZ550_DESC";
 	//model = "z\addons\dayz_communityweapons\CZ550\CZ550.p3d"; // has currently a shadow problem
 	model = "\ca\weapons2\huntingrifle\huntingrifle";
 	CZ550_Magazines

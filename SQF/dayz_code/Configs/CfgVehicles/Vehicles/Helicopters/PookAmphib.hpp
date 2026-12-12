@@ -20,6 +20,8 @@ class DZE_Bell47_Amphib_Base: pook_H13_amphib {
 	class EventHandlers: DefaultEventhandlers {
 		init = "";
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_Bell47_Amphib_Olive: DZE_Bell47_Amphib_Base {
@@ -30,6 +32,8 @@ class DZE_Veh_Bell47_Amphib_Olive: DZE_Bell47_Amphib_Base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Bell47_Amphib_Olive_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_Bell47_Amphib_Olive_1: DZE_Veh_Bell47_Amphib_Olive {
@@ -67,6 +71,8 @@ class DZE_Veh_Bell47_Amphib_CDF: DZE_Bell47_Amphib_Base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Bell47_Amphib_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_Bell47_Amphib_CDF_1: DZE_Veh_Bell47_Amphib_CDF {
@@ -104,6 +110,8 @@ class DZE_Veh_Bell47_Amphib_TK: DZE_Bell47_Amphib_Base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Bell47_Amphib_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_Bell47_Amphib_TK_1: DZE_Veh_Bell47_Amphib_TK {
@@ -141,6 +149,8 @@ class DZE_Veh_Bell47_Amphib_INS: DZE_Bell47_Amphib_Base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Bell47_Amphib_INS_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_Bell47_Amphib_INS_1: DZE_Veh_Bell47_Amphib_INS {
@@ -178,6 +188,8 @@ class DZE_Veh_Bell47_Amphib_UN: DZE_Bell47_Amphib_Base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Bell47_Amphib_UN_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_Bell47_Amphib_UN_1: DZE_Veh_Bell47_Amphib_UN {
@@ -215,6 +227,8 @@ class DZE_Veh_Bell47_Amphib_PMC: DZE_Bell47_Amphib_Base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Bell47_Amphib_PMC_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_Bell47_Amphib_PMC_1: DZE_Veh_Bell47_Amphib_PMC {
@@ -252,6 +266,8 @@ class DZE_Veh_Bell47_Amphib_GUE: DZE_Bell47_Amphib_Base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Bell47_Amphib_GUE_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_Bell47_Amphib_GUE_1: DZE_Veh_Bell47_Amphib_GUE {
@@ -285,8 +301,6 @@ class DZE_Veh_Bell47_Amphib_CIV: DZE_Bell47_Amphib_Base {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV";
 	hiddenSelectionsTextures[] = {"\CA\air2\Chukar\Data\chukar_co.paa", "ca\air\data\clear_empty.paa", "\pook_h13\data\logo\cdfcg.paa"};
-	weapons[] = {};
-	magazines[] = {};
 
 
 	class Upgrades {
@@ -325,8 +339,6 @@ class DZE_Veh_Bell47_Amphib_CIV_RU: DZE_Bell47_Amphib_Base {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BELLH13_AMPHIB_CIV_RU";
 	hiddenSelectionsTextures[] = {"\CA\air2\Chukar\Data\chukar_co.paa", "ca\air\data\clear_empty.paa", "\pook_h13\data\logo\patrolrussian.paa"};
-	weapons[] = {};
-	magazines[] = {};
 
 
 	class Upgrades {

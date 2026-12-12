@@ -15,17 +15,18 @@
 };
 
 #define XM8_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_556x45_G36SD",\
-	"DZE_Mag_30Rnd_556x45_StanagSD",\
-	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
-	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+	"DZE_Mag_30Rnd_556x45_G36_SD",\
+	"DZE_Mag_30Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_20Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped_SD",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag_SD"\
 };
 
 class m8_carbine;
 class DZE_Wep_XM8: m8_carbine {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_XM8_CARBINE_NAME";
-	descriptionShort = "$STR_DSS_XM8";
+	displayName = "$STR_DZE_WEP_XM8_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_DESC";
 	model = "\RH_mgswp\RH_xm8.p3d";
 	picture = "\RH_mgswp\inv\xm8.paa";
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
@@ -82,16 +83,22 @@ class DZE_Wep_XM8: m8_carbine {
 };
 
 class DZE_Wep_XM8_DES: DZE_Wep_XM8 {
+	displayName = "$STR_DZE_WEP_XM8_DES_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_DES_DESC";
 	model = "\RH_mgswp\RH_xm8d.p3d";
 	picture = "\RH_mgswp\inv\xm8d.paa";
 };
 
-class DZE_Wep_XM8_GREY: DZE_Wep_XM8 {
+class DZE_Wep_XM8_Grey: DZE_Wep_XM8 {
+	displayName = "$STR_DZE_WEP_XM8_GREY_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_GREY_DESC";
 	model = "\Ca\Weapons_PMC\XM8\m8_carbine.p3d";
 	picture = "\ca\Weapons_PMC\Data\ui\w_xm8_ca.paa";
 };
 
-class DZE_Wep_XM8_GREY_2: DZE_Wep_XM8 {
+class DZE_Wep_XM8_Grey_2: DZE_Wep_XM8 {
+	displayName = "$STR_DZE_WEP_XM8_GREY_2_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_GREY_2_DESC";
 	model = "\Ca\Weapons_PMC\XM8\m8_carbine_pmc.p3d";
 	picture = "\ca\Weapons_PMC\Data\ui\w_xm8_CQC_ca.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\Ca\weapons_E\SCAR\Data\Anim\SCAR.rtm"};
@@ -99,7 +106,8 @@ class DZE_Wep_XM8_GREY_2: DZE_Wep_XM8 {
 
 class m8_carbineGL;
 class DZE_Wep_XM8_GL: m8_carbineGL {
-	displayName = "$STR_DZ_WPN_XM8_GL_CARBINE_NAME";
+	displayName = "$STR_DZE_WEP_XM8_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_GL_DESC";
 	model = "\RH_mgswp\RH_xm8gl.p3d";
 	picture = "\RH_mgswp\inv\xm8gl.paa";
 	muzzles[] = {"this","XM320Muzzle"};
@@ -157,18 +165,23 @@ class DZE_Wep_XM8_GL: m8_carbineGL {
 };
 
 class DZE_Wep_XM8_DES_GL: DZE_Wep_XM8_GL {
+	displayName = "$STR_DZE_WEP_XM8_DES_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_DES_GL_DESC";
 	model = "\RH_mgswp\RH_xm8dgl.p3d";
 	picture = "\RH_mgswp\inv\xm8dgl.paa";
 };
 
-class DZE_Wep_XM8_GREY_GL: DZE_Wep_XM8_GL {
+class DZE_Wep_XM8_Grey_GL: DZE_Wep_XM8_GL {
+	displayName = "$STR_DZE_WEP_XM8_GREY_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_GREY_GL_DESC";
 	model = "\Ca\Weapons_PMC\XM8\m8_carbineGL.p3d";
 	picture = "\ca\Weapons_PMC\Data\ui\w_xm8_xm320_ca.paa";
 };
 
 class m8_compact;
 class DZE_Wep_XM8_Compact: m8_compact {
-	displayName = "$STR_DZ_WPN_XM8_COMPACT_NAME";
+	displayName = "$STR_DZE_WEP_XM8_COMPACT_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_COMPACT_DESC";
 	model = "\RH_mgswp\RH_xm8c.p3d";
 	picture = "\RH_mgswp\inv\xm8c.paa";
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
@@ -224,16 +237,22 @@ class DZE_Wep_XM8_Compact: m8_compact {
 };
 
 class DZE_Wep_XM8_DES_Compact: DZE_Wep_XM8_Compact {
+	displayName = "$STR_DZE_WEP_XM8_DES_COMPACT_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_DES_COMPACT_DESC";
 	model = "\RH_mgswp\RH_xm8dc.p3d";
 	picture = "\RH_mgswp\inv\xm8dc.paa";
 };
 
-class DZE_Wep_XM8_GREY_Compact: DZE_Wep_XM8_Compact {
+class DZE_Wep_XM8_Grey_Compact: DZE_Wep_XM8_Compact {
+	displayName = "$STR_DZE_WEP_XM8_GREY_COMPACT_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_GREY_COMPACT_DESC";
 	model = "\Ca\Weapons_PMC\XM8\m8_compact.p3d";
 	picture = "\ca\Weapons_PMC\Data\ui\w_xm8_compact_ca.paa";
 };
 
-class DZE_Wep_XM8_GREY_2_Compact: DZE_Wep_XM8_Compact {
+class DZE_Wep_XM8_Grey_2_Compact: DZE_Wep_XM8_Compact {
+	displayName = "$STR_DZE_WEP_XM8_GREY_2_COMPACT_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_GREY_2_COMPACT_DESC";
 	model = "\Ca\Weapons_PMC\XM8\m8_compact_pmc.p3d";
 	picture = "\ca\Weapons_PMC\Data\ui\w_xm8_compact_cco_ca.paa";
 	class FlashLight {
@@ -248,8 +267,9 @@ class DZE_Wep_XM8_GREY_2_Compact: DZE_Wep_XM8_Compact {
 };
 
 class m8_sharpshooter;
-class DZE_Wep_XM8_Sharpsh: m8_sharpshooter {
-	displayName = "$STR_DZ_WPN_XM8_SHARPSHOOTER_NAME";
+class DZE_Wep_XM8_DMR: m8_sharpshooter {
+	displayName = "$STR_DZE_WEP_XM8_DMR_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_DMR_DESC";
 	model = "\RH_mgswp\RH_xm8sh.p3d";
 	picture = "\RH_mgswp\inv\xm8sh.paa";
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
@@ -304,19 +324,24 @@ class DZE_Wep_XM8_Sharpsh: m8_sharpshooter {
 	};
 };
 
-class DZE_Wep_XM8_DES_Sharpsh: DZE_Wep_XM8_Sharpsh {
+class DZE_Wep_XM8_DES_DMR: DZE_Wep_XM8_DMR {
+	displayName = "$STR_DZE_WEP_XM8_DES_DMR_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_DES_DMR_DESC";
 	model = "\RH_mgswp\RH_xm8dsh.p3d";
 	picture = "\RH_mgswp\inv\xm8dsh.paa";
 };
 
-class DZE_Wep_XM8_GREY_Sharpsh: DZE_Wep_XM8_Sharpsh {
+class DZE_Wep_XM8_Grey_DMR: DZE_Wep_XM8_DMR {
+	displayName = "$STR_DZE_WEP_XM8_GREY_DMR_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_GREY_DMR_DESC";
 	model = "\Ca\Weapons_PMC\XM8\m8_sharpshooter.p3d";
 	picture = "\ca\Weapons_PMC\Data\ui\w_xm8_sharp_ca.paa";
 };
 
 class m8_SAW;
 class DZE_Wep_XM8_SAW: m8_SAW {
-	displayName = "$STR_DZ_WPN_XM8_SAW_NAME";
+	displayName = "$STR_DZE_WEP_XM8_SAW_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_SAW_DESC";
 	model = "\RH_mgswp\RH_xm8saw.p3d";
 	picture = "\RH_mgswp\inv\xm8saw.paa";
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
@@ -343,17 +368,22 @@ class DZE_Wep_XM8_SAW: m8_SAW {
 };
 
 class DZE_Wep_XM8_DES_SAW: DZE_Wep_XM8_SAW {
+	displayName = "$STR_DZE_WEP_XM8_DES_SAW_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_DES_SAW_DESC";
 	model = "\RH_mgswp\RH_xm8dsaw.p3d";
 	picture = "\RH_mgswp\inv\xm8dsaw.paa";
 };
 
-class DZE_Wep_XM8_GREY_SAW: DZE_Wep_XM8_SAW {
+class DZE_Wep_XM8_Grey_SAW: DZE_Wep_XM8_SAW {
+	displayName = "$STR_DZE_WEP_XM8_GREY_SAW_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_GREY_SAW_DESC";
 	model = "\Ca\Weapons_PMC\XM8\m8_SAW.p3d";
 	picture = "\ca\Weapons_PMC\Data\ui\w_xm8_auto_ca.paa";
 };
 
 class DZE_Wep_XM8_SD: DZE_Wep_XM8 {
-	displayName = "$STR_DZ_WPN_XM8_CARBINE_SD_NAME";
+	displayName = "$STR_DZE_WEP_XM8_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_SD_DESC";
 	model = "\Ca\Weapons_PMC\XM8\m8_Sup_HOLO.p3d";
 	picture = "\ca\Weapons_PMC\Data\ui\w_xm8_supHOLO_ca.paa";
 	reloadMagazineSound[] = {"\RH_mgswp\sound\xm8_reload",0.0316228,1,20};
@@ -441,15 +471,15 @@ class DZE_Wep_XM8_SD: DZE_Wep_XM8 {
 
 class m8_tws;
 class DZE_Wep_XM8_TWS: m8_tws {
-	displayName = "$STR_DZ_WPN_XM8_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_XM8_TWS_DESC";
+	displayName = "$STR_DZE_WEP_XM8_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_TWS_DESC";
 	XM8_Magazines
 };
 
 class m8_tws_sd;
 class DZE_Wep_XM8_TWS_SD: m8_tws_sd {
-	displayName = "$STR_DZ_WPN_XM8_TWS_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_XM8_TWS_SD_DESC";
+	displayName = "$STR_DZE_WEP_XM8_TWS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM8_TWS_SD_DESC";
 	XM8_SD_Magazines
 };
 

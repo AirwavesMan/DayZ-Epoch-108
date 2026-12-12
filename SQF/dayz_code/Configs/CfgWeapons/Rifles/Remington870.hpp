@@ -27,7 +27,8 @@
 
 class DZE_Wep_Remington870_Base : Rifle {
 	scope = 2;
-	descriptionShort = "$STR_DZ_WPN_R870_DESC";
+	displayName = "$STR_DZE_WEP_REMINGTON870_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_REMINGTON870_BASE_DESC";
 
 	Remington870_Magazines
 
@@ -53,7 +54,8 @@ class DZE_Wep_Remington870_Base : Rifle {
 };
 
 class DZE_Wep_Remington870 : DZE_Wep_Remington870_Base {
-	displayname = "$STR_DZ_WPN_R870_NAME";
+	displayName = "$STR_DZE_WEP_REMINGTON870_NAME";
+	descriptionShort = "$STR_DZE_WEP_REMINGTON870_DESC";
 	model = "\dayz_weapons\models\Remington870.p3d";
 	picture = "\dayz_weapons\textures\equip_remington870_CA.paa";
 
@@ -64,8 +66,8 @@ class DZE_Wep_Remington870 : DZE_Wep_Remington870_Base {
 };
 
 class DZE_Wep_Remington870_FL : DZE_Wep_Remington870 {
-	displayname = "$STR_DZ_WPN_R870_FL_NAME";
-	descriptionShort = "$STR_DZ_WPN_R870_FL_DESC";
+	displayName = "$STR_DZE_WEP_REMINGTON870_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_REMINGTON870_FL_DESC";
 	model = "\dayz_weapons\models\Remington870_lamp.p3d";
 
 	R870_FLASHLIGHT;
@@ -81,8 +83,8 @@ class DZE_Wep_Remington870_FL : DZE_Wep_Remington870 {
 };
 
 class DZE_Wep_Remington870_MFL : DZE_Wep_Remington870 {
-	displayname = "$STR_DZ_WPN_R870_MFL_NAME";
-	descriptionShort = "$STR_DZ_WPN_R870_FL_DESC";
+	displayName = "$STR_DZE_WEP_REMINGTON870_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_REMINGTON870_MFL_DESC";
 	model = "\dayz_weapons\models\Remington870_lamp.p3d";
 
 	R870_MFLASHLIGHT;

@@ -3,8 +3,8 @@ class DZE_Veh_CH53E: USEC_ch53_E {
 	displayName = "$STR_VEH_NAME_CH53";
 	vehicleClass = "DZE Vehicles Helicopters";
 	destrType = "DestructWreck";
-	weapons[] = {"CMFlareLauncher"};
-	magazines[] = {"120Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 	supplyRadius = 1.3;
 	enablemanualfire = 0;
 

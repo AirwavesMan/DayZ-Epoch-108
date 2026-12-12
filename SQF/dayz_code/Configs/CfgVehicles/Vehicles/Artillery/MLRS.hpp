@@ -1,4 +1,8 @@
-class MLRS;
+class MLRS: Tank {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_M270_MLRS_Woodland: MLRS {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_M270_MLRS_WOODLAND";
@@ -16,6 +20,12 @@ class DZE_Veh_M270_MLRS_Woodland: MLRS {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M270_MLRS_Woodland_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_MLRS"};
+			magazines[] = {"DZE_Mag_12Rnd_MLRS"};
+		};
 	};
 };
 
@@ -56,7 +66,14 @@ class DZE_Veh_M270_MLRS_Woodland_4: DZE_Veh_M270_MLRS_Woodland_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class MLRS_DES_EP1;
+class MLRS_base: MLRS {
+	class Turrets;
+};
+class MLRS_DES_EP1: MLRS_base {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_M270_MLRS_Desert: MLRS_DES_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_M270_MLRS_DESERT";
@@ -74,6 +91,12 @@ class DZE_Veh_M270_MLRS_Desert: MLRS_DES_EP1 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M270_MLRS_Desert_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_MLRS"};
+			magazines[] = {"DZE_Mag_12Rnd_MLRS"};
+		};
 	};
 };
 

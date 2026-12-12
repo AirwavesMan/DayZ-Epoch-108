@@ -8,8 +8,8 @@
 
 class DZE_Wep_M200_CheyTac: m107 {
 	scope = 2;
-	displayname = "$STR_DZ_WPN_M200_CHEYTAC_NAME";
-	descriptionShort = "$STR_DZ_WPN_M200_CHEYTAC_DESC";
+	displayName = "$STR_DZE_WEP_M200_CHEYTAC_NAME";
+	descriptionShort = "$STR_DZE_WEP_M200_CHEYTAC_DESC";
 	model = "\z\addons\dayz_epoch_w\m200\h4_cheytac.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\icon_m200.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_sniper_CA.paa";
@@ -75,8 +75,8 @@ class DZE_Wep_M200_CheyTac: m107 {
 };
 
 class DZE_Wep_M200_CheyTac_SD: DZE_Wep_M200_CheyTac {
-	displayname = "$STR_DZ_WPN_M200_CHEYTAC_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_M200_CHEYTAC_SD_DESC";
+	displayName = "$STR_DZE_WEP_M200_CHEYTAC_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_M200_CHEYTAC_SD_DESC";
 	model = "\z\addons\dayz_epoch_w\m200\h4_cheytac_sd.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\icon_m200sd.paa";
 	M200CheyTac_SD_Magazines

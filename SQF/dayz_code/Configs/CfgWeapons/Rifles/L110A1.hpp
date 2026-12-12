@@ -11,7 +11,8 @@
 
 class BAF_L110A1_Aim;
 class DZE_Wep_L110A1_CCO : BAF_L110A1_Aim {
-	displayName = "$STR_DZ_WPN_L110A1_CCO_NAME";
+	displayName = "$STR_DZE_WEP_L110A1_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_L110A1_CCO_DESC";
 	model = "z\addons\dayz_communityweapons\l110a1\l110a1_cco.p3d";
 	picture = "\z\addons\dayz_communityweapons\l110a1\data\w_l110a1_cco_ca.paa";
 	irDistance = 0;
@@ -26,7 +27,8 @@ class DZE_Wep_L110A1_CCO : BAF_L110A1_Aim {
 };
 
 class DZE_Wep_L110A1_Holo : DZE_Wep_L110A1_CCO {
-	displayName = "$STR_DZ_WPN_L110A1_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_L110A1_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_L110A1_HOLO_DESC";
 	model = "z\addons\dayz_communityweapons\l110a1\l110a1_holo.p3d";
 	picture = "\z\addons\dayz_communityweapons\l110a1\data\w_l110a1_holo_ca.paa";
 
@@ -39,7 +41,8 @@ class DZE_Wep_L110A1_Holo : DZE_Wep_L110A1_CCO {
 };
 
 class DZE_Wep_L110A1 : DZE_Wep_L110A1_CCO {
-	displayName = "$STR_DZ_WPN_L110A1_NAME";
+	displayName = "$STR_DZE_WEP_L110A1_NAME";
+	descriptionShort = "$STR_DZE_WEP_L110A1_DESC";
 	model = "z\addons\dayz_communityweapons\l110a1\l110a1.p3d";
 	picture = "\z\addons\dayz_communityweapons\l110a1\data\w_l110a1_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -58,6 +61,8 @@ class DZE_Wep_L110A1 : DZE_Wep_L110A1_CCO {
 };
 
 class DZE_Wep_L110A1_CCO_Laser: BAF_L110A1_Aim { //Slightly different scope from DZE_Wep_L110A1_CCO, otherwise identical
+	displayName = "$STR_DZE_WEP_L110A1_CCO_LASER_NAME";
+	descriptionShort = "$STR_DZE_WEP_L110A1_CCO_LASER_DESC";
 	type = 1;
 	L110A1_Magazines
 };

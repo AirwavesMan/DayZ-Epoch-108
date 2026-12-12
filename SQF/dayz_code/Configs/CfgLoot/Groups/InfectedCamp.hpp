@@ -45,7 +45,7 @@ InfectedCamp[] =
 	{Loot_GROUP,		10,		shotgunsingleshot},
 	{Loot_GROUP,		1,		Chainsaws},
 	{Loot_WEAPON,		4,		DZE_Wep_Crossbow},
-	{Loot_WEAPON,		5,		DZE_Melee_BaseBallBat},
+	{Loot_WEAPON,		5,		DZE_Melee_BaseballBat},
 
 	//Items
 	{Loot_MAGAZINE,		3,		DZE_Item_Tex_Rope},

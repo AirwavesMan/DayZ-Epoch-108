@@ -15,8 +15,6 @@ class DZE_Veh_Octavia_White: Car {
 	cargoAction[] = {"Golf_Cargo01","Golf_Cargo02","Golf_Cargo02"};
 	cargoIsCoDriver[] = {0};
 	transportSoldier = 3;
-	weapons[] = {"SportCarHorn"};
-	magazines[] = {};
 	class Turrets{};
 	maxSpeed = 200;
 	terrainCoef = 6.0;

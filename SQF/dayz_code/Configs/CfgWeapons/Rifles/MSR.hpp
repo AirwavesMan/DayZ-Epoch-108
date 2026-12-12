@@ -6,10 +6,10 @@
 	"DZE_Mag_7Rnd_86x70_MSR_SD"\
 };
 
-class DZE_Wep_MSR_BASE: Rifle {
+class DZE_Wep_MSR_Base: Rifle {
 	scope = 0;
-	displayName = "XM2010";
-	descriptionShort = "Sniper rifle   <br/>Caliber: .338 Lapua Magnum";
+	displayName = "$STR_DZE_WEP_MSR_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_MSR_BASE_DESC";
 	irLaserPos = "laser pos";
 	irLaserEnd = "laser dir";
 	UiPicture = "\CA\weapons\data\Ico\i_sniper_CA.paa";
@@ -57,10 +57,10 @@ class DZE_Wep_MSR_BASE: Rifle {
 	discretefov[] = {0.0755,0.0249};
 	discreteInitIndex = 0;
 };
-class DZE_Wep_MSR_SD_BASE: Rifle {
+class DZE_Wep_MSR_SD_Base: Rifle {
 	scope = 0;
-	displayName = "XM2010 SD";
-	descriptionShort = "Sniper rifle   <br/>Caliber: .338 Lapua Magnum";
+	displayName = "$STR_DZE_WEP_MSR_SD_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_MSR_SD_BASE_DESC";
 	irLaserPos = "laser pos";
 	irLaserEnd = "laser dir";
 	UiPicture = "\CA\weapons\data\Ico\i_sniper_CA.paa";
@@ -111,44 +111,44 @@ class DZE_Wep_MSR_SD_BASE: Rifle {
 	discreteInitIndex = 0;
 };
 
-class DZE_Wep_MSR: DZE_Wep_MSR_BASE {
+class DZE_Wep_MSR: DZE_Wep_MSR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_MSR_NAME";
-	descriptionShort = "$STR_DZ_WPN_MSR_DESC";
+	displayName = "$STR_DZE_WEP_MSR_NAME";
+	descriptionShort = "$STR_DZE_WEP_MSR_DESC";
 	model = "\fhq_remington\MSR\MSR.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\msr.paa";
 };
 
-class DZE_Wep_MSR_SD: DZE_Wep_MSR_SD_BASE {
+class DZE_Wep_MSR_SD: DZE_Wep_MSR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_MSRSD_NAME";
-	descriptionShort = "$STR_DZ_WPN_MSR_SD_DESC";
+	displayName = "$STR_DZE_WEP_MSR_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MSR_SD_DESC";
 	model = "\fhq_remington\MSR\MSR_sd.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\msrsd.paa";
 };
 
-class DZE_Wep_MSR_NV: DZE_Wep_MSR_BASE {
+class DZE_Wep_MSR_NV: DZE_Wep_MSR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_MSR_NV_NAME";
-	descriptionShort = "$STR_DZ_WPN_MSR_NV_DESC";
+	displayName = "$STR_DZE_WEP_MSR_NV_NAME";
+	descriptionShort = "$STR_DZE_WEP_MSR_NV_DESC";
 	model = "\fhq_remington\MSR\MSR_nv.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\msrnv.paa";
 	visionMode[] = {"Normal","NVG"};
 };
 
-class DZE_Wep_MSR_NV_SD: DZE_Wep_MSR_SD_BASE {
+class DZE_Wep_MSR_NV_SD: DZE_Wep_MSR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_MSRSD_NV_NAME";
-	descriptionShort = "$STR_DZ_WPN_MSR_SD_NV_DESC";
+	displayName = "$STR_DZE_WEP_MSR_NV_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MSR_NV_SD_DESC";
 	model = "\fhq_remington\MSR\MSR_nv_sd.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\msrnvsd.paa";
 	visionMode[] = {"Normal","NVG"};
 };
 
-class DZE_Wep_MSR_TWS: DZE_Wep_MSR_BASE {
+class DZE_Wep_MSR_TWS: DZE_Wep_MSR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_MSR_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_MSR_TWS_DESC";
+	displayName = "$STR_DZE_WEP_MSR_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_MSR_TWS_DESC";
 	model = "\fhq_remington\MSR\MSR_tws.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\msrtws.paa";
 	modelOptics = "\Ca\weapons_E\HWTS_optic.p3d";
@@ -179,10 +179,10 @@ class DZE_Wep_MSR_TWS: DZE_Wep_MSR_BASE {
 	};
 };
 
-class DZE_Wep_MSR_TWS_SD: DZE_Wep_MSR_SD_BASE {
+class DZE_Wep_MSR_TWS_SD: DZE_Wep_MSR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_MSRSD_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_MSR_SD_TWS_DESC";
+	displayName = "$STR_DZE_WEP_MSR_TWS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MSR_TWS_SD_DESC";
 	model = "\fhq_remington\MSR\MSR_tws_sd.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\msrtwssd.paa";
 	modelOptics = "\Ca\weapons_E\HWTS_optic.p3d";

@@ -159,8 +159,8 @@ class Category_8 {
 	// DZE_Wep_FN_FAL_ANPVS4_NVSwitch has toggleable night vision, attachment support
 	class DZE_Wep_FN_FAL_ANPVS4_NVSwitch { type = "trade_weapons"; buy[] = {3000,"worth"}; sell[] = {1000,"worth"}; };
 	class DZE_Wep_Mk43 { type = "trade_weapons"; buy[] = {2000,"worth"}; sell[] = {1000,"worth"}; };
-	class DZE_Wep_MK43_Holo { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1200,"worth"}; };
-	class DZE_Wep_MK43_ACOG { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1400,"worth"}; };
+	class DZE_Wep_Mk43_Holo { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1200,"worth"}; };
+	class DZE_Wep_Mk43_ACOG { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1400,"worth"}; };
 	class DZE_Wep_M240 { type = "trade_weapons"; buy[] = {2000,"worth"}; sell[] = {1000,"worth"}; };
 	class DZE_Wep_M240_CCO { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1200,"worth"}; };
 	class DZE_Wep_M240_Holo { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1200,"worth"}; };
@@ -169,26 +169,26 @@ class Category_8 {
 	class DZE_Wep_Mk48_Holo { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1200,"worth"}; };
 	class DZE_Wep_Mk48_DES_CCO { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1200,"worth"}; };
 	class DZE_Wep_M249_M145 { type = "trade_weapons"; buy[] = {5000,"worth"}; sell[] = {2000,"worth"}; };
-	class DZE_Wep_MK43_M145 { type = "trade_weapons"; buy[] = {5000,"worth"}; sell[] = {2000,"worth"}; };
+	class DZE_Wep_Mk43_M145 { type = "trade_weapons"; buy[] = {5000,"worth"}; sell[] = {2000,"worth"}; };
 	class DZE_Wep_M240_M145 { type = "trade_weapons"; buy[] = {5000,"worth"}; sell[] = {2000,"worth"}; };
 	class DZE_Wep_PKP { type = "trade_weapons"; buy[] = {5000,"worth"}; sell[] = {2000,"worth"}; };
 	class DZE_Wep_VSS_Vintorez { type = "trade_weapons"; buy[] = {10000,"worth"}; sell[] = {5000,"worth"}; };
 	class DZE_Wep_WA2000 { type = "trade_weapons"; buy[] = {4000,"worth"}; sell[] = {2000,"worth"}; };
-	class DZE_Wep_MK17_Sniper { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
-	class DZE_Wep_MK17_Sniper_SD { type = "trade_weapons"; buy[] = {2000,"worth"}; sell[] = {1000,"worth"}; };
+	class DZE_Wep_Mk17_DMR { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
+	class DZE_Wep_Mk17_DMR_SD { type = "trade_weapons"; buy[] = {2000,"worth"}; sell[] = {1000,"worth"}; };
 	class DZE_Wep_M110_NV { type = "trade_weapons"; buy[] = {7000,"worth"}; sell[] = {4000,"worth"}; };
 	class DZE_Wep_RSASS { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
 	class DZE_Wep_RSASS_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {3000,"worth"}; };
 	class DZE_Wep_RSASS_TWS { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {10000,"worth"}; };
 	class DZE_Wep_RSASS_TWS_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {20000,"worth"}; };
-	class DZE_Wep_HK417_Sniper { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
-	class DZE_Wep_HK417_Sniper_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {3000,"worth"}; };
-	class DZE_Wep_MK14_Sniper { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
-	class DZE_Wep_MK14_Sniper_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {3000,"worth"}; };
+	class DZE_Wep_HK417_DMR { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
+	class DZE_Wep_HK417_DMR_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {3000,"worth"}; };
+	class DZE_Wep_Mk14_DMR { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
+	class DZE_Wep_Mk14_DMR_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {3000,"worth"}; };
 	class DZE_Wep_M21A5 { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
 	class DZE_Wep_M21A5_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {3000,"worth"}; };
-	class DZE_Wep_DMR { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
-	class DZE_Wep_DMR_Gh { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {3100,"worth"}; };
+	class DZE_Wep_M14_DMR { type = "trade_weapons"; buy[] = {6000,"worth"}; sell[] = {3000,"worth"}; };
+	class DZE_Wep_M14_DMR_Gh { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {3100,"worth"}; };
 	class DZE_Wep_DMR_NoNVG { type = "trade_weapons"; buy[] = {-6000,"worth"}; sell[] = {3000,"worth"}; };
 	class DZE_Wep_DMR_Gh_NoNVG { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {3100,"worth"}; };
 	class DZE_Wep_M21 { type = "trade_weapons"; buy[] = {5000,"worth"}; sell[] = {3000,"worth"}; };
@@ -210,7 +210,7 @@ class Category_8 {
 	class DZE_Wep_MSR_TWS_SD { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {20000,"worth"}; };
 	class DZE_Wep_Barrett_MRAD_Iron { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {5000,"worth"}; };
 	class DZE_Wep_Barrett_MRAD_CCO { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {5200,"worth"}; };
-	class DZE_Wep_Barrett_MRAD_Sniper { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {6000,"worth"}; };
+	class DZE_Wep_Barrett_MRAD_DMR { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {6000,"worth"}; };
 	class DZE_Wep_M107 { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {6000,"worth"}; };
 	class DZE_Wep_Anzio_20 { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {8000,"worth"}; };
 	class DZE_Wep_AS50 { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {8000,"worth"}; };
@@ -222,10 +222,11 @@ class Category_8 {
 
 //Ammunition
 class Category_9 {
-	class DZE_Mag_30Rnd_556x45_StanagSD { type = "trade_items"; buy[] = {40,"worth"}; sell[] = {20,"worth"}; };
+	class DZE_Mag_30Rnd_556x45_Stanag_SD { type = "trade_items"; buy[] = {40,"worth"}; sell[] = {20,"worth"}; };
+	class DZE_Mag_20Rnd_556x45_Stanag_SD { type = "trade_items"; buy[] = {30,"worth"}; sell[] = {10,"worth"}; };
 	class DZE_Mag_6Rnd_762x51_WA2000 { type = "trade_items"; buy[] = {100,"worth"}; sell[] = {50,"worth"}; };
 	class DZE_Mag_20Rnd_762x51_B_SCAR { type = "trade_items"; buy[] = {600,"worth"}; sell[] = {300,"worth"}; };
-	class DZE_Mag_20Rnd_762x51_SB_SCAR { type = "trade_items"; buy[] = {100,"worth"}; sell[] = {50,"worth"}; };
+	class DZE_Mag_20Rnd_762x51_B_SCAR_SD { type = "trade_items"; buy[] = {100,"worth"}; sell[] = {50,"worth"}; };
 	class DZE_Mag_20Rnd_762x51_FNFAL { type = "trade_items"; buy[] = {40,"worth"}; sell[] = {20,"worth"}; };
 	class DZE_Mag_20Rnd_762x51_DMR { type = "trade_items"; buy[] = {800,"worth"}; sell[] = {400,"worth"}; };
 	class DZE_Mag_20Rnd_762x51_RSASS { type = "trade_items"; buy[] = {800,"worth"}; sell[] = {400,"worth"}; };

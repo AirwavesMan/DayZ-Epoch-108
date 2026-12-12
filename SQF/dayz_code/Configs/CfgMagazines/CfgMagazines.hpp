@@ -1,7 +1,6 @@
 class CfgMagazines {
 	//External references
 	class CA_Magazine;
-	class HandGrenade;
 	class CA_LauncherMagazine;	
 	
 	//Weapon magazines

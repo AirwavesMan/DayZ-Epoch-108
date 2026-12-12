@@ -2,6 +2,7 @@
 {
 	weight = 18;
 };
+class DZE_Wep_M107_TWS: m107_TWS_EP1 {};
 class M24_des_EP1
 {
 	weight = 5.4;
@@ -10,6 +11,7 @@ class M110_TWS_EP1
 {
 	weight = 11.76;
 };
+class DZE_Wep_M110_TWS: M110_TWS_EP1 {};
 class M110_NVG_EP1
 {
 	weight = 10.56;
@@ -22,6 +24,7 @@ class BAF_AS50_TWS
 {
 	weight = 19;
 };
+class DZE_Wep_AS50_TWS: BAF_AS50_TWS {};
 class DZE_Wep_L115A3 {
 	weight = 6.9;
 };
@@ -39,10 +42,10 @@ class DMR
 {
 	weight = 6.5;
 };
-class DZE_Wep_DMR {
+class DZE_Wep_M14_DMR {
 	weight = 6.5;
 };
-class DZE_Wep_DMR_Gh {
+class DZE_Wep_M14_DMR_Gh {
 	weight = 6.8;
 };
 class DZE_Wep_DMR_NoNVG {
@@ -145,13 +148,13 @@ class DZE_Wep_XM2010 {
 class DZE_Wep_M21 {
 	weight = 6.5;
 };
-class DZE_Wep_M1A_SC16_BL_Sniper {
+class DZE_Wep_M1A_SC16_BL_DMR {
 	weight = 8.2;
 };
-class DZE_Wep_M1A_SC16_TAN_Sniper {
+class DZE_Wep_M1A_SC16_Tan_DMR {
 	weight = 8.2;
 };
-class DZE_Wep_M1A_SC2_BL_Sniper {
+class DZE_Wep_M1A_SC2_BL_DMR {
 	weight = 8.2;
 };
 class DZE_Wep_SVD_PSO1_Gh_DES {
@@ -160,37 +163,37 @@ class DZE_Wep_SVD_PSO1_Gh_DES {
 class DZE_Wep_SVD_NSPU {
 	weight = 11.4;
 };
-class DZE_Wep_HK417_Sniper {
+class DZE_Wep_HK417_DMR {
 	weight = 4.56;
 };
-class DZE_Wep_HK417_Sniper_SD {
+class DZE_Wep_HK417_DMR_SD {
 	weight = 5;
 };
-class DZE_Wep_Groza1_Sniper {
+class DZE_Wep_Groza1_DMR {
 	weight = 3.515;
 };
-class DZE_Wep_Groza1_Sniper_SD {
+class DZE_Wep_Groza1_DMR_SD {
 	weight = 3.95;
 };
-class DZE_Wep_Groza9_Sniper {
+class DZE_Wep_Groza9_DMR {
 	weight = 3.115;
 };
-class DZE_Wep_Groza9_GL_Sniper {
+class DZE_Wep_Groza9_DMR_GL {
 	weight = 4.615;
 };
-class DZE_Wep_Groza9_Sniper_SD {
+class DZE_Wep_Groza9_DMR_SD {
 	weight = 3.415;
 };
-class DZE_Wep_MK14_Sniper {
+class DZE_Wep_Mk14_DMR {
 	weight = 5.515;
 };
-class DZE_Wep_MK14_Sniper_SD {
+class DZE_Wep_Mk14_DMR_SD {
 	weight = 5.95;
 };
-class DZE_Wep_MK17_Sniper {
+class DZE_Wep_Mk17_DMR {
 	weight = 3.72;
 };
-class DZE_Wep_MK17_Sniper_SD {
+class DZE_Wep_Mk17_DMR_SD {
 	weight = 4.155;
 };
 class DZE_Wep_M110_NV {
@@ -207,9 +210,6 @@ class m107_Small
 class m107_TWS_EP1_Small
 {
 	weight = 18;
-};
-class DZE_Wep_DMR_SKN {
-	weight = 6.5;
 };
 class DZE_Wep_M21A5 {
 	weight = 6.5;
@@ -280,9 +280,6 @@ class DZE_Wep_Anzio_20 {
 class DZE_Wep_AS50 {
 	weight = 14.5;
 };
-class DZE_Wep_M107_SKN {
-	weight = 13.5;
-};
 class M4SPR
 {
 	weight = 4.115;
@@ -308,7 +305,7 @@ class DZE_Wep_Barrett_MRAD_Iron {
 class DZE_Wep_Barrett_MRAD_CCO {
 	weight = 13.915;
 };
-class DZE_Wep_Barrett_MRAD_Sniper {
+class DZE_Wep_Barrett_MRAD_DMR {
 	weight = 14.18;
 };
 class PMC_AS50_scoped 				

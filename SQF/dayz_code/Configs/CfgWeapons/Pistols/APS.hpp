@@ -1,7 +1,7 @@
 class DZE_Wep_APS: Makarov {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_APS_NAME";
-	descriptionShort = "$STR_DZ_WPN_APS_DESC";
+	displayName = "$STR_DZE_WEP_APS_NAME";
+	descriptionShort = "$STR_DZE_WEP_APS_DESC";
 	model = "\RH_aks\RH_aps.p3d";
 	modelOptics = "-";
 	picture = "\RH_aks\inv\aps.paa";
@@ -71,14 +71,14 @@ class DZE_Wep_APS: Makarov {
 	};
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_APS_SD";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_APS_SD";
 	};
 };
 
 class DZE_Wep_APS_SD: MakarovSD {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_APSSD_NAME";
-	descriptionShort = "$STR_DZ_WPN_APSSD_DESC";
+	displayName = "$STR_DZE_WEP_APS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_APS_SD_DESC";
 	model = "\RH_aks\RH_apssd.p3d";
 	modelOptics = "-";
 	picture = "\RH_aks\inv\apssd.paa";
@@ -87,7 +87,7 @@ class DZE_Wep_APS_SD: MakarovSD {
 	distanceZoomMax = 56;
 	drySound[] = {"\ca\Weapons\Data\Sound\T33_dry_v1",0.01,1,20};
 	reloadMagazineSound[] = {"\RH_aks\sound\aps_reload.wss",0.1,1,20};
-	magazines[] = {"DZE_Mag_20Rnd_9x18_APSSD"};
+	magazines[] = {"DZE_Mag_20Rnd_9x18_APS_SD"};
 
 	modes[] = {"Single","FullAuto"};
 	class Single: Mode_SemiAuto {
@@ -150,7 +150,7 @@ class DZE_Wep_APS_SD: MakarovSD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_APS'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_APS'] call player_removeAttachment";
 		};
 	};
 };

@@ -8,6 +8,8 @@
 
 class BAF_L86A2_ACOG;
 class DZE_Wep_L86A2_LSW: BAF_L86A2_ACOG {
+	displayName = "$STR_DZE_WEP_L86A2_LSW_NAME";
+	descriptionShort = "$STR_DZE_WEP_L86A2_LSW_DESC";
 	L86A2_Magazines
 };
 

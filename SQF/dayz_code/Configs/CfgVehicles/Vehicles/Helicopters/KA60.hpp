@@ -1,7 +1,12 @@
-class Ka60_GL_BASE_PMC;
-class Ka60_GL_PMC: Ka60_GL_BASE_PMC {
+class Ka60_Base_PMC;
+class Ka60_GL_BASE_PMC: Ka60_Base_PMC {
 	class Turrets;
-	class MainTurret;
+};
+class Ka60_GL_PMC: Ka60_GL_BASE_PMC {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
 };
 
 class DZE_Veh_Ka60_PKT: Ka60_GL_PMC {
@@ -12,8 +17,8 @@ class DZE_Veh_Ka60_PKT: Ka60_GL_PMC {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 	radartype = 0;
-	weapons[] = {"CMFlareLauncher"};
-	magazines[] = {"120Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 	transportMaxWeapons = 20;
 	transportMaxMagazines = 120;
 	transportMaxBackpacks = 6;
@@ -21,12 +26,25 @@ class DZE_Veh_Ka60_PKT: Ka60_GL_PMC {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+	};
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			body = "mainTurret";
 			gun = "mainGun";
 			animationSourceHatch = "";
-			stabilizedInAxes = "StabilizedInAxesBoth";
 			gunBeg = "muzzle_1";
 			gunEnd = "chamber_1";
 			turretInfoType = "RscWeaponZeroing";
@@ -34,10 +52,8 @@ class DZE_Veh_Ka60_PKT: Ka60_GL_PMC {
 			gunnerOpticsModel = "\ca\air_e\gunnerOptics_ah64";
 			gunnerAction = "Mi8_Gunner";
 			gunnerInAction = "Mi8_Gunner";
-			gunnerCompartments = "compartment3";
 			minElev = -50;
 			maxElev = 30;
-			initElev = 0;
 			minTurn = 20;
 			maxTurn = 155;
 			initTurn = 80;
@@ -45,7 +61,7 @@ class DZE_Veh_Ka60_PKT: Ka60_GL_PMC {
 			discreteDistance[] = {300,400,500,600,700,800};
 			discreteDistanceInitIndex = 1;
 			gunnerForceOptics = 0;
-			weapons[] = {"PKTBC"};
+			weapons[] = {"DZE_WepVeh_PKTBC"};
 			maxHorizontalRotSpeed = 1.6;
 			maxVerticalRotSpeed = 1.6;
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK"};
@@ -111,7 +127,6 @@ class DZE_Veh_Ka60_PKT: Ka60_GL_PMC {
 			};
 		};
 	};
-	cargoCompartments[] = {"Compartment1","Compartment2","Compartment3"};
 
 
 	class Upgrades {
@@ -157,8 +172,30 @@ class DZE_Veh_Ka60_M32: Ka60_GL_PMC {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M32_Heli";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M32_Heli";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M32_Heli";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Ka60_M32_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_57mmLauncher"};
+	magazines[] = {"DZE_Mag_14Rnd_57mm"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M32_Heli"};
+			magazines[] = {"DZE_Mag_6Rnd_HE_M203_Heli", "DZE_Mag_6Rnd_HE_M203_Heli", "DZE_Mag_6Rnd_HE_M203_Heli", "DZE_Mag_6Rnd_HE_M203_Heli", "DZE_Mag_6Rnd_HE_M203_Heli", "DZE_Mag_6Rnd_HE_M203_Heli", "DZE_Mag_6Rnd_HE_M203_Heli", "DZE_Mag_6Rnd_HE_M203_Heli", "DZE_Mag_6Rnd_HE_M203_Heli", "DZE_Mag_6Rnd_HE_M203_Heli"};
+		};
 	};
 };
 
@@ -204,6 +241,8 @@ class DZE_Veh_Ka60_Rockets: Ka60_PMC {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Ka60_Rockets_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_57mmLauncher"};
+	magazines[] = {"DZE_Mag_14Rnd_57mm"};
 };
 
 class DZE_Veh_Ka60_Rockets_1: DZE_Veh_Ka60_Rockets {

@@ -19,7 +19,7 @@ class DZE_Veh_Ural_INS_1: DZE_Veh_Ural_INS {
 	original = "DZE_Veh_Ural_INS";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_INS_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -73,7 +73,7 @@ class DZE_Veh_Ural_Rusty_1: DZE_Veh_Ural_Rusty {
 	original = "DZE_Veh_Ural_Rusty";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Rusty_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -127,7 +127,7 @@ class DZE_Veh_Ural_CDF_1: DZE_Veh_Ural_CDF {
 	original = "DZE_Veh_Ural_CDF";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_CDF_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -181,7 +181,7 @@ class DZE_Veh_Ural_Open_CDF_1: DZE_Veh_Ural_Open_CDF {
 	original = "DZE_Veh_Ural_Open_CDF";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Open_CDF_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -235,7 +235,7 @@ class DZE_Veh_Ural_TK_1: DZE_Veh_Ural_TK {
 	original = "DZE_Veh_Ural_TK";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_TK_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -289,7 +289,7 @@ class DZE_Veh_Ural_UN_1: DZE_Veh_Ural_UN {
 	original = "DZE_Veh_Ural_UN";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_UN_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -343,7 +343,7 @@ class DZE_Veh_Ural_Civil_1: DZE_Veh_Ural_Civil {
 	original = "DZE_Veh_Ural_Civil";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Civil_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -398,7 +398,7 @@ class DZE_Veh_Ural_Open_Civil_1: DZE_Veh_Ural_Open_Civil {
 	original = "DZE_Veh_Ural_Open_Civil";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Open_Civil_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -452,7 +452,7 @@ class DZE_Veh_Ural_Supply_TK_1: DZE_Veh_Ural_Supply_TK {
 	original = "DZE_Veh_Ural_Supply_TK";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Supply_TK_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -510,7 +510,7 @@ class DZE_Veh_Ural_Fuel_Woodland_1: DZE_Veh_Ural_Fuel_Woodland {
 	original = "DZE_Veh_Ural_Fuel_Woodland";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Fuel_Woodland_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -565,7 +565,7 @@ class DZE_Veh_Ural_Fuel_CDF_1: DZE_Veh_Ural_Fuel_CDF {
 	original = "DZE_Veh_Ural_Fuel_CDF";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Fuel_CDF_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -620,7 +620,7 @@ class DZE_Veh_Ural_WeaponTransport_Woodland_1: DZE_Veh_Ural_WeaponTransport_Wood
 	original = "DZE_Veh_Ural_WeaponTransport_Woodland";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_WeaponTransport_Woodland_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -678,7 +678,7 @@ class DZE_Veh_Ural_MaterialTransport_Woodland_1: DZE_Veh_Ural_MaterialTransport_
 	original = "DZE_Veh_Ural_MaterialTransport_Woodland";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_MaterialTransport_Woodland_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -736,7 +736,7 @@ class DZE_Veh_Ural_Fuel_INS_1: DZE_Veh_Ural_Fuel_INS {
 	original = "DZE_Veh_Ural_Fuel_INS";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Fuel_INS_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -791,7 +791,7 @@ class DZE_Veh_Ural_WeaponTransport_INS_1: DZE_Veh_Ural_WeaponTransport_INS {
 	original = "DZE_Veh_Ural_WeaponTransport_INS";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_WeaponTransport_INS_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -849,7 +849,7 @@ class DZE_Veh_Ural_MaterialTransport_INS_1: DZE_Veh_Ural_MaterialTransport_INS {
 	original = "DZE_Veh_Ural_MaterialTransport_INS";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_MaterialTransport_INS_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -896,7 +896,7 @@ class DZE_Veh_Ural_Winter_1: DZE_Veh_Ural_Winter {
 	original = "DZE_Veh_Ural_Winter";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Winter_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -943,7 +943,7 @@ class DZE_Veh_Ural_Open_Winter_1: DZE_Veh_Ural_Open_Winter {
 	original = "DZE_Veh_Ural_Open_Winter";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Open_Winter_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -989,7 +989,7 @@ class DZE_Veh_Ural_Fuel_Winter_1: DZE_Veh_Ural_Fuel_Winter {
 	original = "DZE_Veh_Ural_Fuel_Winter";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_Fuel_Winter_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -1033,7 +1033,7 @@ class DZE_Veh_Ural_WeaponTransport_Winter_1: DZE_Veh_Ural_WeaponTransport_Winter
 	original = "DZE_Veh_Ural_WeaponTransport_Winter";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_WeaponTransport_Winter_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -1080,7 +1080,7 @@ class DZE_Veh_Ural_MaterialTransport_Winter_1: DZE_Veh_Ural_MaterialTransport_Wi
 	original = "DZE_Veh_Ural_MaterialTransport_Winter";
 	maxSpeed = 100;
 	terrainCoef = 1.8;
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_MaterialTransport_Winter_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};

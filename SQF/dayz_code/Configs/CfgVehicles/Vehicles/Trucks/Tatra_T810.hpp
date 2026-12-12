@@ -26,8 +26,6 @@ class DZE_T810_Base: Truck {
 	transportMaxBackpacks = 10;
 	armor = 40;
 	damageResistance = 0.03;
-	weapons[] = {"TruckHorn"};
-	magazines[] = {};
 	threat[] = {1,0.1,0.4};
 	class DestructionEffects: DestructionEffects {};
 	class HitPoints: HitPoints {
@@ -109,7 +107,7 @@ class DZE_T810_Base: Truck {
 			gunnerOpticsShowCursor = 0;
 			discreteDistance[] = {100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500};
 			discreteDistanceInitIndex = 2;
-			weapons[] = {"PKTBC"};
+			weapons[] = {"DZE_WepVeh_PKTBC"};
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK"};
 			viewGunnerInExternal = 1;
 			minElev = -15;
@@ -308,23 +306,23 @@ class DZE_Veh_T810_PKT_Woodland: DZE_T810_Base {
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "PKTBC";
+			weapon = "DZE_WepVeh_PKTBC";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "PKTBC";
+			weapon = "DZE_WepVeh_PKTBC";
 		};
 		class belt_rotation {
 			source = "reload";
-			weapon = "PKTBC";
+			weapon = "DZE_WepVeh_PKTBC";
 		};
 		class recoil {
 			source = "reload";
-			weapon = "PKTBC";
+			weapon = "DZE_WepVeh_PKTBC";
 		};
 		class bolt {
 			source = "reload";
-			weapon = "PKTBC";
+			weapon = "DZE_WepVeh_PKTBC";
 		};
 	};
 	hiddenSelections[] = {"camo1","camo2","camo3"};
@@ -335,6 +333,8 @@ class DZE_Veh_T810_PKT_Woodland: DZE_T810_Base {
 		class PKBTurret: PKBTurret {
 			getInAction = "GetInMedium";
 			getOutAction = "GetOutMedium";
+			weapons[] = {"DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
 		};
 	};
 
@@ -389,6 +389,12 @@ class DZE_Veh_T810_PKT_Desert: DZE_Veh_T810_PKT_Woodland {
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_T810_PKT_Desert_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
 	};
+	class Turrets: Turrets {
+		class PKBTurret: PKBTurret {
+			weapons[] = {"DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
+	};
 };
 
 class DZE_Veh_T810_PKT_Desert_1: DZE_Veh_T810_PKT_Desert {
@@ -439,6 +445,12 @@ class DZE_Veh_T810_PKT_Winter: DZE_Veh_T810_PKT_Woodland {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_T810_PKT_Winter_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class PKBTurret: PKBTurret {
+			weapons[] = {"DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 

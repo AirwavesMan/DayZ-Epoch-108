@@ -30,7 +30,7 @@ R3F_WEIGHT_FNCT_MakeSingleArray = {
 };
 
 R3F_WEIGHT_FNCT_GetItemWeight = {
-	private ["_arr_class", "_total_weight", "_weight","_bagpack","_type","_cfgWeight"];
+	private ["_arr_class", "_total_weight", "_weight","_cfgWeight"];
 
 	_arr_class = (_this select 0) + (_this select 1);
 	if (dayz_onBack != "" && {count _this > 2}) then {
@@ -47,6 +47,7 @@ R3F_WEIGHT_FNCT_GetItemWeight = {
 		} else {	
 			if (isNumber (configFile >> "cfgWeapons" >> _x >> "weight")) then {
 				_weight = getNumber(configFile >> "cfgWeapons" >> _x >> "weight");
+				_total_weight = _total_weight + _weight;
 			} else {		
 				if (isclass(_cfgWeight >> "Magazines" >> _x)) then {
 					_weight = getNumber(_cfgWeight >> "Magazines" >> _x >> "weight");
@@ -69,15 +70,6 @@ R3F_WEIGHT_FNCT_GetItemWeight = {
 		};
 	}count _arr_class;
 
-	_bagpack = unitBackpack player;
-	if (!isNull _bagpack) then {
-		_type = typeof _bagpack;
-		if (isclass(_cfgWeight >> "Backpacks" >> _type)) then {
-			_weight = getNumber(_cfgWeight >> "Backpacks" >> _type >> "weight");
-			_total_weight = _total_weight + _weight;
-		};
-	};
-
 	_total_weight;
 };
 
@@ -89,6 +81,7 @@ R3F_WEIGHT_FNCT_GetWeight = {
 		_bagpack_weapons = [getWeaponCargo _bagpack] call R3F_WEIGHT_FNCT_MakeSingleArray;
 		_bagpack_ammo = [getMagazineCargo _bagpack]  call R3F_WEIGHT_FNCT_MakeSingleArray;
 		_return = [_bagpack_weapons, _bagpack_ammo] call R3F_WEIGHT_FNCT_GetItemWeight;
+		_return = _return + getNumber(configFile >> 'CfgWeight' >> 'Backpacks' >> (typeOf _bagpack) >> 'weight');
 	};
 	_return = _return + ([(weapons player), (magazines player), 1] call R3F_WEIGHT_FNCT_GetItemWeight);
 	_english = localize "STR_R3F_WEIGHT_English" == "lb";

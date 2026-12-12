@@ -9,7 +9,8 @@ class M1014: Rifle {
 	class Single;
 };
 class DZE_Wep_M1014 : M1014 {
-	displayName = "$STR_DZ_WPN_M1014_NAME";
+	displayName = "$STR_DZE_WEP_M1014_NAME";
+	descriptionShort = "$STR_DZE_WEP_M1014_DESC";
 	model = "z\addons\dayz_communityweapons\m1014\m1014.p3d";
 	picture = "\z\addons\dayz_communityweapons\m1014\data\w_m1014_ca.paa";
 
@@ -29,7 +30,8 @@ class DZE_Wep_M1014 : M1014 {
 };
 
 class DZE_Wep_M1014_CCO : DZE_Wep_M1014 {
-	displayName = "$STR_DZ_WPN_M1014_CCO_NAME";
+	displayName = "$STR_DZE_WEP_M1014_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_M1014_CCO_DESC";
 	model = "z\addons\dayz_communityweapons\m1014\m1014_cco.p3d";
 	picture = "\z\addons\dayz_communityweapons\m1014\data\w_m1014_cco_ca.paa";
 
@@ -47,7 +49,8 @@ class DZE_Wep_M1014_CCO : DZE_Wep_M1014 {
 };
 
 class DZE_Wep_M1014_Holo : DZE_Wep_M1014_CCO {
-	displayName = "$STR_DZ_WPN_M1014_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_M1014_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_M1014_HOLO_DESC";
 	model = "z\addons\dayz_communityweapons\m1014\m1014_holo.p3d";
 	picture = "\z\addons\dayz_communityweapons\m1014\data\w_m1014_holo_ca.paa";
 

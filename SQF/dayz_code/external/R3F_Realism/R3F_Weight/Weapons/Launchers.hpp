@@ -2,14 +2,17 @@
 {
 	weight = 5.3;
 };
+class DZE_Wep_M32: M32_EP1 {};
 class M79_EP1
 {
 	weight = 2.7;
 };
+class DZE_Wep_M79: M79_EP1 {};
 class Mk13_EP1
 {
 	weight = 3.5;
 };
+class DZE_Wep_Mk13: Mk13_EP1 {};
 class DZE_Wep_RL_Javelin {
 	weight = 11.8;
 };

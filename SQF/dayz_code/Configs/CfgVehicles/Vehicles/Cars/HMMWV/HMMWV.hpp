@@ -46,8 +46,8 @@ class DZE_HMMWV_Base: Car {
 			body = "mainTurret";
 			gun = "mainGun";
 			hasGunner = 1;
-			weapons[] = {"M2"};
-			magazines[] = {"100Rnd_127x99_M2","100Rnd_127x99_M2","100Rnd_127x99_M2","100Rnd_127x99_M2","100Rnd_127x99_M2","100Rnd_127x99_M2"};
+			weapons[] = {"DZE_WepVeh_M2"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2","DZE_Mag_100Rnd_127x99_M2"};
 			soundServo[] = {"\Ca\sounds\Vehicles\Servos\turret-1",0.01,1,10};
 			minElev = -25;
 			maxElev = 60;
@@ -265,7 +265,9 @@ class DZE_HMMWV_Base: Car {
 	class AnimationSources;
 };
 
-class HMMWV_Base;
+class HMMWV_Base: Car {
+	class Turrets;
+};
 
 #include "Transport.hpp"
 #include "Terminal.hpp"

@@ -117,8 +117,8 @@ class DZE_Veh_C185T_Rockets: GNT_C185T {
 	transportMaxMagazines = 25;
 	transportMaxBackpacks = 2;
 	soundEngine[]= {"\GNT_C185\engine.wav",5.6234102,1,1000};
-	weapons[] = {"FFARLauncher_12"};
-	magazines[] = {"12Rnd_FFAR"};
+	weapons[] = {"DZE_WepVeh_FFARLauncher_14"};
+	magazines[] = {"DZE_Mag_14Rnd_FFAR"};
 
 	class Eventhandlers: DefaultEventhandlers {
 		fired = "_this call BIS_Effects_EH_Fired;";
@@ -131,8 +131,8 @@ class DZE_Veh_C185T_TwinM60: DZE_Veh_C185T_Rockets {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_C185T_TwinM60_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
-	weapons[] = {"DZE_VehWep_Pook_M60_Dual"};
-	magazines[] = {"pook_1300Rnd_762x51_M60"};
+	weapons[] = {"DZE_WepVeh_M60_Dual"};
+	magazines[] = {"DZE_Mag_1300Rnd_762x51_M60"};
 
 };
 

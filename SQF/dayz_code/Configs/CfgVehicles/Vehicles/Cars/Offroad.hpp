@@ -1,4 +1,12 @@
-class Offroad_DSHKM_Gue;
+class Offroad_DSHKM_base: Car {
+	class Turrets;
+};
+class Offroad_DSHKM_Gue: Offroad_DSHKM_base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Offroad_DShKM: Offroad_DSHKM_Gue {
 	displayName = "$STR_VEH_NAME_PICKUP_DSHKM";
 	vehicleClass = "DZE Vehicles Cars";
@@ -20,8 +28,28 @@ class DZE_Veh_Offroad_DShKM: Offroad_DSHKM_Gue {
 	class HitGlass4;
 	supplyRadius = 1.3;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_DSHKM";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_DSHKM";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_DSHKM";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Offroad_DShKM_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_DSHKM"};
+			magazines[] = {"DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM", "DZE_Mag_50Rnd_127x107_DSHKM"};
+		};
 	};
 };
 
@@ -96,7 +124,12 @@ class DZE_Veh_Offroad_DShKM_4: DZE_Veh_Offroad_DShKM_3 {
 	fuelCapacity = 210; // car 100
 };
 
-class Offroad_SPG9_Gue;
+class Offroad_SPG9_Gue: Offroad_DSHKM_base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Offroad_SPG9_GUE: Offroad_SPG9_Gue {
 	displayName = "$STR_VEH_NAME_PICKUP_GUE_SPG9";
 	vehicleClass = "DZE Vehicles Cars";
@@ -118,8 +151,30 @@ class DZE_Veh_Offroad_SPG9_GUE: Offroad_SPG9_Gue {
 	class HitGlass4;
 	supplyRadius = 1.3;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_SPG9";
+		};
+		class ReloadMagazine {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Offroad_SPG9_GUE_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_SPG9"};
+			magazines[] = {"DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE"};
+		};
 	};
 };
 
@@ -194,7 +249,15 @@ class DZE_Veh_Offroad_SPG9_GUE_4: DZE_Veh_Offroad_SPG9_GUE_3 {
 	fuelCapacity = 210; // car 100
 };
 
-class Offroad_SPG9_TK_GUE_EP1;
+class Offroad_SPG9_base: Offroad_SPG9_Gue {
+	class Turrets;
+};
+class Offroad_SPG9_TK_GUE_EP1: Offroad_SPG9_base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Offroad_SPG9_TK: Offroad_SPG9_TK_GUE_EP1 {
 	displayName = "$STR_VEH_NAME_PICKUP_TK_GUE_SPG9";
 	vehicleClass = "DZE Vehicles Cars";
@@ -216,8 +279,30 @@ class DZE_Veh_Offroad_SPG9_TK: Offroad_SPG9_TK_GUE_EP1 {
 	class HitGlass4;
 	supplyRadius = 1.3;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_SPG9";
+		};
+		class ReloadMagazine {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Offroad_SPG9_TK_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_SPG9"};
+			magazines[] = {"DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE", "DZE_Mag_L_PG9_AT", "DZE_Mag_L_OG9_HE"};
+		};
 	};
 };
 

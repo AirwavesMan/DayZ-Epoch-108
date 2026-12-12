@@ -6,8 +6,10 @@
 	"DZE_Mag_20Rnd_762x51_RSASS_SD"\
 };
 
-class DZE_Wep_RSASS_BASE: DMR {
+class DZE_Wep_RSASS_Base: DMR {
 	scope = 0;
+	displayName = "$STR_DZE_WEP_RSASS_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_RSASS_BASE_DESC";
 	picture = "\ca\weapons_E\Data\icons\m110_tws_CA.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_sniper_CA.paa";
 	opticsFlare = "true";
@@ -93,7 +95,9 @@ class DZE_Wep_RSASS_BASE: DMR {
 		};
 	};
 };
-class DZE_Wep_RSASS_SD_BASE: DZE_Wep_RSASS_BASE {
+class DZE_Wep_RSASS_SD_Base: DZE_Wep_RSASS_Base {
+	displayName = "$STR_DZE_WEP_RSASS_SD_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_RSASS_SD_BASE_DESC";
 	RSASS_SD_Magazines
 	class Single: Single {
 		begin1[] = {"\dayz_epoch_c\sounds\weapons\rsass_sd_shot",2.51189,1,50};
@@ -101,10 +105,10 @@ class DZE_Wep_RSASS_SD_BASE: DZE_Wep_RSASS_BASE {
 	};
 };
 
-class DZE_Wep_RSASS: DZE_Wep_RSASS_BASE {
+class DZE_Wep_RSASS: DZE_Wep_RSASS_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_RSASS_NAME";
-	descriptionShort = "$STR_DZ_WPN_RSASS_DESC";
+	displayName = "$STR_DZE_WEP_RSASS_NAME";
+	descriptionShort = "$STR_DZE_WEP_RSASS_DESC";
 	model = "\fhq_remington\rsass\rsass.p3d";
 	picture = "\fhq_remington\rsass\icons\rsass.paa";
 	opticsZoomInit = 0.0293;
@@ -114,10 +118,10 @@ class DZE_Wep_RSASS: DZE_Wep_RSASS_BASE {
 	opticsZoomMax = 0.0293;
 };
 
-class DZE_Wep_RSASS_TWS: DZE_Wep_RSASS_BASE {
+class DZE_Wep_RSASS_TWS: DZE_Wep_RSASS_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_RSASS_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_RSASS_TWS_DESC";
+	displayName = "$STR_DZE_WEP_RSASS_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_RSASS_TWS_DESC";
 	model = "\fhq_remington\rsass\rsass_tws.p3d";
 	picture = "\fhq_remington\rsass\icons\rsass_tws.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -166,10 +170,10 @@ class DZE_Wep_RSASS_TWS: DZE_Wep_RSASS_BASE {
 		};
 	};
 };
-class DZE_Wep_RSASS_SD: DZE_Wep_RSASS_SD_BASE {
+class DZE_Wep_RSASS_SD: DZE_Wep_RSASS_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_RSASSSD_NAME";
-	descriptionShort = "$STR_DZ_WPN_RSASS_SD_DESC";
+	displayName = "$STR_DZE_WEP_RSASS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_RSASS_SD_DESC";
 	model = "\fhq_remington\rsass\rsass_sd.p3d";
 	picture = "\fhq_remington\rsass\icons\rsass_sd.paa";
 	opticsZoomInit = 0.0293;
@@ -179,10 +183,10 @@ class DZE_Wep_RSASS_SD: DZE_Wep_RSASS_SD_BASE {
 	opticsZoomMax = 0.0293;
 };
 
-class DZE_Wep_RSASS_TWS_SD: DZE_Wep_RSASS_SD_BASE {
+class DZE_Wep_RSASS_TWS_SD: DZE_Wep_RSASS_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_RSASSSD_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_RSASS_SD_TWS_DESC";
+	displayName = "$STR_DZE_WEP_RSASS_TWS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_RSASS_TWS_SD_DESC";
 	model = "\fhq_remington\rsass\rsass_tws_sd.p3d";
 	picture = "\fhq_remington\rsass\icons\rsass_tws_sd.paa";
 	weaponInfoType = "RscWeaponZeroing";

@@ -1,6 +1,6 @@
 class DZE_Wep_G18 : glock17_EP1 {
-	displayName = "$STR_DZ_WPN_G18_NAME";
-	descriptionShort = "$STR_DZ_WPN_G18_DESC";
+	displayName = "$STR_DZE_WEP_G18_NAME";
+	descriptionShort = "$STR_DZE_WEP_G18_DESC";
 	model = "\RH_de\RH_g18.p3d";
 	picture = "\RH_de\inv\g18.paa";
 	reloadMagazineSound[] = {"\RH_de\sound\glock_reload.wss",0.1,1,20};

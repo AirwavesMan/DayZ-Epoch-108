@@ -10,7 +10,7 @@ class DZE_Mag_100Rnd_556x45_M249 {
 class DZE_Mag_100Rnd_556x45_BetaCMag {
 	weight = 1.86;
 };
-class DZE_Mag_100Rnd_556x45_BetaCMagSD {
+class DZE_Mag_100Rnd_556x45_BetaCMag_SD {
 	weight = 1.86;
 };
 class 100Rnd_556x45_BetaCMag_airLock 

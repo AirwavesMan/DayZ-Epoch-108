@@ -11,7 +11,7 @@ class DZE_Item_Kit_Static_M2_MG: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_M2_MG_Static";
+			create = "DZE_Static_M2_MG";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -30,7 +30,7 @@ class DZE_Item_Kit_Static_M2_TriPod_MG: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_M2_TriPod_MG_Static";
+			create = "DZE_Static_M2_TriPod_MG";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -49,7 +49,7 @@ class DZE_Item_Kit_Static_DSHKM_MG: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_DSHKM_MG_Static";
+			create = "DZE_Static_DSHKM_MG";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -68,7 +68,7 @@ class DZE_Item_Kit_Static_DSHKM_TriPod_MG: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_DSHKM_TriPod_MG_Static";
+			create = "DZE_Static_DSHKM_TriPod_MG";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -87,7 +87,7 @@ class DZE_Item_Kit_Static_KORD_TriPod_MG: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_KORD_Tripod_MG_Static";
+			create = "DZE_Static_KORD_Tripod_MG";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -106,7 +106,7 @@ class DZE_Item_Kit_Static_KORD_MG: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_KORD_MG_Static";
+			create = "DZE_Static_KORD_MG";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -125,7 +125,7 @@ class DZE_Item_Kit_Static_L2A1_MG: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_L2A1_MG_Static";
+			create = "DZE_Static_L2A1_MG";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -144,7 +144,7 @@ class DZE_Item_Kit_Static_L2A1_Tripod_MG: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_L2A1_Tripod_MG_Static";
+			create = "DZE_Static_L2A1_Tripod_MG";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -163,7 +163,7 @@ class DZE_Item_Kit_Static_GMG_Tripod_GrenadeLauncher: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_GMG_Tripod_MG_Static";
+			create = "DZE_Static_GMG_Tripod_MG";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -182,7 +182,7 @@ class DZE_Item_Kit_Static_AGS30_GrenadeLauncher: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_AGS30_GrenadeLauncher_Static";
+			create = "DZE_Static_AGS30_GrenadeLauncher";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -201,7 +201,7 @@ class DZE_Item_Kit_Static_MK19_TriPod_GrenadeLauncher: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_MK19_TriPod_GrenadeLauncher_Static";
+			create = "DZE_Static_MK19_TriPod_GrenadeLauncher";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -220,7 +220,7 @@ class DZE_Item_Kit_Static_GPMG_TriPod_MG: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_GPMG_TriPod_GrenadeLauncher_Static";
+			create = "DZE_Static_GPMG_TriPod_GrenadeLauncher";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -239,7 +239,7 @@ class DZE_Item_Kit_Static_M119_Artillery: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_M119_Artillery_Static";
+			create = "DZE_Static_M119_Artillery";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -258,7 +258,7 @@ class DZE_Item_Kit_Static_D30_Artillery: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_D30_Artillery_Static";
+			create = "DZE_Static_D30_Artillery";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -277,7 +277,7 @@ class DZE_Item_Kit_Static_SearchLight: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_SearchLight_Static";
+			create = "DZE_Static_SearchLight";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -296,7 +296,7 @@ class DZE_Item_Kit_Static_M252_Mortar: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_M252_Mortar_Static";
+			create = "DZE_Static_M252_Mortar";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -315,7 +315,7 @@ class DZE_Item_Kit_Static_2b14_82mm_Mortar: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_2b14_82mm_Mortar_Static";
+			create = "DZE_Static_2b14_82mm_Mortar";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -334,7 +334,7 @@ class DZE_Item_Kit_Static_Metis_Launcher: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_Metis_Launcher_Static";
+			create = "DZE_Static_Metis_Launcher";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -353,7 +353,7 @@ class DZE_Item_Kit_Static_SPG9_Launcher: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_SPG9_Launcher_Static";
+			create = "DZE_Static_SPG9_Launcher";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -372,7 +372,7 @@ class DZE_Item_Kit_Static_Stinger_Tripod_Launcher: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_Stinger_Tripod_Launcher_Static";
+			create = "DZE_Static_Stinger_Tripod_Launcher";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -391,7 +391,7 @@ class DZE_Item_Kit_Static_TOW_Tripod_Launcher: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_TOW_Tripod_Launcher_Static";
+			create = "DZE_Static_TOW_Tripod_Launcher";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -410,7 +410,7 @@ class DZE_Item_Kit_Static_Rbs70_Launcher: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_Rbs70_Launcher_Static";
+			create = "DZE_Static_Rbs70_Launcher";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -429,7 +429,7 @@ class DZE_Item_Kit_Static_Igla_AntiAir_Launcher: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_Igla_AntiAir_Launcher_Static";
+			create = "DZE_Static_Igla_AntiAir_Launcher";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};
@@ -448,7 +448,7 @@ class DZE_Item_Kit_Static_ZU23_AntiAir: CA_Magazine {
 		class Build {
 			text = "$STR_ACTIONS_BUILD";
 			script = "spawn DZE_fnc_modularBuild;";
-			create = "DZE_ZU23_AntiAir_Static";
+			create = "DZE_Static_ZU23_AntiAir";
 			require[] = {"DZE_Tool_Toolbox"};
 		};
 	};

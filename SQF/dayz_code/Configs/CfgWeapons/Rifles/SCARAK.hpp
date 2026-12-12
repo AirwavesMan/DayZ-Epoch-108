@@ -1,6 +1,6 @@
 class DZE_Wep_SCAR_H_AK: DZE_Wep_AKM {
-	displayName = "$STR_DZ_WPN_SCARAK_NAME";
-	descriptionShort = "$STR_DZ_WPN_SCARAK_DESC";
+	displayName = "$STR_DZE_WEP_SCAR_H_AK_NAME";
+	descriptionShort = "$STR_DZE_WEP_SCAR_H_AK_DESC";
 	model = "\RH_mgswp\RH_scarAk.p3d";
 	picture = "\RH_mgswp\inv\scarAk.paa";
 	opticsZoomInit = "0.33333*2";
@@ -46,12 +46,13 @@ class DZE_Wep_SCAR_H_AK: DZE_Wep_AKM {
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_SCAR_H_AK_CCO";
-		DZE_Item_Att_Holo = "DZE_Wep_SCAR_H_AK_HOLO";
+		DZE_Item_Att_Holo = "DZE_Wep_SCAR_H_AK_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_SCAR_H_AK_ACOG";
 	};
 };
 class DZE_Wep_SCAR_H_AK_CCO: DZE_Wep_SCAR_H_AK {
-	displayName = "$STR_DZ_WPN_SCARAK_CCO_NAME";
+	displayName = "$STR_DZE_WEP_SCAR_H_AK_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_SCAR_H_AK_CCO_DESC";
 	model = "\RH_mgswp\RH_scarAkaim.p3d";
 	picture = "\RH_mgswp\inv\scarAkaim.paa";
 	dexterity = "3.75/(3.6+ 0.2+ (0.4)*1.2+ 0.1) + 0.5 + 0.1*(1)";
@@ -68,13 +69,16 @@ class DZE_Wep_SCAR_H_AK_CCO: DZE_Wep_SCAR_H_AK {
 };
 
 class DZE_Wep_SCAR_H_B_AK_CCO: DZE_Wep_SCAR_H_AK_CCO {
+	displayName = "$STR_DZE_WEP_SCAR_H_B_AK_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_SCAR_H_B_AK_CCO_DESC";
 	model = "\RH_mgswp\RH_scarAkBaim.p3d";
 	picture = "\RH_mgswp\inv\scarAkbaim.paa";
 	class ItemActions {};
 };
 
-class DZE_Wep_SCAR_H_AK_HOLO: DZE_Wep_SCAR_H_AK_CCO {
-	displayName = "$STR_DZ_WPN_SCARAK_HOLO_NAME";
+class DZE_Wep_SCAR_H_AK_Holo: DZE_Wep_SCAR_H_AK_CCO {
+	displayName = "$STR_DZE_WEP_SCAR_H_AK_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_SCAR_H_AK_HOLO_DESC";
 	model = "\RH_mgswp\RH_scarAkeotech.p3d";
 	picture = "\RH_mgswp\inv\scarAkeotech.paa";
 	dexterity = "3.75/(3.6+ 0.2+ (0.3)*1.2+ 0.1) + 0.5 + 0.1*(1)";
@@ -88,7 +92,8 @@ class DZE_Wep_SCAR_H_AK_HOLO: DZE_Wep_SCAR_H_AK_CCO {
 };
 
 class DZE_Wep_SCAR_H_AK_ACOG: DZE_Wep_SCAR_H_AK_CCO {
-	displayName = "$STR_DZ_WPN_SCARAK_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_SCAR_H_AK_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_SCAR_H_AK_ACOG_DESC";
 	model = "\RH_mgswp\RH_scarAkacog.p3d";
 	picture = "\RH_mgswp\inv\scarAkacog.paa";
 	modelOptics = "\RH_mgswp\NWD_acog_ta31RMR";

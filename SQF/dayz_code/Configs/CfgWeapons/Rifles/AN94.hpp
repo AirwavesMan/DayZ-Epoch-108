@@ -6,7 +6,8 @@
 
 class DZE_Wep_AN94: AK_74 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_AN94_NAME";
+	displayName = "$STR_DZE_WEP_AN94_NAME";
+	descriptionShort = "$STR_DZE_WEP_AN94_DESC";
 	model = "\RH_aks\RH_an94.p3d";
 	picture = "\RH_aks\inv\an94.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
@@ -111,7 +112,8 @@ class DZE_Wep_AN94: AK_74 {
 };
 class DZE_Wep_AN94_GL: DZE_Wep_AN94 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_AN94_GL_NAME";
+	displayName = "$STR_DZE_WEP_AN94_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_AN94_GL_DESC";
 	model = "\RH_aks\RH_an94gl.p3d";
 	modelOptics = "-";
 	picture = "\RH_aks\inv\an94gl.paa";

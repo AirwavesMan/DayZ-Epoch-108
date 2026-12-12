@@ -112,10 +112,10 @@ class OpticsModes {\
 		brightness = 0.08;\
 	}
 
-class DZE_Wep_ACR_DZ_BASE: M4A1 {
+class DZE_Wep_ACR_Base: M4A1 {
 	scope = 0;
-	displayName = "ACR (Woodland)";
-	descriptionShort = "$STR_DZ_WPN_ACR_DESC";
+	displayName = "$STR_DZE_WEP_ACR_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BASE_DESC";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_iron.paa";
 	model = "\fhq_remington\acr\acr_wdl_iron.p3d";
@@ -170,10 +170,10 @@ class DZE_Wep_ACR_DZ_BASE: M4A1 {
 	handAnim[] = {"OFP2_ManSkeleton","\fhq_remington\anims\acr_anim.rtm"};
 };
 
-class DZE_Wep_ACR_SD_DZ_BASE: M4A1_AIM_SD_camo {
+class DZE_Wep_ACR_SD_Base: M4A1_AIM_SD_camo {
 	scope = 0;
-	displayName = "ACR (Woodland)";
-	descriptionShort = "$STR_DZ_WPN_ACR_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_SD_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SD_BASE_DESC";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
 	model = "\fhq_remington\acr\acr_wdl_iron_sd.p3d";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_iron_sd.paa";
@@ -227,9 +227,10 @@ class DZE_Wep_ACR_SD_DZ_BASE: M4A1_AIM_SD_camo {
 };
 
 //ACR Woodland
-class DZE_Wep_ACR_WDL : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_WDL : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_DESC";
 	weaponInfoType = "RscWeaponZeroing";
 	discreteDistance[] = {100,200,300,400,500,600};
 	discreteDistanceInitIndex = 2;
@@ -239,14 +240,15 @@ class DZE_Wep_ACR_WDL : DZE_Wep_ACR_DZ_BASE {
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_WDL_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_WDL_ACOG";
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_WDL_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_WDL_TWS";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_WDL_TWS";
 	};
 };
 
-class DZE_Wep_ACR_WDL_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_WDL_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_SD_DESC";
 	weaponInfoType = "RscWeaponZeroing";
 	discreteDistance[] = {100,200,300,400,500,600};
 	discreteDistanceInitIndex = 2;
@@ -256,19 +258,20 @@ class DZE_Wep_ACR_WDL_SD : DZE_Wep_ACR_SD_DZ_BASE {
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_WDL_Holo_SD";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_WDL_ACOG_SD";
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_WDL_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_WDL_TWS_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_WDL_TWS_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_GL : DZE_Wep_ACR_WDL {
-	displayName = "$STR_DZ_WPN_ACR_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_iron_gl.paa";
 	model = "\fhq_remington\acr\acr_wdl_iron_gl.p3d";
 
@@ -278,8 +281,8 @@ class DZE_Wep_ACR_WDL_GL : DZE_Wep_ACR_WDL {
 		DZE_Item_Att_CCO = "DZE_Wep_ACR_WDL_CCO_GL";
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_WDL_Holo_GL";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_WDL_ACOG_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_WDL_TWS_GL";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_GL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_WDL_TWS_GL";
 	};
 
 	class ItemActions {
@@ -291,7 +294,8 @@ class DZE_Wep_ACR_WDL_GL : DZE_Wep_ACR_WDL {
 };
 
 class DZE_Wep_ACR_WDL_GL_SD : DZE_Wep_ACR_WDL_SD {
-	displayName = "$STR_DZ_WPN_ACR_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_iron_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_iron_gl_sd.p3d";
 
@@ -301,7 +305,7 @@ class DZE_Wep_ACR_WDL_GL_SD : DZE_Wep_ACR_WDL_SD {
 		DZE_Item_Att_CCO = "DZE_Wep_ACR_WDL_CCO_GL_SD";
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_WDL_Holo_GL_SD";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_WDL_ACOG_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_WDL_TWS_GL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_WDL_TWS_GL_SD";
 	};
 
 	class ItemActions {
@@ -311,19 +315,20 @@ class DZE_Wep_ACR_WDL_GL_SD : DZE_Wep_ACR_WDL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_CCO : DZE_Wep_ACR_WDL {
-	displayName = "$STR_DZ_WPN_ACR_COO_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_CCO_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_aim.paa";
 	model = "\fhq_remington\acr\acr_wdl_aim.p3d";
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_WDL_CCO_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_CCO_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_CCO_SD";
 	};
 
 	class ItemActions {
@@ -335,7 +340,8 @@ class DZE_Wep_ACR_WDL_CCO : DZE_Wep_ACR_WDL {
 };
 
 class DZE_Wep_ACR_WDL_CCO_SD : DZE_Wep_ACR_WDL_SD {
-	displayName = "$STR_DZ_WPN_ACR_COO_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_CCO_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_aim_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_aim_sd.p3d";
 
@@ -350,20 +356,21 @@ class DZE_Wep_ACR_WDL_CCO_SD : DZE_Wep_ACR_WDL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_CCO_GL : DZE_Wep_ACR_WDL_GL {
-	displayName = "$STR_DZ_WPN_ACR_CCO_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_CCO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_CCO_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_aim_gl.paa";
 	model = "\fhq_remington\acr\acr_wdl_aim_gl.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_CCO_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_CCO_GL_SD";
 	};
 
 	class ItemActions {
@@ -379,7 +386,8 @@ class DZE_Wep_ACR_WDL_CCO_GL : DZE_Wep_ACR_WDL_GL {
 };
 
 class DZE_Wep_ACR_WDL_CCO_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_CCO_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_CCO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_CCO_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_aim_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_aim_gl_sd.p3d";
 
@@ -399,19 +407,20 @@ class DZE_Wep_ACR_WDL_CCO_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_CCO_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_CCO_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_Holo : DZE_Wep_ACR_WDL {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_HOLO_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_hws.paa";
 	model = "\fhq_remington\acr\acr_wdl_hws.p3d";
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_WDL_Holo_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_Holo_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_Holo_SD";
 	};
 
 	class ItemActions {
@@ -423,7 +432,8 @@ class DZE_Wep_ACR_WDL_Holo : DZE_Wep_ACR_WDL {
 };
 
 class DZE_Wep_ACR_WDL_Holo_SD : DZE_Wep_ACR_WDL_SD {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_HOLO_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_hws_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_hws_sd.p3d";
 
@@ -438,20 +448,21 @@ class DZE_Wep_ACR_WDL_Holo_SD : DZE_Wep_ACR_WDL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_Holo_GL : DZE_Wep_ACR_WDL_GL {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_HOLO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_HOLO_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_hws_gl.paa";
 	model = "\fhq_remington\acr\acr_wdl_hws_gl.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_Holo_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_Holo_GL_SD";
 	};
 
 	class ItemActions {
@@ -467,7 +478,8 @@ class DZE_Wep_ACR_WDL_Holo_GL : DZE_Wep_ACR_WDL_GL {
 };
 
 class DZE_Wep_ACR_WDL_Holo_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_HOLO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_HOLO_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_hws_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_hws_gl_sd.p3d";
 
@@ -487,13 +499,14 @@ class DZE_Wep_ACR_WDL_Holo_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_Holo_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_Holo_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_ACOG : DZE_Wep_ACR_WDL {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_ACOG_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_rco.paa";
 	model = "\fhq_remington\acr\acr_wdl_rco.p3d";
 
@@ -501,7 +514,7 @@ class DZE_Wep_ACR_WDL_ACOG : DZE_Wep_ACR_WDL {
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_WDL_ACOG_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_ACOG_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_ACOG_SD";
 	};
 
 	class ItemActions {
@@ -513,7 +526,8 @@ class DZE_Wep_ACR_WDL_ACOG : DZE_Wep_ACR_WDL {
 };
 
 class DZE_Wep_ACR_WDL_ACOG_SD : DZE_Wep_ACR_WDL_SD {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_ACOG_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_rco_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_rco_sd.p3d";
 
@@ -530,20 +544,21 @@ class DZE_Wep_ACR_WDL_ACOG_SD : DZE_Wep_ACR_WDL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_ACOG_GL : DZE_Wep_ACR_WDL_GL {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_ACOG_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_rco_gl.paa";
 	model = "\fhq_remington\acr\acr_wdl_rco_gl.p3d";
 
 	ACR_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_ACOG_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_ACOG_GL_SD";
 	};
 
 	class ItemActions {
@@ -559,7 +574,8 @@ class DZE_Wep_ACR_WDL_ACOG_GL : DZE_Wep_ACR_WDL_GL {
 };
 
 class DZE_Wep_ACR_WDL_ACOG_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_WDL_ACOG_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_ACOG_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_rco_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_rco_gl_sd.p3d";
 
@@ -579,50 +595,50 @@ class DZE_Wep_ACR_WDL_ACOG_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_ACOG_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_ACOG_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 //ACR Woodland TWS
-class DZE_Wep_ACR_WDL_TWS : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_WDL_TWS : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_DESC";
+	displayName = "$STR_DZE_WEP_ACR_WDL_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_TWS_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_tws.paa";
 	model = "\fhq_remington\acr\acr_wdl_tws.p3d";
 
 	ACR_TWS;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_TWS_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_TWS_SD";
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_WDL_TWS_GL";
 	};
 
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_WDL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_WDL'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_TWS_GL : DZE_Wep_ACR_WDL_GL {
-	displayName = "$STR_DZ_WPN_ACR_TWS_GL_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_DESC";
+	displayName = "$STR_DZE_WEP_ACR_WDL_TWS_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_TWS_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_tws_gl.paa";
 	model = "\fhq_remington\acr\acr_wdl_tws_gl.p3d";
 
 	ACR_TWS;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_TWS_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_TWS_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_WDL_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_WDL_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -631,10 +647,10 @@ class DZE_Wep_ACR_WDL_TWS_GL : DZE_Wep_ACR_WDL_GL {
 	};
 };
 
-class DZE_Wep_ACR_WDL_TWS_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_WDL_TWS_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_TWS_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_WDL_TWS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_TWS_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_tws_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_tws_sd.p3d";
 
@@ -647,18 +663,18 @@ class DZE_Wep_ACR_WDL_TWS_SD : DZE_Wep_ACR_SD_DZ_BASE {
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_WDL_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_WDL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_TWS'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_TWS'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_TWS_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_TWS_GL_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_WDL_TWS_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_TWS_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_tws_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_tws_gl_sd.p3d";
 
@@ -670,11 +686,11 @@ class DZE_Wep_ACR_WDL_TWS_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_WDL_GL_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_WDL_GL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_TWS_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_TWS_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -684,24 +700,24 @@ class DZE_Wep_ACR_WDL_TWS_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
 };
 
 //ACR Woodland NV
-class DZE_Wep_ACR_WDL_NV : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_WDL_NV : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_DESC";
+	displayName = "$STR_DZE_WEP_ACR_WDL_NV_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_NV_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_g33.paa";
 	model = "\fhq_remington\acr\acr_wdl_g33.p3d";
 	ACR_NV;
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_WDL_NV_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_NV_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_NV_SD";
 	};
 };
 
-class DZE_Wep_ACR_WDL_NV_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_WDL_NV_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_WDL_NV_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_NV_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_g33_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_g33_sd.p3d";
 	ACR_NV;
@@ -712,21 +728,21 @@ class DZE_Wep_ACR_WDL_NV_SD : DZE_Wep_ACR_SD_DZ_BASE {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_NV'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_NV'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_WDL_NV_GL : DZE_Wep_ACR_WDL_GL {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_GL_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_DESC";
+	displayName = "$STR_DZE_WEP_ACR_WDL_NV_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_NV_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_g33_gl.paa";
 	model = "\fhq_remington\acr\acr_wdl_g33_gl.p3d";
 	ACR_NV;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_WDL_NV_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_WDL_NV_GL_SD";
 	};
 	class ItemActions {
 		class RemoveGL {
@@ -738,8 +754,8 @@ class DZE_Wep_ACR_WDL_NV_GL : DZE_Wep_ACR_WDL_GL {
 
 class DZE_Wep_ACR_WDL_NV_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_GL_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_WDL_NV_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_WDL_NV_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_wdl_g33_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_wdl_g33_gl_sd.p3d";
 	ACR_NV;
@@ -749,7 +765,7 @@ class DZE_Wep_ACR_WDL_NV_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_WDL_NV_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_WDL_NV_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -759,9 +775,10 @@ class DZE_Wep_ACR_WDL_NV_GL_SD : DZE_Wep_ACR_WDL_GL_SD {
 };
 
 //ACR Black
-class DZE_Wep_ACR_BL : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_BL : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_iron.paa";
 	model = "\fhq_remington\acr\acr_blk_iron.p3d";
 	weaponInfoType = "RscWeaponZeroing";
@@ -773,14 +790,15 @@ class DZE_Wep_ACR_BL : DZE_Wep_ACR_DZ_BASE {
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_BL_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_BL_ACOG";
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_BL_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_BL_TWS";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_BL_TWS";
 	};
 };
 
-class DZE_Wep_ACR_BL_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_BL_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_iron_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_iron_sd.p3d";
 	weaponInfoType = "RscWeaponZeroing";
@@ -792,13 +810,13 @@ class DZE_Wep_ACR_BL_SD : DZE_Wep_ACR_SD_DZ_BASE {
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_BL_Holo_SD";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_BL_ACOG_SD";
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_BL_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_BL_TWS_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_BL_TWS_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL'] call player_removeAttachment";
 		};
 	};
 };
@@ -806,7 +824,8 @@ class DZE_Wep_ACR_BL_SD : DZE_Wep_ACR_SD_DZ_BASE {
 //Grenade launcher
 
 class DZE_Wep_ACR_BL_GL : DZE_Wep_ACR_BL {
-	displayName = "$STR_DZ_WPN_ACR_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_iron_gl.paa";
 	model = "\fhq_remington\acr\acr_blk_iron_gl.p3d";
 
@@ -816,8 +835,8 @@ class DZE_Wep_ACR_BL_GL : DZE_Wep_ACR_BL {
 		DZE_Item_Att_CCO = "DZE_Wep_ACR_BL_CCO_GL";
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_BL_Holo_GL";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_BL_ACOG_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_BL_TWS_GL";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_GL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_BL_TWS_GL";
 	};
 
 	class ItemActions {
@@ -829,7 +848,8 @@ class DZE_Wep_ACR_BL_GL : DZE_Wep_ACR_BL {
 };
 
 class DZE_Wep_ACR_BL_GL_SD : DZE_Wep_ACR_BL_SD {
-	displayName = "$STR_DZ_WPN_ACR_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_iron_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_iron_gl_sd.p3d";
 
@@ -839,7 +859,7 @@ class DZE_Wep_ACR_BL_GL_SD : DZE_Wep_ACR_BL_SD {
 		DZE_Item_Att_CCO = "DZE_Wep_ACR_BL_CCO_GL_SD";
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_BL_Holo_GL_SD";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_BL_ACOG_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_BL_TWS_GL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_BL_TWS_GL_SD";
 	};
 
 	class ItemActions {
@@ -849,7 +869,7 @@ class DZE_Wep_ACR_BL_GL_SD : DZE_Wep_ACR_BL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_GL'] call player_removeAttachment";
 		};
 	};
 };
@@ -857,13 +877,14 @@ class DZE_Wep_ACR_BL_GL_SD : DZE_Wep_ACR_BL_SD {
 //CCO
 
 class DZE_Wep_ACR_BL_CCO : DZE_Wep_ACR_BL {
-	displayName = "$STR_DZ_WPN_ACR_COO_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_CCO_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_aim.paa";
 	model = "\fhq_remington\acr\acr_blk_aim.p3d";
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_BL_CCO_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_CCO_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_CCO_SD";
 	};
 
 	class ItemActions {
@@ -875,7 +896,8 @@ class DZE_Wep_ACR_BL_CCO : DZE_Wep_ACR_BL {
 };
 
 class DZE_Wep_ACR_BL_CCO_SD : DZE_Wep_ACR_BL_SD {
-	displayName = "$STR_DZ_WPN_ACR_COO_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_CCO_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_aim_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_aim_sd.p3d";
 
@@ -890,7 +912,7 @@ class DZE_Wep_ACR_BL_CCO_SD : DZE_Wep_ACR_BL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_CCO'] call player_removeAttachment";
 		};
 	};
 };
@@ -898,14 +920,15 @@ class DZE_Wep_ACR_BL_CCO_SD : DZE_Wep_ACR_BL_SD {
 //Grenade launcher
 
 class DZE_Wep_ACR_BL_CCO_GL : DZE_Wep_ACR_BL_GL {
-	displayName = "$STR_DZ_WPN_ACR_CCO_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_CCO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_CCO_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_aim_gl.paa";
 	model = "\fhq_remington\acr\acr_blk_aim_gl.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_CCO_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_CCO_GL_SD";
 	};
 
 	class ItemActions {
@@ -921,7 +944,8 @@ class DZE_Wep_ACR_BL_CCO_GL : DZE_Wep_ACR_BL_GL {
 };
 
 class DZE_Wep_ACR_BL_CCO_GL_SD : DZE_Wep_ACR_BL_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_CCO_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_CCO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_CCO_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_aim_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_aim_gl_sd.p3d";
 
@@ -941,7 +965,7 @@ class DZE_Wep_ACR_BL_CCO_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_CCO_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_CCO_GL'] call player_removeAttachment";
 		};
 	};
 };
@@ -949,13 +973,14 @@ class DZE_Wep_ACR_BL_CCO_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 //Holo
 
 class DZE_Wep_ACR_BL_Holo : DZE_Wep_ACR_BL {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_HOLO_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_hws.paa";
 	model = "\fhq_remington\acr\acr_blk_hws.p3d";
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_BL_Holo_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_Holo_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_Holo_SD";
 	};
 
 	class ItemActions {
@@ -967,7 +992,8 @@ class DZE_Wep_ACR_BL_Holo : DZE_Wep_ACR_BL {
 };
 
 class DZE_Wep_ACR_BL_Holo_SD : DZE_Wep_ACR_BL_SD {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_HOLO_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_hws_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_hws_sd.p3d";
 
@@ -982,7 +1008,7 @@ class DZE_Wep_ACR_BL_Holo_SD : DZE_Wep_ACR_BL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_Holo'] call player_removeAttachment";
 		};
 	};
 };
@@ -990,14 +1016,15 @@ class DZE_Wep_ACR_BL_Holo_SD : DZE_Wep_ACR_BL_SD {
 //Grenade launcher
 
 class DZE_Wep_ACR_BL_Holo_GL : DZE_Wep_ACR_BL_GL {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_HOLO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_HOLO_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_hws_gl.paa";
 	model = "\fhq_remington\acr\acr_blk_hws_gl.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_Holo_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_Holo_GL_SD";
 	};
 
 	class ItemActions {
@@ -1013,7 +1040,8 @@ class DZE_Wep_ACR_BL_Holo_GL : DZE_Wep_ACR_BL_GL {
 };
 
 class DZE_Wep_ACR_BL_Holo_GL_SD : DZE_Wep_ACR_BL_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_HOLO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_HOLO_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_hws_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_hws_gl_sd.p3d";
 
@@ -1033,7 +1061,7 @@ class DZE_Wep_ACR_BL_Holo_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_Holo_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_Holo_GL'] call player_removeAttachment";
 		};
 	};
 };
@@ -1041,7 +1069,8 @@ class DZE_Wep_ACR_BL_Holo_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 //ACOG
 
 class DZE_Wep_ACR_BL_ACOG : DZE_Wep_ACR_BL {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_ACOG_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_rco.paa";
 	model = "\fhq_remington\acr\acr_blk_rco.p3d";
 
@@ -1049,7 +1078,7 @@ class DZE_Wep_ACR_BL_ACOG : DZE_Wep_ACR_BL {
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_BL_ACOG_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_ACOG_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_ACOG_SD";
 	};
 
 	class ItemActions {
@@ -1061,7 +1090,8 @@ class DZE_Wep_ACR_BL_ACOG : DZE_Wep_ACR_BL {
 };
 
 class DZE_Wep_ACR_BL_ACOG_SD : DZE_Wep_ACR_BL_SD {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_ACOG_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_rco_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_rco_sd.p3d";
 
@@ -1078,7 +1108,7 @@ class DZE_Wep_ACR_BL_ACOG_SD : DZE_Wep_ACR_BL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_ACOG'] call player_removeAttachment";
 		};
 	};
 };
@@ -1086,14 +1116,15 @@ class DZE_Wep_ACR_BL_ACOG_SD : DZE_Wep_ACR_BL_SD {
 //Grenade launcher
 
 class DZE_Wep_ACR_BL_ACOG_GL : DZE_Wep_ACR_BL_GL {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_ACOG_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_rco_gl.paa";
 	model = "\fhq_remington\acr\acr_blk_rco_gl.p3d";
 
 	ACR_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_ACOG_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_ACOG_GL_SD";
 	};
 
 	class ItemActions {
@@ -1109,7 +1140,8 @@ class DZE_Wep_ACR_BL_ACOG_GL : DZE_Wep_ACR_BL_GL {
 };
 
 class DZE_Wep_ACR_BL_ACOG_GL_SD : DZE_Wep_ACR_BL_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_BL_ACOG_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_ACOG_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_rco_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_rco_gl_sd.p3d";
 
@@ -1129,50 +1161,50 @@ class DZE_Wep_ACR_BL_ACOG_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_ACOG_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_ACOG_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 //ACR Black TWS
-class DZE_Wep_ACR_BL_TWS : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_BL_TWS : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_DESC";
+	displayName = "$STR_DZE_WEP_ACR_BL_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_TWS_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_tws.paa";
 	model = "\fhq_remington\acr\acr_blk_tws.p3d";
 
 	ACR_TWS;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_TWS_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_TWS_SD";
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_BL_TWS_GL";
 	};
 
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_BL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_BL'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_BL_TWS_GL : DZE_Wep_ACR_BL_GL {
-	displayName = "$STR_DZ_WPN_ACR_TWS_GL_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_DESC";
+	displayName = "$STR_DZE_WEP_ACR_BL_TWS_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_TWS_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_tws_gl.paa";
 	model = "\fhq_remington\acr\acr_blk_tws_gl.p3d";
 
 	ACR_TWS;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_TWS_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_TWS_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_BL_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_BL_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -1181,10 +1213,10 @@ class DZE_Wep_ACR_BL_TWS_GL : DZE_Wep_ACR_BL_GL {
 	};
 };
 
-class DZE_Wep_ACR_BL_TWS_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_BL_TWS_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_TWS_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_BL_TWS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_TWS_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_tws_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_tws_sd.p3d";
 
@@ -1197,18 +1229,18 @@ class DZE_Wep_ACR_BL_TWS_SD : DZE_Wep_ACR_SD_DZ_BASE {
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_BL_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_BL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_TWS'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_TWS'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_BL_TWS_GL_SD : DZE_Wep_ACR_BL_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_TWS_GL_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_BL_TWS_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_TWS_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_tws_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_tws_gl_sd.p3d";
 
@@ -1220,11 +1252,11 @@ class DZE_Wep_ACR_BL_TWS_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_BL_GL_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_BL_GL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_TWS_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_TWS_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -1234,24 +1266,24 @@ class DZE_Wep_ACR_BL_TWS_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 };
 
 //ACR Black NV
-class DZE_Wep_ACR_BL_NV : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_BL_NV : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_DESC";
+	displayName = "$STR_DZE_WEP_ACR_BL_NV_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_NV_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_g33.paa";
 	model = "\fhq_remington\acr\acr_blk_g33.p3d";
 	ACR_NV;
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_BL_NV_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_NV_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_NV_SD";
 	};
 };
 
-class DZE_Wep_ACR_BL_NV_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_BL_NV_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_BL_NV_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_NV_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_g33_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_g33_sd.p3d";
 	ACR_NV;
@@ -1262,21 +1294,21 @@ class DZE_Wep_ACR_BL_NV_SD : DZE_Wep_ACR_SD_DZ_BASE {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_NV'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_NV'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_BL_NV_GL : DZE_Wep_ACR_BL_GL {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_GL_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_DESC";
+	displayName = "$STR_DZE_WEP_ACR_BL_NV_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_NV_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_g33_gl.paa";
 	model = "\fhq_remington\acr\acr_blk_g33_gl.p3d";
 	ACR_NV;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_BL_NV_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_BL_NV_GL_SD";
 	};
 	class ItemActions {
 		class RemoveGL {
@@ -1288,8 +1320,8 @@ class DZE_Wep_ACR_BL_NV_GL : DZE_Wep_ACR_BL_GL {
 
 class DZE_Wep_ACR_BL_NV_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_GL_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_BL_NV_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_BL_NV_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_blk_g33_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_blk_g33_gl_sd.p3d";
 	ACR_NV;
@@ -1299,7 +1331,7 @@ class DZE_Wep_ACR_BL_NV_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_BL_NV_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_BL_NV_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -1309,9 +1341,10 @@ class DZE_Wep_ACR_BL_NV_GL_SD : DZE_Wep_ACR_BL_GL_SD {
 };
 
 //ACR Desert
-class DZE_Wep_ACR_DES : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_DES : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_iron.paa";
 	model = "\fhq_remington\acr\acr_tan_iron.p3d";
 	weaponInfoType = "RscWeaponZeroing";
@@ -1323,14 +1356,15 @@ class DZE_Wep_ACR_DES : DZE_Wep_ACR_DZ_BASE {
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_DES_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_DES_ACOG";
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_DES_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_DES_TWS";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_DES_TWS";
 	};
 };
 
-class DZE_Wep_ACR_DES_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_DES_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_iron_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_iron_sd.p3d";
 	weaponInfoType = "RscWeaponZeroing";
@@ -1342,13 +1376,13 @@ class DZE_Wep_ACR_DES_SD : DZE_Wep_ACR_SD_DZ_BASE {
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_DES_Holo_SD";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_DES_ACOG_SD";
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_DES_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_DES_TWS_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_DES_TWS_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES'] call player_removeAttachment";
 		};
 	};
 };
@@ -1356,7 +1390,8 @@ class DZE_Wep_ACR_DES_SD : DZE_Wep_ACR_SD_DZ_BASE {
 //Grenade launcher
 
 class DZE_Wep_ACR_DES_GL : DZE_Wep_ACR_DES {
-	displayName = "$STR_DZ_WPN_ACR_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_iron_gl.paa";
 	model = "\fhq_remington\acr\acr_tan_iron_gl.p3d";
 
@@ -1366,8 +1401,8 @@ class DZE_Wep_ACR_DES_GL : DZE_Wep_ACR_DES {
 		DZE_Item_Att_CCO = "DZE_Wep_ACR_DES_CCO_GL";
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_DES_Holo_GL";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_DES_ACOG_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_DES_TWS_GL";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_GL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_DES_TWS_GL";
 	};
 
 	class ItemActions {
@@ -1379,7 +1414,8 @@ class DZE_Wep_ACR_DES_GL : DZE_Wep_ACR_DES {
 };
 
 class DZE_Wep_ACR_DES_GL_SD : DZE_Wep_ACR_DES_SD {
-	displayName = "$STR_DZ_WPN_ACR_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_iron_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_iron_gl_sd.p3d";
 
@@ -1389,7 +1425,7 @@ class DZE_Wep_ACR_DES_GL_SD : DZE_Wep_ACR_DES_SD {
 		DZE_Item_Att_CCO = "DZE_Wep_ACR_DES_CCO_GL_SD";
 		DZE_Item_Att_Holo = "DZE_Wep_ACR_DES_Holo_GL_SD";
 		DZE_Item_Att_ACOG = "DZE_Wep_ACR_DES_ACOG_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_DES_TWS_GL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_DES_TWS_GL_SD";
 	};
 
 	class ItemActions {
@@ -1399,7 +1435,7 @@ class DZE_Wep_ACR_DES_GL_SD : DZE_Wep_ACR_DES_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_GL'] call player_removeAttachment";
 		};
 	};
 };
@@ -1407,13 +1443,14 @@ class DZE_Wep_ACR_DES_GL_SD : DZE_Wep_ACR_DES_SD {
 //CCO
 
 class DZE_Wep_ACR_DES_CCO : DZE_Wep_ACR_DES {
-	displayName = "$STR_DZ_WPN_ACR_COO_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_CCO_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_aim.paa";
 	model = "\fhq_remington\acr\acr_tan_aim.p3d";
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_DES_CCO_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_CCO_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_CCO_SD";
 	};
 
 	class ItemActions {
@@ -1425,7 +1462,8 @@ class DZE_Wep_ACR_DES_CCO : DZE_Wep_ACR_DES {
 };
 
 class DZE_Wep_ACR_DES_CCO_SD : DZE_Wep_ACR_DES_SD {
-	displayName = "$STR_DZ_WPN_ACR_COO_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_CCO_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_aim_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_aim_sd.p3d";
 
@@ -1440,7 +1478,7 @@ class DZE_Wep_ACR_DES_CCO_SD : DZE_Wep_ACR_DES_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_CCO'] call player_removeAttachment";
 		};
 	};
 };
@@ -1448,14 +1486,15 @@ class DZE_Wep_ACR_DES_CCO_SD : DZE_Wep_ACR_DES_SD {
 //Grenade launcher
 
 class DZE_Wep_ACR_DES_CCO_GL : DZE_Wep_ACR_DES_GL {
-	displayName = "$STR_DZ_WPN_ACR_CCO_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_CCO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_CCO_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_aim_gl.paa";
 	model = "\fhq_remington\acr\acr_tan_aim_gl.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_CCO_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_CCO_GL_SD";
 	};
 
 	class ItemActions {
@@ -1471,7 +1510,8 @@ class DZE_Wep_ACR_DES_CCO_GL : DZE_Wep_ACR_DES_GL {
 };
 
 class DZE_Wep_ACR_DES_CCO_GL_SD : DZE_Wep_ACR_DES_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_CCO_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_CCO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_CCO_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_aim_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_aim_gl_sd.p3d";
 
@@ -1491,7 +1531,7 @@ class DZE_Wep_ACR_DES_CCO_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_CCO_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_CCO_GL'] call player_removeAttachment";
 		};
 	};
 };
@@ -1499,13 +1539,14 @@ class DZE_Wep_ACR_DES_CCO_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 //Holo
 
 class DZE_Wep_ACR_DES_Holo : DZE_Wep_ACR_DES {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_HOLO_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_hws.paa";
 	model = "\fhq_remington\acr\acr_tan_hws.p3d";
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_DES_Holo_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_Holo_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_Holo_SD";
 	};
 
 	class ItemActions {
@@ -1517,7 +1558,8 @@ class DZE_Wep_ACR_DES_Holo : DZE_Wep_ACR_DES {
 };
 
 class DZE_Wep_ACR_DES_Holo_SD : DZE_Wep_ACR_DES_SD {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_HOLO_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_hws_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_hws_sd.p3d";
 
@@ -1532,7 +1574,7 @@ class DZE_Wep_ACR_DES_Holo_SD : DZE_Wep_ACR_DES_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_Holo'] call player_removeAttachment";
 		};
 	};
 };
@@ -1540,14 +1582,15 @@ class DZE_Wep_ACR_DES_Holo_SD : DZE_Wep_ACR_DES_SD {
 //Grenade launcher
 
 class DZE_Wep_ACR_DES_Holo_GL : DZE_Wep_ACR_DES_GL {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_HOLO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_HOLO_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_hws_gl.paa";
 	model = "\fhq_remington\acr\acr_tan_hws_gl.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_Holo_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_Holo_GL_SD";
 	};
 
 	class ItemActions {
@@ -1563,7 +1606,8 @@ class DZE_Wep_ACR_DES_Holo_GL : DZE_Wep_ACR_DES_GL {
 };
 
 class DZE_Wep_ACR_DES_Holo_GL_SD : DZE_Wep_ACR_DES_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_HOLO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_HOLO_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_hws_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_hws_gl_sd.p3d";
 
@@ -1583,7 +1627,7 @@ class DZE_Wep_ACR_DES_Holo_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_Holo_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_Holo_GL'] call player_removeAttachment";
 		};
 	};
 };
@@ -1591,7 +1635,8 @@ class DZE_Wep_ACR_DES_Holo_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 //ACOG
 
 class DZE_Wep_ACR_DES_ACOG : DZE_Wep_ACR_DES {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_ACOG_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_rco.paa";
 	model = "\fhq_remington\acr\acr_tan_rco.p3d";
 
@@ -1599,7 +1644,7 @@ class DZE_Wep_ACR_DES_ACOG : DZE_Wep_ACR_DES {
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_DES_ACOG_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_ACOG_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_ACOG_SD";
 	};
 
 	class ItemActions {
@@ -1611,7 +1656,8 @@ class DZE_Wep_ACR_DES_ACOG : DZE_Wep_ACR_DES {
 };
 
 class DZE_Wep_ACR_DES_ACOG_SD : DZE_Wep_ACR_DES_SD {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_ACOG_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_rco_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_rco_sd.p3d";
 
@@ -1628,7 +1674,7 @@ class DZE_Wep_ACR_DES_ACOG_SD : DZE_Wep_ACR_DES_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_ACOG'] call player_removeAttachment";
 		};
 	};
 };
@@ -1636,14 +1682,15 @@ class DZE_Wep_ACR_DES_ACOG_SD : DZE_Wep_ACR_DES_SD {
 //Grenade launcher
 
 class DZE_Wep_ACR_DES_ACOG_GL : DZE_Wep_ACR_DES_GL {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_GL_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_ACOG_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_rco_gl.paa";
 	model = "\fhq_remington\acr\acr_tan_rco_gl.p3d";
 
 	ACR_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_ACOG_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_ACOG_GL_SD";
 	};
 
 	class ItemActions {
@@ -1659,7 +1706,8 @@ class DZE_Wep_ACR_DES_ACOG_GL : DZE_Wep_ACR_DES_GL {
 };
 
 class DZE_Wep_ACR_DES_ACOG_GL_SD : DZE_Wep_ACR_DES_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_GL_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_DES_ACOG_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_ACOG_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_rco_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_rco_gl_sd.p3d";
 
@@ -1679,50 +1727,50 @@ class DZE_Wep_ACR_DES_ACOG_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_ACOG_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_ACOG_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 //ACR Desert TWS
-class DZE_Wep_ACR_DES_TWS : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_DES_TWS : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_DESC";
+	displayName = "$STR_DZE_WEP_ACR_DES_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_TWS_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_tws.paa";
 	model = "\fhq_remington\acr\acr_tan_tws.p3d";
 
 	ACR_TWS;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_TWS_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_TWS_SD";
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_DES_TWS_GL";
 	};
 
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_DES'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_DES'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_DES_TWS_GL : DZE_Wep_ACR_DES_GL {
-	displayName = "$STR_DZ_WPN_ACR_TWS_GL_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_DESC";
+	displayName = "$STR_DZE_WEP_ACR_DES_TWS_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_TWS_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_tws_gl.paa";
 	model = "\fhq_remington\acr\acr_tan_tws_gl.p3d";
 
 	ACR_TWS;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_TWS_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_TWS_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_DES_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_DES_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -1731,10 +1779,10 @@ class DZE_Wep_ACR_DES_TWS_GL : DZE_Wep_ACR_DES_GL {
 	};
 };
 
-class DZE_Wep_ACR_DES_TWS_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_DES_TWS_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_TWS_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_DES_TWS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_TWS_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_tws_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_tws_sd.p3d";
 
@@ -1747,18 +1795,18 @@ class DZE_Wep_ACR_DES_TWS_SD : DZE_Wep_ACR_SD_DZ_BASE {
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_DES_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_DES_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_TWS'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_TWS'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_DES_TWS_GL_SD : DZE_Wep_ACR_DES_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_TWS_GL_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_DES_TWS_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_TWS_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_tws_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_tws_gl_sd.p3d";
 
@@ -1770,11 +1818,11 @@ class DZE_Wep_ACR_DES_TWS_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_DES_GL_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_DES_GL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_TWS_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_TWS_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -1784,24 +1832,24 @@ class DZE_Wep_ACR_DES_TWS_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 };
 
 //ACR Desert NV
-class DZE_Wep_ACR_DES_NV : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_DES_NV : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_DESC";
+	displayName = "$STR_DZE_WEP_ACR_DES_NV_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_NV_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_g33.paa";
 	model = "\fhq_remington\acr\acr_tan_g33.p3d";
 	ACR_NV;
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_DES_NV_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_NV_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_NV_SD";
 	};
 };
 
-class DZE_Wep_ACR_DES_NV_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_DES_NV_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_DES_NV_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_NV_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_g33_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_g33_sd.p3d";
 	ACR_NV;
@@ -1812,21 +1860,21 @@ class DZE_Wep_ACR_DES_NV_SD : DZE_Wep_ACR_SD_DZ_BASE {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_NV'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_NV'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_ACR_DES_NV_GL : DZE_Wep_ACR_DES_GL {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_GL_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_DESC";
+	displayName = "$STR_DZE_WEP_ACR_DES_NV_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_NV_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_g33_gl.paa";
 	model = "\fhq_remington\acr\acr_tan_g33_gl.p3d";
 	ACR_NV;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_DES_NV_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_DES_NV_GL_SD";
 	};
 	class ItemActions {
 		class RemoveGL {
@@ -1838,8 +1886,8 @@ class DZE_Wep_ACR_DES_NV_GL : DZE_Wep_ACR_DES_GL {
 
 class DZE_Wep_ACR_DES_NV_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_GL_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_DES_NV_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_DES_NV_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_tan_g33_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_tan_g33_gl_sd.p3d";
 	ACR_NV;
@@ -1849,7 +1897,7 @@ class DZE_Wep_ACR_DES_NV_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_DES_NV_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_DES_NV_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
@@ -1859,9 +1907,10 @@ class DZE_Wep_ACR_DES_NV_GL_SD : DZE_Wep_ACR_DES_GL_SD {
 };
 
 //ACR Snow
-class DZE_Wep_ACR_SNOW : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_Snow : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NAME";
+	displayName = "$STR_DZE_WEP_ACR_SNOW_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_iron.paa";
 	model = "\fhq_remington\acr\acr_snw_iron.p3d";
 	weaponInfoType = "RscWeaponZeroing";
@@ -1869,18 +1918,19 @@ class DZE_Wep_ACR_SNOW : DZE_Wep_ACR_DZ_BASE {
 	discreteDistanceInitIndex = 2;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_ACR_SNOW_CCO";
-		DZE_Item_Att_Holo = "DZE_Wep_ACR_SNOW_Holo";
-		DZE_Item_Att_ACOG = "DZE_Wep_ACR_SNOW_ACOG";
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_SNOW_TWS";
+		DZE_Item_Att_CCO = "DZE_Wep_ACR_Snow_CCO";
+		DZE_Item_Att_Holo = "DZE_Wep_ACR_Snow_Holo";
+		DZE_Item_Att_ACOG = "DZE_Wep_ACR_Snow_ACOG";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_GL";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_Snow_TWS";
 	};
 };
 
-class DZE_Wep_ACR_SNOW_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_Snow_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_SD_NAME";
+	displayName = "$STR_DZE_WEP_ACR_SNOW_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_iron_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_iron_sd.p3d";
 	weaponInfoType = "RscWeaponZeroing";
@@ -1888,140 +1938,146 @@ class DZE_Wep_ACR_SNOW_SD : DZE_Wep_ACR_SD_DZ_BASE {
 	discreteDistanceInitIndex = 2;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_ACR_SNOW_CCO_SD";
-		DZE_Item_Att_Holo = "DZE_Wep_ACR_SNOW_Holo_SD";
-		DZE_Item_Att_ACOG = "DZE_Wep_ACR_SNOW_ACOG_SD";
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_SNOW_TWS_SD";
+		DZE_Item_Att_CCO = "DZE_Wep_ACR_Snow_CCO_SD";
+		DZE_Item_Att_Holo = "DZE_Wep_ACR_Snow_Holo_SD";
+		DZE_Item_Att_ACOG = "DZE_Wep_ACR_Snow_ACOG_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_GL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_Snow_TWS_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow'] call player_removeAttachment";
 		};
 	};
 };
 
 //Grenade launcher
 
-class DZE_Wep_ACR_SNOW_GL : DZE_Wep_ACR_SNOW {
-	displayName = "$STR_DZ_WPN_ACR_GL_NAME";
+class DZE_Wep_ACR_Snow_GL : DZE_Wep_ACR_Snow {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_iron_gl.paa";
 	model = "\fhq_remington\acr\acr_snw_iron_gl.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_ACR_SNOW_CCO_GL";
-		DZE_Item_Att_Holo = "DZE_Wep_ACR_SNOW_Holo_GL";
-		DZE_Item_Att_ACOG = "DZE_Wep_ACR_SNOW_ACOG_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_SNOW_TWS_GL";
+		DZE_Item_Att_CCO = "DZE_Wep_ACR_Snow_CCO_GL";
+		DZE_Item_Att_Holo = "DZE_Wep_ACR_Snow_Holo_GL";
+		DZE_Item_Att_ACOG = "DZE_Wep_ACR_Snow_ACOG_GL";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_GL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_Snow_TWS_GL";
 	};
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_GL_SD : DZE_Wep_ACR_SNOW_SD {
-	displayName = "$STR_DZ_WPN_ACR_GL_SD_NAME";
+class DZE_Wep_ACR_Snow_GL_SD : DZE_Wep_ACR_Snow_SD {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_iron_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_iron_gl_sd.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_ACR_SNOW_CCO_GL_SD";
-		DZE_Item_Att_Holo = "DZE_Wep_ACR_SNOW_Holo_GL_SD";
-		DZE_Item_Att_ACOG = "DZE_Wep_ACR_SNOW_ACOG_GL_SD";
-		DZE_Item_Att_Tws = "DZE_Wep_ACR_SNOW_TWS_GL_SD";
+		DZE_Item_Att_CCO = "DZE_Wep_ACR_Snow_CCO_GL_SD";
+		DZE_Item_Att_Holo = "DZE_Wep_ACR_Snow_Holo_GL_SD";
+		DZE_Item_Att_ACOG = "DZE_Wep_ACR_Snow_ACOG_GL_SD";
+		DZE_Item_Att_TWS = "DZE_Wep_ACR_Snow_TWS_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 //CCO
 
-class DZE_Wep_ACR_SNOW_CCO : DZE_Wep_ACR_SNOW {
-	displayName = "$STR_DZ_WPN_ACR_COO_NAME";
+class DZE_Wep_ACR_Snow_CCO : DZE_Wep_ACR_Snow {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_CCO_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_aim.paa";
 	model = "\fhq_remington\acr\acr_snw_aim.p3d";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_CCO_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_CCO_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_CCO_GL";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_CCO_SD";
 	};
 
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_ACR_SNOW'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_ACR_Snow'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_CCO_SD : DZE_Wep_ACR_SNOW_SD {
-	displayName = "$STR_DZ_WPN_ACR_COO_SD_NAME";
+class DZE_Wep_ACR_Snow_CCO_SD : DZE_Wep_ACR_Snow_SD {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_CCO_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_aim_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_aim_sd.p3d";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_CCO_GL_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_CCO_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_ACR_SNOW_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_ACR_Snow_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
 //Grenade launcher
 
-class DZE_Wep_ACR_SNOW_CCO_GL : DZE_Wep_ACR_SNOW_GL {
-	displayName = "$STR_DZ_WPN_ACR_CCO_GL_NAME";
+class DZE_Wep_ACR_Snow_CCO_GL : DZE_Wep_ACR_Snow_GL {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_CCO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_CCO_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_aim_gl.paa";
 	model = "\fhq_remington\acr\acr_snw_aim_gl.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_CCO_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_CCO_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_ACR_SNOW_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_ACR_Snow_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_CCO_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_CCO_GL_SD_NAME";
+class DZE_Wep_ACR_Snow_CCO_GL_SD : DZE_Wep_ACR_Snow_GL_SD {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_CCO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_CCO_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_aim_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_aim_gl_sd.p3d";
 
@@ -2033,87 +2089,91 @@ class DZE_Wep_ACR_SNOW_CCO_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_ACR_SNOW_GL_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_ACR_Snow_GL_SD'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW_CCO_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow_CCO_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_CCO_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow_CCO_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 //Holo
 
-class DZE_Wep_ACR_SNOW_Holo : DZE_Wep_ACR_SNOW {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_NAME";
+class DZE_Wep_ACR_Snow_Holo : DZE_Wep_ACR_Snow {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_HOLO_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_hws.paa";
 	model = "\fhq_remington\acr\acr_snw_hws.p3d";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_Holo_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_Holo_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_Holo_GL";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_Holo_SD";
 	};
 
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_ACR_SNOW'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_ACR_Snow'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_Holo_SD : DZE_Wep_ACR_SNOW_SD {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_SD_NAME";
+class DZE_Wep_ACR_Snow_Holo_SD : DZE_Wep_ACR_Snow_SD {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_HOLO_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_hws_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_hws_sd.p3d";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_Holo_GL_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_Holo_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_ACR_SNOW_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_ACR_Snow_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
 //Grenade launcher
 
-class DZE_Wep_ACR_SNOW_Holo_GL : DZE_Wep_ACR_SNOW_GL {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_GL_NAME";
+class DZE_Wep_ACR_Snow_Holo_GL : DZE_Wep_ACR_Snow_GL {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_HOLO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_HOLO_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_hws_gl.paa";
 	model = "\fhq_remington\acr\acr_snw_hws_gl.p3d";
 
 	ACR_M203;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_Holo_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_Holo_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_ACR_SNOW_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_ACR_Snow_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_Holo_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_HOLO_GL_SD_NAME";
+class DZE_Wep_ACR_Snow_Holo_GL_SD : DZE_Wep_ACR_Snow_GL_SD {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_HOLO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_HOLO_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_hws_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_hws_gl_sd.p3d";
 
@@ -2125,91 +2185,95 @@ class DZE_Wep_ACR_SNOW_Holo_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_ACR_SNOW_GL_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_ACR_Snow_GL_SD'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW_Holo_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow_Holo_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_Holo_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow_Holo_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 //ACOG
 
-class DZE_Wep_ACR_SNOW_ACOG : DZE_Wep_ACR_SNOW {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_NAME";
+class DZE_Wep_ACR_Snow_ACOG : DZE_Wep_ACR_Snow {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_ACOG_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_rco.paa";
 	model = "\fhq_remington\acr\acr_snw_rco.p3d";
 
 	ACR_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_ACOG_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_ACOG_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_ACOG_GL";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_ACOG_SD";
 	};
 
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_ACR_SNOW'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_ACR_Snow'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_ACOG_SD : DZE_Wep_ACR_SNOW_SD {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_SD_NAME";
+class DZE_Wep_ACR_Snow_ACOG_SD : DZE_Wep_ACR_Snow_SD {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_ACOG_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_rco_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_rco_sd.p3d";
 
 	ACR_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_ACOG_GL_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_ACOG_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_ACR_SNOW_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_ACR_Snow_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
 //Grenade launcher
 
-class DZE_Wep_ACR_SNOW_ACOG_GL : DZE_Wep_ACR_SNOW_GL {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_GL_NAME";
+class DZE_Wep_ACR_Snow_ACOG_GL : DZE_Wep_ACR_Snow_GL {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_ACOG_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_rco_gl.paa";
 	model = "\fhq_remington\acr\acr_snw_rco_gl.p3d";
 
 	ACR_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_ACOG_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_ACOG_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_ACR_SNOW_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_ACR_Snow_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_ACOG_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_ACOG_GL_SD_NAME";
+class DZE_Wep_ACR_Snow_ACOG_GL_SD : DZE_Wep_ACR_Snow_GL_SD {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_ACOG_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_ACOG_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_rco_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_rco_gl_sd.p3d";
 
@@ -2221,94 +2285,94 @@ class DZE_Wep_ACR_SNOW_ACOG_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_ACR_SNOW_GL_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_ACR_Snow_GL_SD'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW_ACOG_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow_ACOG_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_ACOG_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow_ACOG_GL'] call player_removeAttachment";
 		};
 	};
 };
 
 //ACR Snow TWS
-class DZE_Wep_ACR_SNOW_TWS : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_Snow_TWS : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_DESC";
+	displayName = "$STR_DZE_WEP_ACR_SNOW_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_TWS_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_tws.paa";
 	model = "\fhq_remington\acr\acr_snw_tws.p3d";
 
 	ACR_TWS;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_TWS_SD";
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_TWS_GL";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_TWS_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_TWS_GL";
 	};
 
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_SNOW'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_Snow'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_TWS_GL : DZE_Wep_ACR_SNOW_GL {
-	displayName = "$STR_DZ_WPN_ACR_TWS_GL_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_DESC";
+class DZE_Wep_ACR_Snow_TWS_GL : DZE_Wep_ACR_Snow_GL {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_TWS_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_TWS_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_tws_gl.paa";
 	model = "\fhq_remington\acr\acr_snw_tws_gl.p3d";
 
 	ACR_TWS;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_TWS_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_Snow_TWS_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_SNOW_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_Snow_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW_TWS'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow_TWS'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_TWS_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_Snow_TWS_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_TWS_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_SNOW_TWS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_TWS_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_tws_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_tws_sd.p3d";
 
 	ACR_TWS;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_TWS_GL_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_ACR_Snow_TWS_GL_SD";
 	};
 
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_SNOW_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_Snow_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_TWS'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow_TWS'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_TWS_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
-	displayName = "$STR_DZ_WPN_ACR_TWS_GL_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_TWS_SD_DESC";
+class DZE_Wep_ACR_Snow_TWS_GL_SD : DZE_Wep_ACR_Snow_GL_SD {
+	displayName = "$STR_DZE_WEP_ACR_SNOW_TWS_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_TWS_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_tws_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_tws_gl_sd.p3d";
 
@@ -2320,38 +2384,38 @@ class DZE_Wep_ACR_SNOW_TWS_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
 	class ItemActions {
 		class RemoveTWS {
 			text = "$STR_ATTACHMENT_RMVE_TWS";
-			script = "; ['DZE_Item_Att_Tws',_id,'DZE_Wep_ACR_SNOW_GL_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_TWS',_id,'DZE_Wep_ACR_Snow_GL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_TWS_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_Snow_TWS_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_SNOW_TWS_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_ACR_Snow_TWS_SD'] call player_removeAttachment";
 		};
 	};
 };
 
 //ACR Snow NV
-class DZE_Wep_ACR_SNOW_NV : DZE_Wep_ACR_DZ_BASE {
+class DZE_Wep_ACR_SNOW_NV : DZE_Wep_ACR_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_DESC";
+	displayName = "$STR_DZE_WEP_ACR_SNOW_NV_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_NV_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_g33.paa";
 	model = "\fhq_remington\acr\acr_snw_g33.p3d";
 	ACR_NV;
 
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_ACR_SNOW_NV_GL";
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_NV_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_SNOW_NV_SD";
 	};
 };
 
-class DZE_Wep_ACR_SNOW_NV_SD : DZE_Wep_ACR_SD_DZ_BASE {
+class DZE_Wep_ACR_SNOW_NV_SD : DZE_Wep_ACR_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_SNOW_NV_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_NV_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_g33_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_g33_sd.p3d";
 	ACR_NV;
@@ -2362,21 +2426,21 @@ class DZE_Wep_ACR_SNOW_NV_SD : DZE_Wep_ACR_SD_DZ_BASE {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_NV'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_SNOW_NV'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_ACR_SNOW_NV_GL : DZE_Wep_ACR_SNOW_GL {
+class DZE_Wep_ACR_SNOW_NV_GL : DZE_Wep_ACR_Snow_GL {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_GL_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_DESC";
+	displayName = "$STR_DZE_WEP_ACR_SNOW_NV_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_NV_GL_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_g33_gl.paa";
 	model = "\fhq_remington\acr\acr_snw_g33_gl.p3d";
 	ACR_NV;
 
 	class Attachments {
-		DZE_Item_Att_Sup68 = "DZE_Wep_ACR_SNOW_NV_GL_SD";
+		DZE_Item_Att_Sup_68 = "DZE_Wep_ACR_SNOW_NV_GL_SD";
 	};
 	class ItemActions {
 		class RemoveGL {
@@ -2386,10 +2450,10 @@ class DZE_Wep_ACR_SNOW_NV_GL : DZE_Wep_ACR_SNOW_GL {
 	};
 };
 
-class DZE_Wep_ACR_SNOW_NV_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
+class DZE_Wep_ACR_SNOW_NV_GL_SD : DZE_Wep_ACR_Snow_GL_SD {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_ACR_NV_GL_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_ACR_NV_SD_DESC";
+	displayName = "$STR_DZE_WEP_ACR_SNOW_NV_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_ACR_SNOW_NV_GL_SD_DESC";
 	picture = "\fhq_remington\acr\ui\i_acr_snw_g33_gl_sd.paa";
 	model = "\fhq_remington\acr\acr_snw_g33_gl_sd.p3d";
 	ACR_NV;
@@ -2400,7 +2464,7 @@ class DZE_Wep_ACR_SNOW_NV_GL_SD : DZE_Wep_ACR_SNOW_GL_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup68',_id,'DZE_Wep_ACR_SNOW_NV_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_68',_id,'DZE_Wep_ACR_SNOW_NV_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";

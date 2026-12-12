@@ -13,6 +13,8 @@ class DZE_Veh_L39ZA_Green: L39_2_ACR {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GSh23L_L39", "DZE_WepVeh_57mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_150Rnd_23mm_GSh23L", "DZE_Mag_64Rnd_57mm", "DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class L39_ACR;
@@ -47,6 +49,8 @@ class DZE_Veh_L39ZA_TK: L39_TK_EP1 {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GSh23L_L39", "DZE_WepVeh_57mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_150Rnd_23mm_GSh23L", "DZE_Mag_64Rnd_57mm", "DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class DZE_Veh_L39ZA_Green_1: DZE_Veh_L39ZA_Green {

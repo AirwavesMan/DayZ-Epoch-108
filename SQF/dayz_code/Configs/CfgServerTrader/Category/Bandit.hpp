@@ -160,8 +160,8 @@ class Category_8 {
 	// DZE_Wep_FN_FAL_ANPVS4_NVSwitch has toggleable night vision, attachment support
 	class DZE_Wep_FN_FAL_ANPVS4_NVSwitch { type = "trade_weapons"; buy[] = {3,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {1,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_Mk43 { type = "trade_weapons"; buy[] = {2,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {1,"DZE_Item_Cur_GoldBar10oz"}; };
-	class DZE_Wep_MK43_Holo { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {12,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Wep_MK43_ACOG { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {14,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Wep_Mk43_Holo { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {12,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Wep_Mk43_ACOG { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {14,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Wep_M240 { type = "trade_weapons"; buy[] = {2,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {1,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_M240_CCO { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {12,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Wep_M240_Holo { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {12,"DZE_Item_Cur_GoldBar"}; };
@@ -170,26 +170,26 @@ class Category_8 {
 	class DZE_Wep_Mk48_Holo { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {12,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Wep_Mk48_DES_CCO { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {12,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Wep_M249_M145 { type = "trade_weapons"; buy[] = {5,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {2,"DZE_Item_Cur_GoldBar10oz"}; };
-	class DZE_Wep_MK43_M145 { type = "trade_weapons"; buy[] = {5,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {2,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Wep_Mk43_M145 { type = "trade_weapons"; buy[] = {5,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {2,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_M240_M145 { type = "trade_weapons"; buy[] = {5,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {2,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_PKP { type = "trade_weapons"; buy[] = {5,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {2,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_VSS_Vintorez { type = "trade_weapons"; buy[] = {1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {5,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_WA2000 { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {2,"DZE_Item_Cur_GoldBar10oz"}; };
-	class DZE_Wep_MK17_Sniper { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
-	class DZE_Wep_MK17_Sniper_SD { type = "trade_weapons"; buy[] = {-8,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {4,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Wep_Mk17_DMR { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Wep_Mk17_DMR_SD { type = "trade_weapons"; buy[] = {-8,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {4,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_M110_NV { type = "trade_weapons"; buy[] = {7,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {4,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_RSASS { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_RSASS_SD { type = "trade_weapons"; buy[] = {-6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_RSASS_TWS { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {1,"DZE_Item_Cur_BriefcaseG_100oz"}; };
 	class DZE_Wep_RSASS_TWS_SD { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {2,"DZE_Item_Cur_BriefcaseG_100oz"}; };
-	class DZE_Wep_HK417_Sniper { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
-	class DZE_Wep_HK417_Sniper_SD { type = "trade_weapons"; buy[] = {-6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
-	class DZE_Wep_MK14_Sniper { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
-	class DZE_Wep_MK14_Sniper_SD { type = "trade_weapons"; buy[] = {-6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Wep_HK417_DMR { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Wep_HK417_DMR_SD { type = "trade_weapons"; buy[] = {-6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Wep_Mk14_DMR { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Wep_Mk14_DMR_SD { type = "trade_weapons"; buy[] = {-6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_M21A5 { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_M21A5_SD { type = "trade_weapons"; buy[] = {-6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
-	class DZE_Wep_DMR { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
-	class DZE_Wep_DMR_Gh { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {31,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Wep_M14_DMR { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Wep_M14_DMR_Gh { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {31,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Wep_DMR_NoNVG { type = "trade_weapons"; buy[] = {-6,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_DMR_Gh_NoNVG { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {31,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Wep_M21 { type = "trade_weapons"; buy[] = {5,"DZE_Item_Cur_GoldBar10oz"}; sell[] = {3,"DZE_Item_Cur_GoldBar10oz"}; };
@@ -211,7 +211,7 @@ class Category_8 {
 	class DZE_Wep_MSR_TWS_SD { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {2,"DZE_Item_Cur_BriefcaseG_100oz"}; };
 	class DZE_Wep_Barrett_MRAD_Iron { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {5,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_Barrett_MRAD_CCO { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {52,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Wep_Barrett_MRAD_Sniper { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {6,"DZE_Item_Cur_GoldBar10oz"}; };
+	class DZE_Wep_Barrett_MRAD_DMR { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_BriefcaseG_100oz"}; sell[] = {6,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_M107 { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {6,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_Anzio_20 { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar10oz"}; };
 	class DZE_Wep_AS50 { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {8,"DZE_Item_Cur_GoldBar10oz"}; };
@@ -223,10 +223,11 @@ class Category_8 {
 
 //Ammunition
 class Category_9 {
-	class DZE_Mag_30Rnd_556x45_StanagSD { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {2,"DZE_Item_Cur_SilverBar10oz"}; };
+	class DZE_Mag_30Rnd_556x45_Stanag_SD { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {2,"DZE_Item_Cur_SilverBar10oz"}; };
+	class DZE_Mag_20Rnd_556x45_Stanag_SD { type = "trade_items"; buy[] = {3,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {1,"DZE_Item_Cur_SilverBar10oz"}; };
 	class DZE_Mag_6Rnd_762x51_WA2000 { type = "trade_items"; buy[] = {1,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
 	class DZE_Mag_20Rnd_762x51_B_SCAR { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Mag_20Rnd_762x51_SB_SCAR { type = "trade_items"; buy[] = {1,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
+	class DZE_Mag_20Rnd_762x51_B_SCAR_SD { type = "trade_items"; buy[] = {1,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
 	class DZE_Mag_20Rnd_762x51_FNFAL { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {2,"DZE_Item_Cur_SilverBar10oz"}; };
 	class DZE_Mag_20Rnd_762x51_DMR { type = "trade_items"; buy[] = {8,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Mag_20Rnd_762x51_RSASS { type = "trade_items"; buy[] = {8,"DZE_Item_Cur_GoldBar"}; sell[] = {4,"DZE_Item_Cur_GoldBar"}; };

@@ -24,8 +24,8 @@ class DZE_Veh_HMMWV_CROWS_MK19: DZE_HMMWV_Base {
 			gunnerAction = "HMMWV_Gunner04_EP1";
 			gunnerOpticsModel = "\ca\Weapons\2Dscope_RWS";
 			stabilizedInAxes = "StabilizedInAxesBoth";
-			weapons[] = {"MK19BC", "SmokeLauncher"};
-			magazines[] = {"48Rnd_40mm_MK19", "48Rnd_40mm_MK19", "48Rnd_40mm_MK19", "48Rnd_40mm_MK19", "SmokeLauncherMag", "SmokeLauncherMag", "SmokeLauncherMag", "SmokeLauncherMag"};
+			weapons[] = {"DZE_WepVeh_Mk19BC", "DZE_WepVeh_Launcher_Smoke"};
+			magazines[] = {"DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
 			soundServo[] = {"\Ca\sounds\Vehicles\Servos\turret-1", 0.01, 1, 10};
 			viewGunnerInExternal = 0;
 			discreteDistance[] = {100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500};
@@ -161,9 +161,9 @@ class DZE_Veh_HMMWV_CROWS_M2: DZE_HMMWV_Base {
 			gunnerAction = "HMMWV_Gunner04_EP1";
 			gunnerOpticsModel = "\ca\Weapons\2Dscope_RWS";
 			stabilizedInAxes = "StabilizedInAxesBoth";
-			weapons[] = {"M2BC", "SmokeLauncher"};
+			weapons[] = {"DZE_WepVeh_M2BC", "DZE_WepVeh_Launcher_Smoke"};
 			discreteDistance[] = {100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000};
-			magazines[] = {"100Rnd_127x99_M2", "100Rnd_127x99_M2", "100Rnd_127x99_M2", "100Rnd_127x99_M2", "100Rnd_127x99_M2", "100Rnd_127x99_M2", "SmokeLauncherMag", "SmokeLauncherMag", "SmokeLauncherMag", "SmokeLauncherMag"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
 			minElev = -25;
 			maxElev = 60;
 			viewGunnerInExternal = 0;
@@ -187,15 +187,15 @@ class DZE_Veh_HMMWV_CROWS_M2: DZE_HMMWV_Base {
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
-			weapon = "M2BC";
+			weapon = "DZE_WepVeh_M2BC";
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "M2BC";
+			weapon = "DZE_WepVeh_M2BC";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "M2BC";
+			weapon = "DZE_WepVeh_M2BC";
 		};
 	};
 	class Damage {

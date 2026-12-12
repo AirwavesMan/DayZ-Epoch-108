@@ -13,9 +13,28 @@ class DZE_Veh_M113_Ambulance_UN: M113Ambul_UN_EP1 {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources {
+		class ReloadAnim {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M113_Ambulance_UN_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_M113_Ambulance_UN_1: DZE_Veh_M113_Ambulance_UN {
@@ -63,6 +82,8 @@ class DZE_Veh_M113_Ambulance_TK: DZE_Veh_M113_Ambulance_UN {
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M113_Ambulance_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
 };
 
 class DZE_Veh_M113_Ambulance_TK_1: DZE_Veh_M113_Ambulance_TK {
@@ -102,7 +123,15 @@ class DZE_Veh_M113_Ambulance_TK_4: DZE_Veh_M113_Ambulance_TK_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class M113_UN_EP1;
+class M113_Base: Tank {
+	class Turrets;
+};
+class M113_UN_EP1: M113_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_M113_UN: M113_UN_EP1 {
 	displayName = "$STR_VEH_NAME_M113_UN";
 	vehicleClass = "DZE Vehicles Tanks";
@@ -116,8 +145,30 @@ class DZE_Veh_M113_UN: M113_UN_EP1 {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M2BC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M113_UN_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M2BC"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2"};
+		};
 	};
 };
 
@@ -165,6 +216,14 @@ class DZE_Veh_M113_TK: DZE_Veh_M113_UN {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_M113_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Smoke"};
+	magazines[] = {"DZE_Mag_SmokeLauncherMag"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M2BC"};
+			magazines[] = {"DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2"};
+		};
 	};
 };
 

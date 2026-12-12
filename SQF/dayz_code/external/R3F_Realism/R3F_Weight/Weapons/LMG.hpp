@@ -27,6 +27,7 @@ class M249_TWS_EP1
 {
 	weight = 7.53;
 };
+class DZE_Wep_M249_TWS: M249_TWS_EP1 {};
 class M249_m145_EP1
 {
 	weight = 7.52;
@@ -164,22 +165,22 @@ class DZE_Wep_XM8_SAW {
 class DZE_Wep_XM8_DES_SAW {
 	weight = 2.9;
 };
-class DZE_Wep_XM8_GREY_SAW {
+class DZE_Wep_XM8_Grey_SAW {
 	weight = 2.9;
 };
 class DZE_Wep_Mk43 {
 	weight = 10.5;
 };
-class DZE_Wep_MK43_Holo {
+class DZE_Wep_Mk43_Holo {
 	weight = 10.75;
 };
-class DZE_Wep_MK43_ACOG {
+class DZE_Wep_Mk43_ACOG {
 	weight = 10.91;
 };
 class DZE_Wep_Mk48_DES_CCO {
 	weight = 8.46;
 };
-class DZE_Wep_MK43_M145 {
+class DZE_Wep_Mk43_M145 {
 	weight = 11.17;
 };
 class UK59_ACR  

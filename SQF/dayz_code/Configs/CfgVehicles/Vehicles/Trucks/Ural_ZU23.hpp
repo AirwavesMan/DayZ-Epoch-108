@@ -1,4 +1,15 @@
-class Ural_ZU23_CDF;
+class Ural_Base_withTurret: Truck {
+	class Turrets;
+};
+class Ural_ZU23_Base: Ural_Base_withTurret {
+	class Turrets;
+};
+class Ural_ZU23_CDF: Ural_ZU23_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Ural_ZU23_CDF: Ural_ZU23_CDF {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_URAL_ZU23_CDF";
@@ -10,8 +21,20 @@ class DZE_Veh_Ural_ZU23_CDF: Ural_ZU23_CDF {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class fire_anim {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A14";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_Ural_ZU23_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A14"};
+			magazines[] = {"DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85"};
+		};
 	};
 };
 
@@ -20,7 +43,7 @@ class DZE_Veh_Ural_ZU23_CDF_1: DZE_Veh_Ural_ZU23_CDF {
 	original = "DZE_Veh_Ural_ZU23_CDF";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_ZU23_CDF_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -53,7 +76,12 @@ class DZE_Veh_Ural_ZU23_CDF_4: DZE_Veh_Ural_ZU23_CDF_3 {
 	fuelCapacity = 615;
 };
 
-class Ural_ZU23_INS;
+class Ural_ZU23_INS: Ural_ZU23_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Ural_ZU23_INS: Ural_ZU23_INS {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_URAL_ZU23_INS";
@@ -65,8 +93,20 @@ class DZE_Veh_Ural_ZU23_INS: Ural_ZU23_INS {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class fire_anim {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A14";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_Ural_ZU23_INS_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A14"};
+			magazines[] = {"DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85"};
+		};
 	};
 };
 
@@ -75,7 +115,7 @@ class DZE_Veh_Ural_ZU23_INS_1: DZE_Veh_Ural_ZU23_INS {
 	original = "DZE_Veh_Ural_ZU23_INS";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_ZU23_INS_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -108,7 +148,12 @@ class DZE_Veh_Ural_ZU23_INS_4: DZE_Veh_Ural_ZU23_INS_3 {
 	fuelCapacity = 615;
 };
 
-class Ural_ZU23_Gue;
+class Ural_ZU23_Gue: Ural_ZU23_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Ural_ZU23_GUE: Ural_ZU23_Gue {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_URAL_ZU23_GUE";
@@ -120,8 +165,20 @@ class DZE_Veh_Ural_ZU23_GUE: Ural_ZU23_Gue {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class fire_anim {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A14";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_Ural_ZU23_GUE_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A14"};
+			magazines[] = {"DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85"};
+		};
 	};
 };
 
@@ -130,7 +187,7 @@ class DZE_Veh_Ural_ZU23_GUE_1: DZE_Veh_Ural_ZU23_GUE {
 	original = "DZE_Veh_Ural_ZU23_GUE";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_ZU23_GUE_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -163,7 +220,12 @@ class DZE_Veh_Ural_ZU23_GUE_4: DZE_Veh_Ural_ZU23_GUE_3 {
 	fuelCapacity = 615;
 };
 
-class Ural_ZU23_TK_EP1;
+class Ural_ZU23_TK_EP1: Ural_ZU23_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Ural_ZU23_TK: Ural_ZU23_TK_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_URAL_ZU23_TK";
@@ -175,8 +237,20 @@ class DZE_Veh_Ural_ZU23_TK: Ural_ZU23_TK_EP1 {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class fire_anim {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A14";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_Ural_ZU23_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A14"};
+			magazines[] = {"DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85"};
+		};
 	};
 };
 
@@ -185,7 +259,7 @@ class DZE_Veh_Ural_ZU23_TK_1: DZE_Veh_Ural_ZU23_TK {
 	original = "DZE_Veh_Ural_ZU23_TK";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_ZU23_TK_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};
@@ -218,7 +292,12 @@ class DZE_Veh_Ural_ZU23_TK_4: DZE_Veh_Ural_ZU23_TK_3 {
 	fuelCapacity = 615;
 };
 
-class Ural_ZU23_TK_GUE_EP1;
+class Ural_ZU23_TK_GUE_EP1: Ural_ZU23_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Ural_ZU23_TK_GUE: Ural_ZU23_TK_GUE_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_URAL_ZU23_TK_GUE";
@@ -230,8 +309,20 @@ class DZE_Veh_Ural_ZU23_TK_GUE: Ural_ZU23_TK_GUE_EP1 {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class fire_anim {
+			source = "reload";
+			weapon = "DZE_WepVeh_2A14";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TruckORP[] = {"DZE_Veh_Ural_ZU23_TK_GUE_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",6},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_2A14"};
+			magazines[] = {"DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85", "DZE_Mag_40Rnd_23mm_AZP85"};
+		};
 	};
 };
 
@@ -240,7 +331,7 @@ class DZE_Veh_Ural_ZU23_TK_GUE_1: DZE_Veh_Ural_ZU23_TK_GUE {
 	original = "DZE_Veh_Ural_ZU23_TK_GUE";
 	maxSpeed = 100; //base 80
 	terrainCoef = 1.8;  // base 2.0
-	turnCoef = 5;  // base 3.7
+	// Inherits turnCoef = 5 from Truck.
 
 	class Upgrades {
 		DZE_Item_Upgrade_TruckAVE[] = {"DZE_Veh_Ural_ZU23_TK_GUE_2",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckAVE",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",4}}};

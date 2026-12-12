@@ -1,4 +1,12 @@
-class UAZ_AGS30_RU;
+class UAZ_AGS30_Base: UAZ_Base {
+	class Turrets;
+};
+class UAZ_AGS30_RU: UAZ_AGS30_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_UAZ_AGS30_RU: UAZ_AGS30_RU {
 	displayName = "$STR_VEH_NAME_UAZ_AGS_RU";
 	vehicleClass = "DZE Vehicles Cars";
@@ -20,8 +28,28 @@ class DZE_Veh_UAZ_AGS30_RU: UAZ_AGS30_RU {
 	class HitGlass3;
 	class HitGlass4;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_UAZ_AGS30_RU_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AGS30"};
+			magazines[] = {"DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30"};
+		};
 	};
 };
 
@@ -94,7 +122,12 @@ class DZE_Veh_UAZ_AGS30_RU_4: DZE_Veh_UAZ_AGS30_RU_3 {
 	fuelCapacity = 210; // car 100
 };
 
-class UAZ_AGS30_CDF;
+class UAZ_AGS30_CDF: UAZ_AGS30_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_UAZ_AGS30_CDF: UAZ_AGS30_CDF {
 	displayName = "$STR_VEH_NAME_UAZ_AGS_CDF";
 	vehicleClass = "DZE Vehicles Cars";
@@ -116,8 +149,28 @@ class DZE_Veh_UAZ_AGS30_CDF: UAZ_AGS30_CDF {
 	class HitGlass3;
 	class HitGlass4;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_UAZ_AGS30_CDF_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AGS30"};
+			magazines[] = {"DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30"};
+		};
 	};
 };
 
@@ -190,7 +243,12 @@ class DZE_Veh_UAZ_AGS30_CDF_4: DZE_Veh_UAZ_AGS30_CDF_3 {
 	fuelCapacity = 210; // car 100
 };
 
-class UAZ_AGS30_INS;
+class UAZ_AGS30_INS: UAZ_AGS30_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_UAZ_AGS30_INS: UAZ_AGS30_INS {
 	displayName = "$STR_VEH_NAME_UAZ_AGS_INS";
 	vehicleClass = "DZE Vehicles Cars";
@@ -212,8 +270,28 @@ class DZE_Veh_UAZ_AGS30_INS: UAZ_AGS30_INS {
 	class HitGlass3;
 	class HitGlass4;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_UAZ_AGS30_INS_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AGS30"};
+			magazines[] = {"DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30"};
+		};
 	};
 };
 
@@ -286,7 +364,12 @@ class DZE_Veh_UAZ_AGS30_INS_4: DZE_Veh_UAZ_AGS30_INS_3 {
 	fuelCapacity = 210; // car 100
 };
 
-class UAZ_AGS30_TK_EP1;
+class UAZ_AGS30_TK_EP1: UAZ_AGS30_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_UAZ_AGS30_TK: UAZ_AGS30_TK_EP1 {
 	displayName = "$STR_VEH_NAME_UAZ_AGS_TK";
 	vehicleClass = "DZE Vehicles Cars";
@@ -308,8 +391,28 @@ class DZE_Veh_UAZ_AGS30_TK: UAZ_AGS30_TK_EP1 {
 	class HitGlass3;
 	class HitGlass4;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_UAZ_AGS30_TK_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AGS30"};
+			magazines[] = {"DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30"};
+		};
 	};
 };
 
@@ -404,8 +507,28 @@ class DZE_Veh_UAZ_AGS30_Rusty: UAZ_AGS30_RU {
 	class HitGlass3;
 	class HitGlass4;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_UAZ_AGS30_Rusty_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AGS30"};
+			magazines[] = {"DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30"};
+		};
 	};
 };
 
@@ -500,8 +623,28 @@ class DZE_Veh_UAZ_AGS30_Winter: UAZ_AGS30_RU {
 	class HitGlass3;
 	class HitGlass4;
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_AGS30";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_UAZ_AGS30_Winter_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AGS30"};
+			magazines[] = {"DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30", "DZE_Mag_30Rnd_30mm_AGS30"};
+		};
 	};
 };
 

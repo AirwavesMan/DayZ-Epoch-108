@@ -24,8 +24,8 @@ class DZE_Item_ChainGas_MixOil: CA_Magazine {
 
 class DZE_Mag_CSGAS: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_CHAINSAW_GAS";
-	descriptionShort = "$STR_EPOCH_CHAINSAW_GAS_DESC";
+	displayName = "$STR_DZE_MAG_CSGAS_NAME";
+	descriptionShort = "$STR_DZE_MAG_CSGAS_DESC";
 	picture = "\CA\weapons\data\equip\m_m240_ca.paa";
 	ammo = "Chainsaw_Swing_Ammo";
 	type = VSoft;

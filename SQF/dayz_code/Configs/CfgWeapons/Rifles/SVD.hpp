@@ -9,7 +9,8 @@ class SVD: Rifle {
 	};
 };
 class DZE_Wep_SVD_PSO1 : SVD {
-	displayName = "$STR_DZ_WPN_SVD_PSO1_NAME";
+	displayName = "$STR_DZE_WEP_SVD_PSO1_NAME";
+	descriptionShort = "$STR_DZE_WEP_SVD_PSO1_DESC";
 	model = "z\addons\dayz_communityweapons\SVD\SVD_PSO.p3d";
 	picture = "\ca\weapons\data\equip\w_svd_ca.paa";
 
@@ -37,7 +38,8 @@ class DZE_Wep_SVD_PSO1 : SVD {
 };
 
 class DZE_Wep_SVD_PSO1_Gh : DZE_Wep_SVD_PSO1 {
-	displayName = "$STR_DZ_WPN_SVD_PSO1_GH_NAME";
+	displayName = "$STR_DZE_WEP_SVD_PSO1_GH_NAME";
+	descriptionShort = "$STR_DZE_WEP_SVD_PSO1_GH_DESC";
 	model = "z\addons\dayz_communityweapons\SVD\SVD_PSO_Ghilli.p3d";
 	picture = "\z\addons\dayz_communityweapons\SVD\data\w_SVD_PSO1_Gh_ca.paa";
 
@@ -56,7 +58,8 @@ class DZE_Wep_SVD_PSO1_Gh : DZE_Wep_SVD_PSO1 {
 };
 
 class DZE_Wep_SVD : DZE_Wep_SVD_PSO1 {
-	displayName = "$STR_DZ_WPN_SVD_NAME";
+	displayName = "$STR_DZE_WEP_SVD_NAME";
+	descriptionShort = "$STR_DZE_WEP_SVD_DESC";
 	model = "z\addons\dayz_communityweapons\SVD\SVD.p3d";
 	picture = "\z\addons\dayz_communityweapons\SVD\data\w_SVD_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -78,7 +81,8 @@ class DZE_Wep_SVD : DZE_Wep_SVD_PSO1 {
 };
 
 class DZE_Wep_SVD_Gh : DZE_Wep_SVD {
-	displayName = "$STR_DZ_WPN_SVD_GH_NAME";
+	displayName = "$STR_DZE_WEP_SVD_GH_NAME";
+	descriptionShort = "$STR_DZE_WEP_SVD_GH_DESC";
 	model = "z\addons\dayz_communityweapons\SVD\SVD_Ghilli.p3d";
 	picture = "\z\addons\dayz_communityweapons\SVD\data\w_SVD_Gh_ca.paa";
 
@@ -95,7 +99,8 @@ class DZE_Wep_SVD_Gh : DZE_Wep_SVD {
 };
 
 class DZE_Wep_SVD_PSO1_Gh_DES : DZE_Wep_SVD_PSO1_Gh {
-	displayName = "$STR_DZ_WPN_SVD_PSO1_DES_NAME";
+	displayName = "$STR_DZE_WEP_SVD_PSO1_GH_DES_NAME";
+	descriptionShort = "$STR_DZE_WEP_SVD_PSO1_GH_DES_DESC";
 	model = "\CorePatch\CorePatch_CCP_63107\models\SVD_des_EP1";
 	picture = "\CA\weapons_E\Data\icons\svd_desert_CA.paa";
 
@@ -108,7 +113,8 @@ class DZE_Wep_SVD_PSO1_Gh_DES : DZE_Wep_SVD_PSO1_Gh {
 };
 
 class DZE_Wep_SVD_NSPU : DZE_Wep_SVD_PSO1 {
-	displayname = "$STR_EP1_DN_SVD_NSPU_EP1";
+	displayName = "$STR_DZE_WEP_SVD_NSPU_NAME";
+	descriptionShort = "$STR_DZE_WEP_SVD_NSPU_DESC";
 	model = "\ca\weapons_E\SVD\SVD_nspu.p3d";
 	picture = "\CA\weapons_E\Data\icons\w_svd_nspu_CA.paa";
 	modelOptics = "\Ca\weapons_E\NV_nspu_optic.p3d";
@@ -152,7 +158,8 @@ class DZE_Wep_SVD_NSPU : DZE_Wep_SVD_PSO1 {
 };
 
 class DZE_Wep_SVD_Gold : DZE_Wep_SVD_PSO1 {
-	displayname = "$STR_DZ_WPN_SVD_GOLD_NAME";
+	displayName = "$STR_DZE_WEP_SVD_GOLD_NAME";
+	descriptionShort = "$STR_DZE_WEP_SVD_GOLD_DESC";
 	model = "\RH_aks\RH_svdg.p3d";
 	picture = "\RH_aks\inv\svdg.paa";
 

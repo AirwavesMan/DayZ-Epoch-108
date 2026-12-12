@@ -1,4 +1,5 @@
 class Mi17_base: Helicopter  {
+	class AnimationSources;
 	class Turrets: Turrets {
 
 		class MainTurret: MainTurret {
@@ -27,16 +28,44 @@ class DZE_Veh_Mi17: Mi17_base	 {
 	radartype = 0;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadAnim_2 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class ReloadMagazine_2 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class Revolving_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+	};
 	class Turrets: Turrets  {
 		class MainTurret: MainTurret  {
 			gunnerCompartments = "compartment3";
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT"};
 		};
 		class BackTurret: BackTurret {
 			gunnerCompartments = "compartment3";
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT_2"};
 		};
 	};
 	cargoCompartments[] = {"Compartment1","Compartment2","Compartment3"};
@@ -45,6 +74,8 @@ class DZE_Veh_Mi17: Mi17_base	 {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_Mi17_1: DZE_Veh_Mi17 {
@@ -90,16 +121,44 @@ class DZE_Veh_Mi17_TK: Mi17_base  {
 	radartype = 0;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadAnim_2 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class ReloadMagazine_2 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class Revolving_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+	};
 	class Turrets: Turrets  {
 		class MainTurret: MainTurret  {
 			gunnerCompartments = "compartment3";
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT"};
 		};
 		class BackTurret: BackTurret {
 			gunnerCompartments = "compartment3";
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT_2"};
 		};
 	};
 	cargoCompartments[] = {"Compartment1","Compartment2","Compartment3"};
@@ -108,6 +167,8 @@ class DZE_Veh_Mi17_TK: Mi17_base  {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_Mi17_TK_1: DZE_Veh_Mi17_TK {
@@ -153,16 +214,44 @@ class DZE_Veh_Mi17_UN: Mi17_base  {
 	radartype = 0;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadAnim_2 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class ReloadMagazine_2 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class Revolving_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+	};
 	class Turrets: Turrets  {
 		class MainTurret: MainTurret  {
 			gunnerCompartments = "compartment3";
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT"};
 		};
 		class BackTurret: BackTurret {
 			gunnerCompartments = "compartment3";
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT_2"};
 		};
 	};
 	cargoCompartments[] = {"Compartment1","Compartment2","Compartment3"};
@@ -171,6 +260,8 @@ class DZE_Veh_Mi17_UN: Mi17_base  {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_UN_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_Mi17_UN_1: DZE_Veh_Mi17_UN {
@@ -216,16 +307,44 @@ class DZE_Veh_Mi17_CDF: Mi17_base {
 	radartype = 0;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadAnim_2 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class ReloadMagazine_2 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class Revolving_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+	};
 	class Turrets: Turrets  {
 		class MainTurret: MainTurret  {
 			gunnerCompartments = "compartment3";
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT"};
 		};
 		class BackTurret: BackTurret {
 			gunnerCompartments = "compartment3";
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT_2"};
 		};
 	};
 	cargoCompartments[] = {"Compartment1","Compartment2","Compartment3"};
@@ -234,6 +353,8 @@ class DZE_Veh_Mi17_CDF: Mi17_base {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_Mi17_CDF_1: DZE_Veh_Mi17_CDF {
@@ -282,8 +403,8 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 	hiddenSelectionsTextures[] = {"\CA\air_E\data\mi17_body_ACR_CO.paa", "\CA\air_E\data\mi17_det_ACR_CO.paa", "\ca\air_E\Data\mi17_decals2_ACR_CA.paa", "\ca\air\data\mi8_decals_ca.paa"};
 	mapSize = 25;
 	accuracy = 1000;	// accuracy needed to recognize type of this target
-	weapons[] = {"CMFlareLauncher"};
-	magazines[] = {"120Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 	LockDetectionSystem = 0;
 	IncommingMisslieDetectionSystem = 0;
 	gunnerUsesPilotView = true;
@@ -297,6 +418,7 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 
 	class Turrets: Turrets {
 		class LeftTurret: MainTurret {
+			hasGunner = 1;
 			gunnerName = "$STR_POSITION_DOORGUNNER";
 			gunnerCompartments = "compartment3";
 			proxyIndex = 2;
@@ -309,6 +431,7 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 			initTurn = 80;
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT"};
 		};
 
 		class BackTurret: BackTurret {
@@ -327,9 +450,11 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 			initElev = 0;
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
 
+			weapons[] = {"DZE_WepVeh_PKT_2"};
 		};
 
 		class RightTurret: MainTurret {
+			hasGunner = 1;
 			gunnerName = "$STR_POSITION_CREWCHIEF";
 			body = "Turret_3";
 			gun = "Gun_3";
@@ -351,7 +476,7 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 			minTurn = -155;
 			maxTurn = -30;
 			initTurn = -70;
-			weapons[] = {PKT_3};
+			weapons[] = {"DZE_WepVeh_PKT_3"};
 			primaryGunner = 0;
 			commanding = -1;
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
@@ -360,6 +485,8 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 			// endpoint of the gun
 			// chamber of the gun
 		};
+		// The side gunner already operates muzzle_1.
+		delete MainTurret;
 	};
 
 	class AnimationSources: AnimationSources {
@@ -373,17 +500,17 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 
 		class ReloadAnim_3 {
 			source = "reload";
-			weapon = PKT_3;
+			weapon = "DZE_WepVeh_PKT_3";
 		};
 
 		class ReloadMagazine_3 {
 			source = "reloadmagazine";
-			weapon = PKT_3;
+			weapon = "DZE_WepVeh_PKT_3";
 		};
 
 		class Revolving_3 {
 			source = "revolving";
-			weapon = PKT_3;
+			weapon = "DZE_WepVeh_PKT_3";
 		};
 
 		class HIDE_weapon_holders {
@@ -398,6 +525,31 @@ class DZE_Veh_Mi171Sh: Mi17_base {
 
 		class HIDE_exhaust: HIDE_weapon_holders {
 			initPhase = 1;
+		};
+
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadAnim_2 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class ReloadMagazine_2 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class Revolving_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT_2";
 		};
 	};
 
@@ -468,6 +620,18 @@ class DZE_Veh_Mi17_Desert: DZE_Veh_Mi17 {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_Desert_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class BackTurret: BackTurret {
+			weapons[] = {"DZE_WepVeh_PKT_2"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+	};
 };
 
 class DZE_Veh_Mi17_Desert_1: DZE_Veh_Mi17_Desert {
@@ -504,6 +668,18 @@ class DZE_Veh_Mi17_Green: DZE_Veh_Mi17 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_Green_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class BackTurret: BackTurret {
+			weapons[] = {"DZE_WepVeh_PKT_2"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
@@ -542,6 +718,18 @@ class DZE_Veh_Mi17_Blue: DZE_Veh_Mi17 {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_Blue_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class BackTurret: BackTurret {
+			weapons[] = {"DZE_WepVeh_PKT_2"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+	};
 };
 
 class DZE_Veh_Mi17_Blue_1: DZE_Veh_Mi17_Blue {
@@ -579,6 +767,18 @@ class DZE_Veh_Mi17_Black: DZE_Veh_Mi17 {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_Black_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class BackTurret: BackTurret {
+			weapons[] = {"DZE_WepVeh_PKT_2"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+	};
 };
 
 class DZE_Veh_Mi17_Black_1: DZE_Veh_Mi17_Black {
@@ -615,6 +815,18 @@ class DZE_Veh_Mi17_Rusty: DZE_Veh_Mi17_CDF {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_Rusty_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class BackTurret: BackTurret {
+			weapons[] = {"DZE_WepVeh_PKT_2"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+	};
 };
 
 class DZE_Veh_Mi17_Rusty_1: DZE_Veh_Mi17_Rusty {
@@ -650,6 +862,18 @@ class DZE_Veh_Mi17_Winter: DZE_Veh_Mi17_TK {
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_Winter_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class BackTurret: BackTurret {
+			weapons[] = {"DZE_WepVeh_PKT_2"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
@@ -689,8 +913,8 @@ class DZE_Veh_Mi17_Civilian: Mi17_Civilian {
 	DZE_MACRO_VEHICLE_SIDE
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
-	weapons[] = {"CMFlareLauncher"};
-	magazines[] = {"120Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 	transportMaxWeapons = 30;
 	transportMaxMagazines = 150;
 	transportMaxBackpacks = 8;
@@ -698,6 +922,68 @@ class DZE_Veh_Mi17_Civilian: Mi17_Civilian {
 	radartype = 0;
 
 
+	class AnimationSources {
+		class HitGlass1 {
+			source = "Hit";
+			hitpoint = "HitGlass1";
+			raw = 1;
+		};
+		class HitGlass2 {
+			source = "Hit";
+			hitpoint = "HitGlass2";
+			raw = 1;
+		};
+		class HitGlass3 {
+			source = "Hit";
+			hitpoint = "HitGlass3";
+			raw = 1;
+		};
+		class HitGlass4 {
+			source = "Hit";
+			hitpoint = "HitGlass4";
+			raw = 1;
+		};
+		class HitGlass5 {
+			source = "Hit";
+			hitpoint = "HitGlass5";
+			raw = 1;
+		};
+		class HitGlass6 {
+			source = "Hit";
+			hitpoint = "HitGlass6";
+			raw = 1;
+		};
+		class ReloadAnim {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadAnim_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_Civilian_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
@@ -746,9 +1032,73 @@ class DZE_Veh_Mi17_MedEvac_CDF: Mi17_medevac_CDF {
 	radartype = 0;
 
 
+	class AnimationSources {
+		class HitGlass1 {
+			source = "Hit";
+			hitpoint = "HitGlass1";
+			raw = 1;
+		};
+		class HitGlass2 {
+			source = "Hit";
+			hitpoint = "HitGlass2";
+			raw = 1;
+		};
+		class HitGlass3 {
+			source = "Hit";
+			hitpoint = "HitGlass3";
+			raw = 1;
+		};
+		class HitGlass4 {
+			source = "Hit";
+			hitpoint = "HitGlass4";
+			raw = 1;
+		};
+		class HitGlass5 {
+			source = "Hit";
+			hitpoint = "HitGlass5";
+			raw = 1;
+		};
+		class HitGlass6 {
+			source = "Hit";
+			hitpoint = "HitGlass6";
+			raw = 1;
+		};
+		class ReloadAnim {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadAnim_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_MedEvac_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_Mi17_MedEvac_CDF_1: DZE_Veh_Mi17_MedEvac_CDF {
@@ -794,9 +1144,73 @@ class DZE_Veh_Mi17_MedEvac_INS: Mi17_medevac_Ins {
 	radartype = 0;
 
 
+	class AnimationSources {
+		class HitGlass1 {
+			source = "Hit";
+			hitpoint = "HitGlass1";
+			raw = 1;
+		};
+		class HitGlass2 {
+			source = "Hit";
+			hitpoint = "HitGlass2";
+			raw = 1;
+		};
+		class HitGlass3 {
+			source = "Hit";
+			hitpoint = "HitGlass3";
+			raw = 1;
+		};
+		class HitGlass4 {
+			source = "Hit";
+			hitpoint = "HitGlass4";
+			raw = 1;
+		};
+		class HitGlass5 {
+			source = "Hit";
+			hitpoint = "HitGlass5";
+			raw = 1;
+		};
+		class HitGlass6 {
+			source = "Hit";
+			hitpoint = "HitGlass6";
+			raw = 1;
+		};
+		class ReloadAnim {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadAnim_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_MedEvac_INS_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_Mi17_MedEvac_INS_1: DZE_Veh_Mi17_MedEvac_INS {
@@ -842,9 +1256,73 @@ class DZE_Veh_Mi17_MedEvac_RU: Mi17_medevac_RU {
 	radartype = 0;
 
 
+	class AnimationSources {
+		class HitGlass1 {
+			source = "Hit";
+			hitpoint = "HitGlass1";
+			raw = 1;
+		};
+		class HitGlass2 {
+			source = "Hit";
+			hitpoint = "HitGlass2";
+			raw = 1;
+		};
+		class HitGlass3 {
+			source = "Hit";
+			hitpoint = "HitGlass3";
+			raw = 1;
+		};
+		class HitGlass4 {
+			source = "Hit";
+			hitpoint = "HitGlass4";
+			raw = 1;
+		};
+		class HitGlass5 {
+			source = "Hit";
+			hitpoint = "HitGlass5";
+			raw = 1;
+		};
+		class HitGlass6 {
+			source = "Hit";
+			hitpoint = "HitGlass6";
+			raw = 1;
+		};
+		class ReloadAnim {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadAnim_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class ReloadMagazine_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+		class Revolving_2 {
+			source = "user";
+			initPhase = 0;
+			animPeriod = 0;
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi17_MedEvac_RU_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_Mi17_MedEvac_RU_1: DZE_Veh_Mi17_MedEvac_RU {
@@ -874,7 +1352,17 @@ class DZE_Veh_Mi17_MedEvac_RU_3: DZE_Veh_Mi17_MedEvac_RU_2 {
 	fuelCapacity = 4000;
 };
 
-class Mi17_rockets_RU;
+class Mi17_base_RU: Mi17_base {
+	class Turrets;
+};
+class Mi17_rockets_RU: Mi17_base_RU {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class SideTurret;
+		class BackTurret;
+		class FrontTurret;
+	};
+};
 class DZE_Veh_Mi8MTV3_RU: Mi17_rockets_RU {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_MI8MTV3_RU";
@@ -886,8 +1374,64 @@ class DZE_Veh_Mi8MTV3_RU: Mi17_rockets_RU {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadAnim_2 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class ReloadMagazine_2 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class Revolving_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class ReloadAnim_3 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT_3";
+		};
+		class ReloadMagazine_3 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT_3";
+		};
+		class Revolving_3 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT_3";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi8MTV3_RU_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_57mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_128Rnd_57mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		// The side gunner already operates muzzle_1.
+		delete MainTurret;
+		class SideTurret: SideTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class BackTurret: BackTurret {
+			weapons[] = {"DZE_WepVeh_PKT_2"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class FrontTurret: FrontTurret {
+			weapons[] = {"DZE_WepVeh_PKT_3"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
@@ -918,7 +1462,18 @@ class DZE_Veh_Mi8MTV3_RU_3: DZE_Veh_Mi8MTV3_RU_2 {
 	fuelCapacity = 2000; // base 1000
 };
 
-class Mi171Sh_rockets_CZ_EP1;
+class Mi17_base_CZ_EP1;
+class Mi171Sh_Base_EP1: Mi17_base_CZ_EP1 {
+	class Turrets;
+};
+class Mi171Sh_rockets_CZ_EP1: Mi171Sh_Base_EP1 {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class LeftTurret;
+		class BackTurret;
+		class RightTurret;
+	};
+};
 class DZE_Veh_Mi171Sh_Rockets: Mi171Sh_rockets_CZ_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_MI171SH_ROCKETS";
@@ -930,8 +1485,64 @@ class DZE_Veh_Mi171Sh_Rockets: Mi171Sh_rockets_CZ_EP1 {
 	supplyRadius = 2.6;
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT";
+		};
+		class ReloadAnim_2 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class ReloadMagazine_2 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class Revolving_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT_2";
+		};
+		class ReloadAnim_3 {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKT_3";
+		};
+		class ReloadMagazine_3 {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKT_3";
+		};
+		class Revolving_3 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKT_3";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi171Sh_Rockets_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_57mmLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_192Rnd_57mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class LeftTurret: LeftTurret {
+			weapons[] = {"DZE_WepVeh_PKT"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class BackTurret: BackTurret {
+			weapons[] = {"DZE_WepVeh_PKT_2"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
+		class RightTurret: RightTurret {
+			weapons[] = {"DZE_WepVeh_PKT_3"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
+		// The side gunner already operates muzzle_1.
+		delete MainTurret;
 	};
 };
 

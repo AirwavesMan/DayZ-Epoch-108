@@ -4,6 +4,8 @@
 };
 
 class DZE_Wep_Saiga12K: Saiga12K {
+	displayName = "$STR_DZE_WEP_SAIGA12K_NAME";
+	descriptionShort = "$STR_DZE_WEP_SAIGA12K_DESC";
 	Saiga12_Magazines
 
 	class Single: Mode_SemiAuto {

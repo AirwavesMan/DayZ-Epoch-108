@@ -119,7 +119,7 @@ class DZE_Item_Tex_String: CA_Magazine {
 			neednearby[] = {};
 			requiretools[] = {"DZE_Tool_Toolbox"};
 			output[] = {{"DZE_Item_Kit_Trap_TripwireGrenade",1}};
-			input[] = {{"DZE_Item_Tex_String",1},{"HandGrenade_West",1},{"DZE_Item_Wood_Pile",1},{"DZE_Item_Plastic_Duct_Tape",1}};
+			input[] = {{"DZE_Item_Tex_String",1},{"DZE_Mag_Grenade_Frag_West",1},{"DZE_Item_Wood_Pile",1},{"DZE_Item_Plastic_Duct_Tape",1}};
 		};
 		class Crafting4 {
 			text = "$STR_ITEM_NAME_TRIPWIRE_SMOKE";
@@ -127,7 +127,7 @@ class DZE_Item_Tex_String: CA_Magazine {
 			neednearby[] = {};
 			requiretools[] = {"DZE_Tool_Toolbox"};
 			output[] = {{"DZE_Item_Kit_Trap_TripwireSmoke",1}};
-			input[] = {{"DZE_Item_Tex_String",1},{"SmokeShell",1},{"DZE_Item_Wood_Pile",1},{"DZE_Item_Plastic_Duct_Tape",1}};
+			input[] = {{"DZE_Item_Tex_String",1},{"DZE_Mag_Grenade_Smoke_White",1},{"DZE_Item_Wood_Pile",1},{"DZE_Item_Plastic_Duct_Tape",1}};
 		};
 	};
 };

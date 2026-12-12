@@ -3,11 +3,12 @@
 };
 
 #define TMP_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_9x19_TMPSD"\
+	"DZE_Mag_30Rnd_9x19_TMP_SD"\
 };
 
 class DZE_Wep_TMP: MP5A5 {
-	displayName = "$STR_DZ_WPN_TMP_NAME";
+	displayName = "$STR_DZE_WEP_TMP_NAME";
+	descriptionShort = "$STR_DZE_WEP_TMP_DESC";
 	model = "\RH_smg\RH_tmp.p3d";
 	picture = "\RH_smg\inv\tmp.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_smg\Anim\NORRN_RH_tmp.rtm"};
@@ -51,19 +52,20 @@ class DZE_Wep_TMP: MP5A5 {
 	TMP_Magazines
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_TMP_SD";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_TMP_SD";
 		DZE_Item_Att_CCO = "DZE_Wep_TMP_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_TMP_Holo";
 	};
 };
 
 class DZE_Wep_TMP_CCO: DZE_Wep_TMP {
-	displayName = "$STR_DZ_WPN_TMP_CCO_NAME";
+	displayName = "$STR_DZE_WEP_TMP_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_TMP_CCO_DESC";
 	model = "\RH_smg\RH_tmpaim.p3d";
 	picture = "\RH_smg\inv\tmpaim.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_TMP_CCO_SD";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_TMP_CCO_SD";
 	};
 
 	class ItemActions {
@@ -75,12 +77,13 @@ class DZE_Wep_TMP_CCO: DZE_Wep_TMP {
 };
 
 class DZE_Wep_TMP_Holo: DZE_Wep_TMP {
-	displayName = "$STR_DZ_WPN_TMP_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_TMP_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_TMP_HOLO_DESC";
 	model = "\RH_smg\RH_tmpeot.p3d";
 	picture = "\RH_smg\inv\tmpeot.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_TMP_Holo_SD";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_TMP_Holo_SD";
 	};
 
 	class ItemActions {
@@ -92,7 +95,8 @@ class DZE_Wep_TMP_Holo: DZE_Wep_TMP {
 };
 
 class DZE_Wep_TMP_SD: MP5SD {
-	displayName = "$STR_DZ_WPN_TMP_SD_NAME";
+	displayName = "$STR_DZE_WEP_TMP_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_TMP_SD_DESC";
 	model = "\RH_smg\RH_tmpsd.p3d";
 	picture = "\RH_smg\inv\tmpsd.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_smg\Anim\NORRN_RH_tmp.rtm"};
@@ -143,13 +147,14 @@ class DZE_Wep_TMP_SD: MP5SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_TMP'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_TMP'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_TMP_CCO_SD: DZE_Wep_TMP_SD {
-	displayName = "$STR_DZ_WPN_TMP_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_TMP_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_TMP_CCO_SD_DESC";
 	model = "\RH_smg\RH_tmpsdaim.p3d";
 	picture = "\RH_smg\inv\tmpsdaim.paa";
 
@@ -158,7 +163,7 @@ class DZE_Wep_TMP_CCO_SD: DZE_Wep_TMP_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_TMP_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_TMP_CCO'] call player_removeAttachment";
 		};
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
@@ -168,7 +173,8 @@ class DZE_Wep_TMP_CCO_SD: DZE_Wep_TMP_SD {
 };
 
 class DZE_Wep_TMP_Holo_SD: DZE_Wep_TMP_SD {
-	displayName = "$STR_DZ_WPN_TMP_Holo_SD_NAME";
+	displayName = "$STR_DZE_WEP_TMP_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_TMP_HOLO_SD_DESC";
 	model = "\RH_smg\RH_tmpsdeot.p3d";
 	picture = "\RH_smg\inv\tmpsdeot.paa";
 
@@ -177,7 +183,7 @@ class DZE_Wep_TMP_Holo_SD: DZE_Wep_TMP_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_TMP_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_TMP_Holo'] call player_removeAttachment";
 		};
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";

@@ -17,15 +17,15 @@ class DZE_Veh_HMMWV_M240_Woodland: DZE_HMMWV_Base {
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
-			weapon = "M240_veh";
+			weapon = "DZE_WepVeh_M240";
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "M240_veh";
+			weapon = "DZE_WepVeh_M240";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "M240_veh";
+			weapon = "DZE_WepVeh_M240";
 		};
 	};
 	class HitPoints: HitPoints {
@@ -51,7 +51,7 @@ class DZE_Veh_HMMWV_M240_Woodland: DZE_HMMWV_Base {
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			gunnerAction = "HMMWV_Gunner04";
-			weapons[] = {"M240_veh"};
+			weapons[] = {"DZE_WepVeh_M240"};
 			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 			soundServo[] = {"\ca\wheeled\Data\Sound\servo3",0.0001,1.1};
 			castGunnerShadow = 1;
@@ -152,6 +152,12 @@ class DZE_Veh_HMMWV_M240_Winter: DZE_Veh_HMMWV_M240_Woodland {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_HMMWV_M240_Winter_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240"};
+		};
 	};
 };
 

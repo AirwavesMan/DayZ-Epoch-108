@@ -13,6 +13,8 @@ class DZE_Veh_AV8B_LGB: AV8B {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GAU12", "DZE_WepVeh_BombLauncher", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_300Rnd_25mm_GAU12", "DZE_Mag_6Rnd_GBU12_AV8B", "DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class AV8B2;
@@ -30,6 +32,8 @@ class DZE_Veh_AV8B: AV8B2 {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GAU12", "DZE_WepVeh_Mk82BombLauncher_6", "DZE_WepVeh_SidewinderLauncher_AH1Z", "DZE_WepVeh_FFARLauncher_14", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_300Rnd_25mm_GAU12", "DZE_Mag_6Rnd_Mk82", "DZE_Mag_2Rnd_Sidewinder_AH1Z", "DZE_Mag_14Rnd_FFAR", "DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class DZE_Veh_AV8B_LGB_1: DZE_Veh_AV8B_LGB {

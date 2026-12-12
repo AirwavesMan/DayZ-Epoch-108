@@ -1,6 +1,6 @@
 class DZE_Wep_TEC9 : glock17_EP1 {
-	displayName = "$STR_DZ_WPN_TEC9_NAME";
-	descriptionShort = "$STR_DZ_WPN_TEC9_DESC";
+	displayName = "$STR_DZE_WEP_TEC9_NAME";
+	descriptionShort = "$STR_DZE_WEP_TEC9_DESC";
 	model = "\RH_de\RH_tec9.p3d";
 	picture = "\RH_de\inv\tec9.paa";
 	reloadMagazineSound[] = {"\RH_de\sound\tec9_reload.wss",0.056234,1,25};

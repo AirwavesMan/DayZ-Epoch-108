@@ -13,6 +13,8 @@ class DZE_Veh_F35B: F35B {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_GAU22", "DZE_WepVeh_BombLauncherF35", "DZE_WepVeh_SidewinderLauncher_F35", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_220Rnd_25mm_GAU22", "DZE_Mag_2Rnd_GBU12", "DZE_Mag_2Rnd_Sidewinder_F35", "DZE_Mag_120Rnd_CMFlare_Chaff_Magazine"};
 };
 
 class DZE_Veh_F35B_1: DZE_Veh_F35B {

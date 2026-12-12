@@ -1,4 +1,9 @@
-class BTR60_TK_EP1;
+class BTR60_TK_EP1: BRDM2_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_BTR60_Woodland: BTR60_TK_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_BTR60_WOOD";
@@ -16,8 +21,20 @@ class DZE_Veh_BTR60_Woodland: BTR60_TK_EP1 {
 	crewVulnerable = 1;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_KPVT";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BTR60_Woodland_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_KPVT", "DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_500Rnd_145x115_KPVT", "DZE_Mag_1500Rnd_762x54_PKT"};
+		};
 	};
 };
 
@@ -65,6 +82,12 @@ class DZE_Veh_BTR60_Green: DZE_Veh_BTR60_Woodland {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_BTR60_Green_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_KPVT", "DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_500Rnd_145x115_KPVT", "DZE_Mag_1500Rnd_762x54_PKT"};
+		};
 	};
 };
 

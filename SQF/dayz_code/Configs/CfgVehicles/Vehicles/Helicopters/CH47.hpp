@@ -1,5 +1,6 @@
 class CH47_base_EP1: Helicopter {};
 class CH_47F_EP1: CH47_base_EP1 {
+	class AnimationSources;
 	class Turrets: Turrets {
 		class MainTurret;
 		class RightDoorGun;
@@ -20,11 +21,32 @@ class DZE_Veh_CH47F_Green: CH_47F_EP1 {
 	fuelCapacity = 4043;
 	radartype = 0;
 	supplyRadius = 1.3;
-	cargoCompartments[] = {"Compartment1","Compartment2","Compartment3"};
 
 
 
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_M240BC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_M240BC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M240BC";
+		};
+		class Gatling_1 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M134";
+		};
+		class Gatling_2 {
+			source = "revolving";
+			weapon = "DZE_WepVeh_M134_2";
+		};
+	};
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
 			body = "mainTurret";
@@ -37,7 +59,6 @@ class DZE_Veh_CH47F_Green: CH_47F_EP1 {
 			gunnerOpticsModel = "\ca\weapons\optika_empty";
 			gunnerAction = "CH47_Gunner_EP1";
 			gunnerInAction = "CH47_Gunner_EP1";
-			gunnerCompartments = "Compartment3";
 			memoryPointsGetInGunner = "pos gunner";
 			memoryPointsGetInGunnerDir = "pos gunner dir";
 			minElev = -50;
@@ -47,7 +68,7 @@ class DZE_Veh_CH47F_Green: CH_47F_EP1 {
 			maxTurn = 173;
 			initTurn = 0;
 			soundServo[] = {"",0.01,1};
-			weapons[] = {"M134"};
+			weapons[] = {"DZE_WepVeh_M134"};
 			gunnerOutOpticsShowCursor = 1;
 			gunnerOpticsShowCursor = 1;
 			commanding = -2;
@@ -64,9 +85,9 @@ class DZE_Veh_CH47F_Green: CH_47F_EP1 {
 				minFov = 0.25;
 				maxFov = 1.1;
 			};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
 		};
 		class RightDoorGun: RightDoorGun {
-			gunnerCompartments = "Compartment3";
 			body = "Turret2";
 			gun = "Gun_2";
 			animationSourceBody = "Turret_2";
@@ -86,11 +107,11 @@ class DZE_Veh_CH47F_Green: CH_47F_EP1 {
 			initTurn = 0;
 			proxyIndex = 2;
 			commanding = -3;
-			weapons[] = {"M134_2"};
+			weapons[] = {"DZE_WepVeh_M134_2"};
 			primaryGunner = 0;
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
 		};
 		class BackDoorGun: BackDoorGun {
-			gunnerCompartments = "Compartment3";
 			body = "Turret3";
 			gun = "Gun_3";
 			animationSourceBody = "Turret_3";
@@ -116,15 +137,18 @@ class DZE_Veh_CH47F_Green: CH_47F_EP1 {
 			proxyIndex = 3;
 			gunnerOpticsShowCursor = 0;
 			commanding = -1;
-			weapons[] = {"M240BC_veh"};
+			weapons[] = {"DZE_WepVeh_M240BC"};
 			primaryGunner = 1;
 
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240"};
 		};
 	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_CH47F_Green_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
 };
 
 class DZE_Veh_CH47F_Green_1: DZE_Veh_CH47F_Green {
@@ -160,6 +184,22 @@ class DZE_Veh_CH47F_Black: DZE_Veh_CH47F_Green {
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_CH47F_Black_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M134"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
+		};
+		class RightDoorGun: RightDoorGun {
+			weapons[] = {"DZE_WepVeh_M134_2"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
+		};
+		class BackDoorGun: BackDoorGun {
+			weapons[] = {"DZE_WepVeh_M240BC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240"};
+		};
 	};
 };
 
@@ -197,6 +237,22 @@ class DZE_Veh_CH47F_Grey: DZE_Veh_CH47F_Green {
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_CH47F_Grey_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M134"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
+		};
+		class RightDoorGun: RightDoorGun {
+			weapons[] = {"DZE_WepVeh_M134_2"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
+		};
+		class BackDoorGun: BackDoorGun {
+			weapons[] = {"DZE_WepVeh_M240BC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240"};
+		};
+	};
 };
 
 class DZE_Veh_CH47F_Grey_1: DZE_Veh_CH47F_Grey {
@@ -232,6 +288,22 @@ class DZE_Veh_CH47F_Desert: DZE_Veh_CH47F_Green {
 
 	class Upgrades {
 		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_CH47F_Desert_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M134"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
+		};
+		class RightDoorGun: RightDoorGun {
+			weapons[] = {"DZE_WepVeh_M134_2"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
+		};
+		class BackDoorGun: BackDoorGun {
+			weapons[] = {"DZE_WepVeh_M240BC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240"};
+		};
 	};
 };
 

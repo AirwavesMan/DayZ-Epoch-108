@@ -4,8 +4,8 @@
 
 class DZE_Wep_Barrett_MRAD_Iron: m107 {
 	scope = 2;
-	displayname = "$STR_DZ_WPN_BARETT_MRAD_IRON_NAME";
-	descriptionShort = "$STR_DZ_WPN_BARETT_MRAD_DESC";
+	displayName = "$STR_DZE_WEP_BARRETT_MRAD_IRON_NAME";
+	descriptionShort = "$STR_DZE_WEP_BARRETT_MRAD_IRON_DESC";
 	model = "\z\addons\dayz_epoch_w\mrad\h4_mrad.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\W_mrad_CA.paa";
 	modelOptics = "-";
@@ -39,7 +39,8 @@ class DZE_Wep_Barrett_MRAD_Iron: m107 {
 	};
 };
 class DZE_Wep_Barrett_MRAD_CCO: DZE_Wep_Barrett_MRAD_Iron {
-	displayname = "$STR_DZ_WPN_BARETT_MRAD_CCO_NAME";
+	displayName = "$STR_DZE_WEP_BARRETT_MRAD_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_BARRETT_MRAD_CCO_DESC";
 	model = "\z\addons\dayz_epoch_w\mrad\h4_mrad_aim.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\W_mradaim_CA.paa";
 	class Attachments {};
@@ -52,10 +53,10 @@ class DZE_Wep_Barrett_MRAD_CCO: DZE_Wep_Barrett_MRAD_Iron {
 	};
 };
 
-class DZE_Wep_Barrett_MRAD_Sniper: m107 {
+class DZE_Wep_Barrett_MRAD_DMR: m107 {
 	scope = 2;
-	displayname = "$STR_DZ_WPN_BARETT_MRAD_SNIPER_NAME";
-	descriptionShort = "$STR_DZ_WPN_BARETT_MRAD_DESC";
+	displayName = "$STR_DZE_WEP_BARRETT_MRAD_DMR_NAME";
+	descriptionShort = "$STR_DZE_WEP_BARRETT_MRAD_DMR_DESC";
 	model = "\z\addons\dayz_epoch_w\mrad\h4_mrad_scope.p3d";
 	picture = "\dayz_epoch_c\icons\weapons\W_mradscope_CA.paa";
 	type = 1;

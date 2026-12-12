@@ -6,10 +6,10 @@
 	"DZE_Mag_5Rnd_762x67_XM2010_SD"\
 };
 
-class DZE_Wep_XM2010_BASE: Rifle {
+class DZE_Wep_XM2010_Base: Rifle {
 	scope = 0;
-	displayName = "XM2010";
-	descriptionShort = "Sniper rifle <br/>Caliber: .300 Winchester";
+	displayName = "$STR_DZE_WEP_XM2010_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM2010_BASE_DESC";
 	irLaserPos = "laser pos";
 	irLaserEnd = "laser dir";
 	UiPicture = "\CA\weapons\data\Ico\i_sniper_CA.paa";
@@ -57,10 +57,10 @@ class DZE_Wep_XM2010_BASE: Rifle {
 	discreteInitIndex = 0;
 };
 
-class DZE_Wep_XM2010_SD_BASE: Rifle {
+class DZE_Wep_XM2010_SD_Base: Rifle {
 	scope = 0;
-	displayName = "XM2010 SD";
-	descriptionShort = "Sniper rifle <br/>Caliber: .300 Winchester";
+	displayName = "$STR_DZE_WEP_XM2010_SD_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM2010_SD_BASE_DESC";
 	irLaserPos = "laser pos";
 	irLaserEnd = "laser dir";
 	UiPicture = "\CA\weapons\data\Ico\i_sniper_CA.paa";
@@ -110,40 +110,40 @@ class DZE_Wep_XM2010_SD_BASE: Rifle {
 	discreteInitIndex = 0;
 };
 
-class DZE_Wep_XM2010: DZE_Wep_XM2010_BASE {
+class DZE_Wep_XM2010: DZE_Wep_XM2010_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_XM2010_NAME";
-	descriptionShort = "$STR_DZ_WPN_XM2010_DESC";
+	displayName = "$STR_DZE_WEP_XM2010_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM2010_DESC";
 	model = "\fhq_remington\XM2010\XM2010.p3d";
 	picture = "\fhq_remington\XM2010\icons\xm2010.paa";
 };
-class DZE_Wep_XM2010_SD: DZE_Wep_XM2010_SD_BASE {
+class DZE_Wep_XM2010_SD: DZE_Wep_XM2010_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_XM2010SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_XM2010_SD_DESC";
+	displayName = "$STR_DZE_WEP_XM2010_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM2010_SD_DESC";
 	model = "\fhq_remington\XM2010\XM2010_sd.p3d";
 	picture = "\fhq_remington\XM2010\icons\xm2010_sd.paa";
 };
-class DZE_Wep_XM2010_NV: DZE_Wep_XM2010_BASE {
+class DZE_Wep_XM2010_NV: DZE_Wep_XM2010_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_XM2010_NV_NAME";
-	descriptionShort = "$STR_DZ_WPN_XM2010_NV_DESC";
+	displayName = "$STR_DZE_WEP_XM2010_NV_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM2010_NV_DESC";
 	model = "\fhq_remington\XM2010\XM2010_nv.p3d";
 	picture = "\fhq_remington\XM2010\icons\xm2010_nv.paa";
 	visionMode[] = {"Normal","NVG"};
 };
-class DZE_Wep_XM2010_NV_SD: DZE_Wep_XM2010_SD_BASE {
+class DZE_Wep_XM2010_NV_SD: DZE_Wep_XM2010_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_XM2010SD_NV_NAME";
-	descriptionShort = "$STR_DZ_WPN_XM2010_SD_NV_DESC";
+	displayName = "$STR_DZE_WEP_XM2010_NV_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM2010_NV_SD_DESC";
 	model = "\fhq_remington\XM2010\XM2010_nv_sd.p3d";
 	picture = "\fhq_remington\XM2010\icons\xm2010_nv_sd.paa";
 	visionMode[] = {"Normal","NVG"};
 };
-class DZE_Wep_XM2010_TWS: DZE_Wep_XM2010_BASE {
+class DZE_Wep_XM2010_TWS: DZE_Wep_XM2010_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_XM2010_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_XM2010_TWS_DESC";
+	displayName = "$STR_DZE_WEP_XM2010_TWS_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM2010_TWS_DESC";
 	model = "\fhq_remington\XM2010\XM2010_tws.p3d";
 	picture = "\fhq_remington\XM2010\icons\xm2010_tws.paa";
 	modelOptics = "\Ca\weapons_E\HWTS_optic.p3d";
@@ -173,10 +173,10 @@ class DZE_Wep_XM2010_TWS: DZE_Wep_XM2010_BASE {
 		};
 	};
 };
-class DZE_Wep_XM2010_TWS_SD: DZE_Wep_XM2010_SD_BASE {
+class DZE_Wep_XM2010_TWS_SD: DZE_Wep_XM2010_SD_Base {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_XM2010SD_TWS_NAME";
-	descriptionShort = "$STR_DZ_WPN_XM2010_SD_TWS_DESC";
+	displayName = "$STR_DZE_WEP_XM2010_TWS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_XM2010_TWS_SD_DESC";
 	model = "\fhq_remington\XM2010\XM2010_tws_sd.p3d";
 	picture = "\fhq_remington\XM2010\icons\xm2010_tws_sd.paa";
 	modelOptics = "\Ca\weapons_E\HWTS_optic.p3d";

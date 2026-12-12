@@ -1,4 +1,8 @@
-class Su34;
+class Su34: Plane {
+	class Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_Su34: Su34 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_SU34";
@@ -13,6 +17,14 @@ class DZE_Veh_Su34: Su34 {
 	DZE_MACRO_VEHICLE_CLEAR_CARGO
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 
+	weapons[] = {"DZE_WepVeh_80mmLauncher", "DZE_WepVeh_GSh301", "DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_40Rnd_S8T", "DZE_Mag_180Rnd_30mm_GSh301", "DZE_Mag_120Rnd_CMFlareMagazine"};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_Ch29Launcher_Su34", "DZE_WepVeh_R73Launcher"};
+			magazines[] = {"DZE_Mag_6Rnd_Ch29", "DZE_Mag_4Rnd_R73"};
+		};
+	};
 };
 
 class DZE_Veh_Su34_1: DZE_Veh_Su34 {

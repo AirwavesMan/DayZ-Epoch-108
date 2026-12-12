@@ -6,13 +6,14 @@
 
 class AK_107_kobra;
 class DZE_Wep_AK107_Kobra : AK_107_kobra {
-	displayName = "$STR_DZ_WPN_AK107_KOBRA_NAME";
+	displayName = "$STR_DZE_WEP_AK107_KOBRA_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK107_KOBRA_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK107_Magazines
 
 	class Attachments {
-		DZE_Item_Att_GP25 = "DZE_Wep_AK107_GL_Kobra";
+		DZE_Item_Att_GP25 = "DZE_Wep_AK107_Kobra_GL";
 	};
 
 	class ItemActions {
@@ -25,14 +26,15 @@ class DZE_Wep_AK107_Kobra : AK_107_kobra {
 
 class AK_107_CP;
 class DZE_Wep_AK107 : AK_107_CP {
-	displayName = "$STR_DZ_WPN_AK107_NAME";
+	displayName = "$STR_DZE_WEP_AK107_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK107_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK107_Magazines
 
 	class Attachments {
 		DZE_Item_Att_Kobra = "DZE_Wep_AK107_Kobra";
-		DZE_Item_Att_PSO1 = "DZE_Wep_AK107_PSO";
+		DZE_Item_Att_PSO1 = "DZE_Wep_AK107_PSO1";
 		DZE_Item_Att_GP25 = "DZE_Wep_AK107_GL";
 	};
 
@@ -41,14 +43,15 @@ class DZE_Wep_AK107 : AK_107_CP {
 
 class AK_107_GL_CP;
 class DZE_Wep_AK107_GL : AK_107_GL_CP {
-	displayName = "$STR_DZ_WPN_AK107_GL_NAME";
+	displayName = "$STR_DZE_WEP_AK107_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK107_GL_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK107_Magazines
 
 	class Attachments {
-		DZE_Item_Att_Kobra = "DZE_Wep_AK107_GL_Kobra";
-		DZE_Item_Att_PSO1 = "DZE_Wep_AK107_GL_PSO";
+		DZE_Item_Att_Kobra = "DZE_Wep_AK107_Kobra_GL";
+		DZE_Item_Att_PSO1 = "DZE_Wep_AK107_PSO1_GL";
 	};
 	class ItemActions {
 		class RemoveGL {
@@ -59,14 +62,15 @@ class DZE_Wep_AK107_GL : AK_107_GL_CP {
 };
 
 class AK_107_pso;
-class DZE_Wep_AK107_PSO : AK_107_pso {
-	displayName = "$STR_DZ_WPN_AK107_PSO1_NAME";
+class DZE_Wep_AK107_PSO1 : AK_107_pso {
+	displayName = "$STR_DZE_WEP_AK107_PSO1_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK107_PSO1_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK107_Magazines
 
 	class Attachments {
-		DZE_Item_Att_GP25 = "DZE_Wep_AK107_GL_PSO";
+		DZE_Item_Att_GP25 = "DZE_Wep_AK107_PSO1_GL";
 	};
 	class ItemActions {
 		class RemovePSO1 {
@@ -77,8 +81,9 @@ class DZE_Wep_AK107_PSO : AK_107_pso {
 };
 
 class AK_107_GL_pso;
-class DZE_Wep_AK107_GL_PSO : AK_107_GL_pso {
-	displayName = "$STR_DZ_WPN_AK107_GL_PSO1_NAME";
+class DZE_Wep_AK107_PSO1_GL : AK_107_GL_pso {
+	displayName = "$STR_DZE_WEP_AK107_PSO1_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK107_PSO1_GL_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK107_Magazines
@@ -91,14 +96,15 @@ class DZE_Wep_AK107_GL_PSO : AK_107_GL_pso {
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_GP25_RMVE";
-			script = "; ['DZE_Item_Att_GP25',_id,'DZE_Wep_AK107_PSO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_GP25',_id,'DZE_Wep_AK107_PSO1'] call player_removeAttachment";
 		};
 	};
 };
 
 class AK_107_GL_kobra;
-class DZE_Wep_AK107_GL_Kobra : AK_107_GL_kobra {
-	displayName = "$STR_DZ_WPN_AK107_GL_KOBRA_NAME";
+class DZE_Wep_AK107_Kobra_GL : AK_107_GL_kobra {
+	displayName = "$STR_DZE_WEP_AK107_KOBRA_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_AK107_KOBRA_GL_DESC";
 	modes[] = {"Single","Burst","FullAuto"};
 
 	AK107_Magazines

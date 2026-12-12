@@ -49,6 +49,14 @@ class Throw : GrenadeLauncher
 		//backgroundReload = true;
 	};
 	
+	class HandGrenadeMuzzle: ThrowMuzzle {
+		magazines[] = {"DZE_Mag_Grenade_Frag", "DZE_Mag_Grenade_Frag_West", "DZE_Mag_Grenade_Frag_East"};
+	};
+
+	class SmokeShellMuzzle: ThrowMuzzle {
+		magazines[] = {"DZE_Mag_Grenade_Smoke_White", "DZE_Mag_Grenade_Smoke_Red", "DZE_Mag_Grenade_Smoke_Green", "DZE_Mag_Grenade_Smoke_Yellow", "DZE_Mag_Grenade_Smoke_Purple", "DZE_Mag_Grenade_Smoke_Blue", "DZE_Mag_Grenade_Smoke_Orange"};
+	};
+
 	class RoadFlareMuzzle : ThrowMuzzle
 	{
 		displayName = $STR_MAG_ACTION_4;

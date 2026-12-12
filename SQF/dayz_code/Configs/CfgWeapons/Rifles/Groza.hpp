@@ -3,7 +3,7 @@
 };
 
 #define Groza_SD_Magazines magazines[] = {\
-	"DZE_Mag_20Rnd_9x39_Groza9SD"\
+	"DZE_Mag_20Rnd_9x39_Groza9_SD"\
 };
 
 #define Groza1_Magazines magazines[] = {\
@@ -11,14 +11,14 @@
 };
 
 #define Groza1_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_762x39_Groza1SD"\
+	"DZE_Mag_30Rnd_762x39_Groza1_SD"\
 };
 
 //Groza-9
 class DZE_Wep_Groza9: DZE_Wep_AKM {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_Groza9_NAME";
-	descriptionShort = "$STR_DZ_WPN_Groza9_DESC";
+	displayName = "$STR_DZE_WEP_GROZA9_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA9_DESC";
 	model = "\RH_aks\RH_oc14.p3d";
 	picture = "\RH_aks\inv\oc14.paa";
 	reloadMagazineSound[] = {"\RH_aks\sound\oc14_reload.wss",0.056234,1,20};
@@ -59,12 +59,13 @@ class DZE_Wep_Groza9: DZE_Wep_AKM {
 
 	class Attachments {
 		DZE_Item_Att_GP25 = "DZE_Wep_Groza9_GL";
-		DZE_Item_Att_Sup939 = "DZE_Wep_Groza9_SD";
+		DZE_Item_Att_Sup_939 = "DZE_Wep_Groza9_SD";
 	};
 };
 
-class DZE_Wep_Groza9_Sniper: DZE_Wep_Groza9 {
-	displayName = "$STR_DZ_WPN_Groza9_SNIPER_NAME";
+class DZE_Wep_Groza9_DMR: DZE_Wep_Groza9 {
+	displayName = "$STR_DZE_WEP_GROZA9_DMR_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA9_DMR_DESC";
 	model = "\RH_aks\RH_oc14sp.p3d";
 	picture = "\RH_aks\inv\oc14sp.paa";
 	modelOptics = "\RH_m14\fnc_10x_round_mildot";
@@ -98,7 +99,8 @@ class DZE_Wep_Groza9_Sniper: DZE_Wep_Groza9 {
 };
 
 class DZE_Wep_Groza9_GL: DZE_Wep_Groza9 {
-	displayName = "$STR_DZ_WPN_Groza9_GL_NAME";
+	displayName = "$STR_DZE_WEP_GROZA9_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA9_GL_DESC";
 	model = "\RH_aks\RH_oc14gl.p3d";
 	picture = "\RH_aks\inv\oc14gl.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\CA\weapons\Data\Anim\Bizon.rtm"};
@@ -114,16 +116,17 @@ class DZE_Wep_Groza9_GL: DZE_Wep_Groza9 {
 	};
 };
 
-class DZE_Wep_Groza9_GL_Sniper: DZE_Wep_Groza9_Sniper {
-	displayName = "$STR_DZ_WPN_Groza9_GL_SNIPER_NAME";
+class DZE_Wep_Groza9_DMR_GL: DZE_Wep_Groza9_DMR {
+	displayName = "$STR_DZE_WEP_GROZA9_DMR_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA9_DMR_GL_DESC";
 	model = "\RH_aks\RH_oc14glsp.p3d";
 	picture = "\RH_aks\inv\oc14glsp.paa";
 	muzzles[] = {this, GP25Muzzle};
 };
 
 class DZE_Wep_Groza9_SD: DZE_Wep_Groza9 {
-	displayName = "$STR_DZ_WPN_Groza9_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_Groza9SD_DESC";
+	displayName = "$STR_DZE_WEP_GROZA9_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA9_SD_DESC";
 	model = "\RH_aks\RH_oc14sd.p3d";
 	picture = "\RH_aks\inv\oc14sd.paa";
 	fireLightDuration = 0;
@@ -147,13 +150,14 @@ class DZE_Wep_Groza9_SD: DZE_Wep_Groza9 {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup939',_id,'DZE_Wep_Groza9'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_939',_id,'DZE_Wep_Groza9'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_Groza9_Sniper_SD: DZE_Wep_Groza9_SD {
-	displayName = "$STR_DZ_WPN_Groza9_SNIPER_SD_NAME";
+class DZE_Wep_Groza9_DMR_SD: DZE_Wep_Groza9_SD {
+	displayName = "$STR_DZE_WEP_GROZA9_DMR_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA9_DMR_SD_DESC";
 	model = "\RH_aks\RH_oc14sdsp.p3d";
 	picture = "\RH_aks\inv\oc14sdsp.paa";
 	modelOptics = "\RH_m14\fnc_10x_round_mildot";
@@ -189,8 +193,8 @@ class DZE_Wep_Groza9_Sniper_SD: DZE_Wep_Groza9_SD {
 //Groza-1
 class DZE_Wep_Groza1: DZE_Wep_AKM {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_Groza1_NAME";
-	descriptionShort = "$STR_DZ_WPN_Groza1_DESC";
+	displayName = "$STR_DZE_WEP_GROZA1_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA1_DESC";
 	model = "\RH_aks\RH_gr1.p3d";
 	picture = "\RH_aks\inv\gr1.paa";
 	reloadMagazineSound[] = {"\RH_aks\sound\oc14_reload.wss",0.056234,1,20};
@@ -231,12 +235,13 @@ class DZE_Wep_Groza1: DZE_Wep_AKM {
 	};
 
 	class Attachments {
-		DZE_Item_Att_Sup762 = "DZE_Wep_Groza1_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_Groza1_SD";
 	};
 };
 
-class DZE_Wep_Groza1_Sniper: DZE_Wep_Groza1 {
-	displayName = "$STR_DZ_WPN_Groza1_SNIPER_NAME";
+class DZE_Wep_Groza1_DMR: DZE_Wep_Groza1 {
+	displayName = "$STR_DZE_WEP_GROZA1_DMR_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA1_DMR_DESC";
 	model = "\RH_aks\RH_gr1sp.p3d";
 	picture = "\RH_aks\inv\gr1sp.paa";
 	modelOptics = "\RH_m14\fnc_10x_round_mildot";
@@ -270,8 +275,8 @@ class DZE_Wep_Groza1_Sniper: DZE_Wep_Groza1 {
 };
 
 class DZE_Wep_Groza1_SD: DZE_Wep_Groza1 {
-	displayName = "$STR_DZ_WPN_Groza1_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_Groza1SD_DESC";
+	displayName = "$STR_DZE_WEP_GROZA1_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA1_SD_DESC";
 	model = "\RH_aks\RH_gr1sd.p3d";
 	picture = "\RH_aks\inv\gr1sd.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
@@ -314,13 +319,14 @@ class DZE_Wep_Groza1_SD: DZE_Wep_Groza1 {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_Groza1'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_Groza1'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_Groza1_Sniper_SD: DZE_Wep_Groza1_SD {
-	displayName = "$STR_DZ_WPN_Groza1_SNIPER_SD_NAME";
+class DZE_Wep_Groza1_DMR_SD: DZE_Wep_Groza1_SD {
+	displayName = "$STR_DZE_WEP_GROZA1_DMR_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_GROZA1_DMR_SD_DESC";
 	model = "\RH_aks\RH_gr1sdsp.p3d";
 	picture = "\RH_aks\inv\gr1sdsp.paa";
 	modelOptics = "\RH_m14\fnc_10x_round_mildot";

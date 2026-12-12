@@ -4,7 +4,8 @@
 
 class Mk_48;
 class DZE_Wep_Mk48_CCO : Mk_48 {
-	displayName = "$STR_DZ_WPN_MK48_CCO_NAME";
+	displayName = "$STR_DZE_WEP_MK48_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK48_CCO_DESC";
 	model = "z\addons\dayz_communityweapons\mk48\mk48_cco.p3d";
 	picture = "\z\addons\dayz_communityweapons\mk48\data\w_mk48_cco_camo_ca.paa";
 
@@ -24,7 +25,8 @@ class DZE_Wep_Mk48_CCO : Mk_48 {
 };
 
 class DZE_Wep_Mk48 : DZE_Wep_Mk48_CCO {
-	displayName = "$STR_DZ_WPN_MK48_NAME";
+	displayName = "$STR_DZE_WEP_MK48_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK48_DESC";
 	model = "z\addons\dayz_communityweapons\mk48\mk48.p3d";
 	picture = "\z\addons\dayz_communityweapons\mk48\data\w_mk48_camo_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -43,7 +45,8 @@ class DZE_Wep_Mk48 : DZE_Wep_Mk48_CCO {
 };
 
 class DZE_Wep_Mk48_Holo : DZE_Wep_Mk48_CCO {
-	displayName = "$STR_DZ_WPN_MK48_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_MK48_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK48_HOLO_DESC";
 	model = "z\addons\dayz_communityweapons\mk48\mk48_holo.p3d";
 	picture = "\z\addons\dayz_communityweapons\mk48\data\w_mk48_holo_camo_ca.paa";
 
@@ -57,7 +60,8 @@ class DZE_Wep_Mk48_Holo : DZE_Wep_Mk48_CCO {
 
 class Mk_48_DES_EP1;
 class DZE_Wep_Mk48_DES_CCO: Mk_48_DES_EP1 {
-	displayName = "$STR_DZ_WPN_MK48_CCO_NAME";
+	displayName = "$STR_DZE_WEP_MK48_DES_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK48_DES_CCO_DESC";
 	
 	Mk48_Magazines
 

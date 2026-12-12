@@ -1,4 +1,11 @@
-class ZSU_CDF;
+class ZSU_Base: Tank {
+	class Turrets;
+};
+class ZSU_CDF: ZSU_Base {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_ZSU_CDF: ZSU_CDF {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_ZSU_CDF";
@@ -16,6 +23,12 @@ class DZE_Veh_ZSU_CDF: ZSU_CDF {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_ZSU_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AZP85"};
+			magazines[] = {"DZE_Mag_2000Rnd_23mm_AZP85"};
+		};
 	};
 };
 
@@ -56,7 +69,11 @@ class DZE_Veh_ZSU_CDF_4: DZE_Veh_ZSU_CDF_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class ZSU_INS;
+class ZSU_INS: ZSU_Base {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_ZSU_INS: ZSU_INS {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_ZSU_INS";
@@ -74,6 +91,12 @@ class DZE_Veh_ZSU_INS: ZSU_INS {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_ZSU_INS_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AZP85"};
+			magazines[] = {"DZE_Mag_2000Rnd_23mm_AZP85"};
+		};
 	};
 };
 
@@ -114,7 +137,11 @@ class DZE_Veh_ZSU_INS_4: DZE_Veh_ZSU_INS_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class ZSU_TK_EP1;
+class ZSU_TK_EP1: ZSU_Base {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_ZSU_TK: ZSU_TK_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_ZSU_TK";
@@ -132,6 +159,12 @@ class DZE_Veh_ZSU_TK: ZSU_TK_EP1 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_ZSU_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_AZP85"};
+			magazines[] = {"DZE_Mag_2000Rnd_23mm_AZP85"};
+		};
 	};
 };
 

@@ -4,8 +4,8 @@
 
 class DZE_Wep_KAC_PDW: Rifle {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_KACPDW_NAME";
-	descriptionShort = "$STR_DZ_WPN_KACPDW_DESC";
+	displayName = "$STR_DZE_WEP_KAC_PDW_NAME";
+	descriptionShort = "$STR_DZE_WEP_KAC_PDW_DESC";
 	model = "\RH_pdw\RH_pdw.p3d";
 	picture = "\RH_pdw\inv\w_pdw_iron_ca.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_pdw\Anim\RH_PDW.rtm"};
@@ -53,13 +53,14 @@ class DZE_Wep_KAC_PDW: Rifle {
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_KAC_PDW_CCO";
-		DZE_Item_Att_Holo = "DZE_Wep_KAC_PDW_HOLO";
+		DZE_Item_Att_Holo = "DZE_Wep_KAC_PDW_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_KAC_PDW_ACOG";
 	};
 };
 
 class DZE_Wep_KAC_PDW_CCO: DZE_Wep_KAC_PDW {
-	displayName = "$STR_DZ_WPN_KACPDW_CCO_NAME";
+	displayName = "$STR_DZE_WEP_KAC_PDW_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_KAC_PDW_CCO_DESC";
 	picture = "\RH_pdw\inv\w_pdw_aim_ca.paa";
 	model = "\RH_pdw\RH_pdw_aim.p3d";
 	dexterity = 2.2;
@@ -74,8 +75,9 @@ class DZE_Wep_KAC_PDW_CCO: DZE_Wep_KAC_PDW {
 	};
 };
 
-class DZE_Wep_KAC_PDW_HOLO: DZE_Wep_KAC_PDW {
-	displayName = "$STR_DZ_WPN_KACPDW_HOLO_NAME";
+class DZE_Wep_KAC_PDW_Holo: DZE_Wep_KAC_PDW {
+	displayName = "$STR_DZE_WEP_KAC_PDW_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_KAC_PDW_HOLO_DESC";
 	picture = "\RH_pdw\inv\w_pdw_eotech_ca.paa";
 	model = "\RH_pdw\RH_pdw_eotech.p3d";
 	dexterity = 2.1;
@@ -91,7 +93,8 @@ class DZE_Wep_KAC_PDW_HOLO: DZE_Wep_KAC_PDW {
 };
 
 class DZE_Wep_KAC_PDW_ACOG: DZE_Wep_KAC_PDW {
-	displayName = "$STR_DZ_WPN_KACPDW_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_KAC_PDW_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_KAC_PDW_ACOG_DESC";
 	picture = "\RH_pdw\inv\w_pdw_acog_ca.paa";
 	model = "\RH_pdw\RH_pdw_acog.p3d";
 	modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";

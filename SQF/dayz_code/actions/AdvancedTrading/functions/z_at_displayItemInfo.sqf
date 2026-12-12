@@ -1,12 +1,35 @@
-private ["_picBuy","_picSell","_item","_picture","_class","_display","_buyPrice","_sellPrice","_formattedText","_buyCurrency","_sellCurrency","_compatible","_weapon","_attach","_config","_compatibleText","_type","_text","_displayText"];
+///////////////////////////////////////////////////////////////////////////////////////////////////
+//
+//	Z_displayItemInfo
+//
+//	Description:	Displays prices, compatible carried weapons and item details.
+//	Groups:		Advanced Trading
+//
+//	Syntax:		[item] call Z_displayItemInfo
+//
+//	Parameters:	item: Array - trader list entry
+//
+//	Return Value:	Nothing
+//
+//	Called by:	Client
+//
+///////////////////////////////////////////////////////////////////////////////////////////////////
+//#define DEBUG_Z_DISPLAYITEMINFO
+
 #include "defines.hpp"
 
-_item = _this select 0;
-_picture = _item select 4;
-_class = _item select 0;
-_display = _item select 3;
-_buyPrice = 0;
-_sellPrice = 0;
+#ifdef DEBUG_Z_DISPLAYITEMINFO
+	diag_log format ['[Client Debug] Z_displayItemInfo: Function called with arguments: %1',_this];
+#endif
+
+local _item = _this select 0;
+local _picture = _item select 4;
+local _class = _item select 0;
+local _display = _item select 3;
+local _buyPrice = 0;
+local _sellPrice = 0;
+local _buyCurrency = '';
+local _sellCurrency = '';
 
 if (Z_Selling) then {
 	_buyPrice = _item select 6;
@@ -20,37 +43,33 @@ if (Z_Selling) then {
 	_sellCurrency = _item select 8;
 };
 
-_compatible = [];
-if (["Attachment",_class] call fnc_inString) then {
-	_config = configFile >> "CfgWeapons";
+local _compatibleText = '';
+if (['DZE_Item_Att_',_class] call fnc_inString) then {
+	local _weapons = weapons player;
+	if (dayz_onBack != '') then {
+		_weapons set [count _weapons,dayz_onBack];
+	};
 
-	for "_i" from 0 to (count _config)-1 do {
-		_weapon = _config select _i;
-		if (isClass _weapon && {isClass (_weapon >> "Attachments")}) then {
-			for "_i" from 0 to (count (_weapon >> "Attachments"))-1 do {
-				_attach = (_weapon >> "Attachments") select _i;
-				_type = configName _attach;
-				if (_class == _type) exitWith {
-					_text = getText (_weapon >> "displayName");
-					if (!(_text in _compatible) && (!(isClass (_weapon >> "ItemActions")) or {count (_weapon >> "ItemActions") < 1})) then {
-						_compatible set [count _compatible,_text];
-					};
+	local _compatible = [];
+	local _weapon = configFile;
+	local _text = '';
+	{
+		_weapon = configFile >> 'CfgWeapons' >> _x;
+		if (isText (_weapon >> 'Attachments' >> _class)) then {
+			_text = getText (_weapon >> 'displayName');
+			if (!(_text in _compatible)) then {
+				_compatible set [count _compatible,_text];
+				if (_compatibleText != '') then {
+					_compatibleText = _compatibleText + ', ';
 				};
+				_compatibleText = _compatibleText + _text;
 			};
 		};
-	};
+	} forEach _weapons;
 };
 
-_compatibleText = "";
-{
-	if (_forEachIndex > 0) then {
-		_compatibleText = _compatibleText + ", " + _x;
-	} else {
-		_compatibleText = _compatibleText + _x;
-	};
-} forEach _compatible;
-
-_displayText = getText(configFile >> "CfgMagazines" >> _class >> "descriptionShort");
+local _displayText = getText (configFile >> 'CfgMagazines' >> _class >> 'descriptionShort');
+local _formattedText = '';
 
 if (Z_SingleCurrency) then {
 	_formattedText = format [
@@ -63,27 +82,27 @@ if (Z_SingleCurrency) then {
 		_display,
 		_class,
 		'lazy',
-		if (_sellPrice >= 0) then {[_sellPrice] call BIS_fnc_numberText;} else {"";},
-		if (_buyPrice >= 0) then {[_buyPrice] call BIS_fnc_numberText;} else {localize "STR_EPOCH_TRADE_UNBUYABLE";},
+		if (_sellPrice >= 0) then {[_sellPrice] call BIS_fnc_numberText;} else {'';},
+		if (_buyPrice >= 0) then {[_buyPrice] call BIS_fnc_numberText;} else {localize 'STR_EPOCH_TRADE_UNBUYABLE';},
 		CurrencyName,
-		localize "STR_EPOCH_NAME",
-		localize "STR_EPOCH_CLASS",
-		localize "STR_EPOCH_PLAYER_292",
-		localize "STR_EPOCH_PLAYER_291",
-		if (_buyPrice >= 0) then {CurrencyName} else {""}
+		localize 'STR_EPOCH_NAME',
+		localize 'STR_EPOCH_CLASS',
+		localize 'STR_EPOCH_PLAYER_292',
+		localize 'STR_EPOCH_PLAYER_291',
+		if (_buyPrice >= 0) then {CurrencyName} else {''}
 	];
 } else {
-	_picSell = "";
+	local _picSell = '';
 	if (_sellPrice >= 0) then {
-		_picSell = getText (configFile >> "CfgMagazines" >> _sellCurrency >> "picture");
-		_sellCurrency = getText (configFile >> "CfgMagazines" >> _sellCurrency >> "displayName");
+		_picSell = getText (configFile >> 'CfgMagazines' >> _sellCurrency >> 'picture');
+		_sellCurrency = getText (configFile >> 'CfgMagazines' >> _sellCurrency >> 'displayName');
 	};
-	_picBuy = "";
+	local _picBuy = '';
 	if (_buyPrice >= 0) then {
-		_picBuy = getText (configFile >> "CfgMagazines" >> _buyCurrency >> "picture");
-		_buyCurrency = getText (configFile >> "CfgMagazines" >> _buyCurrency >> "displayName");
+		_picBuy = getText (configFile >> 'CfgMagazines' >> _buyCurrency >> 'picture');
+		_buyCurrency = getText (configFile >> 'CfgMagazines' >> _buyCurrency >> 'displayName');
 	} else {
-		_buyCurrency = "";
+		_buyCurrency = '';
 	};
 	
 	_formattedText = format [
@@ -96,40 +115,38 @@ if (Z_SingleCurrency) then {
 		_display,
 		_class,
 		'lazy',
-		if (_sellPrice >= 0) then {_sellPrice} else {"";},
-		if (_buyPrice >= 0) then {_buyPrice} else {localize "STR_EPOCH_TRADE_UNBUYABLE";},
+		if (_sellPrice >= 0) then {_sellPrice} else {'';},
+		if (_buyPrice >= 0) then {_buyPrice} else {localize 'STR_EPOCH_TRADE_UNBUYABLE';},
 		_sellCurrency,
 		_picSell,
 		_buyCurrency,
 		_picBuy,
-		localize "STR_EPOCH_NAME",
-		localize "STR_EPOCH_CLASS",
-		localize "STR_EPOCH_PLAYER_292",
-		localize "STR_EPOCH_PLAYER_291"
+		localize 'STR_EPOCH_NAME',
+		localize 'STR_EPOCH_CLASS',
+		localize 'STR_EPOCH_PLAYER_292',
+		localize 'STR_EPOCH_PLAYER_291'
 	];
 };
 
-if (count _compatible > 0) then {
+if (_compatibleText != '') then {
 	_formattedText = _formattedText + format [
 		"<t color='#bcbcbc' size='0.7'>%1: </t><t color='#ffffff' size='0.7'>%2</t><br />"
-		,localize "STR_EPOCH_COMPATIBLE",_compatibleText
+		,localize 'STR_DZE_ATT_CARRIED',_compatibleText
 	];
 };
 
-if (_displayText != "") then {
+if (_displayText != '') then {
 	_formattedText = _formattedText + format [
 		"<t color='#bcbcbc' size='0.7'>%1: </t><t color='#ffffff' size='0.7'>%2</t><br />"
-		,localize "STR_EPOCH_DESCRIPTION",_displayText
+		,localize 'STR_EPOCH_DESCRIPTION',_displayText
 	];
 };
 
 if (DZE_R3F_WEIGHT) then {
-	private "_weight";
-
-	_weight = [getNumber(configFile >> "CfgWeight" >> "Magazines" >> _class >> "weight"),1] select ((configName(inheritsFrom(configFile >> "cfgMagazines" >> _class))) == "DZE_Item_Skin_Base");
+	local _weight = [getNumber(configFile >> 'CfgWeight' >> 'Magazines' >> _class >> 'weight'),1] select ((configName(inheritsFrom(configFile >> 'cfgMagazines' >> _class))) == 'DZE_Item_Skin_Base');
 	_formattedText = _formattedText + format [
 		"<t color='#bcbcbc' size='0.7'>%1: </t><t color='#ffffff' size='0.7'>%2 %3</t>"
-		,localize "STR_EPOCH_WEIGHT",_weight,localize "STR_R3F_WEIGHT_English"
+		,localize 'STR_EPOCH_WEIGHT',_weight,localize 'STR_R3F_WEIGHT_English'
 	];
 };
 

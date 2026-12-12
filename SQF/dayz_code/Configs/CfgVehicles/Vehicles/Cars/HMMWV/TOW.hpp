@@ -11,6 +11,9 @@ class HMMWV_TOW: HMMWV_Base {
 		class HitFuel;
 		class HitEngine;
 	};
+	class Turrets: Turrets {
+		class MainTurret;
+	};
 };
 class DZE_Veh_HMMWV_TOW_Woodland: HMMWV_TOW {
 	scope = 2;
@@ -34,6 +37,12 @@ class DZE_Veh_HMMWV_TOW_Woodland: HMMWV_TOW {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_HMMWV_TOW_Woodland_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_TOWLauncherSingle"};
+			magazines[] = {"DZE_Mag_6Rnd_TOW_HMMWV"};
+		};
 	};
 };
 
@@ -121,6 +130,9 @@ class HMMWV_TOW_DES_EP1: HMMWV_TOW {
 		class HitFuel;
 		class HitEngine;
 	};
+	class Turrets: Turrets {
+		class MainTurret;
+	};
 };
 class DZE_Veh_HMMWV_TOW_Desert: HMMWV_TOW_DES_EP1 {
 	scope = 2;
@@ -144,6 +156,12 @@ class DZE_Veh_HMMWV_TOW_Desert: HMMWV_TOW_DES_EP1 {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_HMMWV_TOW_Desert_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_TOWLauncherSingle"};
+			magazines[] = {"DZE_Mag_6Rnd_TOW_HMMWV"};
+		};
 	};
 };
 

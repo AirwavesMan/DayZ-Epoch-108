@@ -8,8 +8,8 @@ class DZE_Veh_MH6J: MH6J_EP1 {
 	DZE_MACRO_VEHICLE_CANSEE_AIR
 	enablemanualfire = 0;
 	radartype = 0;
-	weapons[] = {"CMFlareLauncher"};
-	magazines[] = {"60Rnd_CMFlareMagazine","60Rnd_CMFlareMagazine"};
+	weapons[] = {"DZE_WepVeh_Launcher_Flare"};
+	magazines[] = {"DZE_Mag_60Rnd_CMFlareMagazine","DZE_Mag_60Rnd_CMFlareMagazine"};
 	transportMaxWeapons = 10;
 	transportMaxMagazines = 40;
 	transportMaxBackpacks = 4;

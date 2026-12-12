@@ -15,9 +15,9 @@ DZE_Ore_Vein_Ruin_Gold[] =
 
 DZE_Supply_Crate_Ruin[] =
 {
-	{Loot_MAGAZINE,		1,		2000Rnd_762x51_M134},
-	{Loot_MAGAZINE,		1,		29Rnd_30mm_AGS30},
-	{Loot_MAGAZINE,		1,		50Rnd_127x107_DSHKM},
-	{Loot_MAGAZINE,		1,		48Rnd_40mm_MK19},
-	{Loot_MAGAZINE,		1,		100Rnd_127x99_M2}
+	{Loot_MAGAZINE,		1,		DZE_Mag_2000Rnd_762x51_M134},
+	{Loot_MAGAZINE,		1,		DZE_Mag_30Rnd_30mm_AGS30},
+	{Loot_MAGAZINE,		1,		DZE_Mag_50Rnd_127x107_DSHKM},
+	{Loot_MAGAZINE,		1,		DZE_Mag_48Rnd_40mm_Mk19},
+	{Loot_MAGAZINE,		1,		DZE_Mag_100Rnd_127x99_M2}
 };

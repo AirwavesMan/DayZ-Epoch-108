@@ -1,4 +1,8 @@
-class AAV;
+class AAV: Tracked_APC {
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_AAVP7A1: AAV {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_AAV";
@@ -18,6 +22,12 @@ class DZE_Veh_AAVP7A1: AAV {
 
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_AAVP7A1_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_Mk19BC", "DZE_WepVeh_M2BC", "DZE_WepVeh_Launcher_Smoke"};
+			magazines[] = {"DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_100Rnd_127x99_M2", "DZE_Mag_SmokeLauncherMag", "DZE_Mag_SmokeLauncherMag"};
+		};
 	};
 };
 

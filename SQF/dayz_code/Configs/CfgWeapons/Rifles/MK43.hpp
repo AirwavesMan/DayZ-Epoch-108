@@ -1,5 +1,6 @@
 class DZE_Wep_Mk43: DZE_Wep_M60A4 {
-	displayName = "$STR_DZ_WPN_MK43_NAME";
+	displayName = "$STR_DZE_WEP_MK43_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK43_DESC";
 	model = "\RH_mgswp\RH_mk43.p3d";
 	picture = "\RH_mgswp\inv\mk43.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\Anim\RH_mk43.rtm"};
@@ -72,13 +73,14 @@ class DZE_Wep_Mk43: DZE_Wep_M60A4 {
 	};
 
 	class Attachments {
-		DZE_Item_Att_Holo = "DZE_Wep_MK43_Holo";
-		DZE_Item_Att_ACOG = "DZE_Wep_MK43_ACOG";
+		DZE_Item_Att_Holo = "DZE_Wep_Mk43_Holo";
+		DZE_Item_Att_ACOG = "DZE_Wep_Mk43_ACOG";
 	};
 };
 
-class DZE_Wep_MK43_Holo: DZE_Wep_Mk43 {
-	displayName = "$STR_DZ_WPN_MK43_HOLO_NAME";
+class DZE_Wep_Mk43_Holo: DZE_Wep_Mk43 {
+	displayName = "$STR_DZE_WEP_MK43_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK43_HOLO_DESC";
 	model = "\RH_mgswp\RH_mk43eotech.p3d";
 	picture = "\RH_mgswp\inv\mk43eotech.paa";
 	irLaserPos = "laser pos";
@@ -95,8 +97,9 @@ class DZE_Wep_MK43_Holo: DZE_Wep_Mk43 {
 	};
 };
 
-class DZE_Wep_MK43_ACOG: DZE_Wep_Mk43 {
-	displayName = "$STR_DZ_WPN_MK43_ACOG_NAME";
+class DZE_Wep_Mk43_ACOG: DZE_Wep_Mk43 {
+	displayName = "$STR_DZE_WEP_MK43_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK43_ACOG_DESC";
 	model = "\RH_mgswp\RH_mk43acog.p3d";
 	picture = "\RH_mgswp\inv\mk43acog.paa";
 	irLaserPos = "laser pos";
@@ -148,8 +151,9 @@ class DZE_Wep_MK43_ACOG: DZE_Wep_Mk43 {
 	};
 };
 
-class DZE_Wep_MK43_M145: DZE_Wep_Mk43 {
-	displayName = "$STR_DZ_WPN_MK43_M145_NAME";
+class DZE_Wep_Mk43_M145: DZE_Wep_Mk43 {
+	displayName = "$STR_DZE_WEP_MK43_M145_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK43_M145_DESC";
 	model = "\RH_mgswp\RH_mk43elcan.p3d";
 	picture = "\RH_mgswp\inv\mk43elcan.paa";
 	irLaserPos = "laser pos";

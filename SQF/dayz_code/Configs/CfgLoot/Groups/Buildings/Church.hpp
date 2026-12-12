@@ -5,7 +5,7 @@ Church[] =
 	
 	//Weapons
 	{Loot_GROUP,		3,		pistols},
-	{Loot_WEAPON,		3,		DZE_Melee_BaseBallBat},
+	{Loot_WEAPON,		3,		DZE_Melee_BaseballBat},
 	
 	//Backpacks
 	{Loot_GROUP,		4,		backpacks},

@@ -3,7 +3,7 @@
 };
 
 #define HK417_SD_Magazines magazines[] = {\
-	"DZE_Mag_20Rnd_762x51_HK417SD"\
+	"DZE_Mag_20Rnd_762x51_HK417_SD"\
 };
 
 #define HK417_M203 muzzles[] = {this, M203Muzzle};\
@@ -47,7 +47,8 @@ class OpticsModes {\
 //Iron sights
 
 class DZE_Wep_HK417 : M14_EP1 {
-	displayName = "$STR_DZ_WPN_HK417_NAME";
+	displayName = "$STR_DZE_WEP_HK417_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_DESC";
 	model = "\RH_hk416\RH_hk417.p3d";
 	picture = "\RH_hk416\inv\hk417.paa";
 
@@ -90,12 +91,13 @@ class DZE_Wep_HK417 : M14_EP1 {
 		DZE_Item_Att_CCO = "DZE_Wep_HK417_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_HK417_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_HK417_ACOG";
-		DZE_Item_Att_Sup762 = "DZE_Wep_HK417_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_HK417_SD";
 	};
 };
 
 class DZE_Wep_HK417_SD : DZE_Wep_HK417 {
-	displayName = "$STR_DZ_WPN_HK417_SD_NAME";
+	displayName = "$STR_DZE_WEP_HK417_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_SD_DESC";
 	model = "\RH_hk416\RH_hk416sd.p3d";
 	picture = "\RH_hk416\inv\hk416sd.paa";
 
@@ -143,19 +145,20 @@ class DZE_Wep_HK417_SD : DZE_Wep_HK417 {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_HK417'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_HK417'] call player_removeAttachment";
 		};
 	};
 };
 
 //CCO
 class DZE_Wep_HK417_CCO : DZE_Wep_HK417 {
-	displayName = "$STR_DZ_WPN_HK417_CCO_NAME";
+	displayName = "$STR_DZE_WEP_HK417_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_CCO_DESC";
 	model = "\RH_hk416\RH_hk417aim.p3d";
 	picture = "\RH_hk416\inv\hk417aim.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup762 = "DZE_Wep_HK417_CCO_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_HK417_CCO_SD";
 	};
 
 	class ItemActions {
@@ -167,7 +170,8 @@ class DZE_Wep_HK417_CCO : DZE_Wep_HK417 {
 };
 
 class DZE_Wep_HK417_CCO_SD : DZE_Wep_HK417_SD {
-	displayName = "$STR_DZ_WPN_HK417_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_HK417_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_CCO_SD_DESC";
 	model = "\RH_hk416\RH_hk417sdaim.p3d";
 	picture = "\RH_hk416\inv\hk417sdaim.paa";
 
@@ -180,7 +184,7 @@ class DZE_Wep_HK417_CCO_SD : DZE_Wep_HK417_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_HK417_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_HK417_CCO'] call player_removeAttachment";
 		};
 	};
 };
@@ -188,12 +192,13 @@ class DZE_Wep_HK417_CCO_SD : DZE_Wep_HK417_SD {
 //Holo
 
 class DZE_Wep_HK417_Holo : DZE_Wep_HK417 {
-	displayName = "$STR_DZ_WPN_HK417_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_HK417_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_HOLO_DESC";
 	model = "\RH_hk416\RH_hk417eotech.p3d";
 	picture = "\RH_hk416\inv\hk417eotech.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup762 = "DZE_Wep_HK417_Holo_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_HK417_Holo_SD";
 	};
 
 	class ItemActions {
@@ -205,7 +210,8 @@ class DZE_Wep_HK417_Holo : DZE_Wep_HK417 {
 };
 
 class DZE_Wep_HK417_Holo_SD : DZE_Wep_HK417_SD {
-	displayName = "$STR_DZ_WPN_HK417_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_HK417_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_HOLO_SD_DESC";
 	model = "\RH_hk416\RH_hk417sdeotech.p3d";
 	picture = "\RH_hk416\inv\hk417sdeotech.paa";
 
@@ -218,20 +224,21 @@ class DZE_Wep_HK417_Holo_SD : DZE_Wep_HK417_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_HK417_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_HK417_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_HK417_ACOG : DZE_Wep_HK417 {
-	displayName = "$STR_DZ_WPN_HK417_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_HK417_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_ACOG_DESC";
 	model = "\RH_hk416\RH_hk417acog.p3d";
 	picture = "\RH_hk416\inv\hk417acog.paa";
 
 	HK417C_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup762 = "DZE_Wep_HK417_ACOG_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_HK417_ACOG_SD";
 	};
 
 	class ItemActions {
@@ -243,7 +250,8 @@ class DZE_Wep_HK417_ACOG : DZE_Wep_HK417 {
 };
 
 class DZE_Wep_HK417_ACOG_SD : DZE_Wep_HK417_SD {
-	displayName = "$STR_DZ_WPN_HK417_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_HK417_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_ACOG_SD_DESC";
 	model = "\RH_hk416\RH_hk417sdacog.p3d";
 	picture = "\RH_hk416\inv\hk417sdacog.paa";
 
@@ -258,13 +266,14 @@ class DZE_Wep_HK417_ACOG_SD : DZE_Wep_HK417_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_HK417_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_HK417_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_HK417C : DZE_Wep_HK417 {
-	displayName = "$STR_DZ_WPN_HK417C_NAME";
+	displayName = "$STR_DZE_WEP_HK417C_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417C_DESC";
 	model = "\RH_hk416\RH_hk417s.p3d";
 	picture = "\RH_hk416\inv\hk417s.paa";
 	handAnim[] = {"OFP2_ManSkeleton"};
@@ -280,16 +289,17 @@ class DZE_Wep_HK417C : DZE_Wep_HK417 {
 //Grenade launcher
 
 class DZE_Wep_HK417C_GL : DZE_Wep_HK417C {
-	displayName = "$STR_DZ_WPN_HK417C_GL_NAME";
+	displayName = "$STR_DZE_WEP_HK417C_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417C_GL_DESC";
 	model = "\RH_hk416\RH_hk417sgl.p3d";
 	picture = "\RH_hk416\inv\hk417sgl.paa";
 
 	HK417_M203;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_HK417C_GL_CCO";
-		DZE_Item_Att_Holo = "DZE_Wep_HK417C_GL_Holo";
-		DZE_Item_Att_ACOG = "DZE_Wep_HK417C_GL_ACOG";
+		DZE_Item_Att_CCO = "DZE_Wep_HK417C_CCO_GL";
+		DZE_Item_Att_Holo = "DZE_Wep_HK417C_Holo_GL";
+		DZE_Item_Att_ACOG = "DZE_Wep_HK417C_ACOG_GL";
 	};
 
 	class ItemActions {
@@ -303,12 +313,13 @@ class DZE_Wep_HK417C_GL : DZE_Wep_HK417C {
 //CCO
 
 class DZE_Wep_HK417C_CCO : DZE_Wep_HK417C {
-	displayName = "$STR_DZ_WPN_HK417C_CCO_NAME";
+	displayName = "$STR_DZE_WEP_HK417C_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417C_CCO_DESC";
 	model = "\RH_hk416\RH_hk417saim.p3d";
 	picture = "\RH_hk416\inv\hk417saim.paa";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_HK417C_GL_CCO";
+		DZE_Item_Att_M203 = "DZE_Wep_HK417C_CCO_GL";
 	};
 
 	class ItemActions {
@@ -321,8 +332,9 @@ class DZE_Wep_HK417C_CCO : DZE_Wep_HK417C {
 
 //Grenade launcher
 
-class DZE_Wep_HK417C_GL_CCO : DZE_Wep_HK417C_GL {
-	displayName = "$STR_DZ_WPN_HK417C_GL_CCO_NAME";
+class DZE_Wep_HK417C_CCO_GL : DZE_Wep_HK417C_GL {
+	displayName = "$STR_DZE_WEP_HK417C_CCO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417C_CCO_GL_DESC";
 	model = "\RH_hk416\RH_hk417sglaim.p3d";
 	picture = "\RH_hk416\inv\hk417sglaim.paa";
 
@@ -343,12 +355,13 @@ class DZE_Wep_HK417C_GL_CCO : DZE_Wep_HK417C_GL {
 //Holo
 
 class DZE_Wep_HK417C_Holo : DZE_Wep_HK417C {
-	displayName = "$STR_DZ_WPN_HK417C_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_HK417C_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417C_HOLO_DESC";
 	model = "\RH_hk416\RH_hk417seotech.p3d";
 	picture = "\RH_hk416\inv\hk417seotech.paa";
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_HK417C_GL_Holo";
+		DZE_Item_Att_M203 = "DZE_Wep_HK417C_Holo_GL";
 	};
 
 	class ItemActions {
@@ -361,8 +374,9 @@ class DZE_Wep_HK417C_Holo : DZE_Wep_HK417C {
 
 //Grenade launcher
 
-class DZE_Wep_HK417C_GL_Holo : DZE_Wep_HK417C_GL {
-	displayName = "$STR_DZ_WPN_HK417C_GL_HOLO_NAME";
+class DZE_Wep_HK417C_Holo_GL : DZE_Wep_HK417C_GL {
+	displayName = "$STR_DZE_WEP_HK417C_HOLO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417C_HOLO_GL_DESC";
 	model = "\RH_hk416\RH_hk417sgleotech.p3d";
 	picture = "\RH_hk416\inv\hk417sgleotech.paa";
 
@@ -381,14 +395,15 @@ class DZE_Wep_HK417C_GL_Holo : DZE_Wep_HK417C_GL {
 };
 
 class DZE_Wep_HK417C_ACOG : DZE_Wep_HK417C {
-	displayName = "$STR_DZ_WPN_HK417C_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_HK417C_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417C_ACOG_DESC";
 	model = "\RH_hk416\RH_hk417sacog.p3d";
 	picture = "\RH_hk416\inv\hk417sacog.paa";
 
 	HK417C_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_HK417C_GL_ACOG";
+		DZE_Item_Att_M203 = "DZE_Wep_HK417C_ACOG_GL";
 	};
 
 	class ItemActions {
@@ -399,8 +414,9 @@ class DZE_Wep_HK417C_ACOG : DZE_Wep_HK417C {
 	};
 };
 
-class DZE_Wep_HK417C_GL_ACOG : DZE_Wep_HK417C_GL {
-	displayName = "$STR_DZ_WPN_HK417C_GL_ACOG_NAME";
+class DZE_Wep_HK417C_ACOG_GL : DZE_Wep_HK417C_GL {
+	displayName = "$STR_DZE_WEP_HK417C_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417C_ACOG_GL_DESC";
 	model = "\RH_hk416\RH_hk417sglacog.p3d";
 	picture = "\RH_hk416\inv\hk417sglacog.paa";
 
@@ -421,8 +437,9 @@ class DZE_Wep_HK417C_GL_ACOG : DZE_Wep_HK417C_GL {
 	};
 };
 
-class DZE_Wep_HK417_Sniper: DZE_Wep_HK417 {
-	displayName = "$STR_DZ_WPN_HK417_SNIPER_NAME";
+class DZE_Wep_HK417_DMR: DZE_Wep_HK417 {
+	displayName = "$STR_DZE_WEP_HK417_DMR_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_DMR_DESC";
 	model = "\RH_hk416\RH_hk417sp.p3d";
 	picture = "\RH_hk416\inv\hk417sp.paa";
 	modelOptics = "\RH_hk416\fnc_875x_illum_round_mildot.p3d";
@@ -470,8 +487,9 @@ class DZE_Wep_HK417_Sniper: DZE_Wep_HK417 {
 	class Attachments {};
 };
 
-class DZE_Wep_HK417_Sniper_SD: DZE_Wep_HK417_SD {
-	displayName = "$STR_DZ_WPN_HK417_SNIPER_SD_NAME";
+class DZE_Wep_HK417_DMR_SD: DZE_Wep_HK417_SD {
+	displayName = "$STR_DZE_WEP_HK417_DMR_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_HK417_DMR_SD_DESC";
 	model = "\RH_hk416\RH_hk417sdsp.p3d";
 	picture = "\RH_hk416\inv\hk417sdsp.paa";
 	modelOptics = "\RH_hk416\fnc_875x_illum_round_mildot.p3d";

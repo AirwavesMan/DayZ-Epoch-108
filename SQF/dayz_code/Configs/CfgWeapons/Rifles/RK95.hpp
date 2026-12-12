@@ -3,7 +3,7 @@
 };
 
 #define RK95_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_762x39_RK95SD"\
+	"DZE_Mag_30Rnd_762x39_RK95_SD"\
 };
 
 #define RH95_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
@@ -27,7 +27,8 @@ class OpticsModes {\
 
 class DZE_Wep_RK95: DZE_Wep_AKM {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_RK95_NAME";
+	displayName = "$STR_DZE_WEP_RK95_NAME";
+	descriptionShort = "$STR_DZE_WEP_RK95_DESC";
 	model = "\RH_aks\RH_rk95.p3d";
 	picture = "\RH_aks\inv\rk95.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
@@ -103,14 +104,14 @@ class DZE_Wep_RK95: DZE_Wep_AKM {
 
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_RK95_CCO";
-		DZE_Item_Att_Sup762 = "DZE_Wep_RK95_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_RK95_SD";
 		DZE_Item_Att_ACOG = "DZE_Wep_RK95_ACOG";
 	};
 };
 
 class DZE_Wep_RK95_SD: DZE_Wep_RK95 {
-	displayName = "$STR_DZ_WPN_RK95_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_RK95_DESC";
+	displayName = "$STR_DZE_WEP_RK95_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_RK95_SD_DESC";
 	model = "\RH_aks\RH_rk95sd.p3d";
 	picture = "\RH_aks\inv\rk95sd.paa";
 	fireLightDuration = 0;
@@ -136,13 +137,14 @@ class DZE_Wep_RK95_SD: DZE_Wep_RK95 {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_RK95'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_RK95'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_RK95_CCO_SD: DZE_Wep_RK95_SD {
-	displayName = "$STR_DZ_WPN_RK95_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_RK95_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_RK95_CCO_SD_DESC";
 	model = "\RH_aks\RH_rk95sdaim.p3d";
 	picture = "\RH_aks\inv\rk95sdaim.paa";
 	opticsDisablePeripherialVision = 1;
@@ -154,7 +156,7 @@ class DZE_Wep_RK95_CCO_SD: DZE_Wep_RK95_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_RK95_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_RK95_CCO'] call player_removeAttachment";
 		};
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
@@ -164,7 +166,8 @@ class DZE_Wep_RK95_CCO_SD: DZE_Wep_RK95_SD {
 };
 
 class DZE_Wep_RK95_ACOG_SD: DZE_Wep_RK95_SD {
-	displayName = "$STR_DZ_WPN_RK95_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_RK95_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_RK95_ACOG_SD_DESC";
 	model = "\RH_aks\RH_rk95sdag.p3d";
 	picture = "\RH_aks\inv\rk95sdag.paa";
 	RH95_ACOG;
@@ -182,7 +185,7 @@ class DZE_Wep_RK95_ACOG_SD: DZE_Wep_RK95_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup762',_id,'DZE_Wep_RK95_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_762',_id,'DZE_Wep_RK95_ACOG'] call player_removeAttachment";
 		};
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
@@ -192,7 +195,8 @@ class DZE_Wep_RK95_ACOG_SD: DZE_Wep_RK95_SD {
 };
 
 class DZE_Wep_RK95_CCO: DZE_Wep_RK95 {
-	displayName = "$STR_DZ_WPN_RK95_CCO_NAME";
+	displayName = "$STR_DZE_WEP_RK95_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_RK95_CCO_DESC";
 	model = "\RH_aks\RH_rk95aim.p3d";
 	picture = "\RH_aks\inv\rk95aim.paa";
 	opticsDisablePeripherialVision = 1;
@@ -200,7 +204,7 @@ class DZE_Wep_RK95_CCO: DZE_Wep_RK95 {
 	distanceZoomMax = 322;
 
 	class Attachments {
-		DZE_Item_Att_Sup762 = "DZE_Wep_RK95_CCO_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_RK95_CCO_SD";
 	};
 
 	class ItemActions {
@@ -212,7 +216,8 @@ class DZE_Wep_RK95_CCO: DZE_Wep_RK95 {
 };
 
 class DZE_Wep_RK95_ACOG: DZE_Wep_RK95 {
-	displayName = "$STR_DZ_WPN_RK95_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_RK95_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_RK95_ACOG_DESC";
 	model = "\RH_aks\RH_rk95ag.p3d";
 	picture = "\RH_aks\inv\rk95ag.paa";
 	RH95_ACOG;
@@ -226,7 +231,7 @@ class DZE_Wep_RK95_ACOG: DZE_Wep_RK95 {
 	opticsDisablePeripherialVision = 1;
 
 	class Attachments {
-		DZE_Item_Att_Sup762 = "DZE_Wep_RK95_ACOG_SD";
+		DZE_Item_Att_Sup_762 = "DZE_Wep_RK95_ACOG_SD";
 	};
 
 	class ItemActions {

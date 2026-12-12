@@ -3,7 +3,7 @@
 };
 
 #define MK17_SD_Magazines magazines[] = {\
-	"DZE_Mag_20Rnd_762x51_SB_SCAR"\
+	"DZE_Mag_20Rnd_762x51_B_SCAR_SD"\
 };
 
 #define MK17_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
@@ -48,9 +48,9 @@ class OpticsModes {\
 #define MK17_M203 muzzles[] = {this, M203Muzzle};\
 handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\Anim\RH_scargl.rtm"}
 
-class DZE_Wep_MK17 : M4A1 {
-	displayName = "$STR_DZ_WPN_MK17_NAME";
-	descriptionShort = "$STR_DZ_WPN_MK17_DESC";
+class DZE_Wep_Mk17 : M4A1 {
+	displayName = "$STR_DZE_WEP_MK17_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_DESC";
 	model = "\RH_mgswp\RH_Scarh.p3d";
 	picture = "\RH_mgswp\inv\scarh.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -109,53 +109,56 @@ class DZE_Wep_MK17 : M4A1 {
 	MK17_Magazines
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_MK17_CCO";
-		DZE_Item_Att_Holo = "DZE_Wep_MK17_Holo";
-		DZE_Item_Att_ACOG = "DZE_Wep_MK17_ACOG";
-		DZE_Item_Att_M203 = "DZE_Wep_MK17_GL";
+		DZE_Item_Att_CCO = "DZE_Wep_Mk17_CCO";
+		DZE_Item_Att_Holo = "DZE_Wep_Mk17_Holo";
+		DZE_Item_Att_ACOG = "DZE_Wep_Mk17_ACOG";
+		DZE_Item_Att_M203 = "DZE_Wep_Mk17_GL";
 	};
 };
 
-class DZE_Wep_MK17_CCO : DZE_Wep_MK17 {
-	displayName = "$STR_DZ_WPN_MK17_CCO_NAME";
+class DZE_Wep_Mk17_CCO : DZE_Wep_Mk17 {
+	displayName = "$STR_DZE_WEP_MK17_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_CCO_DESC";
 	model = "\RH_mgswp\RH_Scarh_aim.p3d";
 	picture = "\RH_mgswp\inv\scarh_aim.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
 	MK17_Laser;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_MK17_GL_CCO";
+		DZE_Item_Att_M203 = "DZE_Wep_Mk17_CCO_GL";
 	};
 
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_MK17'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_Mk17'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK17_Holo : DZE_Wep_MK17 {
-	displayName = "$STR_DZ_WPN_MK17_HOLO_NAME";
+class DZE_Wep_Mk17_Holo : DZE_Wep_Mk17 {
+	displayName = "$STR_DZE_WEP_MK17_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_HOLO_DESC";
 	model = "\RH_mgswp\RH_Scarh_eotech.p3d";
 	picture = "\RH_mgswp\inv\scarh_eotech.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
 	MK17_Laser;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_MK17_GL_Holo";
+		DZE_Item_Att_M203 = "DZE_Wep_Mk17_Holo_GL";
 	};
 
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_MK17'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_Mk17'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK17_ACOG : DZE_Wep_MK17 {
-	displayName = "$STR_DZ_WPN_MK17_ACOG_NAME";
+class DZE_Wep_Mk17_ACOG : DZE_Wep_Mk17 {
+	displayName = "$STR_DZE_WEP_MK17_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_ACOG_DESC";
 	model = "\RH_mgswp\RH_Scarh_acog.p3d";
 	picture = "\RH_mgswp\inv\scarh_acog.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
@@ -164,40 +167,42 @@ class DZE_Wep_MK17_ACOG : DZE_Wep_MK17 {
 	MK17_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_MK17_GL_ACOG";
+		DZE_Item_Att_M203 = "DZE_Wep_Mk17_ACOG_GL";
 	};
 
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_MK17'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_Mk17'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK17_GL : DZE_Wep_MK17 {
-	displayName = "$STR_DZ_WPN_MK17_GL_NAME";
+class DZE_Wep_Mk17_GL : DZE_Wep_Mk17 {
+	displayName = "$STR_DZE_WEP_MK17_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_GL_DESC";
 	model = "\RH_mgswp\RH_Scarh_gl.p3d";
 	picture = "\RH_mgswp\inv\Scarh_gl.paa";
 
 	MK17_M203;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_MK17_GL_CCO";
-		DZE_Item_Att_Holo = "DZE_Wep_MK17_GL_Holo";
-		DZE_Item_Att_ACOG = "DZE_Wep_MK17_GL_ACOG";
+		DZE_Item_Att_CCO = "DZE_Wep_Mk17_CCO_GL";
+		DZE_Item_Att_Holo = "DZE_Wep_Mk17_Holo_GL";
+		DZE_Item_Att_ACOG = "DZE_Wep_Mk17_ACOG_GL";
 	};
 
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_MK17'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_Mk17'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK17_GL_CCO : DZE_Wep_MK17_GL {
-	displayName = "$STR_DZ_WPN_MK17_GL_CCO_NAME";
+class DZE_Wep_Mk17_CCO_GL : DZE_Wep_Mk17_GL {
+	displayName = "$STR_DZE_WEP_MK17_CCO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_CCO_GL_DESC";
 	model = "\RH_mgswp\RH_Scarh_gl_aim.p3d";
 	picture = "\RH_mgswp\inv\Scarh_gl_aim.paa";
 
@@ -209,17 +214,18 @@ class DZE_Wep_MK17_GL_CCO : DZE_Wep_MK17_GL {
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_MK17_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_Mk17_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_MK17_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_Mk17_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK17_GL_Holo : DZE_Wep_MK17_GL {
-	displayName = "$STR_DZ_WPN_MK17_GL_HOLO_NAME";
+class DZE_Wep_Mk17_Holo_GL : DZE_Wep_Mk17_GL {
+	displayName = "$STR_DZE_WEP_MK17_HOLO_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_HOLO_GL_DESC";
 	model = "\RH_mgswp\RH_Scarh_gl_eotech.p3d";
 	picture = "\RH_mgswp\inv\Scarh_gl_eotech.paa";
 
@@ -231,17 +237,18 @@ class DZE_Wep_MK17_GL_Holo : DZE_Wep_MK17_GL {
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_MK17_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_Mk17_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_MK17_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_Mk17_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK17_GL_ACOG : DZE_Wep_MK17_GL {
-	displayName = "$STR_DZ_WPN_MK17_GL_ACOG_NAME";
+class DZE_Wep_Mk17_ACOG_GL : DZE_Wep_Mk17_GL {
+	displayName = "$STR_DZE_WEP_MK17_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_ACOG_GL_DESC";
 	model = "\RH_mgswp\RH_Scarh_gl_acog.p3d";
 	picture = "\RH_mgswp\inv\Scarh_gl_acog.paa";
 
@@ -254,19 +261,19 @@ class DZE_Wep_MK17_GL_ACOG : DZE_Wep_MK17_GL {
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_MK17_GL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_Mk17_GL'] call player_removeAttachment";
 		};
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_MK17_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_Mk17_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
 //SD - No SD weapon model without a scope available
-class DZE_Wep_MK17_CCO_SD : DZE_Wep_MK17 {
-	displayName = "$STR_DZ_WPN_MK17_CCO_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_MK17SD_DESC";
+class DZE_Wep_Mk17_CCO_SD : DZE_Wep_Mk17 {
+	displayName = "$STR_DZE_WEP_MK17_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_CCO_SD_DESC";
 	model = "\RH_mgswp\RH_scarh_sd_aim.p3d";
 	picture = "\RH_mgswp\inv\scarh_sd_aim.paa";
 	modes[] = {"Single","FullAuto"};
@@ -286,13 +293,14 @@ class DZE_Wep_MK17_CCO_SD : DZE_Wep_MK17 {
 	MK17_SD_Magazines
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_MK17_GL_CCO_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_Mk17_CCO_GL_SD";
 	};
 	class ItemActions {};
 };
 
-class DZE_Wep_MK17_Holo_SD : DZE_Wep_MK17_CCO_SD {
-	displayName = "$STR_DZ_WPN_MK17_HOLO_SD_NAME";
+class DZE_Wep_Mk17_Holo_SD : DZE_Wep_Mk17_CCO_SD {
+	displayName = "$STR_DZE_WEP_MK17_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_HOLO_SD_DESC";
 	model = "\RH_mgswp\RH_scarh_sd_eotech.p3d";
 	picture = "\RH_mgswp\inv\scarh_sd_eotech.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
@@ -300,13 +308,14 @@ class DZE_Wep_MK17_Holo_SD : DZE_Wep_MK17_CCO_SD {
 	MK17_Laser;
 
 	class Attachments {
-		DZE_Item_Att_M203 = "DZE_Wep_MK17_GL_Holo_SD";
+		DZE_Item_Att_M203 = "DZE_Wep_Mk17_Holo_GL_SD";
 	};
 	class ItemActions {};
 };
 
-class DZE_Wep_MK17_ACOG_SD : DZE_Wep_MK17_CCO_SD {
-	displayName = "$STR_DZ_WPN_MK17_ACOG_SD_NAME";
+class DZE_Wep_Mk17_ACOG_SD : DZE_Wep_Mk17_CCO_SD {
+	displayName = "$STR_DZE_WEP_MK17_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_ACOG_SD_DESC";
 	model = "\RH_mgswp\RH_scarh_sd_acog.p3d";
 	picture = "\RH_mgswp\inv\scarh_sd_acog.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_mgswp\anim\RH_M4cs.rtm"};
@@ -318,8 +327,9 @@ class DZE_Wep_MK17_ACOG_SD : DZE_Wep_MK17_CCO_SD {
 	class ItemActions {};
 };
 
-class DZE_Wep_MK17_GL_CCO_SD : DZE_Wep_MK17_CCO_SD {
-	displayName = "$STR_DZ_WPN_MK17_GL_CCO_SD_NAME";
+class DZE_Wep_Mk17_CCO_GL_SD : DZE_Wep_Mk17_CCO_SD {
+	displayName = "$STR_DZE_WEP_MK17_CCO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_CCO_GL_SD_DESC";
 	model = "\RH_mgswp\RH_scarh_sd_gl_aim.p3d";
 	picture = "\RH_mgswp\inv\scarh_sd_gl_aim.paa";
 
@@ -330,13 +340,14 @@ class DZE_Wep_MK17_GL_CCO_SD : DZE_Wep_MK17_CCO_SD {
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_MK17_CCO_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_Mk17_CCO_SD'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK17_GL_Holo_SD : DZE_Wep_MK17_CCO_SD {
-	displayName = "$STR_DZ_WPN_MK17_GL_HOLO_SD_NAME";
+class DZE_Wep_Mk17_Holo_GL_SD : DZE_Wep_Mk17_CCO_SD {
+	displayName = "$STR_DZE_WEP_MK17_HOLO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_HOLO_GL_SD_DESC";
 	model = "\RH_mgswp\RH_scarh_sd_gl_eotech.p3d";
 	picture = "\RH_mgswp\inv\scarh_sd_gl_eotech.paa";
 
@@ -347,33 +358,41 @@ class DZE_Wep_MK17_GL_Holo_SD : DZE_Wep_MK17_CCO_SD {
 	class ItemActions {
 		class RemoveGL {
 			text = "$STR_DZ_ATT_M203_RMVE";
-			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_MK17_Holo_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_M203',_id,'DZE_Wep_Mk17_Holo_SD'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MK17_BL_Holo : DZE_Wep_MK17_Holo {
+class DZE_Wep_Mk17_BL_Holo : DZE_Wep_Mk17_Holo {
+	displayName = "$STR_DZE_WEP_MK17_BL_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_BL_HOLO_DESC";
 	model = "\RH_mgswp\RH_Scarhb_eotech.p3d";
 	picture = "\RH_mgswp\inv\scarhb_eotech.paa";
 	class Attachments {};
 	class ItemActions {};
 };
 
-class DZE_Wep_MK17_BL_GL_ACOG : DZE_Wep_MK17_GL_ACOG {
+class DZE_Wep_Mk17_BL_ACOG_GL : DZE_Wep_Mk17_ACOG_GL {
+	displayName = "$STR_DZE_WEP_MK17_BL_ACOG_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_BL_ACOG_GL_DESC";
 	model = "\RH_mgswp\RH_Scarhb_gl_acog.p3d";
 	picture = "\RH_mgswp\inv\Scarhb_gl_acog.paa";
 	class Attachments {};
 	class ItemActions {};
 };
 
-class DZE_Wep_MK17_BL_CCO_SD : DZE_Wep_MK17_CCO_SD {
+class DZE_Wep_Mk17_BL_CCO_SD : DZE_Wep_Mk17_CCO_SD {
+	displayName = "$STR_DZE_WEP_MK17_BL_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_BL_CCO_SD_DESC";
 	model = "\RH_mgswp\RH_scarhb_sd_aim.p3d";
 	picture = "\RH_mgswp\inv\scarhb_sd_aim.paa";
 	class Attachments {};
 	class ItemActions {};
 };
 
-class DZE_Wep_MK17_BL_GL_Holo_SD : DZE_Wep_MK17_GL_Holo_SD {
+class DZE_Wep_Mk17_BL_Holo_GL_SD : DZE_Wep_Mk17_Holo_GL_SD {
+	displayName = "$STR_DZE_WEP_MK17_BL_HOLO_GL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_BL_HOLO_GL_SD_DESC";
 	model = "\RH_mgswp\RH_scarhb_sd_gl_eotech.p3d";
 	picture = "\RH_mgswp\inv\scarhb_sd_gl_eotech.paa";
 	class Attachments {};
@@ -381,14 +400,16 @@ class DZE_Wep_MK17_BL_GL_Holo_SD : DZE_Wep_MK17_GL_Holo_SD {
 };
 
 class SCAR_H_LNG_Sniper;
-class DZE_Wep_MK17_Sniper: SCAR_H_LNG_Sniper {
-	descriptionShort = "$STR_DZ_WPN_MK17_SNIPER_DESC";
+class DZE_Wep_Mk17_DMR: SCAR_H_LNG_Sniper {
+	displayName = "$STR_DZE_WEP_MK17_DMR_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_DMR_DESC";
 	MK17_Magazines
 };
 
 class SCAR_H_LNG_Sniper_SD;
-class DZE_Wep_MK17_Sniper_SD: SCAR_H_LNG_Sniper_SD {
-	descriptionShort = "$STR_DZ_WPN_MK17SD_SNIPER_DESC";
+class DZE_Wep_Mk17_DMR_SD: SCAR_H_LNG_Sniper_SD {
+	displayName = "$STR_DZE_WEP_MK17_DMR_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_DMR_SD_DESC";
 	MK17_SD_Magazines
 
 	modelOptics = "\Ca\weapons_E\SCAR\TacMil_optic_8x.p3d";
@@ -449,9 +470,9 @@ class DZE_Wep_MK17_Sniper_SD: SCAR_H_LNG_Sniper_SD {
 };
 
 class SCAR_H_STD_TWS_SD;
-class DZE_Wep_MK17_TWS_SD: SCAR_H_STD_TWS_SD {
-	displayName = "$STR_DZ_WPN_MK17_TWS_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_MK17_TWS_SD_DESC";
+class DZE_Wep_Mk17_TWS_SD: SCAR_H_STD_TWS_SD {
+	displayName = "$STR_DZE_WEP_MK17_TWS_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MK17_TWS_SD_DESC";
 	MK17_SD_Magazines
 };
 

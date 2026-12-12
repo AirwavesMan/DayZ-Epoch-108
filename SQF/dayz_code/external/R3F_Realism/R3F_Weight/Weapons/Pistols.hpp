@@ -11,7 +11,7 @@ class DZE_Wep_G17_FL {
 class DZE_Wep_G17_SD {
 	weight = 0.96;
 };
-class DZE_Wep_G17_SD_FL {
+class DZE_Wep_G17_FL_SD {
 	weight = 0.975;
 };
 class revolver_EP1
@@ -66,16 +66,16 @@ class DZE_Wep_Makarov {
 class DZE_Wep_Makarov_SD {
 	weight = 1;
 };
-class DZE_Wep_MK22 {
+class DZE_Wep_Mk22 {
 	weight = 0.78;
 };
-class DZE_Wep_MK22_SD {
+class DZE_Wep_Mk22_SD {
 	weight = 1.115;
 };
-class DZE_Wep_MK22_2 {
+class DZE_Wep_Mk22_2 {
 	weight = 0.78;
 };
-class DZE_Wep_MK22_2_SD {
+class DZE_Wep_Mk22_2_SD {
 	weight = 1.115;
 };
 class DZE_Wep_P99_Green_SD {
@@ -163,7 +163,7 @@ class DZE_Wep_PPK {
 class DZE_Wep_G17_MFL {
 	weight = 0.65;
 };
-class DZE_Wep_G17_SD_MFL {
+class DZE_Wep_G17_MFL_SD {
 	weight = 0.985;
 };
 class DZE_Wep_G18 {
@@ -172,7 +172,7 @@ class DZE_Wep_G18 {
 class DZE_Wep_Tokarew_TT33 {
 	weight = 0.854;
 };
-class DZE_Wep_Ruger_MK2 {
+class DZE_Wep_Ruger_Mk2 {
 	weight = 0.88;
 };
 class DZE_Wep_APS {

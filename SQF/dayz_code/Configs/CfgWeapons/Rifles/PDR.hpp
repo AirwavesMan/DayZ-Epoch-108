@@ -7,7 +7,8 @@
 };
 
 class DZE_Wep_PDR: M4A1 {
-	displayName = "$STR_DZ_WPN_PDR_NAME";
+	displayName = "$STR_DZE_WEP_PDR_NAME";
+	descriptionShort = "$STR_DZE_WEP_PDR_DESC";
 	model = "\RH_smg\RH_pdr.p3d";
 	picture = "\RH_smg\inv\pdr.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_smg\Anim\RH_pdr.rtm"};
@@ -52,7 +53,8 @@ class DZE_Wep_PDR: M4A1 {
 };
 
 class DZE_Wep_PDR_CCO: DZE_Wep_PDR {
-	displayName = "$STR_DZ_WPN_PDR_CCO_NAME";
+	displayName = "$STR_DZE_WEP_PDR_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_PDR_CCO_DESC";
 	model = "\RH_smg\RH_pdraim.p3d";
 	picture = "\RH_smg\inv\pdraim.paa";
 	opticsDisablePeripherialVision = 1;
@@ -70,7 +72,8 @@ class DZE_Wep_PDR_CCO: DZE_Wep_PDR {
 };
 
 class DZE_Wep_PDR_Holo: DZE_Wep_PDR {
-	displayName = "$STR_DZ_WPN_PDR_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_PDR_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_PDR_HOLO_DESC";
 	model = "\RH_smg\RH_pdreot.p3d";
 	picture = "\RH_smg\inv\pdreot.paa";
 	opticsDisablePeripherialVision = 1;

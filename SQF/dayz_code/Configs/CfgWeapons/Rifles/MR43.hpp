@@ -5,7 +5,8 @@
 
 class DZE_Wep_MR43_Base : Rifle {
 	scope = 2;
-	descriptionShort = "$STR_DZ_WPN_MR43_DESC";
+	displayName = "$STR_DZE_WEP_MR43_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_MR43_BASE_DESC";
 
 	MR43_Magazines
 
@@ -28,7 +29,7 @@ class DZE_Wep_MR43_Base : Rifle {
 		drySound[] = {"ca\sounds\weapons\rifles\dry", 0.01, 1, 10};
 	};
 	class Double : Mode_Burst {
-		displayName = "$STR_DZ_WPN_MR43_DSMODE_NAME";
+		displayName = "$STR_DZE_WEP_MR43_DSMODE_NAME";
 		recoil = "recoil_single_primary_9outof10";
 		recoilProne = "recoil_single_primary_prone_8outof10";
 		dispersion = 0.003;
@@ -43,7 +44,8 @@ class DZE_Wep_MR43_Base : Rifle {
 };
 
 class DZE_Wep_MR43 : DZE_Wep_MR43_Base {
-	displayname = "$STR_DZ_WPN_MR43_NAME";
+	displayName = "$STR_DZE_WEP_MR43_NAME";
+	descriptionShort = "$STR_DZE_WEP_MR43_DESC";
 	model = "\dayz_weapons\models\mr43.p3d";
 	picture = "\dayz_weapons\textures\equip_mr43_CA.paa";
 };

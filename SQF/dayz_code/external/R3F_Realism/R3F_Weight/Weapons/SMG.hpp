@@ -77,10 +77,10 @@ class DZE_Wep_MP7_MFL {
 class DZE_Wep_MP7_SD {
 	weight = 2.135;
 };
-class DZE_Wep_MP7_SD_FL {
+class DZE_Wep_MP7_FL_SD {
 	weight = 2.15;
 };
-class DZE_Wep_MP7_SD_MFL {
+class DZE_Wep_MP7_MFL_SD {
 	weight = 2.3;
 };
 class DZE_Wep_MP7_CCO {
@@ -95,10 +95,10 @@ class DZE_Wep_MP7_CCO_MFL {
 class DZE_Wep_MP7_CCO_SD {
 	weight = 2.4;
 };
-class DZE_Wep_MP7_CCO_SD_FL {
+class DZE_Wep_MP7_CCO_FL_SD {
 	weight = 2.415;
 };
-class DZE_Wep_MP7_CCO_SD_MFL {
+class DZE_Wep_MP7_CCO_MFL_SD {
 	weight = 2.425;
 };
 class DZE_Wep_MP7_Holo {
@@ -113,10 +113,10 @@ class DZE_Wep_MP7_Holo_MFL {
 class DZE_Wep_MP7_Holo_SD {
 	weight = 2.385;
 };
-class DZE_Wep_MP7_Holo_SD_FL {
+class DZE_Wep_MP7_Holo_FL_SD {
 	weight = 2.4;
 };
-class DZE_Wep_MP7_Holo_SD_MFL {
+class DZE_Wep_MP7_Holo_MFL_SD {
 	weight = 2.405;
 };
 class DZE_Wep_MP7_ACOG {
@@ -131,10 +131,10 @@ class DZE_Wep_MP7_ACOG_MFL {
 class DZE_Wep_MP7_ACOG_SD {
 	weight = 2.554;
 };
-class DZE_Wep_MP7_ACOG_SD_FL {
+class DZE_Wep_MP7_ACOG_FL_SD {
 	weight = 2.569;
 };
-class DZE_Wep_MP7_ACOG_SD_MFL {
+class DZE_Wep_MP7_ACOG_MFL_SD {
 	weight = 2.579;
 };
 class DZE_Wep_P90 {

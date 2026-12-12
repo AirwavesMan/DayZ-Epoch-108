@@ -25,8 +25,6 @@
 #include "Sup545.hpp"
 #include "Sup762.hpp"
 #include "Sup939.hpp"
-#include "SupMakarov.hpp"
-#include "SupBizon.hpp"
 
 #include "Ghillie.hpp"
 

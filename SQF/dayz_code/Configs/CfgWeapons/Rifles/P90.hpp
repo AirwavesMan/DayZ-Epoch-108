@@ -3,12 +3,12 @@
 };
 
 #define P90_SD_Magazines magazines[] = {\
-	"DZE_Mag_50Rnd_57x28_P90SD"\
+	"DZE_Mag_50Rnd_57x28_P90_SD"\
 };
 
 class DZE_Wep_P90: DZE_Wep_MP5 {
-	displayName = "$STR_DZ_WPN_P90_NAME";
-	descriptionShort = "$STR_DZ_WPN_P90_DESC";
+	displayName = "$STR_DZE_WEP_P90_NAME";
+	descriptionShort = "$STR_DZE_WEP_P90_DESC";
 	model = "\RH_smg\RH_p90.p3d";
 	picture = "\RH_smg\inv\p90.paa";
 	P90_Magazines
@@ -63,17 +63,18 @@ class DZE_Wep_P90: DZE_Wep_MP5 {
 	class Attachments {
 		DZE_Item_Att_CCO = "DZE_Wep_P90_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_P90_Holo";
-		DZE_Item_Att_Sup57 = "DZE_Wep_P90_SD";
+		DZE_Item_Att_Sup_57 = "DZE_Wep_P90_SD";
 	};
 };
 
 class DZE_Wep_P90_CCO: DZE_Wep_P90 {
-	displayname = "$STR_DZ_WPN_P90_CCO_NAME";
+	displayName = "$STR_DZE_WEP_P90_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_P90_CCO_DESC";
 	model = "\RH_smg\RH_p90aim.p3d";
 	picture = "\RH_smg\inv\p90aim.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup57 = "DZE_Wep_P90_CCO_SD";
+		DZE_Item_Att_Sup_57 = "DZE_Wep_P90_CCO_SD";
 	};
 
 	class ItemActions {
@@ -85,12 +86,13 @@ class DZE_Wep_P90_CCO: DZE_Wep_P90 {
 };
 
 class DZE_Wep_P90_Holo: DZE_Wep_P90 {
-	displayname = "$STR_DZ_WPN_P90_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_P90_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_P90_HOLO_DESC";
 	model = "\RH_smg\RH_p90eot.p3d";
 	picture = "\RH_smg\inv\p90eot.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup57 = "DZE_Wep_P90_Holo_SD";
+		DZE_Item_Att_Sup_57 = "DZE_Wep_P90_Holo_SD";
 	};
 
 	class ItemActions {
@@ -102,8 +104,8 @@ class DZE_Wep_P90_Holo: DZE_Wep_P90 {
 };
 
 class DZE_Wep_P90_SD: DZE_Wep_MP5_SD {
-	displayName = "$STR_DZ_WPN_P90_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_P90_SD_DESC";
+	displayName = "$STR_DZE_WEP_P90_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_P90_SD_DESC";
 	model = "\RH_smg\RH_P90sd.p3d";
 	picture = "\RH_smg\inv\P90sd.paa";
 	handAnim[] = {"OFP2_ManSkeleton","\RH_smg\Anim\NORRN_RH_p90.rtm"};
@@ -165,13 +167,14 @@ class DZE_Wep_P90_SD: DZE_Wep_MP5_SD {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup57',_id,'DZE_Wep_P90'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_57',_id,'DZE_Wep_P90'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_P90_CCO_SD: DZE_Wep_P90_SD {
-	displayname = "$STR_DZ_WPN_P90_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_P90_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_P90_CCO_SD_DESC";
 	model = "\RH_smg\RH_p90sdaim.p3d";
 	picture = "\RH_smg\inv\p90sdaim.paa";
 
@@ -184,13 +187,14 @@ class DZE_Wep_P90_CCO_SD: DZE_Wep_P90_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup57',_id,'DZE_Wep_P90_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_57',_id,'DZE_Wep_P90_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_P90_Holo_SD: DZE_Wep_P90_SD {
-	displayname = "$STR_DZ_WPN_P90_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_P90_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_P90_HOLO_SD_DESC";
 	model = "\RH_smg\RH_p90sdeot.p3d";
 	picture = "\RH_smg\inv\p90sdeot.paa";
 
@@ -203,7 +207,7 @@ class DZE_Wep_P90_Holo_SD: DZE_Wep_P90_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup57',_id,'DZE_Wep_P90_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_57',_id,'DZE_Wep_P90_Holo'] call player_removeAttachment";
 		};
 	};
 };

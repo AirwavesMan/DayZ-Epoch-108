@@ -3,7 +3,7 @@
 };
 
 #define MP7_SD_Magazines magazines[] = {\
-	"DZE_Mag_40Rnd_46x30_SD_MP7"\
+	"DZE_Mag_40Rnd_46x30_MP7_SD"\
 };
 
 #define MP7_FLASHLIGHT class FlashLight {\
@@ -63,8 +63,8 @@ class OpticsModes {\
 
 class DZE_Wep_MP7_Base: MP5A5 {
 	scope = 2;
-	displayName = "MP7";
-	descriptionShort = "HK MP7A1";
+	displayName = "$STR_DZE_WEP_MP7_BASE_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_BASE_DESC";
 	model = "\C1987_Mp7\mp7.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7.paa";
 	optics = 0;
@@ -115,8 +115,8 @@ class DZE_Wep_MP7_Base: MP5A5 {
 	};
 };
 class DZE_Wep_MP7: DZE_Wep_MP7_Base {
-	displayName = "$STR_DZ_WPN_MP7_NAME";
-	descriptionShort = "$STR_DZ_WPN_MP7_DESC";
+	displayName = "$STR_DZE_WEP_MP7_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_DESC";
 	model = "\C1987_Mp7\mp7.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7.paa";
 
@@ -124,14 +124,15 @@ class DZE_Wep_MP7: DZE_Wep_MP7_Base {
 		DZE_Item_Att_CCO = "DZE_Wep_MP7_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_MP7_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_MP7_ACOG";
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_SD";
-		DZE_Item_Att_FL_Pist = "DZE_Wep_MP7_FL";
-		DZE_Item_Att_MFL_Pist = "DZE_Wep_MP7_MFL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_SD";
+		DZE_Item_Att_FL_Pistol = "DZE_Wep_MP7_FL";
+		DZE_Item_Att_MFL_Pistol = "DZE_Wep_MP7_MFL";
 	};
 };
 
 class DZE_Wep_MP7_FL: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_FL_NAME";
+	displayName = "$STR_DZE_WEP_MP7_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_FL_DESC";
 	model = "\C1987_Mp7\mp7_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7.paa";
 
@@ -141,19 +142,20 @@ class DZE_Wep_MP7_FL: DZE_Wep_MP7 {
 		DZE_Item_Att_CCO = "DZE_Wep_MP7_CCO_FL";
 		DZE_Item_Att_Holo = "DZE_Wep_MP7_Holo_FL";
 		DZE_Item_Att_ACOG = "DZE_Wep_MP7_ACOG_FL";
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_SD_FL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_FL_SD";
 	};
 
 	class ItemActions {
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_FL_Pist',_id,'DZE_Wep_MP7'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_FL_Pistol',_id,'DZE_Wep_MP7'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_MFL: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_MFL_NAME";
+	displayName = "$STR_DZE_WEP_MP7_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_MFL_DESC";
 	model = "\C1987_Mp7\mp7_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7.paa";
 
@@ -163,26 +165,27 @@ class DZE_Wep_MP7_MFL: DZE_Wep_MP7 {
 		DZE_Item_Att_CCO = "DZE_Wep_MP7_CCO_MFL";
 		DZE_Item_Att_Holo = "DZE_Wep_MP7_Holo_MFL";
 		DZE_Item_Att_ACOG = "DZE_Wep_MP7_ACOG_MFL";
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_SD_MFL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_MFL_SD";
 	};
 
 	class ItemActions {
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_MFL_Pist',_id,'DZE_Wep_MP7'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_MFL_Pistol',_id,'DZE_Wep_MP7'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_Holo: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_MP7_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_HOLO_DESC";
 	model = "\C1987_Mp7\mp7_eot.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_eot.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_Holo_SD";
-		DZE_Item_Att_FL_Pist = "DZE_Wep_MP7_Holo_FL";
-		DZE_Item_Att_MFL_Pist = "DZE_Wep_MP7_Holo_MFL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_Holo_SD";
+		DZE_Item_Att_FL_Pistol = "DZE_Wep_MP7_Holo_FL";
+		DZE_Item_Att_MFL_Pistol = "DZE_Wep_MP7_Holo_MFL";
 	};
 
 	class ItemActions {
@@ -194,14 +197,15 @@ class DZE_Wep_MP7_Holo: DZE_Wep_MP7 {
 };
 
 class DZE_Wep_MP7_Holo_FL: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_HOLO_FL_NAME";
+	displayName = "$STR_DZE_WEP_MP7_HOLO_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_HOLO_FL_DESC";
 	model = "\C1987_Mp7\mp7_eot_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_eot.paa";
 
 	MP7_FLASHLIGHT;
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_Holo_SD_FL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_Holo_FL_SD";
 	};
 
 	class ItemActions {
@@ -211,20 +215,21 @@ class DZE_Wep_MP7_Holo_FL: DZE_Wep_MP7 {
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_FL_Pist',_id,'DZE_Wep_MP7_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_FL_Pistol',_id,'DZE_Wep_MP7_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_Holo_MFL: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_HOLO_MFL_NAME";
+	displayName = "$STR_DZE_WEP_MP7_HOLO_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_HOLO_MFL_DESC";
 	model = "\C1987_Mp7\mp7_eot_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_eot.paa";
 
 	MP7_MFLASHLIGHT;
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_Holo_SD_MFL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_Holo_MFL_SD";
 	};
 
 	class ItemActions {
@@ -234,20 +239,21 @@ class DZE_Wep_MP7_Holo_MFL: DZE_Wep_MP7 {
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_MFL_Pist',_id,'DZE_Wep_MP7_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_MFL_Pistol',_id,'DZE_Wep_MP7_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_CCO: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_CCO_NAME";
+	displayName = "$STR_DZE_WEP_MP7_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_CCO_DESC";
 	model = "\C1987_Mp7\mp7_aim.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_aim.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_CCO_SD";
-		DZE_Item_Att_FL_Pist = "DZE_Wep_MP7_CCO_FL";
-		DZE_Item_Att_MFL_Pist = "DZE_Wep_MP7_CCO_MFL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_CCO_SD";
+		DZE_Item_Att_FL_Pistol = "DZE_Wep_MP7_CCO_FL";
+		DZE_Item_Att_MFL_Pistol = "DZE_Wep_MP7_CCO_MFL";
 	};
 
 	class ItemActions {
@@ -259,14 +265,15 @@ class DZE_Wep_MP7_CCO: DZE_Wep_MP7 {
 };
 
 class DZE_Wep_MP7_CCO_FL: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_CCO_FL_NAME";
+	displayName = "$STR_DZE_WEP_MP7_CCO_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_CCO_FL_DESC";
 	model = "\C1987_Mp7\mp7_aim_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_aim.paa";
 
 	MP7_FLASHLIGHT;
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_CCO_SD_FL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_CCO_FL_SD";
 	};
 
 	class ItemActions {
@@ -276,20 +283,21 @@ class DZE_Wep_MP7_CCO_FL: DZE_Wep_MP7 {
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_FL_Pist',_id,'DZE_Wep_MP7_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_FL_Pistol',_id,'DZE_Wep_MP7_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_CCO_MFL: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_CCO_MFL_NAME";
+	displayName = "$STR_DZE_WEP_MP7_CCO_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_CCO_MFL_DESC";
 	model = "\C1987_Mp7\mp7_aim_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_aim.paa";
 
 	MP7_MFLASHLIGHT;
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_CCO_SD_MFL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_CCO_MFL_SD";
 	};
 
 	class ItemActions {
@@ -299,22 +307,23 @@ class DZE_Wep_MP7_CCO_MFL: DZE_Wep_MP7 {
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_MFL_Pist',_id,'DZE_Wep_MP7_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_MFL_Pistol',_id,'DZE_Wep_MP7_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_ACOG: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_MP7_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_ACOG_DESC";
 	model = "\C1987_Mp7\mp7_acog.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_acog.paa";
 
 	MP7_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_ACOG_SD";
-		DZE_Item_Att_FL_Pist = "DZE_Wep_MP7_ACOG_FL";
-		DZE_Item_Att_MFL_Pist = "DZE_Wep_MP7_ACOG_MFL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_ACOG_SD";
+		DZE_Item_Att_FL_Pistol = "DZE_Wep_MP7_ACOG_FL";
+		DZE_Item_Att_MFL_Pistol = "DZE_Wep_MP7_ACOG_MFL";
 	};
 
 	class ItemActions {
@@ -326,7 +335,8 @@ class DZE_Wep_MP7_ACOG: DZE_Wep_MP7 {
 };
 
 class DZE_Wep_MP7_ACOG_FL: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_ACOG_FL_NAME";
+	displayName = "$STR_DZE_WEP_MP7_ACOG_FL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_ACOG_FL_DESC";
 	model = "\C1987_Mp7\mp7_acog_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_acog.paa";
 
@@ -334,7 +344,7 @@ class DZE_Wep_MP7_ACOG_FL: DZE_Wep_MP7 {
 	MP7_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_ACOG_SD_FL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_ACOG_FL_SD";
 	};
 
 	class ItemActions {
@@ -344,13 +354,14 @@ class DZE_Wep_MP7_ACOG_FL: DZE_Wep_MP7 {
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_FL_Pist',_id,'DZE_Wep_MP7_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_FL_Pistol',_id,'DZE_Wep_MP7_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_ACOG_MFL: DZE_Wep_MP7 {
-	displayName = "$STR_DZ_WPN_MP7_ACOG_MFL_NAME";
+	displayName = "$STR_DZE_WEP_MP7_ACOG_MFL_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_ACOG_MFL_DESC";
 	model = "\C1987_Mp7\mp7_acog_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_acog.paa";
 
@@ -358,7 +369,7 @@ class DZE_Wep_MP7_ACOG_MFL: DZE_Wep_MP7 {
 	MP7_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup9 = "DZE_Wep_MP7_ACOG_SD_MFL";
+		DZE_Item_Att_Sup_9 = "DZE_Wep_MP7_ACOG_MFL_SD";
 	};
 
 	class ItemActions {
@@ -368,14 +379,14 @@ class DZE_Wep_MP7_ACOG_MFL: DZE_Wep_MP7 {
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_MFL_Pist',_id,'DZE_Wep_MP7_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_MFL_Pistol',_id,'DZE_Wep_MP7_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_SD: DZE_Wep_MP7_Base {
-	displayName = "$STR_DZ_WPN_MP7_SD_NAME";
-	descriptionShort = "$STR_DZ_WPN_MP7_SD_DESC";
+	displayName = "$STR_DZE_WEP_MP7_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_SD_DESC";
 	model = "\C1987_Mp7\mp7_sd.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_sd.paa";
 	class Single: Mode_SemiAuto {
@@ -415,76 +426,79 @@ class DZE_Wep_MP7_SD: DZE_Wep_MP7_Base {
 		DZE_Item_Att_CCO = "DZE_Wep_MP7_CCO_SD";
 		DZE_Item_Att_Holo = "DZE_Wep_MP7_Holo_SD";
 		DZE_Item_Att_ACOG = "DZE_Wep_MP7_ACOG_SD";
-		DZE_Item_Att_FL_Pist = "DZE_Wep_MP7_SD_FL";
-		DZE_Item_Att_MFL_Pist = "DZE_Wep_MP7_SD_MFL";
+		DZE_Item_Att_FL_Pistol = "DZE_Wep_MP7_FL_SD";
+		DZE_Item_Att_MFL_Pistol = "DZE_Wep_MP7_MFL_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MP7_SD_FL: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_SD_FL_NAME";
+class DZE_Wep_MP7_FL_SD: DZE_Wep_MP7_SD {
+	displayName = "$STR_DZE_WEP_MP7_FL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_FL_SD_DESC";
 	model = "\C1987_Mp7\mp7_sd_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_sd.paa";
 
 	MP7_FLASHLIGHT;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_MP7_CCO_SD_FL";
-		DZE_Item_Att_Holo = "DZE_Wep_MP7_Holo_SD_FL";
-		DZE_Item_Att_ACOG = "DZE_Wep_MP7_ACOG_SD_FL";
+		DZE_Item_Att_CCO = "DZE_Wep_MP7_CCO_FL_SD";
+		DZE_Item_Att_Holo = "DZE_Wep_MP7_Holo_FL_SD";
+		DZE_Item_Att_ACOG = "DZE_Wep_MP7_ACOG_FL_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_FL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_FL_Pist',_id,'DZE_Wep_MP7_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_FL_Pistol',_id,'DZE_Wep_MP7_SD'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MP7_SD_MFL: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_SD_MFL_NAME";
+class DZE_Wep_MP7_MFL_SD: DZE_Wep_MP7_SD {
+	displayName = "$STR_DZE_WEP_MP7_MFL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_MFL_SD_DESC";
 	model = "\C1987_Mp7\mp7_sd_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_sd.paa";
 
 	MP7_MFLASHLIGHT;
 
 	class Attachments {
-		DZE_Item_Att_CCO = "DZE_Wep_MP7_CCO_SD_MFL";
-		DZE_Item_Att_Holo = "DZE_Wep_MP7_Holo_SD_MFL";
-		DZE_Item_Att_ACOG = "DZE_Wep_MP7_ACOG_SD_MFL";
+		DZE_Item_Att_CCO = "DZE_Wep_MP7_CCO_MFL_SD";
+		DZE_Item_Att_Holo = "DZE_Wep_MP7_Holo_MFL_SD";
+		DZE_Item_Att_ACOG = "DZE_Wep_MP7_ACOG_MFL_SD";
 	};
 
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_MFL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_MFL_Pist',_id,'DZE_Wep_MP7_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_MFL_Pistol',_id,'DZE_Wep_MP7_SD'] call player_removeAttachment";
 		};
 	};
 };
 
 class  DZE_Wep_MP7_Holo_SD: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_MP7_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_HOLO_SD_DESC";
 	model = "\C1987_Mp7\mp7_eot_sd.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_eot_sd.paa";
 
 	class Attachments {
-		DZE_Item_Att_FL_Pist = "DZE_Wep_MP7_Holo_SD_FL";
-		DZE_Item_Att_MFL_Pist = "DZE_Wep_MP7_Holo_SD_MFL";
+		DZE_Item_Att_FL_Pistol = "DZE_Wep_MP7_Holo_FL_SD";
+		DZE_Item_Att_MFL_Pistol = "DZE_Wep_MP7_Holo_MFL_SD";
 	};
 
 	class ItemActions {
@@ -494,13 +508,14 @@ class  DZE_Wep_MP7_Holo_SD: DZE_Wep_MP7_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MP7_Holo_SD_FL: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_HOLO_SD_FL_NAME";
+class DZE_Wep_MP7_Holo_FL_SD: DZE_Wep_MP7_SD {
+	displayName = "$STR_DZE_WEP_MP7_HOLO_FL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_HOLO_FL_SD_DESC";
 	model = "\C1987_Mp7\mp7_eot_sd_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_eot_sd.paa";
 
@@ -512,21 +527,22 @@ class DZE_Wep_MP7_Holo_SD_FL: DZE_Wep_MP7_SD {
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_MP7_SD_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_MP7_FL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_Holo_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_Holo_FL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_FL_Pist',_id,'DZE_Wep_MP7_Holo_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_FL_Pistol',_id,'DZE_Wep_MP7_Holo_SD'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MP7_Holo_SD_MFL: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_HOLO_SD_MFL_NAME";
+class DZE_Wep_MP7_Holo_MFL_SD: DZE_Wep_MP7_SD {
+	displayName = "$STR_DZE_WEP_MP7_HOLO_MFL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_HOLO_MFL_SD_DESC";
 	model = "\C1987_Mp7\mp7_eot_sd_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_eot_sd.paa";
 
@@ -538,27 +554,28 @@ class DZE_Wep_MP7_Holo_SD_MFL: DZE_Wep_MP7_SD {
 	class ItemActions {
 		class RemoveHolo {
 			text = "$STR_DZ_ATT_HOLO_RMVE";
-			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_MP7_SD_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Holo',_id,'DZE_Wep_MP7_MFL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_Holo_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_Holo_MFL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_MFL_Pist',_id,'DZE_Wep_MP7_Holo_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_MFL_Pistol',_id,'DZE_Wep_MP7_Holo_SD'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_CCO_SD: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_MP7_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_CCO_SD_DESC";
 	model = "\C1987_Mp7\mp7_aim_sd.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_aim_sd.paa";
 
 	class Attachments {
-		DZE_Item_Att_FL_Pist = "DZE_Wep_MP7_CCO_SD_FL";
-		DZE_Item_Att_MFL_Pist = "DZE_Wep_MP7_CCO_SD_MFL";
+		DZE_Item_Att_FL_Pistol = "DZE_Wep_MP7_CCO_FL_SD";
+		DZE_Item_Att_MFL_Pistol = "DZE_Wep_MP7_CCO_MFL_SD";
 	};
 
 	class ItemActions {
@@ -568,13 +585,14 @@ class DZE_Wep_MP7_CCO_SD: DZE_Wep_MP7_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MP7_CCO_SD_FL: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_CCO_SD_FL_NAME";
+class DZE_Wep_MP7_CCO_FL_SD: DZE_Wep_MP7_SD {
+	displayName = "$STR_DZE_WEP_MP7_CCO_FL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_CCO_FL_SD_DESC";
 	model = "\C1987_Mp7\mp7_aim_sd_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_aim_sd.paa";
 
@@ -586,21 +604,22 @@ class DZE_Wep_MP7_CCO_SD_FL: DZE_Wep_MP7_SD {
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_MP7_SD_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_MP7_FL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_CCO_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_CCO_FL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_FL_Pist',_id,'DZE_Wep_MP7_CCO_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_FL_Pistol',_id,'DZE_Wep_MP7_CCO_SD'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MP7_CCO_SD_MFL: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_CCO_SD_MFL_NAME";
+class DZE_Wep_MP7_CCO_MFL_SD: DZE_Wep_MP7_SD {
+	displayName = "$STR_DZE_WEP_MP7_CCO_MFL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_CCO_MFL_SD_DESC";
 	model = "\C1987_Mp7\mp7_aim_sd_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_aim_sd.paa";
 
@@ -612,29 +631,30 @@ class DZE_Wep_MP7_CCO_SD_MFL: DZE_Wep_MP7_SD {
 	class ItemActions {
 		class RemoveCCO {
 			text = "$STR_DZ_ATT_CCO_RMVE";
-			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_MP7_SD_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_CCO',_id,'DZE_Wep_MP7_MFL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_CCO_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_CCO_MFL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_MFL_Pist',_id,'DZE_Wep_MP7_CCO_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_MFL_Pistol',_id,'DZE_Wep_MP7_CCO_SD'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_MP7_ACOG_SD: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_MP7_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_ACOG_SD_DESC";
 	model = "\C1987_Mp7\mp7_acog_sd.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_acog_sd.paa";
 
 	MP7_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_FL_Pist = "DZE_Wep_MP7_ACOG_SD_FL";
-		DZE_Item_Att_MFL_Pist = "DZE_Wep_MP7_ACOG_SD_MFL";
+		DZE_Item_Att_FL_Pistol = "DZE_Wep_MP7_ACOG_FL_SD";
+		DZE_Item_Att_MFL_Pistol = "DZE_Wep_MP7_ACOG_MFL_SD";
 	};
 
 	class ItemActions {
@@ -644,13 +664,14 @@ class DZE_Wep_MP7_ACOG_SD: DZE_Wep_MP7_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MP7_ACOG_SD_FL: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_ACOG_SD_FL_NAME";
+class DZE_Wep_MP7_ACOG_FL_SD: DZE_Wep_MP7_SD {
+	displayName = "$STR_DZE_WEP_MP7_ACOG_FL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_ACOG_FL_SD_DESC";
 	model = "\C1987_Mp7\mp7_acog_sd_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_acog_sd.paa";
 
@@ -663,21 +684,22 @@ class DZE_Wep_MP7_ACOG_SD_FL: DZE_Wep_MP7_SD {
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_MP7_SD_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_MP7_FL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_ACOG_FL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_ACOG_FL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_FL_Pist',_id,'DZE_Wep_MP7_ACOG_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_FL_Pistol',_id,'DZE_Wep_MP7_ACOG_SD'] call player_removeAttachment";
 		};
 	};
 };
 
-class DZE_Wep_MP7_ACOG_SD_MFL: DZE_Wep_MP7_SD {
-	displayName = "$STR_DZ_WPN_MP7_ACOG_SD_MFL_NAME";
+class DZE_Wep_MP7_ACOG_MFL_SD: DZE_Wep_MP7_SD {
+	displayName = "$STR_DZE_WEP_MP7_ACOG_MFL_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_MP7_ACOG_MFL_SD_DESC";
 	model = "\C1987_Mp7\mp7_acog_sd_t.p3d";
 	picture = "\C1987_Mp7\equip\gui_mp7_acog_sd.paa";
 
@@ -690,15 +712,15 @@ class DZE_Wep_MP7_ACOG_SD_MFL: DZE_Wep_MP7_SD {
 	class ItemActions {
 		class RemoveACOG {
 			text = "$STR_DZ_ATT_ACOG_RMVE";
-			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_MP7_SD_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_ACOG',_id,'DZE_Wep_MP7_MFL_SD'] call player_removeAttachment";
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup9',_id,'DZE_Wep_MP7_ACOG_MFL'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_9',_id,'DZE_Wep_MP7_ACOG_MFL'] call player_removeAttachment";
 		};
 		class RemoveFlashlight {
 			text = "$STR_DZ_ATT_FL_RFL_RMVE";
-			script = "; ['DZE_Item_Att_MFL_Pist',_id,'DZE_Wep_MP7_ACOG_SD'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_MFL_Pistol',_id,'DZE_Wep_MP7_ACOG_SD'] call player_removeAttachment";
 		};
 	};
 };

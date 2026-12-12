@@ -25,7 +25,6 @@ class DZE_SUV_Armored_Base: Car {
 	transportSoldier = 3;
 	fuelCapacity = 130;
 	supplyRadius = 1.3;
-	weapons[] = {"MiniCarHorn"};
 	cargoAction[] = {"SUV_Cargo_EP1","SUV_Cargo02_EP1","SUV_Cargo01_EP1"};
 	outsideSoundFilter = 1;
 	insideSoundCoef = 0.8;
@@ -267,16 +266,16 @@ class DZE_Veh_SUV_Armored_M134: DZE_SUV_Armored_Base {
 			maxElev = 45;
 			initElev = 0;
 			soundServo[] = {"\ca\sounds\vehicles\servos\turret-1",0.031622775,1,15};
-			weapons[] = {"M134"};
+			weapons[] = {"DZE_WepVeh_M134"};
 			maxHorizontalRotSpeed = 1.8;
 			maxVerticalRotSpeed = 1.8;
-			magazines[] = {"2000Rnd_762x51_M134"};
+			magazines[] = {"DZE_Mag_2000Rnd_762x51_M134"};
 		};
 	};
 	class AnimationSources: AnimationSources {
 		class Revolving {
 			source = "revolving";
-			weapon = "M134";
+			weapon = "DZE_WepVeh_M134";
 		};
 		class HideGun_01 {
 			source = "user";
@@ -374,9 +373,15 @@ class DZE_Veh_SUV_Armored_M134_4: DZE_Veh_SUV_Armored_M134_3 {
 
 class DZE_Veh_SUV_Armored_PKT: DZE_Veh_SUV_Armored_M134 {
 	displayName = "$STR_VEH_NAME_SUV_PKT_ARMORED";
+	class AnimationSources: AnimationSources {
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+	};
 	class Turrets: Turrets {
 		class MainTurret: MainTurret {
-			weapons[] = {"PKTBC"};
+			weapons[] = {"DZE_WepVeh_PKTBC"};
 			magazines[] = {"DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK","DZE_Mag_100Rnd_762x54_PK"};
 		};
 	};

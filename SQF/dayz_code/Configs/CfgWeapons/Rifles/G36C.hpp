@@ -7,10 +7,11 @@
 };
 
 #define G36C_SD_Magazines magazines[] = {\
-	"DZE_Mag_30Rnd_556x45_G36SD",\
-	"DZE_Mag_30Rnd_556x45_StanagSD",\
-	"DZE_Mag_60Rnd_556x45_StanagSD_Taped",\
-	"DZE_Mag_100Rnd_556x45_BetaCMagSD"\
+	"DZE_Mag_30Rnd_556x45_G36_SD",\
+	"DZE_Mag_30Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_20Rnd_556x45_Stanag_SD",\
+	"DZE_Mag_60Rnd_556x45_Stanag_Taped_SD",\
+	"DZE_Mag_100Rnd_556x45_BetaCMag_SD"\
 };
 
 #define G36C_ACOG modelOptics = "\Ca\weapons_E\SCAR\ACOG_TA31_optic_4x.p3d";\
@@ -49,7 +50,8 @@ class OpticsModes {\
 }
 
 class DZE_Wep_G36C : G36C {
-	displayName = "$STR_DZ_WPN_G36C_NAME";
+	displayName = "$STR_DZE_WEP_G36C_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_DESC";
 	model = "z\addons\dayz_communityweapons\g36c\g36c.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_ca.paa";
 	G36C_Magazines
@@ -57,12 +59,13 @@ class DZE_Wep_G36C : G36C {
 		DZE_Item_Att_CCO = "DZE_Wep_G36C_CCO";
 		DZE_Item_Att_Holo = "DZE_Wep_G36C_Holo";
 		DZE_Item_Att_ACOG = "DZE_Wep_G36C_ACOG";
-		DZE_Item_Att_Sup556 = "DZE_Wep_G36C_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_G36C_SD";
 	};
 };
 
 class DZE_Wep_G36C_SD : G36_C_SD_eotech {
-	displayName = "$STR_DZ_WPN_G36C_SD_NAME";
+	displayName = "$STR_DZE_WEP_G36C_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_SD_DESC";
 	model = "z\addons\dayz_communityweapons\g36c\g36c_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_sd_ca.paa";
 
@@ -77,18 +80,19 @@ class DZE_Wep_G36C_SD : G36_C_SD_eotech {
 	class ItemActions {
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_G36C'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_G36C'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_G36C_CCO : DZE_Wep_G36C {
-	displayName = "$STR_DZ_WPN_G36C_CCO_NAME";
+	displayName = "$STR_DZE_WEP_G36C_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_CCO_DESC";
 	model = "z\addons\dayz_communityweapons\g36c\g36c_cco.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_cco_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_G36C_CCO_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_G36C_CCO_SD";
 	};
 
 	class ItemActions {
@@ -100,7 +104,8 @@ class DZE_Wep_G36C_CCO : DZE_Wep_G36C {
 };
 
 class DZE_Wep_G36C_CCO_SD : DZE_Wep_G36C_SD {
-	displayName = "$STR_DZ_WPN_G36C_CCO_SD_NAME";
+	displayName = "$STR_DZE_WEP_G36C_CCO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_CCO_SD_DESC";
 	model = "z\addons\dayz_communityweapons\g36c\g36c_cco_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_cco_sd_ca.paa";
 
@@ -113,18 +118,19 @@ class DZE_Wep_G36C_CCO_SD : DZE_Wep_G36C_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_G36C_CCO'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_G36C_CCO'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_G36C_Holo : DZE_Wep_G36C {
-	displayName = "$STR_DZ_WPN_G36C_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_G36C_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_HOLO_DESC";
 	model = "z\addons\dayz_communityweapons\g36c\g36c_holo.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_holo_ca.paa";
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_G36C_Holo_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_G36C_Holo_SD";
 	};
 
 	class ItemActions {
@@ -136,7 +142,8 @@ class DZE_Wep_G36C_Holo : DZE_Wep_G36C {
 };
 
 class DZE_Wep_G36C_Holo_SD : DZE_Wep_G36C_SD {
-	displayName = "$STR_DZ_WPN_G36C_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_G36C_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_HOLO_SD_DESC";
 	model = "z\addons\dayz_communityweapons\g36c\g36c_holo_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_holo_sd_ca.paa";
 
@@ -149,20 +156,21 @@ class DZE_Wep_G36C_Holo_SD : DZE_Wep_G36C_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_G36C_Holo'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_G36C_Holo'] call player_removeAttachment";
 		};
 	};
 };
 
 class DZE_Wep_G36C_ACOG : DZE_Wep_G36C {
-	displayName = "$STR_DZ_WPN_G36C_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_G36C_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_ACOG_DESC";
 	model = "z\addons\dayz_communityweapons\g36c\g36c_acog.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_acog_ca.paa";
 
 	G36C_ACOG;
 
 	class Attachments {
-		DZE_Item_Att_Sup556 = "DZE_Wep_G36C_ACOG_SD";
+		DZE_Item_Att_Sup_556 = "DZE_Wep_G36C_ACOG_SD";
 	};
 
 	class ItemActions {
@@ -174,7 +182,8 @@ class DZE_Wep_G36C_ACOG : DZE_Wep_G36C {
 };
 
 class DZE_Wep_G36C_ACOG_SD : DZE_Wep_G36C_SD {
-	displayName = "$STR_DZ_WPN_G36C_ACOG_SD_NAME";
+	displayName = "$STR_DZE_WEP_G36C_ACOG_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_ACOG_SD_DESC";
 	model = "z\addons\dayz_communityweapons\g36c\g36c_acog_sd.p3d";
 	picture = "\z\addons\dayz_communityweapons\g36c\data\w_g36c_acog_sd_ca.paa";
 
@@ -189,21 +198,23 @@ class DZE_Wep_G36C_ACOG_SD : DZE_Wep_G36C_SD {
 		};
 		class RemoveSuppressor {
 			text = "$STR_ATTACHMENT_RMVE_Silencer";
-			script = "; ['DZE_Item_Att_Sup556',_id,'DZE_Wep_G36C_ACOG'] call player_removeAttachment";
+			script = "; ['DZE_Item_Att_Sup_556',_id,'DZE_Wep_G36C_ACOG'] call player_removeAttachment";
 		};
 	};
 };
 
 class G36C_camo;
 class DZE_Wep_G36C_Camo : G36C_camo {
-	displayName = "$STR_DZ_WPN_G36C_CAMO_NAME";
+	displayName = "$STR_DZE_WEP_G36C_CAMO_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_CAMO_DESC";
 
 	G36C_Magazines
 };
 
 class G36_C_SD_camo;
 class DZE_Wep_G36C_Camo_Holo_SD : G36_C_SD_camo {
-	displayName = "$STR_DZ_WPN_G36C_CAMO_HOLO_SD_NAME";
+	displayName = "$STR_DZE_WEP_G36C_CAMO_HOLO_SD_NAME";
+	descriptionShort = "$STR_DZE_WEP_G36C_CAMO_HOLO_SD_DESC";
 
 	G36C_SD_Magazines
 };

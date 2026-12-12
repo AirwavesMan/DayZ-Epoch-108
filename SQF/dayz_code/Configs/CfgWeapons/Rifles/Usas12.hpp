@@ -5,8 +5,8 @@
 
 class DZE_Wep_USAS12: Saiga12K {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_USAS12_NAME";
-	descriptionShort = "$STR_DZ_WPN_USAS12_DESC";
+	displayName = "$STR_DZE_WEP_USAS12_NAME";
+	descriptionShort = "$STR_DZE_WEP_USAS12_DESC";
 	model = "\z\addons\dayz_epoch_w\usas12\h4_usas12.p3d";
 	picture	="\z\addons\dayz_epoch_w\usas12\data\w_usas_ca.paa";
 	modelOptics = "-";

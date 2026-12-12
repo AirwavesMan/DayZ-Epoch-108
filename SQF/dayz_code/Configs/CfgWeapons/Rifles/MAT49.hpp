@@ -4,8 +4,8 @@
 
 class DZE_Wep_MAT49: MP5A5 {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_MAT49_NAME";
-	descriptionShort = "$STR_DZ_WPN_MAT49_DESC";
+	displayName = "$STR_DZE_WEP_MAT49_NAME";
+	descriptionShort = "$STR_DZE_WEP_MAT49_DESC";
 	model = "\z\addons\dayz_epoch_w\mat49\h4_mat49";
 	picture	= "\z\addons\dayz_epoch_w\mat49\data\W_mat49_CA.paa";
 	MAT49_Magazines

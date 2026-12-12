@@ -23,8 +23,8 @@ class OpticsModes {\
 
 class DZE_Wep_G3: DZE_Wep_FNFAL {
 	scope = 2;
-	displayName	= "$STR_DZ_WPN_G3_NAME";
-	descriptionShort = "$STR_DZ_WPN_G3_DESC";
+	displayName = "$STR_DZE_WEP_G3_NAME";
+	descriptionShort = "$STR_DZE_WEP_G3_DESC";
 	model = "\z\addons\dayz_epoch_w\g3\h4g3.p3d";
 	picture	= "\z\addons\dayz_epoch_w\g3\data\w_g3_ca.paa";
 	UiPicture = "\CA\weapons\data\Ico\i_regular_CA.paa";
@@ -72,7 +72,8 @@ class DZE_Wep_G3: DZE_Wep_FNFAL {
 };
 
 class DZE_Wep_G3A3: DZE_Wep_G3 {
-	displayName = "$STR_DZ_WPN_G3A3_NAME";
+	displayName = "$STR_DZE_WEP_G3A3_NAME";
+	descriptionShort = "$STR_DZE_WEP_G3A3_DESC";
 	model = "\C1987_G3\g3.p3d";
 	picture = "\C1987_G3\equip\g3.paa";
 
@@ -84,7 +85,8 @@ class DZE_Wep_G3A3: DZE_Wep_G3 {
 };
 
 class DZE_Wep_G3A3_CCO: DZE_Wep_G3A3 {
-	displayName = "$STR_DZ_WPN_G3A3_CCO_NAME";
+	displayName = "$STR_DZE_WEP_G3A3_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_G3A3_CCO_DESC";
 	model = "\C1987_G3\g3_aimshot.p3d";
 	picture = "\C1987_G3\equip\g3_aim.paa";
 	class Attachments {};
@@ -98,7 +100,8 @@ class DZE_Wep_G3A3_CCO: DZE_Wep_G3A3 {
 };
 
 class DZE_Wep_G3A3_Holo: DZE_Wep_G3A3 {
-	displayName = "$STR_DZ_WPN_G3A3_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_G3A3_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_G3A3_HOLO_DESC";
 	model = "\C1987_G3\g3_eotech.p3d";
 	picture = "\C1987_G3\equip\g3_eotech.paa";
 	class Attachments {};
@@ -112,7 +115,8 @@ class DZE_Wep_G3A3_Holo: DZE_Wep_G3A3 {
 };
 
 class DZE_Wep_G3A3_ACOG: DZE_Wep_G3A3 {
-	displayName = "$STR_DZ_WPN_G3A3_ACOG_NAME";
+	displayName = "$STR_DZE_WEP_G3A3_ACOG_NAME";
+	descriptionShort = "$STR_DZE_WEP_G3A3_ACOG_DESC";
 	model = "\C1987_G3\g3_acog.p3d";
 	picture = "\C1987_G3\equip\g3_acog.paa";
 	class Attachments {};
@@ -127,7 +131,8 @@ class DZE_Wep_G3A3_ACOG: DZE_Wep_G3A3 {
 };
 
 class DZE_Wep_G3_SG1: DZE_Wep_G3A3 {
-	displayName = "$STR_DZ_WPN_G3_SG1_NAME";
+	displayName = "$STR_DZE_WEP_G3_SG1_NAME";
+	descriptionShort = "$STR_DZE_WEP_G3_SG1_DESC";
 	model = "\C1987_G3\g3sg1.p3d";
 	picture = "\C1987_G3\equip\g3sg1.paa";
 	modelOptics = "\ca\weapons\2Dscope_MilDot_10";
@@ -173,7 +178,8 @@ class DZE_Wep_G3_SG1: DZE_Wep_G3A3 {
 };
 
 class DZE_Wep_G3_SG1_Bipod: DZE_Wep_G3_SG1 {
-	displayName = "$STR_DZ_WPN_G3_SG1_BIPOD_NAME";
+	displayName = "$STR_DZE_WEP_G3_SG1_BIPOD_NAME";
+	descriptionShort = "$STR_DZE_WEP_G3_SG1_BIPOD_DESC";
 	model = "\C1987_G3\g3sg1_bipod.p3d";
 	picture = "\C1987_G3\equip\g3sg1_bipod.paa";
 	class Single : Single {

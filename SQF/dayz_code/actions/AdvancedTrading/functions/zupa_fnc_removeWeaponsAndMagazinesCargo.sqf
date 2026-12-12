@@ -1,6 +1,6 @@
 	/* ----------------------------------------------------------------------------
 	Examples:
-	   _result = [_backpack, ["SmokeShell","M16_AMMO"],["M16","M16","M240"], _vehInfo] call ZUPA_fnc_removeWeaponsAndMagazinesCargo;
+	   _result = [_backpack, ["DZE_Mag_Grenade_Smoke_White","M16_AMMO"],["M16","M16","M240"], _vehInfo] call ZUPA_fnc_removeWeaponsAndMagazinesCargo;
 	   _result == [[1,0,0,1,1,1,0],[1,0,0,1],[]]; // 1 = success, 0 = fail ->(item was not in cargo)
 
 	Author:

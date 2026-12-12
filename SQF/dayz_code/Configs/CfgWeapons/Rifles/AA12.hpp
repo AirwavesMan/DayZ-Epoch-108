@@ -6,6 +6,8 @@
 
 class AA12_PMC;
 class DZE_Wep_AA12: AA12_PMC {
+	displayName = "$STR_DZE_WEP_AA12_NAME";
+	descriptionShort = "$STR_DZE_WEP_AA12_DESC";
 	AA12_Magazines
 };
 

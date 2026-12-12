@@ -1,10 +1,10 @@
-class DZE_Melee_BaseBallBat : DZE_Melee_Weapon_Base {
+class DZE_Melee_BaseballBat : DZE_Melee_Weapon_Base {
 	scope = 2;	
-	displayName = "$STR_EQUIP_NAME_BASEBALLBAT";
-	descriptionShort = "$STR_EQUIP_DESC_BASEBALLBAT";
+	displayName = "$STR_DZE_WEP_MELEE_BASEBALLBAT_NAME";
+	descriptionShort = "$STR_DZE_WEP_MELEE_BASEBALLBAT_DESC";
 	model = "\z\addons\dayz_communityassets\models\baseball_bat_weaponized.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_baseball_bat_ca.paa";
-	droppeditem = "DZE_Melee_BaseBallBat";
+	droppeditem = "DZE_Melee_BaseballBat";
 	magazines[] = {"DZE_Mag_Melee_Bat"};
 	
 	class Library {
@@ -18,9 +18,9 @@ class DZE_Melee_BaseBallBat : DZE_Melee_Weapon_Base {
 			neednearby[] = {};
 			requiretools[] = {"DZE_Tool_Toolbox"};
 			output[] = {};
-			outputweapons[] = {"DZE_Melee_BaseBallBatNails"};
+			outputweapons[] = {"DZE_Melee_BaseballBatNails"};
 			input[] = {{"DZE_Item_Metal_Nails",1}};
-			inputweapons[] = {"DZE_Melee_BaseBallBat"};
+			inputweapons[] = {"DZE_Melee_BaseballBat"};
 		};
 		class Crafting1 {
 			text = "$STR_CRAFTING_BASEBALLBATBARBED";
@@ -28,20 +28,20 @@ class DZE_Melee_BaseBallBat : DZE_Melee_Weapon_Base {
 			neednearby[] = {};
 			requiretools[] = {"DZE_Tool_Toolbox"};
 			output[] = {};
-			outputweapons[] = {"DZE_Melee_BaseBallBatBarbed"};
+			outputweapons[] = {"DZE_Melee_BaseballBatBarbed"};
 			input[] = {{"DZE_Item_Metal_Nails",1},{"DZE_Item_Kit_Wire",1}};
-			inputweapons[] = {"DZE_Melee_BaseBallBat"};
+			inputweapons[] = {"DZE_Melee_BaseballBat"};
 		};		
 	};	
 };
 
-class DZE_Melee_BaseBallBatBarbed : DZE_Melee_Weapon_Base {
+class DZE_Melee_BaseballBatBarbed : DZE_Melee_Weapon_Base {
 	scope = 2;
-	displayName="$STR_EQUIP_NAME_BASEBALLBATBARBED";
-	descriptionShort="$STR_EQUIP_DESC_BASEBALLBATBARBED";
+	displayName = "$STR_DZE_WEP_MELEE_BASEBALLBATBARBED_NAME";
+	descriptionShort = "$STR_DZE_WEP_MELEE_BASEBALLBATBARBED_DESC";
 	model="\z\addons\dayz_communityassets\models\baseball_bat_barbed_weaponized.p3d";
 	picture="\z\addons\dayz_communityassets\pictures\equip_baseball_bat_barbed_ca.paa";
-	droppeditem = "DZE_Melee_BaseBallBatBarbed";
+	droppeditem = "DZE_Melee_BaseballBatBarbed";
 
 	
 	magazines[] = {"DZE_Mag_Melee_BatBarbed"};
@@ -52,13 +52,13 @@ class DZE_Melee_BaseBallBatBarbed : DZE_Melee_Weapon_Base {
 	};
 };
 
-class DZE_Melee_BaseBallBatNails : DZE_Melee_Weapon_Base {
+class DZE_Melee_BaseballBatNails : DZE_Melee_Weapon_Base {
 	scope = 2;
-	displayName="$STR_EQUIP_NAME_BASEBALLBATNAILS";
-	descriptionShort="$STR_EQUIP_DESC_BASEBALLBATNAILS";
+	displayName = "$STR_DZE_WEP_MELEE_BASEBALLBATNAILS_NAME";
+	descriptionShort = "$STR_DZE_WEP_MELEE_BASEBALLBATNAILS_DESC";
 	model="\z\addons\dayz_communityassets\models\baseball_bat_nails_weaponized.p3d";
 	picture="\z\addons\dayz_communityassets\pictures\equip_baseball_bat_nails_ca.paa";
-	droppeditem = "DZE_Melee_BaseBallBatNails";
+	droppeditem = "DZE_Melee_BaseballBatNails";
 
 	
 	magazines[] = {"DZE_Mag_Melee_BatNails"};

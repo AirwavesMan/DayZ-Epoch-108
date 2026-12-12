@@ -2,7 +2,7 @@
 {
 	weight = 0.419;
 };
-class DZE_Item_Att_BELT
+class DZE_Item_Att_Belt
 {
 	weight = 0.215;
 };
@@ -14,7 +14,7 @@ class DZE_Item_Att_FL
 {
 	weight = 0.015;
 };
-class DZE_Item_Att_FL_Pist
+class DZE_Item_Att_FL_Pistol
 {
 	weight = 0.010;
 };
@@ -22,7 +22,7 @@ class DZE_Item_Att_MFL
 {
 	weight = 0.025;
 };
-class DZE_Item_Att_MFL_Pist
+class DZE_Item_Att_MFL_Pistol
 {
 	weight = 0.015;
 };
@@ -50,23 +50,23 @@ class DZE_Item_Att_PSO1
 {
 	weight = 0.616;
 };
-class DZE_Item_Att_SA58RIS
+class DZE_Item_Att_Sa58_RIS
 {
 	weight = 0.157;
 };
-class DZE_Item_Att_SCOPED
+class DZE_Item_Att_Scope
 {
 	weight = 0.415;
 };
-class DZE_Item_Att_Sup9
+class DZE_Item_Att_Sup_9
 {
 	weight = 0.335;
 };
-class DZE_Item_Att_Sup545
+class DZE_Item_Att_Sup_545
 {
 	weight = 0.83;
 };
-class DZE_Item_Att_Sup556
+class DZE_Item_Att_Sup_556
 {
 	weight = 0.68;
 };
@@ -90,37 +90,27 @@ class DZE_Item_Att_NV
 	weight = 3.3;
 };
 
-class DZE_Item_Att_Sup45
+class DZE_Item_Att_Sup_45
 {
 	weight = 0.156;
 };
 
-class DZE_Item_Att_Sup762
+class DZE_Item_Att_Sup_762
 {
 	weight = 0.435;
 };
 
-class DZE_Item_Att_SupBizon
-{
-	weight = 0.526;
-};
-
-class DZE_Item_Att_SupMakarov
-{
-	weight = 0.23;
-};
-
-class DZE_Item_Att_Tws
+class DZE_Item_Att_TWS
 {
 	weight = 4.5;
 };
 
-class DZE_Item_Att_Sup10
+class DZE_Item_Att_Sup_10
 {
 	weight = 0.436;
 };
 
-class DZE_Item_Att_Sup68
+class DZE_Item_Att_Sup_68
 {
 	weight = 0.396;
 };
@@ -128,11 +118,11 @@ class DZE_Item_Att_Ghillie_Desert
 {
 	weight = 0.3;
 };
-class DZE_Item_Att_Sup57
+class DZE_Item_Att_Sup_57
 { 
 	weight = 0.15; 
 };
-class DZE_Item_Att_Sup939
+class DZE_Item_Att_Sup_939
 { 
 	weight = 0.217; 
 };

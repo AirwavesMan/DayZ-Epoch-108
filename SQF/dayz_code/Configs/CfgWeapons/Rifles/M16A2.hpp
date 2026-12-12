@@ -8,6 +8,8 @@
 
 //no attachments on either of the M16A2s.
 class DZE_Wep_M16A2 : M16A2 {
+	displayName = "$STR_DZE_WEP_M16A2_NAME";
+	descriptionShort = "$STR_DZE_WEP_M16A2_DESC";
 	M16A2_Magazines
 	class Attachments {
 		DZE_Item_Att_M203 = "DZE_Wep_M16A2_GL";
@@ -16,6 +18,8 @@ class DZE_Wep_M16A2 : M16A2 {
 
 class M16A2GL;
 class DZE_Wep_M16A2_GL : M16A2GL {
+	displayName = "$STR_DZE_WEP_M16A2_GL_NAME";
+	descriptionShort = "$STR_DZE_WEP_M16A2_GL_DESC";
 	M16A2_Magazines
 	class ItemActions {
 		class RemoveGL {
@@ -27,8 +31,8 @@ class DZE_Wep_M16A2_GL : M16A2GL {
 //ice apo resistance mod m16
 class DZE_Wep_M16A2_Rusty : M16A2 {
 	scope = 2;
-	displayName = "$STR_DZE_WPN_M16RUSTY_NAME";
-	descriptionShort = "$STR_DZE_WPN_M16RUSTY_DESC";
+	displayName = "$STR_DZE_WEP_M16A2_RUSTY_NAME";
+	descriptionShort = "$STR_DZE_WEP_M16A2_RUSTY_DESC";
 	picture = "\ice_apo_weapons\Data\m16_ca.paa";
 	model = "\ice_apo_weapons\M16_proxy";
 	selectionFireAnim = "zasleh";

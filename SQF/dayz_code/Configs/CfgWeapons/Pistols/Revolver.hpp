@@ -1,17 +1,21 @@
 class revolver_EP1;
 class DZE_Wep_Revolver: revolver_EP1 {
+	displayName = "$STR_DZE_WEP_REVOLVER_NAME";
+	descriptionShort = "$STR_DZE_WEP_REVOLVER_DESC";
 	magazines[] = {DZE_Mag_6Rnd_45ACP};
 };
 
 class revolver_gold_EP1;
 class DZE_Wep_Revolver_Gold: revolver_gold_EP1 {
+	displayName = "$STR_DZE_WEP_REVOLVER_GOLD_NAME";
+	descriptionShort = "$STR_DZE_WEP_REVOLVER_GOLD_DESC";
 	magazines[] = {DZE_Mag_6Rnd_45ACP};
 };
 
 class DZE_Wep_Colt_Anaconda: Pistol {
 	scope = 2;
-	displayName = "$STR_DZ_WPN_COLT_ANACONDA_NAME";
-	descriptionShort = "$STR_DZ_WPN_COLT_ANACONDA_DESC";
+	displayName = "$STR_DZE_WEP_COLT_ANACONDA_NAME";
+	descriptionShort = "$STR_DZE_WEP_COLT_ANACONDA_DESC";
 	model = "\RH_de\RH_anac.p3d";
 	picture = "\RH_de\inv\anac.paa";
 	modelOptics = "-";
@@ -39,14 +43,15 @@ class DZE_Wep_Colt_Anaconda: Pistol {
 };
 
 class DZE_Wep_Colt_Anaconda_Gold: DZE_Wep_Colt_Anaconda {
-	displayName = "$STR_DZ_WPN_COLT_ANACONDA_GOLD_NAME";
+	displayName = "$STR_DZE_WEP_COLT_ANACONDA_GOLD_NAME";
+	descriptionShort = "$STR_DZE_WEP_COLT_ANACONDA_GOLD_DESC";
 	model = "\RH_de\RH_anacg.p3d";
 	picture = "\RH_de\inv\anacg.paa";
 };
 
 class DZE_Wep_Colt_Bull: DZE_Wep_Colt_Anaconda {
-	displayName = "$STR_DZ_WPN_TAURUS_NAME";
-	descriptionShort = "$STR_DZ_WPN_TAURUS_DESC";
+	displayName = "$STR_DZE_WEP_COLT_BULL_NAME";
+	descriptionShort = "$STR_DZE_WEP_COLT_BULL_DESC";
 	model = "\RH_de\RH_bull.p3d";
 	picture = "\RH_de\inv\bull.paa";
 	begin1[] = {"\RH_de\sound\bull.wss",0.794328,1,800};
@@ -54,8 +59,8 @@ class DZE_Wep_Colt_Bull: DZE_Wep_Colt_Anaconda {
 };
 
 class DZE_Wep_Colt_Python: DZE_Wep_Colt_Anaconda {
-	displayName = "$STR_DZ_WPN_COLT_PYTHON_NAME";
-	descriptionShort = "$STR_DZ_WPN_COLT_PYTHON_DESC";
+	displayName = "$STR_DZE_WEP_COLT_PYTHON_NAME";
+	descriptionShort = "$STR_DZE_WEP_COLT_PYTHON_DESC";
 	model = "\RH_de\RH_python.p3d";
 	picture = "\RH_de\inv\python.paa";
 	recoil = "ColtPython_Recoil";
@@ -65,8 +70,8 @@ class DZE_Wep_Colt_Python: DZE_Wep_Colt_Anaconda {
 };
 
 class DZE_Wep_Colt_Revolver: DZE_Wep_Revolver {
-	displayName	= "$STR_DZ_WPN_COLT_REVOLVER_NAME";
-	descriptionShort = "$STR_DZ_WPN_COLT_REVOLVER_DESC";
+	displayName = "$STR_DZE_WEP_COLT_REVOLVER_NAME";
+	descriptionShort = "$STR_DZE_WEP_COLT_REVOLVER_DESC";
 	model = "\z\addons\dayz_epoch_w\colt\h4_colt";
 	picture	= "\z\addons\dayz_epoch_w\colt\data\w_colt_ca.paa";
 	begin1[] = {"\RH_de\sound\anac.wss",0.794328,1,800};

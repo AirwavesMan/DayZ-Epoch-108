@@ -5,7 +5,8 @@
 };
 
 class DZE_Wep_AKM : AK_47_M {
-	displayName = "$STR_DZ_WPN_AKM_NAME";
+	displayName = "$STR_DZE_WEP_AKM_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKM_DESC";
 	model = "z\addons\dayz_communityweapons\akm\akm.p3d";
 	picture = "\z\addons\dayz_communityweapons\akm\data\w_akm_ca.paa";
 	weaponInfoType = "RscWeaponZeroing";
@@ -28,7 +29,8 @@ class DZE_Wep_AKM : AK_47_M {
 };
 
 class DZE_Wep_AKM_Kobra : DZE_Wep_AKM {
-	displayName = "$STR_DZ_WPN_AKM_KOBRA_NAME";
+	displayName = "$STR_DZE_WEP_AKM_KOBRA_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKM_KOBRA_DESC";
 	model = "z\addons\dayz_communityweapons\akm\akm_kobra.p3d";
 	picture = "\z\addons\dayz_communityweapons\akm\data\w_akm_kobra_ca.paa";
 	weaponInfoType = "RscWeaponEmpty";
@@ -51,7 +53,8 @@ class DZE_Wep_AKM_Kobra : DZE_Wep_AKM {
 };
 
 class DZE_Wep_AKM_PSO1 : DZE_Wep_AKM_Kobra {
-	displayName = "$STR_DZ_WPN_AKM_PSO1_NAME";
+	displayName = "$STR_DZE_WEP_AKM_PSO1_NAME";
+	descriptionShort = "$STR_DZE_WEP_AKM_PSO1_DESC";
 	model = "z\addons\dayz_communityweapons\akm\akm_pso.p3d";
 	picture = "\z\addons\dayz_communityweapons\akm\data\w_akm_pso_ca.paa";
 	modelOptics = "\ca\weapons\optika_snpiere";

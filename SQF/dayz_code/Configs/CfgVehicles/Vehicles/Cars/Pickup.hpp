@@ -525,7 +525,11 @@ class DZE_Veh_Datsun_Grey_4: DZE_Veh_Datsun_Grey_3 {
 	};
 };
 
-class Pickup_PK_GUE;
+class Pickup_PK_base;
+class Pickup_PK_GUE: Pickup_PK_base {
+	class AnimationSources;
+	class Turrets;
+};
 class DZE_Veh_Pickup_PKT_GUE: Pickup_PK_GUE {
 	displayName = "$STR_VEH_NAME_PICKUP_GUE_PKT";
 	vehicleClass = "DZE Vehicles Cars";
@@ -536,7 +540,6 @@ class DZE_Veh_Pickup_PKT_GUE: Pickup_PK_GUE {
 	terrainCoef = 2.5;
 
 
-	class Turrets; // External class reference
 	class MainTurret; // External class reference
 	supplyRadius = 1.3;
 
@@ -552,15 +555,36 @@ class DZE_Veh_Pickup_PKT_GUE: Pickup_PK_GUE {
 	class HitGlass3; // External class reference
 	class HitGlass4; // External class reference
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Pickup_PKT_GUE_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	// External class reference
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
 class DZE_Veh_Pickup_PKT_GUE_1: DZE_Veh_Pickup_PKT_GUE {
 	displayName = "$STR_VEH_NAME_PICKUP_GUE_PKT+";
 	original = "DZE_Veh_Pickup_PKT_GUE";
-	maxSpeed = 150; // max engine limit 125-130
+	// Inherited maxSpeed is 150. Observed engine limit: 125-130.
 	terrainCoef = 1.8;
 
 	class Upgrades {
@@ -626,7 +650,10 @@ class DZE_Veh_Pickup_PKT_GUE_4: DZE_Veh_Pickup_PKT_GUE_3 {
 	fuelCapacity = 210; // car 100
 };
 
-class Pickup_PK_TK_GUE_EP1;
+class Pickup_PK_TK_GUE_EP1: Pickup_PK_base {
+	class AnimationSources;
+	class Turrets;
+};
 class DZE_Veh_Pickup_PKT_TK: Pickup_PK_TK_GUE_EP1 {
 	displayName = "$STR_VEH_NAME_PICKUP_TK_PKT";
 	vehicleClass = "DZE Vehicles Cars";
@@ -637,7 +664,6 @@ class DZE_Veh_Pickup_PKT_TK: Pickup_PK_TK_GUE_EP1 {
 	terrainCoef = 2.5;
 
 
-	class Turrets; // External class reference
 	class MainTurret; // External class reference
 	supplyRadius = 1.3;
 
@@ -653,15 +679,36 @@ class DZE_Veh_Pickup_PKT_TK: Pickup_PK_TK_GUE_EP1 {
 	class HitGlass3; // External class reference
 	class HitGlass4; // External class reference
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Pickup_PKT_TK_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	// External class reference
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
 class DZE_Veh_Pickup_PKT_TK_1: DZE_Veh_Pickup_PKT_TK {
 	displayName = "$STR_VEH_NAME_PICKUP_TK_PKT+";
 	original = "DZE_Veh_Pickup_PKT_TK";
-	maxSpeed = 150; // max engine limit 125-130
+	// Inherited maxSpeed is 150. Observed engine limit: 125-130.
 	terrainCoef = 1.8;
 
 	class Upgrades {
@@ -727,7 +774,10 @@ class DZE_Veh_Pickup_PKT_TK_4: DZE_Veh_Pickup_PKT_TK_3 {
 	fuelCapacity = 210; // car 100
 };
 
-class Pickup_PK_INS;
+class Pickup_PK_INS: Pickup_PK_base {
+	class AnimationSources;
+	class Turrets;
+};
 class DZE_Veh_Pickup_PKT_INS: Pickup_PK_INS {
 	displayName = "$STR_VEH_NAME_PICKUP_INS_PKT";
 	vehicleClass = "DZE Vehicles Cars";
@@ -738,7 +788,6 @@ class DZE_Veh_Pickup_PKT_INS: Pickup_PK_INS {
 	terrainCoef = 2.5;
 
 
-	class Turrets; // External class reference
 	class MainTurret; // External class reference
 	supplyRadius = 1.3;
 
@@ -754,15 +803,36 @@ class DZE_Veh_Pickup_PKT_INS: Pickup_PK_INS {
 	class HitGlass3; // External class reference
 	class HitGlass4; // External class reference
 
+	class AnimationSources: AnimationSources {
+		class ReloadAnim {
+			source = "reload";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class ReloadMagazine {
+			source = "reloadmagazine";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+		class Revolving {
+			source = "revolving";
+			weapon = "DZE_WepVeh_PKTBC";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Pickup_PKT_INS_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",1},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	// External class reference
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_PKTBC"};
+			magazines[] = {"DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK", "DZE_Mag_100Rnd_762x54_PK"};
+		};
 	};
 };
 
 class DZE_Veh_Pickup_PKT_INS_1: DZE_Veh_Pickup_PKT_INS {
 	displayName = "$STR_VEH_NAME_PICKUP_INS_PKT+";
 	original = "DZE_Veh_Pickup_PKT_INS";
-	maxSpeed = 150; // max engine limit 125-130
+	// Inherited maxSpeed is 150. Observed engine limit: 125-130.
 	terrainCoef = 1.8;
 
 	class Upgrades {

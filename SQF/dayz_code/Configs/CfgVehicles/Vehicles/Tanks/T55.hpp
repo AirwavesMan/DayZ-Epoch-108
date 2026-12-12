@@ -1,4 +1,12 @@
-class T55_TK_EP1;
+class T55_Base: Tank {
+	class Turrets;
+};
+class T55_TK_EP1: T55_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_T55_TK: T55_TK_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_T55_TK";
@@ -14,8 +22,20 @@ class DZE_Veh_T55_TK: T55_TK_EP1 {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_D10";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_T55_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_D10", "DZE_WepVeh_SGMT"};
+			magazines[] = {"DZE_Mag_21Rnd_100mmHEAT_D10", "DZE_Mag_22Rnd_100mm_HE_2A70", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT"};
+		};
 	};
 };
 
@@ -56,7 +76,12 @@ class DZE_Veh_T55_TK_4: DZE_Veh_T55_TK_3 {
 	fuelCapacity = 1200; // base 700
 };
 
-class T55_TK_GUE_EP1;
+class T55_TK_GUE_EP1: T55_Base {
+	class AnimationSources;
+	class Turrets: Turrets {
+		class MainTurret;
+	};
+};
 class DZE_Veh_T55_TK_GUE: T55_TK_GUE_EP1 {
 	scope = 2;
 	displayName = "$STR_VEH_NAME_T55_TK_GUE";
@@ -72,8 +97,20 @@ class DZE_Veh_T55_TK_GUE: T55_TK_GUE_EP1 {
 	supplyRadius = 1.8;
 
 
+	class AnimationSources: AnimationSources {
+		class recoil_source {
+			source = "reload";
+			weapon = "DZE_WepVeh_D10";
+		};
+	};
 	class Upgrades {
 		DZE_Item_Upgrade_TankORP[] = {"DZE_Veh_T55_TK_GUE_1",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankORP",1},{"DZE_Item_Parts_Engine",6},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_D10", "DZE_WepVeh_SGMT"};
+			magazines[] = {"DZE_Mag_21Rnd_100mmHEAT_D10", "DZE_Mag_22Rnd_100mm_HE_2A70", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT", "DZE_Mag_200Rnd_762x54_PKT"};
+		};
 	};
 };
 

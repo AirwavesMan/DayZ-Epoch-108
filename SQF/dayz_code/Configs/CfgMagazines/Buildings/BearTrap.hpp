@@ -29,7 +29,7 @@ class DZE_Item_Kit_Trap_BearTrap: CA_Magazine {
 			neednearby[] = {};
 			requiretools[] = {"DZE_Tool_Toolbox"};
 			output[] = {{"DZE_Item_Kit_Trap_BearTrapSmoke",1}};
-			input[] = {{"DZE_Item_Tex_String",1},{"DZE_Item_Kit_Trap_BearTrap",1},{"DZE_Item_Wood_Pile",1},{"DZE_Item_Plastic_Duct_Tape",1},{"SmokeShell",1}};
+			input[] = {{"DZE_Item_Tex_String",1},{"DZE_Item_Kit_Trap_BearTrap",1},{"DZE_Item_Wood_Pile",1},{"DZE_Item_Plastic_Duct_Tape",1},{"DZE_Mag_Grenade_Smoke_White",1}};
 		};
 	};
 };

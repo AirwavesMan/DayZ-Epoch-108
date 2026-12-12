@@ -60,7 +60,7 @@ class DZE_Dingo_Base: Car {
 			stabilizedInAxes = "StabilizedInAxesBoth";
 			gunnerOpticsModel = "\ca\Weapons\2Dscope_RWS";
 			hasGunner = 1;
-			weapons[] = {"M240_veh"};
+			weapons[] = {"DZE_WepVeh_M240"};
 			magazines[] = {"DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240","DZE_Mag_100Rnd_762x51_M240"};
 			minElev = -25;
 			maxElev = 60;
@@ -290,20 +290,26 @@ class DZE_Veh_Dingo_M240_Woodland: DZE_Dingo_Base {
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
-			weapon = "MG3A1_veh_ACR";
+			weapon = "DZE_WepVeh_M240";
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "MG3A1_veh_ACR";
+			weapon = "DZE_WepVeh_M240";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "MG3A1_veh_ACR";
+			weapon = "DZE_WepVeh_M240";
 		};
 	};
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Dingo_M240_Woodland_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240"};
+		};
 	};
 };
 
@@ -351,6 +357,12 @@ class DZE_Veh_Dingo_M240_Desert: DZE_Veh_Dingo_M240_Woodland {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Dingo_M240_Desert_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_M240"};
+			magazines[] = {"DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240", "DZE_Mag_100Rnd_762x51_M240"};
+		};
 	};
 };
 
@@ -406,8 +418,8 @@ class DZE_Veh_Dingo_MK19_Woodland: DZE_Dingo_Base {
 			stabilizedInAxes = "StabilizedInAxesBoth";
 			gunnerOpticsModel = "\ca\Weapons\2Dscope_RWS";
 			hasGunner = 1;
-			weapons[] = {"MK19"};
-			magazines[] = {"48Rnd_40mm_MK19","48Rnd_40mm_MK19","48Rnd_40mm_MK19","48Rnd_40mm_MK19"};
+			weapons[] = {"DZE_WepVeh_Mk19"};
+			magazines[] = {"DZE_Mag_48Rnd_40mm_Mk19","DZE_Mag_48Rnd_40mm_Mk19","DZE_Mag_48Rnd_40mm_Mk19","DZE_Mag_48Rnd_40mm_Mk19"};
 			minElev = -25;
 			maxElev = 60;
 			viewGunnerInExternal = 0;
@@ -434,15 +446,15 @@ class DZE_Veh_Dingo_MK19_Woodland: DZE_Dingo_Base {
 	class AnimationSources: AnimationSources {
 		class ReloadAnim {
 			source = "reload";
-			weapon = "GMG_veh_ACR";
+			weapon = "DZE_WepVeh_Mk19";
 		};
 		class ReloadMagazine {
 			source = "reloadmagazine";
-			weapon = "GMG_veh_ACR";
+			weapon = "DZE_WepVeh_Mk19";
 		};
 		class Revolving {
 			source = "revolving";
-			weapon = "GMG_veh_ACR";
+			weapon = "DZE_WepVeh_Mk19";
 		};
 	};
 
@@ -495,6 +507,12 @@ class DZE_Veh_Dingo_MK19_Desert: DZE_Veh_Dingo_MK19_Woodland {
 
 	class Upgrades {
 		DZE_Item_Upgrade_CarORP[] = {"DZE_Veh_Dingo_MK19_Desert_1",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarORP",1},{"DZE_Item_Parts_Engine",2},{"DZE_Item_Parts_Wheel",4},{"DZE_Item_Metal_Screws",2}}};
+	};
+	class Turrets: Turrets {
+		class MainTurret: MainTurret {
+			weapons[] = {"DZE_WepVeh_Mk19"};
+			magazines[] = {"DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19", "DZE_Mag_48Rnd_40mm_Mk19"};
+		};
 	};
 };
 

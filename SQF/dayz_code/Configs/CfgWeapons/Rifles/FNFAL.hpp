@@ -4,7 +4,8 @@
 
 class FN_FAL;
 class DZE_Wep_FNFAL : FN_FAL {
-	displayName = "$STR_DZ_WPN_FNFAL_NAME";
+	displayName = "$STR_DZE_WEP_FNFAL_NAME";
+	descriptionShort = "$STR_DZE_WEP_FNFAL_DESC";
 	model = "z\addons\dayz_communityweapons\fnfal\fnfal.p3d";
 	picture = "\z\addons\dayz_communityweapons\fnfal\data\w_fnfal_ca.paa";
 
@@ -23,7 +24,8 @@ class DZE_Wep_FNFAL : FN_FAL {
 };
 
 class DZE_Wep_FNFAL_CCO : DZE_Wep_FNFAL {
-	displayName = "$STR_DZ_WPN_FNFAL_CCO_NAME";
+	displayName = "$STR_DZE_WEP_FNFAL_CCO_NAME";
+	descriptionShort = "$STR_DZE_WEP_FNFAL_CCO_DESC";
 	model = "z\addons\dayz_communityweapons\fnfal\fnfal_cco.p3d";
 	picture = "\z\addons\dayz_communityweapons\fnfal\data\w_fnfal_cco_ca.paa";
 
@@ -38,7 +40,8 @@ class DZE_Wep_FNFAL_CCO : DZE_Wep_FNFAL {
 };
 
 class DZE_Wep_FNFAL_Holo : DZE_Wep_FNFAL_CCO {
-	displayName = "$STR_DZ_WPN_FNFAL_HOLO_NAME";
+	displayName = "$STR_DZE_WEP_FNFAL_HOLO_NAME";
+	descriptionShort = "$STR_DZE_WEP_FNFAL_HOLO_DESC";
 	model = "z\addons\dayz_communityweapons\fnfal\fnfal_holo.p3d";
 	picture = "\z\addons\dayz_communityweapons\fnfal\data\w_fnfal_holo_ca.paa";
 
@@ -52,12 +55,16 @@ class DZE_Wep_FNFAL_Holo : DZE_Wep_FNFAL_CCO {
 
 class FN_FAL_ANPVS4;
 class DZE_Wep_FNFAL_ANPVS4 : FN_FAL_ANPVS4 {
+	displayName = "$STR_DZE_WEP_FNFAL_ANPVS4_NAME";
+	descriptionShort = "$STR_DZE_WEP_FNFAL_ANPVS4_DESC";
 	FNFAL_Magazines
 
 	modes[] = {Single, FullAuto};
 };
 
 class DZE_Wep_FN_FAL_ANPVS4_NVSwitch: FN_FAL_ANPVS4 {
+	displayName = "$STR_DZE_WEP_FN_FAL_ANPVS4_NVSWITCH_NAME";
+	descriptionShort = "$STR_DZE_WEP_FN_FAL_ANPVS4_NVSWITCH_DESC";
 	FNFAL_Magazines
 
 	visionMode[] = {"Normal", "NVG"};
