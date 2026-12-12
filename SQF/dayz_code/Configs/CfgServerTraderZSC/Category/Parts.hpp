@@ -6,13 +6,13 @@ class Category_34 {
 	class DZE_Tool_GPS { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {100,"worth"}; };
 	class DZE_Tool_Radio { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {100,"worth"}; };
 	class DZE_Tool_Binocular { type = "trade_weapons"; buy[] = {2,"worth"}; sell[] = {1,"worth"}; };
-	class DZE_Tool_BinocularVector { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {100,"worth"}; };
-	class DZE_Tool_NVGoggles { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {100,"worth"}; };
-	class DZE_Tool_NVGogglesFull { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {300,"worth"}; };
+	class DZE_Tool_Binocular_Vector { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {100,"worth"}; };
+	class DZE_Tool_NVG { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {100,"worth"}; };
+	class DZE_Tool_NVG_FullScreen { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {300,"worth"}; };
 	class DZE_Tool_Flashlight { type = "trade_weapons"; buy[] = {2,"worth"}; sell[] = {1,"worth"}; };
-	class DZE_Tool_MeleeFlashlight { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1,"worth"}; };
-	class DZE_Tool_FlashlightRed { type = "trade_weapons"; buy[] = {10,"worth"}; sell[] = {5,"worth"}; };
-	class DZE_Tool_MeleeFlashlightRed { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {5,"worth"}; };
+	class DZE_Tool_Flashlight_Melee { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {1,"worth"}; };
+	class DZE_Tool_Flashlight_Red { type = "trade_weapons"; buy[] = {10,"worth"}; sell[] = {5,"worth"}; };
+	class DZE_Tool_Flashlight_Red_Melee { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {5,"worth"}; };
 	class DZE_Tool_Matchbox { type = "trade_weapons"; buy[] = {2,"worth"}; sell[] = {1,"worth"}; };
 	class DZE_Tool_Etool { type = "trade_weapons"; buy[] = {90,"worth"}; sell[] = {60,"worth"}; };
 	class DZE_Tool_Shovel { type = "trade_weapons"; buy[] = {90,"worth"}; sell[] = {60,"worth"}; };
@@ -32,12 +32,12 @@ class Category_34 {
 	class DZE_Tool_Sledge { type = "trade_weapons"; buy[] = {80,"worth"}; sell[] = {40,"worth"}; };
 	class DZE_Melee_Sledge { type = "trade_weapons"; buy[] = {-1,"worth"}; sell[] = {40,"worth"}; };
 	class DZE_Tool_KeyKit { type = "trade_weapons"; buy[] = {100,"worth"}; sell[] = {100,"worth"}; };
-	class DZE_Tool_Solder { type = "trade_weapons"; buy[] = {600,"worth"}; sell[] = {300,"worth"}; };
-	class DZE_Tool_ChainSaw { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
-	class DZE_Tool_ChainSawB { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
-	class DZE_Tool_ChainSawG { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
-	class DZE_Tool_ChainSawP { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
-	class DZE_Tool_ChainSawR { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
+	class DZE_Tool_SolderingIron { type = "trade_weapons"; buy[] = {600,"worth"}; sell[] = {300,"worth"}; };
+	class DZE_Tool_Chainsaw_Orange { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
+	class DZE_Tool_Chainsaw_Blue { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
+	class DZE_Tool_Chainsaw_Green { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
+	class DZE_Tool_Chainsaw_Pink { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
+	class DZE_Tool_Chainsaw_Red { type = "trade_weapons"; buy[] = {400,"worth"}; sell[] = {100,"worth"}; };
 };
 
 //Building Supplies

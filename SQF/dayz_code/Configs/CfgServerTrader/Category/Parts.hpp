@@ -6,13 +6,13 @@ class Category_34 {
 	class DZE_Tool_GPS { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Tool_Radio { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Tool_Binocular { type = "trade_weapons"; buy[] = {2,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Tool_BinocularVector { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Tool_NVGoggles { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Tool_NVGogglesFull { type = "trade_weapons"; buy[] = {-6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Tool_Binocular_Vector { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Tool_NVG { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Tool_NVG_FullScreen { type = "trade_weapons"; buy[] = {-6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Tool_Flashlight { type = "trade_weapons"; buy[] = {2,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Tool_MeleeFlashlight { type = "trade_weapons"; buy[] = {-2,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Tool_FlashlightRed { type = "trade_weapons"; buy[] = {1,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {5,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Tool_MeleeFlashlightRed { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {5,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Tool_Flashlight_Melee { type = "trade_weapons"; buy[] = {-2,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Tool_Flashlight_Red { type = "trade_weapons"; buy[] = {1,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {5,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Tool_Flashlight_Red_Melee { type = "trade_weapons"; buy[] = {-1,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {5,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Tool_Matchbox { type = "trade_weapons"; buy[] = {2,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Tool_Etool { type = "trade_weapons"; buy[] = {9,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {6,"DZE_Item_Cur_SilverBar10oz"}; };
 	class DZE_Tool_Shovel { type = "trade_weapons"; buy[] = {9,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {6,"DZE_Item_Cur_SilverBar10oz"}; };
@@ -32,12 +32,12 @@ class Category_34 {
 	class DZE_Tool_Sledge { type = "trade_weapons"; buy[] = {8,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {4,"DZE_Item_Cur_SilverBar10oz"}; };
 	class DZE_Melee_Sledge { type = "trade_weapons"; buy[] = {-8,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {4,"DZE_Item_Cur_SilverBar10oz"}; };
 	class DZE_Tool_KeyKit { type = "trade_weapons"; buy[] = {1,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Tool_Solder { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Tool_ChainSaw { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Tool_ChainSawB { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Tool_ChainSawG { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Tool_ChainSawP { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Tool_ChainSawR { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Tool_SolderingIron { type = "trade_weapons"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Tool_Chainsaw_Orange { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Tool_Chainsaw_Blue { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Tool_Chainsaw_Green { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Tool_Chainsaw_Pink { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Tool_Chainsaw_Red { type = "trade_weapons"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
 };
 
 //Building Supplies

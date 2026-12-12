@@ -952,7 +952,7 @@ if (_canUseTargetActions) then {
 		};
 
 		if (DZE_Butcher_Body) then {
-			if (({_x in ["DZE_Tool_Knife","DZE_Tool_Knife5","DZE_Tool_Knife4","DZE_Tool_Knife3","DZE_Tool_Knife2","DZE_Tool_Knife1"]} count _itemsPlayer > 0) && !(_cursorTarget getVariable ["bodyButchered",false])) then {
+			if (({_x in ["DZE_Tool_Knife","DZE_Tool_Knife_5","DZE_Tool_Knife_4","DZE_Tool_Knife_3","DZE_Tool_Knife_2","DZE_Tool_Knife_1"]} count _itemsPlayer > 0) && !(_cursorTarget getVariable ["bodyButchered",false])) then {
 				if (s_player_butcher_human < 0) then {
 					s_player_butcher_human = player addAction [format["<t color='#0059FF'>%1</t>",localize "STR_CL_BA_BUTCHER"],"\z\addons\dayz_code\actions\buryActions.sqf",[_cursorTarget,"butcher"],0,false,true];
 				};

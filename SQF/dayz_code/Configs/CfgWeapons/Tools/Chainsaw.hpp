@@ -1,7 +1,7 @@
-class DZE_Tool_ChainSaw: Rifle {
+class DZE_Tool_Chainsaw_Orange : Rifle {
 	scope = 2;
-	displayName = "$STR_EPOCH_CHAINSAW";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW";
+	displayName = "$STR_DZE_TOOL_CHAINSAW_ORANGE_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_ORANGE_DESC";
 	model = "\z\addons\dayz_epoch\models\chainsaw.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_chainsaw_CA.paa";
 	cursor = "";
@@ -59,89 +59,89 @@ class DZE_Tool_ChainSaw: Rifle {
 	drySound[] = {"\dayz_sfx\chainsaw\start-attempt.ogg",0.01,1,10};
 	magazines[] = {"DZE_Mag_CSGAS"};
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_ORANGE_DESC";
 	};
 };
-class DZE_Tool_ChainSawB : DZE_Tool_ChainSaw {
-	displayName = "$STR_EPOCH_CHAINSAW_BLUE";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW_BLUE";
+class DZE_Tool_Chainsaw_Blue : DZE_Tool_Chainsaw_Orange {
+	displayName = "$STR_DZE_TOOL_CHAINSAW_BLUE_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_BLUE_DESC";
 	model = "\z\addons\dayz_epoch\models\chainsaw_B.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_chainsawB_CA.paa";
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW_BLUE";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_BLUE_DESC";
 	};	
 };
-class DZE_Tool_ChainSawG : DZE_Tool_ChainSaw {
-	displayName = "$STR_EPOCH_CHAINSAW_GREEN";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW_GREEN";
+class DZE_Tool_Chainsaw_Green : DZE_Tool_Chainsaw_Orange {
+	displayName = "$STR_DZE_TOOL_CHAINSAW_GREEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_GREEN_DESC";
 	model = "\z\addons\dayz_epoch\models\chainsaw_G.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_chainsawG_CA.paa";
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW_GREEN";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_GREEN_DESC";
 	};	
 };
-class DZE_Tool_ChainSawP : DZE_Tool_ChainSaw {
-	displayName = "$STR_EPOCH_CHAINSAW_PINK";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW_PINK";
+class DZE_Tool_Chainsaw_Pink : DZE_Tool_Chainsaw_Orange {
+	displayName = "$STR_DZE_TOOL_CHAINSAW_PINK_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_PINK_DESC";
 	model = "\z\addons\dayz_epoch\models\chainsaw_P.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_chainsawP_CA.paa";
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW_PINK";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_PINK_DESC";
 	};	
 };
-class DZE_Tool_ChainSawR : DZE_Tool_ChainSaw {
-	displayName = "$STR_EPOCH_CHAINSAW_RED";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW_RED";
+class DZE_Tool_Chainsaw_Red : DZE_Tool_Chainsaw_Orange {
+	displayName = "$STR_DZE_TOOL_CHAINSAW_RED_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_RED_DESC";
 	model = "\z\addons\dayz_epoch\models\chainsaw_R.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_chainsawR_CA.paa";
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW_RED";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_RED_DESC";
 	};	
 };
 
-class DZE_Tool_ChainSawBroken : DZE_Tool_ChainSaw {
-	displayName = "$STR_EPOCH_CHAINSAW_BROKEN";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW_BROKEN";
+class DZE_Tool_Chainsaw_Orange_Broken : DZE_Tool_Chainsaw_Orange {
+	displayName = "$STR_DZE_TOOL_CHAINSAW_ORANGE_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_ORANGE_BROKEN_DESC";
 	picture = "\dayz_epoch_c\icons\tools\ItemChainsawBroken.paa";
 	magazines[] = {};
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW_BROKEN";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_ORANGE_BROKEN_DESC";
 	};	
 };
 
-class DZE_Tool_ChainSawBBroken : DZE_Tool_ChainSawB {
-	displayName = "$STR_EPOCH_CHAINSAW_BLUE_BROKEN";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW_BLUE_BROKEN";
+class DZE_Tool_Chainsaw_Blue_Broken : DZE_Tool_Chainsaw_Blue {
+	displayName = "$STR_DZE_TOOL_CHAINSAW_BLUE_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_BLUE_BROKEN_DESC";
 	picture = "\dayz_epoch_c\icons\tools\ItemChainsawBlueBroken.paa";
 	magazines[] = {};
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW_BLUE_BROKEN";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_BLUE_BROKEN_DESC";
 	};		
 };
-class DZE_Tool_ChainSawGBroken : DZE_Tool_ChainSawG {
-	displayName = "$STR_EPOCH_CHAINSAW_GREEN_BROKEN";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW_GREEN_BROKEN";
+class DZE_Tool_Chainsaw_Green_Broken : DZE_Tool_Chainsaw_Green {
+	displayName = "$STR_DZE_TOOL_CHAINSAW_GREEN_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_GREEN_BROKEN_DESC";
 	picture = "\dayz_epoch_c\icons\tools\ItemChainsawGreenBroken.paa";
 	magazines[] = {};
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW_GREEN_BROKEN";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_GREEN_BROKEN_DESC";
 	};		
 };
-class DZE_Tool_ChainSawPBroken : DZE_Tool_ChainSawP {
-	displayName = "$STR_EPOCH_CHAINSAW_PINK_BROKEN";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW_PINK_BROKEN";
+class DZE_Tool_Chainsaw_Pink_Broken : DZE_Tool_Chainsaw_Pink {
+	displayName = "$STR_DZE_TOOL_CHAINSAW_PINK_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_PINK_BROKEN_DESC";
 	picture = "\dayz_epoch_c\icons\tools\ItemChainsawPinkBroken.paa";
 	magazines[] = {};
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW_PINK_BROKEN";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_PINK_BROKEN_DESC";
 	};	
 };
-class DZE_Tool_ChainSawRBroken : DZE_Tool_ChainSawR {
-	displayName = "$STR_EPOCH_CHAINSAW_RED_BROKEN";
-	descriptionShort = "$STR_EPOCH_DESC_CHAINSAW_RED_BROKEN";
+class DZE_Tool_Chainsaw_Red_Broken : DZE_Tool_Chainsaw_Red {
+	displayName = "$STR_DZE_TOOL_CHAINSAW_RED_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CHAINSAW_RED_BROKEN_DESC";
 	picture = "\dayz_epoch_c\icons\tools\ItemChainsawRedBroken.paa";
 	magazines[] = {};
 	class Library {
-		libTextDesc = "$STR_EPOCH_DESC_CHAINSAW_RED_BROKEN";
+		libTextDesc = "$STR_DZE_TOOL_CHAINSAW_RED_BROKEN_DESC";
 	};
 };

@@ -14,7 +14,7 @@ class WoodenArrowF: WeaponHolderBase {
 };
 class WeaponHolder_ItemCrowbar: WeaponHolderBase {
 	scope = 2;
-	displayName="$STR_EQUIP_NAME_CROWBAR";
+	displayName="$STR_DZE_TOOL_CROWBAR_NAME";
 	model="\dayz_equip\models\crowbar.p3d";
 	destrType = "DestructNo";
 
@@ -24,7 +24,7 @@ class WeaponHolder_ItemCrowbar: WeaponHolderBase {
 };
 class WeaponHolder_ItemPickaxe: WeaponHolderBase {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_PICKAXE";
+	displayName = "$STR_DZE_TOOL_PICKAXE_NAME";
 	model = "z\addons\dayz_communityweapons\models\pickaxe\pickaxe.p3d";
 	destrType = "DestructNo";
 
@@ -33,15 +33,15 @@ class WeaponHolder_ItemPickaxe: WeaponHolderBase {
 	};
 };
 class WeaponHolder_ItemPickaxeBroken: WeaponHolder_ItemPickaxe {
-	displayName = "$STR_name_ItemPickaxeBroken";
+	displayName = "$STR_DZE_TOOL_PICKAXE_BROKEN_NAME";
 
 	class eventHandlers {
-		init="[(_this select 0),'cfgWeapons','DZE_Tool_PickaxeBroken'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
+		init="[(_this select 0),'cfgWeapons','DZE_Tool_Pickaxe_Broken'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
 	};
 };
 class WeaponHolder_ItemSledge: WeaponHolderBase { // Epoch class. Needed for player_dropWeapon
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_SledgeHammer";
+	displayName = "$STR_DZE_TOOL_SLEDGE_NAME";
 	model="\z\addons\dayz_epoch\models\sledge_mag.p3d";
 	destrType = "DestructNo";
 
@@ -51,7 +51,7 @@ class WeaponHolder_ItemSledge: WeaponHolderBase { // Epoch class. Needed for pla
 };
 class WeaponHolder_DZE_Melee_Machete: WeaponHolderBase {
 	scope = 2;
-	displayName="$STR_EQUIP_NAME_MACHETE";
+	displayName="$STR_DZE_TOOL_MACHETE_NAME";
 	model="\z\addons\dayz_communityassets\models\machete.p3d";
 	destrType = "DestructNo";
 
@@ -157,7 +157,7 @@ class WeaponHolder_ItemCrate: WeaponHolderBase {
 
 class WeaponHolder_ItemHatchet: WeaponHolderBase {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_HATCHET";
+	displayName = "$STR_DZE_TOOL_HATCHET_NAME";
 	model = "\dayz_equip\models\hatchet.p3d";
 	destrType = "DestructNo";
 
@@ -168,7 +168,7 @@ class WeaponHolder_ItemHatchet: WeaponHolderBase {
 
 class WeaponHolder_DZE_Melee_Crowbar: WeaponHolderBase {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_CROWBAR";
+	displayName = "$STR_DZE_TOOL_CROWBAR_NAME";
 	model = "\dayz_equip\models\crowbar.p3d";
 	destrType = "DestructNo";
 
@@ -191,7 +191,7 @@ class WeaponHolder_ItemTent: WeaponHolderBase {
 
 class WeaponHolder_ItemFlashlight: WeaponHolderBase {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_FLASHLIGHT";
+	displayName = "$STR_DZE_TOOL_FLASHLIGHT_NAME";
 	model = "\dayz_equip\proxy\flashlight.p3d";
 	destrType = "DestructNo";
 
@@ -202,12 +202,12 @@ class WeaponHolder_ItemFlashlight: WeaponHolderBase {
 
 class WeaponHolder_ItemFlashlightRed: WeaponHolderBase {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_FLASHLIGHT_MILITARY";
+	displayName = "$STR_DZE_TOOL_FLASHLIGHT_RED_NAME";
 	model = "\dayz_equip\proxy\flashlight_mil.p3d";
 	destrType = "DestructNo";
 
 	class eventHandlers {
-		init = "[(_this select 0),'cfgWeapons','DZE_Tool_FlashlightRed'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
+		init = "[(_this select 0),'cfgWeapons','DZE_Tool_Flashlight_Red'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
 	};
 };
 
@@ -235,7 +235,7 @@ class WeaponHolder_ItemGenerator: WeaponHolderBase {
 
 class WeaponHolder_ItemToolbox: WeaponHolderBase {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_TOOLBOX";
+	displayName = "$STR_DZE_TOOL_TOOLBOX_NAME";
 	model = "\dayz_equip\proxy\toolbox.p3d";
 	destrType = "DestructNo";
 

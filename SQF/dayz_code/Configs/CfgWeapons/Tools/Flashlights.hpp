@@ -1,7 +1,7 @@
 class DZE_Tool_Flashlight : ItemCore {
-	scope = 2;	
-	displayName = "$STR_EQUIP_NAME_FLASHLIGHT";
-	descriptionShort = "$STR_EQUIP_DESC_FLASHLIGHT";
+	scope = 2;
+	displayName = "$STR_DZE_TOOL_FLASHLIGHT_NAME";
+	descriptionShort = "$STR_DZE_TOOL_FLASHLIGHT_DESC";
 	model = "\dayz_equip\models\flashlight.p3d";
 	picture = "\dayz_equip\textures\equip_flashlight_ca.paa";
 	
@@ -10,23 +10,23 @@ class DZE_Tool_Flashlight : ItemCore {
 			text = "$STR_ACTIONS_RFROMTB";
 			script = "spawn DZE_fnc_addToolbelt;";
 			use[] = {"DZE_Tool_Flashlight"};
-			output[] = {"DZE_Tool_MeleeFlashlight"};
+			output[] = {"DZE_Tool_Flashlight_Melee"};
 		};
 	};
 };
 
-class DZE_Tool_FlashlightBroken : ItemCore {
-	scope = 2;	
-	displayName = "$STR_EQUIP_NAME_FLASHLIGHT_BROKEN";
-	descriptionShort = "$STR_EQUIP_DESC_FLASHLIGHT_BROKEN";
+class DZE_Tool_Flashlight_Broken : ItemCore {
+	scope = 2;
+	displayName = "$STR_DZE_TOOL_FLASHLIGHT_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_FLASHLIGHT_BROKEN_DESC";
 	model = "\dayz_equip\models\flashlight.p3d";
 	picture = "\dayz_epoch_c\icons\tools\ItemFlashlightBroken.paa";
 };
 
-class DZE_Tool_MeleeFlashlight : Pistol {
-	scope = 2;	
-	displayName = "$STR_EQUIP_NAME_FLASHLIGHT";
-	descriptionShort = "$STR_EQUIP_DESC_FLASHLIGHT";
+class DZE_Tool_Flashlight_Melee : Pistol {
+	scope = 2;
+	displayName = "$STR_DZE_TOOL_FLASHLIGHT_MELEE_NAME";
+	descriptionShort = "$STR_DZE_TOOL_FLASHLIGHT_MELEE_DESC";
 	model = "\dayz_equip\models\flashlight.p3d";
 	picture = "\dayz_equip\textures\equip_flashlight_ca.paa";
 	modelOptics = "-";
@@ -47,15 +47,15 @@ class DZE_Tool_MeleeFlashlight : Pistol {
 		class Toolbelt {
 			text = "$STR_ACTIONS_2TB";
 			script = "spawn DZE_fnc_addToolbelt;";
-			use[] = {"DZE_Tool_MeleeFlashlight"};
+			use[] = {"DZE_Tool_Flashlight_Melee"};
 			output[] = {"DZE_Tool_Flashlight"};
 		};
 	};
 };
 
-class DZE_Tool_FlashlightRed : DZE_Tool_Flashlight {
-	displayName = "$STR_EQUIP_NAME_FLASHLIGHT_MILITARY";
-	descriptionShort = "$STR_EQUIP_DESC_FLASHLIGHT_MILITARY";
+class DZE_Tool_Flashlight_Red : DZE_Tool_Flashlight {
+	displayName = "$STR_DZE_TOOL_FLASHLIGHT_RED_NAME";
+	descriptionShort = "$STR_DZE_TOOL_FLASHLIGHT_RED_DESC";
 	model = "\dayz_equip\models\flashlight_mil.p3d";
 	picture = "\dayz_equip\textures\equip_flashlight_mil_ca.paa";
 	
@@ -63,23 +63,23 @@ class DZE_Tool_FlashlightRed : DZE_Tool_Flashlight {
 		class Toolbelt {
 			text = "$STR_ACTIONS_RFROMTB";
 			script = "spawn DZE_fnc_addToolbelt;";
-			use[] = {"DZE_Tool_FlashlightRed"};
-			output[] = {"DZE_Tool_MeleeFlashlightRed"};
+			use[] = {"DZE_Tool_Flashlight_Red"};
+			output[] = {"DZE_Tool_Flashlight_Red_Melee"};
 		};
 	};
 };
 
-class DZE_Tool_FlashlightRedBroken : ItemCore {
+class DZE_Tool_Flashlight_Red_Broken : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_FLASHLIGHT_MILITARY_BROKEN";
-	descriptionShort = "$STR_EQUIP_DESC_FLASHLIGHT_MILITARY_BROKEN";
+	displayName = "$STR_DZE_TOOL_FLASHLIGHT_RED_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_FLASHLIGHT_RED_BROKEN_DESC";
 	model = "\dayz_equip\models\flashlight_mil.p3d";
 	picture = "\dayz_epoch_c\icons\tools\ItemMilitaryFlashlightBroken.paa";
 };
 
-class DZE_Tool_MeleeFlashlightRed : DZE_Tool_MeleeFlashlight {
-	displayName = "$STR_EQUIP_NAME_FLASHLIGHT_MILITARY";
-	descriptionShort = "$STR_EQUIP_DESC_FLASHLIGHT_MILITARY";
+class DZE_Tool_Flashlight_Red_Melee : DZE_Tool_Flashlight_Melee {
+	displayName = "$STR_DZE_TOOL_FLASHLIGHT_RED_MELEE_NAME";
+	descriptionShort = "$STR_DZE_TOOL_FLASHLIGHT_RED_MELEE_DESC";
 	model = "\dayz_equip\models\flashlight_mil.p3d";
 	picture = "\dayz_equip\textures\equip_flashlight_mil_ca.paa";
 	
@@ -97,8 +97,8 @@ class DZE_Tool_MeleeFlashlightRed : DZE_Tool_MeleeFlashlight {
 		class Toolbelt {
 			text = "$STR_ACTIONS_2TB";
 			script = "spawn DZE_fnc_addToolbelt;";
-			use[] = {"DZE_Tool_MeleeFlashlightRed"};
-			output[] = {"DZE_Tool_FlashlightRed"};
+			use[] = {"DZE_Tool_Flashlight_Red_Melee"};
+			output[] = {"DZE_Tool_Flashlight_Red"};
 		};
 	};
 };

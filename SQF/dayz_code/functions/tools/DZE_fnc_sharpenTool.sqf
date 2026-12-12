@@ -26,7 +26,7 @@
 if (dayz_actionInProgress) exitWith {localize 'str_player_actionslimit' call DZE_fnc_rollingMessages};
 dayz_actionInProgress = true;
 
-// Parameters: ['DZE_Tool_KnifeBlunt','DZE_Tool_Knife']
+// Parameters: ['DZE_Tool_Knife_Blunt','DZE_Tool_Knife']
 local _item = _this select 0; // Item to be sharpened.
 local _output = _this select 1; // Item to be returned.
 

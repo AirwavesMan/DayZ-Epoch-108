@@ -32,9 +32,9 @@ ToolsMilitary[] =
 	{Loot_TOOL,		1,		DZE_Tool_Knife},
 	{Loot_TOOL,		1,		DZE_Tool_GPS},
 	{Loot_TOOL,		1,		DZE_Tool_Compass},
-	{Loot_TOOL,		1,		DZE_Tool_FlashlightRed},
+	{Loot_TOOL,		1,		DZE_Tool_Flashlight_Red},
 	{Loot_TOOL,		1,		DZE_Tool_Binocular},
-	{Loot_TOOL,		1,		DZE_Tool_NVGoggles},
-	{Loot_TOOL,		1,		DZE_Tool_BinocularVector},
+	{Loot_TOOL,		1,		DZE_Tool_NVG},
+	{Loot_TOOL,		1,		DZE_Tool_Binocular_Vector},
 	{Loot_TOOL,		1,		DZE_Tool_Etool} //Equal to DZE_Tool_Shovel just the military version
 };

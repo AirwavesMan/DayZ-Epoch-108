@@ -1,10 +1,10 @@
-class DZE_Tool_Hatchet: ItemCore {
+class DZE_Tool_Hatchet : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_HATCHET";
-	descriptionShort = "$STR_EQUIP_DESC_HATCHET";
+	displayName = "$STR_DZE_TOOL_HATCHET_NAME";
+	descriptionShort = "$STR_DZE_TOOL_HATCHET_DESC";
 	model = "\dayz_equip\models\hatchet.p3d";
 	picture = "\dayz_equip\textures\equip_hatchet_CA.paa";
-	DZE_brokenItem = "DZE_Tool_HatchetBroken";
+	DZE_brokenItem = "DZE_Tool_Hatchet_Broken";
 	DZE_swappedItem = "DZE_Melee_Hatchet";
 
 
@@ -25,10 +25,10 @@ class DZE_Tool_Hatchet: ItemCore {
 	};
 };
 
-class DZE_Tool_HatchetBroken: ItemCore {
+class DZE_Tool_Hatchet_Broken : ItemCore {
 	scope = 2;
-	displayName = "$STR_name_ItemHatchetBroken";
-	descriptionShort = "$STR_desc_ItemHatchetBroken";
+	displayName = "$STR_DZE_TOOL_HATCHET_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_HATCHET_BROKEN_DESC";
 	picture = "\dayz_epoch_c\icons\tools\ItemHatchetBroken.paa";
 	model = "\dayz_equip\models\hatchet.p3d";
 
@@ -41,22 +41,22 @@ class DZE_Tool_HatchetBroken: ItemCore {
 			output[] = {};
 			outputweapons[] = {"DZE_Tool_Hatchet"};
 			input[] = {{"DZE_Item_Plastic_Duct_Tape",1},{"DZE_Item_Tool_Lever",1}};
-			inputweapons[] = {"DZE_Tool_HatchetBroken"};
+			inputweapons[] = {"DZE_Tool_Hatchet_Broken"};
 		};
 	};
 };
 
-class DZE_Tool_HatchetBlunt: ItemCore {
+class DZE_Tool_Hatchet_Blunt : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_HATCHET_DULL";
-	descriptionShort = "$STR_EQUIP_DESC_HATCHET_DULL";
+	displayName = "$STR_DZE_TOOL_HATCHET_BLUNT_NAME";
+	descriptionShort = "$STR_DZE_TOOL_HATCHET_BLUNT_DESC";
 	picture = "\dayz_epoch_c\icons\tools\ItemHatchetBroken.paa";
 	model = "\dayz_equip\models\hatchet.p3d";
 
 	class ItemActions {
 		class SharpenHatchet {
 			text = "$STR_ACTIONS_SHARPEN_HATCHET";
-			script = "; ['DZE_Tool_HatchetBlunt','DZE_Tool_Hatchet'] spawn DZE_fnc_sharpenTool;";
+			script = "; ['DZE_Tool_Hatchet_Blunt','DZE_Tool_Hatchet'] spawn DZE_fnc_sharpenTool;";
 		};
 	};
 };

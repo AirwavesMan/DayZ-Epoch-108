@@ -36,7 +36,7 @@ class DZE_SafeLocked: DZE_Safe_Locked_Base {
 	scope = 2;
 	displayName = "$STR_EPOCH_SAFE_LOCKED";
 	DZE_unlockedClass = "DZE_Safe";
-	DZE_upgradeBuilding[] = {"DZE_Safe2Locked",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{{"DZE_Item_Metal_Sheet",4},{"DZE_Item_Metal_Screws",2},{"DZE_Item_Elec_Scrapelectronics",4},{"DZE_Item_Elec_Floppywire",2}}};
+	DZE_upgradeBuilding[] = {"DZE_Safe2Locked",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{{"DZE_Item_Metal_Sheet",4},{"DZE_Item_Metal_Screws",2},{"DZE_Item_Elec_Scrapelectronics",4},{"DZE_Item_Elec_Floppywire",2}}};
 };
 
 class DZE_Safe2: DZE_Safe {

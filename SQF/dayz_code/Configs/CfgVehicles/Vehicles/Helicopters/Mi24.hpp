@@ -26,7 +26,7 @@ class DZE_Veh_Mi24D_CDF: Mi24_D {
 		};
 	};
 	class Upgrades {
-		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24D_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24D_CDF_1",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 	weapons[] = {"DZE_WepVeh_57mmLauncher", "DZE_WepVeh_Launcher_Flare"};
 	magazines[] = {"DZE_Mag_128Rnd_57mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
@@ -45,7 +45,7 @@ class DZE_Veh_Mi24D_CDF_1: DZE_Veh_Mi24D_CDF {
 	damageResistance = 0.00276; // base 0.00138
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24D_CDF_2",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24D_CDF_2",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 };
 
@@ -56,7 +56,7 @@ class DZE_Veh_Mi24D_CDF_2: DZE_Veh_Mi24D_CDF_1 {
 	transportMaxBackpacks = 20;
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24D_CDF_3",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
+		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24D_CDF_3",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
 	};
 };
 
@@ -93,7 +93,7 @@ class DZE_Veh_Mi24V_Woodland: Mi24_D_CZ_ACR {
 		};
 	};
 	class Upgrades {
-		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24V_Woodland_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24V_Woodland_1",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 	weapons[] = {"DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare"};
 	magazines[] = {"DZE_Mag_40Rnd_80mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
@@ -112,7 +112,7 @@ class DZE_Veh_Mi24V_Woodland_1: DZE_Veh_Mi24V_Woodland {
 	damageResistance = 0.00276; // base 0.00138
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24V_Woodland_2",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24V_Woodland_2",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 };
 
@@ -123,7 +123,7 @@ class DZE_Veh_Mi24V_Woodland_2: DZE_Veh_Mi24V_Woodland_1 {
 	transportMaxBackpacks = 20;
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24V_Woodland_3",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
+		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24V_Woodland_3",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
 	};
 };
 
@@ -160,7 +160,7 @@ class DZE_Veh_Mi24D_TK: Mi24_D_TK_EP1 {
 		};
 	};
 	class Upgrades {
-		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24D_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24D_TK_1",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 	weapons[] = {"DZE_WepVeh_57mmLauncher", "DZE_WepVeh_Launcher_Flare"};
 	magazines[] = {"DZE_Mag_128Rnd_57mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
@@ -179,7 +179,7 @@ class DZE_Veh_Mi24D_TK_1: DZE_Veh_Mi24D_TK {
 	damageResistance = 0.00276; // base 0.00138
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24D_TK_2",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24D_TK_2",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 };
 
@@ -190,7 +190,7 @@ class DZE_Veh_Mi24D_TK_2: DZE_Veh_Mi24D_TK_1 {
 	transportMaxBackpacks = 20;
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24D_TK_3",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
+		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24D_TK_3",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
 	};
 };
 
@@ -219,7 +219,7 @@ class DZE_Veh_Mi24P: Mi24_P {
 
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24P_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24P_1",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 	weapons[] = {"DZE_WepVeh_GSh302K", "DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare", "DZE_WepVeh_HeliBombLauncher"};
 	magazines[] = {"DZE_Mag_750Rnd_30mm_GSh301", "DZE_Mag_40Rnd_80mm", "DZE_Mag_120Rnd_CMFlareMagazine", "DZE_Mag_2Rnd_FAB_250"};
@@ -238,7 +238,7 @@ class DZE_Veh_Mi24P_1: DZE_Veh_Mi24P {
 	damageResistance = 0.00276; // base 0.00138
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24P_2",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24P_2",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 };
 
@@ -249,7 +249,7 @@ class DZE_Veh_Mi24P_2: DZE_Veh_Mi24P_1 {
 	transportMaxBackpacks = 20;
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24P_3",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
+		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24P_3",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
 	};
 };
 
@@ -282,7 +282,7 @@ class DZE_Veh_Mi24V_RU: Mi24_V {
 		};
 	};
 	class Upgrades {
-		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24V_RU_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_Mi24V_RU_1",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 	weapons[] = {"DZE_WepVeh_80mmLauncher", "DZE_WepVeh_Launcher_Flare"};
 	magazines[] = {"DZE_Mag_80Rnd_80mm", "DZE_Mag_120Rnd_CMFlareMagazine"};
@@ -301,7 +301,7 @@ class DZE_Veh_Mi24V_RU_1: DZE_Veh_Mi24V_RU {
 	damageResistance = 0.00276; // base 0.00138
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24V_RU_2",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_Mi24V_RU_2",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 };
 
@@ -312,7 +312,7 @@ class DZE_Veh_Mi24V_RU_2: DZE_Veh_Mi24V_RU_1 {
 	transportMaxBackpacks = 20;
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24V_RU_3",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
+		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_Mi24V_RU_3",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
 	};
 };
 

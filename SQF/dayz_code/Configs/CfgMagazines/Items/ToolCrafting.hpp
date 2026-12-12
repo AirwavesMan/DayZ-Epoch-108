@@ -10,8 +10,8 @@ class DZE_Item_Tool_Lever: CA_Magazine {
 
 class DZE_Item_Tool_SledgeHead: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_SLEDGEHAMMERHEAD";
-	descriptionShort = "$STR_EPOCH_SLEDGEHAMMERHEAD_DESC";
+	displayName = "$STR_EPOCH_SLEDGEHEAD";
+	descriptionShort = "$STR_EPOCH_SLEDGEHEAD_DESC";
 	model = "\z\addons\dayz_epoch\models\sledge_head.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_sledge_head_ca.paa";
 	count = 1;
@@ -32,8 +32,8 @@ class DZE_Item_Tool_SledgeHead: CA_Magazine {
 
 class DZE_Item_Tool_SledgeHandle: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_SLEDGEHAMMERHANDLE";
-	descriptionShort = "$STR_EPOCH_SLEDGEHAMMERHANDLE_DESC";
+	displayName = "$STR_EPOCH_SLEDGEHANDLE";
+	descriptionShort = "$STR_EPOCH_SLEDGEHANDLE_DESC";
 	model = "\z\addons\dayz_epoch\models\sledge_handle.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_sledge_handle_ca.paa";
 	count = 1;

@@ -1,15 +1,15 @@
-class DZE_Tool_Shovel: ItemCore {
+class DZE_Tool_Shovel : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_SHOVEL";
-	descriptionShort = "$STR_EQUIP_DESC_SHOVEL";
+	displayName = "$STR_DZE_TOOL_SHOVEL_NAME";
+	descriptionShort = "$STR_DZE_TOOL_SHOVEL_DESC";
 	model = "\z\addons\dayz_communityassets\models\shovel.p3d";
 	picture = "\dayz_epoch_c\icons\tools\ItemShovel.paa";
 };
 
-class DZE_Tool_ShovelBroken: ItemCore {
+class DZE_Tool_Shovel_Broken : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_SHOVEL_BROKEN";
-	descriptionShort = "$STR_EQUIP_DESC_SHOVEL_BROKEN";
+	displayName = "$STR_DZE_TOOL_SHOVEL_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_SHOVEL_BROKEN_DESC";
 	model = "\z\addons\dayz_communityassets\models\shovel.p3d";
 	picture = "\dayz_epoch_c\icons\tools\ItemShovelBroken.paa";
 
@@ -22,7 +22,7 @@ class DZE_Tool_ShovelBroken: ItemCore {
 			output[] = {};
 			outputweapons[] = {"DZE_Tool_Shovel"};
 			input[] = {{"DZE_Item_Plastic_Duct_Tape",1},{"DZE_Item_Tool_Lever",1}};
-			inputweapons[] = {"DZE_Tool_ShovelBroken"};
+			inputweapons[] = {"DZE_Tool_Shovel_Broken"};
 		};
 	};
 };

@@ -1,4 +1,4 @@
-class DZE_Melee_Sledge: DZE_Melee_Weapon_Base {
+class DZE_Melee_Sledge : DZE_Melee_Weapon_Base {
 	scope = 2;
 	displayName = "$STR_DZE_WEP_MELEE_SLEDGE_NAME";
 	descriptionShort = "$STR_DZE_WEP_MELEE_SLEDGE_DESC";
@@ -22,6 +22,6 @@ class DZE_Melee_Sledge: DZE_Melee_Weapon_Base {
 		};
 	};
 	class Library {
-		libTextDesc="$STR_EQUIP_SLEDGE_DESC";
+		libTextDesc = "$STR_DZE_WEP_MELEE_SLEDGE_DESC";
 	};
 };

@@ -1,7 +1,7 @@
-class DZE_Tool_FishingPole: ItemCore {
+class DZE_Tool_FishingPole : ItemCore {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_FISHINGPOLE";
-	descriptionShort = "$STR_ITEM_DESC_FISHINGPOLE";
+	displayName = "$STR_DZE_TOOL_FISHINGPOLE_NAME";
+	descriptionShort = "$STR_DZE_TOOL_FISHINGPOLE_DESC";
 	model = "\z\addons\dayz_communityassets\models\fishing_rod_loot_item.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_fishingpole_CA.paa";
 
@@ -34,10 +34,10 @@ class DZE_Tool_FishingPole: ItemCore {
 	};
 };
 
-class DZE_Tool_FishingPoleBroken: ItemCore {
+class DZE_Tool_FishingPole_Broken : ItemCore {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_FISHINGPOLEBROKEN";
-	descriptionShort = "$STR_ITEM_DESC_FISHINGPOLE_BROKEN";
+	displayName = "$STR_DZE_TOOL_FISHINGPOLE_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_FISHINGPOLE_BROKEN_DESC";
 	model = "\z\addons\dayz_communityassets\models\fishing_rod_loot_item.p3d";
 	picture = "\dayz_epoch_c\icons\tools\ItemFishingpoleBroken.paa";
 
@@ -50,7 +50,7 @@ class DZE_Tool_FishingPoleBroken: ItemCore {
 			output[] = {};
 			outputweapons[] = {"DZE_Tool_FishingPole"};
 			input[] = {{"DZE_Item_Plastic_Duct_Tape",1},{"DZE_Item_Tool_Lever",1}};
-			inputweapons[] = {"DZE_Tool_FishingPoleBroken"};
+			inputweapons[] = {"DZE_Tool_FishingPole_Broken"};
 		};
 	};
 };

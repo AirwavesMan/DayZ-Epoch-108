@@ -39,15 +39,15 @@ local _remainingMatches = _totalMatches % 5;
 
 local _i = 0;
 for '_i' from 1 to _fullBoxes do {
-	if ('DZE_Tool_Matchbox5' in weapons player) then {
-		'DZE_Tool_Matchbox5' call DZE_fnc_addDuplicateTool;
+	if ('DZE_Tool_Matchbox_5' in weapons player) then {
+		'DZE_Tool_Matchbox_5' call DZE_fnc_addDuplicateTool;
 	} else {
-		player addWeapon 'DZE_Tool_Matchbox5';
+		player addWeapon 'DZE_Tool_Matchbox_5';
 	};
 };
 
 if (_remainingMatches > 0) then {
-	player addWeapon ('DZE_Tool_Matchbox' + str _remainingMatches);
+	player addWeapon ('DZE_Tool_Matchbox_' + str _remainingMatches);
 };
 
 #ifdef DEBUG_DZE_FNC_COMBINE_MATCHES

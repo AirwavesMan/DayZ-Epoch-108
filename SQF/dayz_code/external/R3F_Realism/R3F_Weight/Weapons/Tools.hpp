@@ -1,46 +1,46 @@
-class DZE_Tool_ChainSaw {
+class DZE_Tool_Chainsaw_Orange {
 	weight = 6;
 };
-class DZE_Tool_ChainSawB {
+class DZE_Tool_Chainsaw_Blue {
 	weight = 6;
 };
-class DZE_Tool_ChainSawG {
+class DZE_Tool_Chainsaw_Green {
 	weight = 6;
 };
-class DZE_Tool_ChainSawP {
+class DZE_Tool_Chainsaw_Pink {
 	weight = 6;
 };
-class DZE_Tool_ChainSawR {
+class DZE_Tool_Chainsaw_Red {
 	weight = 6;
 };
-class DZE_Tool_ChainSawBroken {
+class DZE_Tool_Chainsaw_Orange_Broken {
 	weight = 6;
 };
-class DZE_Tool_ChainSawBBroken {
+class DZE_Tool_Chainsaw_Blue_Broken {
 	weight = 6; 
 };
-class DZE_Tool_ChainSawGBroken {
+class DZE_Tool_Chainsaw_Green_Broken {
 	weight = 6; 
 };
-class DZE_Tool_ChainSawPBroken {
+class DZE_Tool_Chainsaw_Pink_Broken {
 	weight = 6; 
 };
-class DZE_Tool_ChainSawRBroken {
+class DZE_Tool_Chainsaw_Red_Broken {
 	weight = 6; 
 };
 class DZE_Tool_Binocular {
 	weight = 0.3;
 };
-class DZE_Tool_BinocularVector {
+class DZE_Tool_Binocular_Vector {
 	weight = 0.5;
 };
-class DZE_Tool_BinocularBroken {
+class DZE_Tool_Binocular_Broken {
 	weight = 0.5; 
 };
-class DZE_Tool_BinocularVectorBroken {
+class DZE_Tool_Binocular_Vector_Broken {
 	weight = 0.5; 
 };
-class DZE_Tool_NVGoggles {
+class DZE_Tool_NVG {
 	weight = 1;
 };
 class Laserdesignator_mounted {
@@ -67,28 +67,28 @@ class DZE_Tool_Radio {
 class DZE_Tool_Flashlight {
 	weight = 0.15;
 };
-class DZE_Tool_FlashlightRed {
+class DZE_Tool_Flashlight_Red {
 	weight = 0.25;
 };
 class DZE_Tool_Knife {
 	weight = 0.135;
 };
-class DZE_Tool_Knife5 {
+class DZE_Tool_Knife_5 {
 	weight = 0.135;
 };
-class DZE_Tool_Knife4 {
+class DZE_Tool_Knife_4 {
 	weight = 0.135;
 };
-class DZE_Tool_Knife3 {
+class DZE_Tool_Knife_3 {
 	weight = 0.135;
 };
-class DZE_Tool_Knife2 {
+class DZE_Tool_Knife_2 {
 	weight = 0.135;
 };
-class DZE_Tool_Knife1 {
+class DZE_Tool_Knife_1 {
 	weight = 0.135;
 };
-class DZE_Tool_KnifeBlunt {
+class DZE_Tool_Knife_Blunt {
 	weight = 0.135;
 };
 class DZE_Melee_Crowbar {
@@ -118,10 +118,10 @@ class DZE_Melee_BaseballBatNails {
 class DZE_Tool_Hatchet {
 	weight = 1;
 };
-class DZE_Tool_HatchetBroken {
+class DZE_Tool_Hatchet_Broken {
 	weight = 1;
 };
-class DZE_Tool_HatchetBlunt {
+class DZE_Tool_Hatchet_Blunt {
 	weight = 1;
 };
 class DZE_Tool_Crowbar {
@@ -133,25 +133,25 @@ class DZE_Tool_Sledge {
 class DZE_Tool_Matchbox {
 	weight = 0.007;
 };
-class DZE_Tool_Matchbox5 {
+class DZE_Tool_Matchbox_5 {
 	weight = 0.006;
 };
-class DZE_Tool_Matchbox4 {
+class DZE_Tool_Matchbox_4 {
 	weight = 0.005;
 };
-class DZE_Tool_Matchbox3 {
+class DZE_Tool_Matchbox_3 {
 	weight = 0.004;
 };
-class DZE_Tool_Matchbox2 {
+class DZE_Tool_Matchbox_2 {
 	weight = 0.003;
 };
-class DZE_Tool_Matchbox1 {
+class DZE_Tool_Matchbox_1 {
 	weight = 0.002;
 };
-class DZE_Tool_MatchboxEmpty {
+class DZE_Tool_Matchbox_Empty {
 	weight = 0.001;
 };
-class DZE_Tool_MatchboxWet {
+class DZE_Tool_Matchbox_Wet {
 	weight = 0.009;
 };
 class DZE_Tool_Toolbox {
@@ -166,13 +166,13 @@ class DZE_Tool_Etool {
 class DZE_Tool_Pickaxe {
 	weight = 2.5;
 };
-class DZE_Tool_PickaxeBroken {
+class DZE_Tool_Pickaxe_Broken {
 	weight = 2.5;
 };
 class DZE_Tool_Shovel {
 	weight = 2;
 };
-class DZE_Tool_ShovelBroken {
+class DZE_Tool_Shovel_Broken {
 	weight = 2;
 };
 class DZE_Tool_FishingPole {
@@ -229,91 +229,85 @@ class ItemDIY_Gate {
 class ItemDIY_metal {
 	weight = 1;
 };
-class DZE_Tool_NVGogglesFull {
+class DZE_Tool_NVG_FullScreen {
 	weight = 1;
 };
-class DZE_Tool_NVGBroken {
+class DZE_Tool_NVG_Broken {
 	weight = 1;
 };
-class DZE_Tool_NVGFullBroken {
+class DZE_Tool_NVG_FullScreen_Broken {
 	weight = 1;
 };
 class DZE_Tool_Map_Debug {
 	weight = 1;
 };
-class DZE_Tool_GPSBroken {
+class DZE_Tool_GPS_Broken {
 	weight = 1;
 };
-class DZE_Tool_ToolboxBroken {
+class DZE_Tool_Toolbox_Broken {
 	weight = 1;
 };
-class DZE_Tool_EtoolBroken {
+class DZE_Tool_Etool_Broken {
 	weight = 1;
 };
-class DZE_Tool_FishingPoleBroken {
+class DZE_Tool_FishingPole_Broken {
 	weight = 1;
 };
-class DZE_Tool_SledgeBroken {
+class DZE_Tool_Sledge_Broken {
 	weight = 9.1;
 };
-class DZE_Tool_SledgeHammer {
-	weight = 9.1;
-};
-class DZE_Tool_SledgeHammerBroken {
-	weight = 9.1;
-};
-class DZE_Tool_CrowbarBent {
+class DZE_Tool_Crowbar_Bent {
 	weight = 1;
 };
 class DZE_Tool_Machete {
 	weight = 1;
 };
-class DZE_Tool_MacheteBroken {
+class DZE_Tool_Machete_Broken {
 	weight = 1;
 };
-class DZE_Tool_FlashlightBroken {
+class DZE_Tool_Flashlight_Broken {
 	weight = 1;
 };
-class DZE_Tool_MeleeFlashlight {
+class DZE_Tool_Flashlight_Melee {
 	weight = 1;
 };
-class DZE_Tool_FlashlightRedBroken {
+class DZE_Tool_Flashlight_Red_Broken {
 	weight = 1;
 };
-class DZE_Tool_MeleeFlashlightRed {
+class DZE_Tool_Flashlight_Red_Melee {
 	weight = 1;
 };
-class DZE_Tool_RadioBroken {
+class DZE_Tool_Radio_Broken {
 	weight = 1;
 };
 class DZE_Tool_APSI {
 	weight = 5;
 };
-class DZE_Tool_APSIBroken {
+class DZE_Tool_APSI_Broken {
 	weight = 5;
 };
-class DZE_Tool_Pilotmask {
+class DZE_Tool_PilotMask {
 	weight = 3;
 };
-class DZE_Tool_PilotmaskBroken {
+class DZE_Tool_PilotMask_Broken {
 	weight = 3;
 };
-class DZE_Tool_Gasmask1 {
+class DZE_Tool_GasMask_4A1 {
 	weight = 4;
 };
-class DZE_Tool_Gasmask1Broken {
+class DZE_Tool_GasMask_4A1_Broken {
 	weight = 4;
 };
-class DZE_Tool_Gasmask2 {
+class DZE_Tool_GasMask_S10 {
 	weight = 4;
 };
-class DZE_Tool_Gasmask2Broken {
+class DZE_Tool_GasMask_S10_Broken {
 	weight = 4;
 };
-class DZE_Tool_Solder {
+class DZE_Tool_SolderingIron {
 	weight = 1;
 };
-class DZE_Tool_SolderBroken {
+class DZE_Tool_SolderingIron_Broken {
 	weight = 1;
 };
 class Notebook_bio_DZE {
@@ -355,49 +349,49 @@ class Map_Military_DZE {
 class Map_Survivor_DZE {
 	weight = 1;
 };
-class DZE_Tool_KeyKitBroken {
+class DZE_Tool_KeyKit_Broken {
 	weight = 1; 
 };
-class DZE_Tool_Cuffs {
+class DZE_Tool_Handcuffs {
 	weight = 0.5; 
 };
-class DZE_Tool_CuffsBroken {
+class DZE_Tool_Handcuffs_Broken {
 	weight = 0.5; 
 };
 class DZE_Tool_Hammer {
 	weight = 1.8; 
 };
-class DZE_Tool_HammerBroken {
+class DZE_Tool_Hammer_Broken {
 	weight = 1.8; 
 };
 class DZE_Tool_Handsaw {
 	weight = 0.4; 
 };
-class DZE_Tool_HandsawBroken {
+class DZE_Tool_Handsaw_Broken {
 	weight = 0.4; 
 };
 class DZE_Tool_Smartphone {
 	weight = 0.3; 
 };
-class DZE_Tool_SmartphoneBroken {
+class DZE_Tool_Smartphone_Broken {
 	weight = 0.6; 
 };
 class DZE_Tool_Scissors {
 	weight = 0.3; 
 };
-class DZE_Tool_ScissorsBroken {
+class DZE_Tool_Scissors_Broken {
 	weight = 0.3; 
 };
-class DZE_Tool_Screwdriver {
+class DZE_Tool_ScrewdriverSet {
 	weight = 0.8;
 };
-class DZE_Tool_ScrewdriverBroken {
+class DZE_Tool_ScrewdriverSet_Broken {
 	weight = 0.8; 
 };
 class DZE_Tool_Wrench {
 	weight = 1.7; 
 };
-class DZE_Tool_WrenchBroken {
+class DZE_Tool_Wrench_Broken {
 	weight = 1.7; 
 };
 class DZE_Tool_MutantHeart {

@@ -80,7 +80,7 @@ class DZE_Item_ChainGas_JerryMixed: CA_Magazine {
 			text = "$STR_EPOCH_CHAINSAW_MIXEDGAS_CAN_ACTION";
 			script = ";['Crafting','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {};
-			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_ChainSaw"};
+			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_Chainsaw_Orange"};
 			output[] = {{"DZE_Mag_CSGAS",1},{"DZE_Item_ChainGas_JerryMixed4",1}};
 			input[] = {{"DZE_Item_ChainGas_JerryMixed",1}};
 		};
@@ -107,7 +107,7 @@ class DZE_Item_ChainGas_JerryMixed4: CA_Magazine {
 			text = "$STR_EPOCH_CHAINSAW_MIXEDGAS_CAN_ACTION";
 			script = ";['Crafting','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {};
-			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_ChainSaw"};
+			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_Chainsaw_Orange"};
 			output[] = {{"DZE_Mag_CSGAS",1},{"DZE_Item_ChainGas_JerryMixed3",1}};
 			input[] = {{"DZE_Item_ChainGas_JerryMixed4",1}};
 		};
@@ -134,7 +134,7 @@ class DZE_Item_ChainGas_JerryMixed3: CA_Magazine {
 			text = "$STR_EPOCH_CHAINSAW_MIXEDGAS_CAN_ACTION";
 			script = ";['Crafting','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {};
-			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_ChainSaw"};
+			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_Chainsaw_Orange"};
 			output[] = {{"DZE_Mag_CSGAS",1},{"DZE_Item_ChainGas_JerryMixed2",1}};
 			input[] = {{"DZE_Item_ChainGas_JerryMixed3",1}};
 		};
@@ -161,7 +161,7 @@ class DZE_Item_ChainGas_JerryMixed2: CA_Magazine {
 			text = "$STR_EPOCH_CHAINSAW_MIXEDGAS_CAN_ACTION";
 			script = ";['Crafting','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {};
-			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_ChainSaw"};
+			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_Chainsaw_Orange"};
 			output[] = {{"DZE_Mag_CSGAS",1},{"DZE_Item_ChainGas_JerryMixed1",1}};
 			input[] = {{"DZE_Item_ChainGas_JerryMixed2",1}};
 		};
@@ -188,7 +188,7 @@ class DZE_Item_ChainGas_JerryMixed1: CA_Magazine {
 			text = "$STR_EPOCH_CHAINSAW_MIXEDGAS_CAN_ACTION";
 			script = ";['Crafting','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {};
-			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_ChainSaw"};
+			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_Chainsaw_Orange"};
 			output[] = {{"DZE_Mag_CSGAS",1},{"DZE_Item_JerryCan_Empty",1}};
 			input[] = {{"DZE_Item_ChainGas_JerryMixed1",1}};
 		};

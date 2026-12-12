@@ -35,7 +35,7 @@ class DZE_LockboxStorageLocked: DZE_Lockbox_Locked_Base {
 	scope = 2;
 	displayName = "$STR_EPOCH_LOCKBOX_LOCKED";
 	DZE_unlockedClass = "DZE_LockboxStorage";
-	DZE_upgradeBuilding[] = {"DZE_LockboxStorage2Locked",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{{"DZE_Item_Metal_Sheet",2},{"DZE_Item_Metal_Screws",2},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	DZE_upgradeBuilding[] = {"DZE_LockboxStorage2Locked",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{{"DZE_Item_Metal_Sheet",2},{"DZE_Item_Metal_Screws",2},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 };
 
 class DZE_LockboxStorage2: DZE_LockboxStorage {
@@ -79,7 +79,7 @@ class DZE_LockboxStorageWinterLocked: DZE_Lockbox_Locked_Base {
 	displayName = "$STR_EPOCH_LOCKBOX_LOCKED";
 	model = "\z\addons\dayz_epoch\models\lockbox_w.p3d";
 	DZE_unlockedClass = "DZE_LockboxStorageWinter";
-	DZE_upgradeBuilding[] = {"DZE_LockboxStorageWinter2Locked",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{{"DZE_Item_Metal_Sheet",2},{"DZE_Item_Metal_Screws",2},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+	DZE_upgradeBuilding[] = {"DZE_LockboxStorageWinter2Locked",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{{"DZE_Item_Metal_Sheet",2},{"DZE_Item_Metal_Screws",2},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 };
 
 class DZE_LockboxStorageWinter2: DZE_LockboxStorageWinter {

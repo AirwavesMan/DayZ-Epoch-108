@@ -1,10 +1,10 @@
-class DZE_Tool_Crowbar: ItemCore {
+class DZE_Tool_Crowbar : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_CROWBAR";
-	descriptionShort = "$STR_EQUIP_DESC_CROWBAR";
+	displayName = "$STR_DZE_TOOL_CROWBAR_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CROWBAR_DESC";
 	model = "\dayz_equip\models\crowbar.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_crowbar_CA.paa";
-	DZE_brokenItem = "DZE_Tool_CrowbarBent";
+	DZE_brokenItem = "DZE_Tool_Crowbar_Bent";
 	DZE_swappedItem = "DZE_Melee_Crowbar";
 
 	class ItemActions {
@@ -32,10 +32,10 @@ class DZE_Tool_Crowbar: ItemCore {
 	};
 };
 
-class DZE_Tool_CrowbarBent: ItemCore {
+class DZE_Tool_Crowbar_Bent : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_CROWBARBENT";
-	descriptionShort = "$STR_EQUIP_DESC_CROWBARBENT";
+	displayName = "$STR_DZE_TOOL_CROWBAR_BENT_NAME";
+	descriptionShort = "$STR_DZE_TOOL_CROWBAR_BENT_DESC";
 	model = "\dayz_equip\models\crowbar.p3d";
 	picture = "\dayz_epoch_c\icons\tools\ItemCrowbarBroken.paa";
 
@@ -48,7 +48,7 @@ class DZE_Tool_CrowbarBent: ItemCore {
 			output[] = {};
 			outputweapons[] = {"DZE_Tool_Crowbar"};
 			input[] = {{"DZE_Item_Metal_Parts",1}};
-			inputweapons[] = {"DZE_Tool_CrowbarBent"};
+			inputweapons[] = {"DZE_Tool_Crowbar_Bent"};
 		};
 	};
 };

@@ -113,7 +113,7 @@ class DZE_Veh_AW159_M240: AW159_Lynx_BAF {
 
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AW159_M240_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AW159_M240_1",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 };
 
@@ -124,7 +124,7 @@ class DZE_Veh_AW159_M240_1: DZE_Veh_AW159_M240 {
 	damageResistance = 0.02078;
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_AW159_M240_2",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_AW159_M240_2",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 };
 
@@ -135,7 +135,7 @@ class DZE_Veh_AW159_M240_2: DZE_Veh_AW159_M240_1 {
 	transportMaxBackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_AW159_M240_3",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
+		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_AW159_M240_3",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
 	};
 };
 
@@ -166,7 +166,7 @@ class DZE_Veh_AW159_CRV7: AW159_Lynx_BAF {
 		};
 	};
 	class Upgrades {
-		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AW159_CRV7_1",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliAVE[] = {"DZE_Veh_AW159_CRV7_1",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliAVE",1},{"DZE_Item_Metal_Sheet",5},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 	weapons[] = {"DZE_WepVeh_M621_BAF", "DZE_WepVeh_CRV7_PG", "DZE_WepVeh_Launcher_Flare"};
 	magazines[] = {"DZE_Mag_400Rnd_20mm_M621", "DZE_Mag_12Rnd_CRV7", "DZE_Mag_120Rnd_CMFlareMagazine"};
@@ -185,7 +185,7 @@ class DZE_Veh_AW159_CRV7_1: DZE_Veh_AW159_CRV7 {
 	damageResistance = 0.0111; // base 0.00555
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_AW159_CRV7_2",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
+		DZE_Item_Upgrade_HeliLRK[] = {"DZE_Veh_AW159_CRV7_2",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliLRK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Kit_WoodCrate",1},{"DZE_Item_Kit_GunRack",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",2},{"DZE_Item_Elec_Floppywire",2}}};
 	};
 };
 
@@ -196,7 +196,7 @@ class DZE_Veh_AW159_CRV7_2: DZE_Veh_AW159_CRV7_1 {
 	transportMaxBackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_AW159_CRV7_3",{"DZE_Tool_Toolbox","DZE_Tool_Solder"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
+		DZE_Item_Upgrade_HeliTNK[] = {"DZE_Veh_AW159_CRV7_3",{"DZE_Tool_Toolbox","DZE_Tool_SolderingIron"},{},{{"DZE_Item_Upgrade_HeliTNK",1},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Barrel_Fuel",1},{"DZE_Item_Cur_TinBar",1},{"DZE_Item_Elec_Scrapelectronics",1},{"DZE_Item_Elec_Floppywire",1}}};
 	};
 };
 

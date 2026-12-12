@@ -47,7 +47,7 @@ local _wasStanding	= ["perc", animationState player] call fnc_inString;
 // Exit the script if the player doesn't have a knife
 if ((count _knives) < 1) exitWith {
 	if (_isZombie || _isMutant) then {
-		format[localize 'str_missing_to_do_this',localize 'STR_TOOL_DISPLAY_NAME_KNIFE'] call DZE_fnc_rollingMessages;
+		format[localize 'str_missing_to_do_this',localize 'STR_DZE_TOOL_KNIFE_NAME'] call DZE_fnc_rollingMessages;
 	} else {
 		localize "str_cannotgut" call DZE_fnc_rollingMessages;
 	};
@@ -68,7 +68,7 @@ local _text = getText (configFile >> "CfgVehicles" >> _type >> "displayName");
 
 _body setVariable ["meatHarvested",true,true];
 local _qty = if (_isListed) then {getNumber (configFile >> "CfgSurvival" >> "Meat" >> _type >> "yield")} else {2};
-if ((_knives select 0) == "DZE_Tool_KnifeBlunt") then {_qty = round(_qty / 2);};
+if ((_knives select 0) == "DZE_Tool_Knife_Blunt") then {_qty = round(_qty / 2);};
 
 if (local _body) then {
 	[_body, _qty] spawn local_gutObject; //leave as spawn (sleeping in loops will work but can freeze the script)

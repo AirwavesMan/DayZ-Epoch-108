@@ -1,7 +1,7 @@
 /*
 	To return array of keys on the players toolbelt and inside a (valid) backpack:
 	_result = call epoch_tempKeys;
-	Returns array: [["11148","1457"],["Black Key (2eb5)","Green Key (9c30)"],["DZE_Key_Black1148","DZE_Key_Green1457"]]
+	Returns array: [["11148","1457"],["Key (Black) (2eb5)","Key (Green) (9c30)"],["DZE_Key_Black_1148","DZE_Key_Green_1457"]]
 */
 
 private ["_temp_keys","_temp_keys_names","_ownerKeyId","_ownerKeyName","_items","_temp_keys_class"];

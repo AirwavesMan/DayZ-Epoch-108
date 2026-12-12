@@ -124,7 +124,7 @@ if (_enoughMoney) then {
 			_isKeyOK = true;
 		} else {
 			_keyNumber = (floor(random 2500)) + 1;
-			_keySelected = format["%1%2",DZE_itemKeys call BIS_fnc_selectRandom,_keyNumber];
+			_keySelected = format['%1_%2',DZE_itemKeys call BIS_fnc_selectRandom,_keyNumber];
 			_isKeyOK = 	isClass(configFile >> "CfgWeapons" >> _keySelected);
 		};
 		if (!_isKeyOK) exitWith {localize "str_epoch_player_107" call DZE_fnc_rollingMessages; "";};

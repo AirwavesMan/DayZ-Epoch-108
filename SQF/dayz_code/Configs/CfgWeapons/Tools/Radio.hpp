@@ -1,6 +1,8 @@
 class ItemRadio;
 
-class DZE_Tool_Radio: ItemRadio {
+class DZE_Tool_Radio : ItemRadio {
+	displayName = "$STR_DZE_TOOL_RADIO_NAME";
+	descriptionShort = "$STR_DZE_TOOL_RADIO_DESC";
 	model = "\nst\ns_dayz\items\radio\radio_dzn.p3d";
 	class ItemActions {
 		class Power {
@@ -14,10 +16,10 @@ class DZE_Tool_Radio: ItemRadio {
 	};
 };
 
-class DZE_Tool_RadioBroken : ItemCore {
+class DZE_Tool_Radio_Broken : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_BROKEN_RADIO";
-	descriptionShort = "$STR_EQUIP_BROKEN_RADIO_DESC";
+	displayName = "$STR_DZE_TOOL_RADIO_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_RADIO_BROKEN_DESC";
 	model = "\nst\ns_dayz\items\radio\radio_dzn.p3d";
 	picture = "\dayz_epoch_c\icons\tools\ItemRadioBroken.paa";
 	
@@ -26,11 +28,11 @@ class DZE_Tool_RadioBroken : ItemCore {
 			text = "$STR_ACTIONS_FIX_RADIO";
 			script = ";['Repair','CfgWeapons', _id] spawn player_craftItem;";
 			neednearby[] = {};
-			requiretools[] = {"DZE_Tool_Solder"};
+			requiretools[] = {"DZE_Tool_SolderingIron"};
 			output[] = {};
 			outputweapons[] = {"DZE_Tool_Radio"};
 			input[] = {{"DZE_Item_Elec_Floppywire",1},{"DZE_Item_Elec_Scrapelectronics",1}};
-			inputweapons[] = {"DZE_Tool_RadioBroken"};
+			inputweapons[] = {"DZE_Tool_Radio_Broken"};
 		};		
 	};	
 };

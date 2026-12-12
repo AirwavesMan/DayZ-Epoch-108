@@ -1,15 +1,15 @@
-class DZE_Tool_Hammer: ItemCore {
+class DZE_Tool_Hammer : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_HAMMER";
-	descriptionShort = "$STR_EQUIP_HAMMER_DESC";
+	displayName = "$STR_DZE_TOOL_HAMMER_NAME";
+	descriptionShort = "$STR_DZE_TOOL_HAMMER_DESC";
 	picture = "\dayz_epoch_c\icons\tools\ItemHammer.paa";
 	model = "\z\addons\dayz_epoch_w\items\hammer.p3d";
 };
 
-class DZE_Tool_HammerBroken: ItemCore {
+class DZE_Tool_Hammer_Broken : ItemCore {
 	scope = 2;
-	displayName = "$STR_EQUIP_HAMMER_BROKEN";
-	descriptionShort = "$STR_EQUIP_HAMMER_BROKEN_DESC";
+	displayName = "$STR_DZE_TOOL_HAMMER_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_HAMMER_BROKEN_DESC";
 	picture = "\dayz_epoch_c\icons\tools\ItemHammerBroken.paa";
 	model = "\z\addons\dayz_epoch_w\items\hammer.p3d";
 
@@ -22,7 +22,7 @@ class DZE_Tool_HammerBroken: ItemCore {
 			output[] = {};
 			outputweapons[] = {"DZE_Tool_Hammer"};
 			input[] = {{"DZE_Item_Plastic_Duct_Tape",1},{"DZE_Item_Tool_Lever",1}};
-			inputweapons[] = {"DZE_Tool_HammerBroken"};
+			inputweapons[] = {"DZE_Tool_Hammer_Broken"};
 		};
 	};
 };

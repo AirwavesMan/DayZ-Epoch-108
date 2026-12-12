@@ -36,6 +36,12 @@ if (_item == dayz_onBack && carryClick) then {
 	_item = if (_droppedType == "") then {_this} else {_droppedType};
 };
 
+if (_item == 'DZE_Melee_Machete') then {_item = 'DZE_Tool_Machete'};
+if (_item in ['DZE_Tool_Hatchet','DZE_Tool_Crowbar','DZE_Tool_Machete','DZE_Tool_Sledge']) exitWith {
+	[_item,2,1] call fn_dropItem;
+	dayz_actionInProgress = false;
+};
+
 [format["WeaponHolder_%1",_item],objNull] call fn_waitForObject;
 
 _bag = createVehicle [format["WeaponHolder_%1",_item],getPosATL player,[], 1, "CAN_COLLIDE"];

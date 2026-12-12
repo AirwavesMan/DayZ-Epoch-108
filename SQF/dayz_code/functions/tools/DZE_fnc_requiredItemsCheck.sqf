@@ -50,7 +50,7 @@ if (count _requiredItems == 0) exitWith {true};
 local _items = items player;
 local _weapons = weapons player;
 local _shovels = ['DZE_Tool_Shovel','DZE_Tool_Etool'];
-local _chainsaws = ['DZE_Tool_ChainSaw','DZE_Tool_ChainSawB','DZE_Tool_ChainSawP','DZE_Tool_ChainSawG','DZE_Tool_ChainSawR'];
+local _chainsaws = ['DZE_Tool_Chainsaw_Orange','DZE_Tool_Chainsaw_Blue','DZE_Tool_Chainsaw_Pink','DZE_Tool_Chainsaw_Green','DZE_Tool_Chainsaw_Red'];
 local _missingItems = [];
 local _hasRequiredItems = true;
 local _requiredItem = '';
@@ -60,7 +60,6 @@ local _missingItemText = '';
 {
 	_requiredItem = _x;
 	_hasTool = false;
-	_meleeClass = '';
 
 	if (typeName _requiredItem == 'STRING') then {
 		_hasTool = (_requiredItem in _items) || {_requiredItem in _weapons};
@@ -73,23 +72,15 @@ local _missingItemText = '';
 				if (_requiredItem == 'DZE_Tool_Matchbox') exitWith {
 					{if ((_x in _items) || {_x in _weapons}) exitWith {_hasTool = true};} count DZE_Matchboxes;
 				};
-				if (_requiredItem == 'DZE_Tool_ChainSaw') exitWith {
+				if (_requiredItem == 'DZE_Tool_Chainsaw_Orange') exitWith {
 					{if (_x in _weapons) exitWith {_hasTool = true};} count _chainsaws;
 					if (!_hasTool && {dayz_onBack in _chainsaws}) then {_hasTool = true};
 				};
 				if (_requiredItem in _shovels) exitWith {
 					{if ((_x in _items) || {_x in _weapons}) exitWith {_hasTool = true};} count _shovels;
 				};
-			};
-
-			if (!_hasTool) then {
-				call {
-					if (_requiredItem == 'DZE_Tool_Crowbar') exitWith {_meleeClass = 'DZE_Melee_Crowbar'};
-					if (_requiredItem == 'DZE_Tool_Hatchet') exitWith {_meleeClass = 'DZE_Melee_Hatchet'};
-					if (_requiredItem == 'DZE_Tool_Sledge') exitWith {_meleeClass = 'DZE_Melee_Sledge'};
-				};
-
-				if (_meleeClass != '') then {
+				if (_requiredItem in ['DZE_Tool_Crowbar','DZE_Tool_Hatchet','DZE_Tool_Sledge']) then {
+					_meleeClass = getText (configFile >> 'CfgWeapons' >> _requiredItem >> 'DZE_swappedItem');
 					_hasTool = (_meleeClass in _weapons) || {dayz_onBack == _meleeClass};
 				};
 			};
@@ -105,9 +96,9 @@ local _missingItemText = '';
 			} else {
 				if (_requiredItem in _shovels) then {
 					_missingItemText = format [
-						localize 'STR_CRAFTING_NEEDED_TOOLS_SHOVEL_ETOOL',
-						getText (configFile >> 'CfgWeapons' >> 'DZE_Tool_Shovel' >> 'displayName'),
-						getText (configFile >> 'CfgWeapons' >> 'DZE_Tool_Etool' >> 'displayName')
+						localize 'STR_DZE_TOOL_ALTERNATIVES',
+						getText (configFile >> 'CfgWeapons' >> (_shovels select 0) >> 'displayName'),
+						getText (configFile >> 'CfgWeapons' >> (_shovels select 1) >> 'displayName')
 					];
 				} else {
 					_missingItemText = getText (configFile >> 'CfgWeapons' >> _requiredItem >> 'displayName');

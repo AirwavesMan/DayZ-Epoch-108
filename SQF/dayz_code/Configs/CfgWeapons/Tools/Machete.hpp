@@ -1,7 +1,7 @@
 class DZE_Tool_Machete : ItemCore {
-	scope = 2;	
-	displayName = "$STR_EQUIP_NAME_MACHETE";
-	descriptionShort = "$STR_EQUIP_DESC_MACHETE";
+	scope = 2;
+	displayName = "$STR_DZE_TOOL_MACHETE_NAME";
+	descriptionShort = "$STR_DZE_TOOL_MACHETE_DESC";
 	model = "\z\addons\dayz_communityassets\models\machete.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_machete_CA.paa";
 	
@@ -22,10 +22,10 @@ class DZE_Tool_Machete : ItemCore {
 	};
 };
 
-class DZE_Tool_MacheteBroken : ItemCore {
-	scope = 2;	
-	displayName = "$STR_EQUIP_NAME_MACHETE_BROKEN";
-	descriptionShort = "$STR_EQUIP_DESC_MACHETE_BROKEN";
+class DZE_Tool_Machete_Broken : ItemCore {
+	scope = 2;
+	displayName = "$STR_DZE_TOOL_MACHETE_BROKEN_NAME";
+	descriptionShort = "$STR_DZE_TOOL_MACHETE_BROKEN_DESC";
 	model = "\z\addons\dayz_communityassets\models\machete.p3d";
 	picture = "\dayz_epoch_c\icons\tools\ItemMacheteBroken.paa";
 };

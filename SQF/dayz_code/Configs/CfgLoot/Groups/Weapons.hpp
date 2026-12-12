@@ -275,9 +275,9 @@ shotgunsingleshot[] = { // Residential Spawns
 };
 
 Chainsaws[] = {
-	{Loot_WEAPON,		1,		DZE_Tool_ChainSaw},
-	{Loot_WEAPON,		1,		DZE_Tool_ChainSawB},
-	{Loot_WEAPON,		1,		DZE_Tool_ChainSawG},
-	{Loot_WEAPON,		1,		DZE_Tool_ChainSawP},
-	{Loot_WEAPON,		1,		DZE_Tool_ChainSawR}
+	{Loot_WEAPON,		1,		DZE_Tool_Chainsaw_Orange},
+	{Loot_WEAPON,		1,		DZE_Tool_Chainsaw_Blue},
+	{Loot_WEAPON,		1,		DZE_Tool_Chainsaw_Green},
+	{Loot_WEAPON,		1,		DZE_Tool_Chainsaw_Pink},
+	{Loot_WEAPON,		1,		DZE_Tool_Chainsaw_Red}
 };

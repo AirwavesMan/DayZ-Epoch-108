@@ -419,7 +419,7 @@ if (!isDedicated) then {
 		DZE_EVRHandleVehicles = true; // Enable/Disable that vehicles getting effected by the EVR Storm, the EVR Storm turns off the vehicle engine if enabled.
 		DZE_EVRProtectInside = true; // Skips the unconscious animation, pain and blood loss when the player is inside a building.
 		DZE_EVRDamageItemsChance = .20; // Chance that an EVR storm will damage items in inventory. From 0 to 1. Chance applies to each item. Set to 0 to disable.
-		DZE_EVRDamageItems = [["DZE_Tool_BinocularVector","DZE_Tool_BinocularVectorBroken"],["DZE_Tool_NVGogglesFull","DZE_Tool_NVGFullBroken"],["DZE_Tool_NVGoggles","DZE_Tool_NVGBroken"],["DZE_Tool_GPS","DZE_Tool_GPSBroken"],["DZE_Tool_Radio","DZE_Tool_RadioBroken"],["DZE_Tool_Smartphone","DZE_Tool_SmartphoneBroken"]]; // [item (input), damaged item (output)]. Items that have a chance to be damaged by EMP.
+		DZE_EVRDamageItems = [["DZE_Tool_Binocular_Vector","DZE_Tool_Binocular_Vector_Broken"],["DZE_Tool_NVG_FullScreen","DZE_Tool_NVG_FullScreen_Broken"],["DZE_Tool_NVG","DZE_Tool_NVG_Broken"],["DZE_Tool_GPS","DZE_Tool_GPS_Broken"],["DZE_Tool_Radio","DZE_Tool_Radio_Broken"],["DZE_Tool_Smartphone","DZE_Tool_Smartphone_Broken"]]; // [item (input), damaged item (output)]. Items that have a chance to be damaged by EMP.
 		DZE_EVRBloodLoss = [4000,8000]; // Random number of blood loss if a player does not have an APSI and/or is not inside a building [min, max]. Player will not die, there is a minimum of 1000 after the calculation
 		DZE_EVRSafezoneExempt = true; // Players in safe zones are exempt from the effects of the EVR storms.
 	};
