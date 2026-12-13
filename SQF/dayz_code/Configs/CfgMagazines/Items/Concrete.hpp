@@ -1,7 +1,7 @@
 class DZE_Item_Conc_Stone: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BLD_name_ItemStone"; //"Rough Stone"
-	descriptionShort = "$STR_BLD_desc_ItemStone"; //"Rough Stone"
+	displayName = "$STR_DZE_ITEM_CONC_STONE_NAME"; //"Rough Stone"
+	descriptionShort = "$STR_DZE_ITEM_CONC_STONE_DESC"; //"Rough Stone"
 	picture = "\z\addons\dayz_buildings\equip\rocks.paa";
 	model = "z\addons\dayz_buildings\models\rocks.p3d";
 	count = 1;
@@ -21,7 +21,7 @@ class DZE_Item_Conc_Stone: CA_Magazine {
 			script = ";['Crafting1','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {"workshop"};
 			requiretools[] = {"DZE_Tool_Toolbox"};
-			output[] = {{"DZE_Item_Kit_Woodfence_Foundation",1}};
+			output[] = {{"DZE_Item_Kit_WoodFence_Foundation",1}};
 			input[] = {{"DZE_Item_Conc_Stone",8},{"DZE_Item_Conc_MortarBucket",1},{"DZE_Item_Wood_Plank",1}};
 		};
 		class Crafting2 {
@@ -29,7 +29,7 @@ class DZE_Item_Conc_Stone: CA_Magazine {
 			script = ";['Crafting2','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {"workshop"};
 			requiretools[] = {"DZE_Tool_Toolbox"};
-			output[] = {{"DZE_Item_Kit_Metalfence_Foundation",1}};
+			output[] = {{"DZE_Item_Kit_MetalFence_Foundation",1}};
 			input[] = {{"DZE_Item_Conc_Stone",8},{"DZE_Item_Conc_MortarBucket",1},{"DZE_Item_Metal_Steel_Beam",1}};
 		};
 		class Crafting3 {
@@ -61,8 +61,8 @@ class DZE_Item_Conc_Stone: CA_Magazine {
 
 class DZE_Item_Conc_ConcreteBlock: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BLD_name_ItemConcreteBlock"; //"Concrete Block"
-	descriptionShort = "$STR_BLD_desc_ItemConcreteBlock"; //"Concrete Block"
+	displayName = "$STR_DZE_ITEM_CONC_CONCRETEBLOCK_NAME"; //"Concrete Block"
+	descriptionShort = "$STR_DZE_ITEM_CONC_CONCRETEBLOCK_DESC"; //"Concrete Block"
 	picture = "\z\addons\dayz_buildings\equip\concreteblock.paa";
 	model = "z\addons\dayz_buildings\models\concreteblock.p3d";
 	count = 1;
@@ -82,8 +82,8 @@ class DZE_Item_Conc_ConcreteBlock: CA_Magazine {
 
 class DZE_Item_Conc_CinderBlocks: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_CINDERBLOCKS";
-	descriptionShort = "$STR_EPOCH_CINDERBLOCKS_DESC";
+	displayName = "$STR_DZE_ITEM_CONC_CINDERBLOCKS_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CONC_CINDERBLOCKS_DESC";
 	model = "\z\addons\dayz_epoch\models\cinder_stack.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\epuip_cinder_blocks_CA.paa";
 	count = 1;
@@ -111,7 +111,7 @@ class DZE_Item_Conc_CinderBlocks: CA_Magazine {
 			script = ";['Crafting2','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {"workshop"};
 			requiretools[] = {"DZE_Tool_Toolbox"};
-			output[] = {{"DZE_Item_Kit_Cinderwall_Window",1}};
+			output[] = {{"DZE_Item_Kit_CinderWall_Window",1}};
 			input[] = {{"DZE_Item_Conc_CinderBlocks",5},{"DZE_Item_Conc_MortarBucket",1},{"DZE_Item_Kit_TankTrap",1},{"DZE_Item_Metal_Pole",1}};
 		};
 		class Crafting3 {
@@ -151,8 +151,8 @@ class DZE_Item_Conc_CinderBlocks: CA_Magazine {
 
 class DZE_Item_Conc_MortarBucket: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_BUCKETOFMORTAR";
-	descriptionShort = "$STR_EPOCH_BUCKETOFMORTAR_DESC";
+	displayName = "$STR_DZE_ITEM_CONC_MORTARBUCKET_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CONC_MORTARBUCKET_DESC";
 	model = "\z\addons\dayz_epoch\models\mortar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_mortar_CA.paa";
 	count = 1;
@@ -161,8 +161,8 @@ class DZE_Item_Conc_MortarBucket: CA_Magazine {
 
 class DZE_Item_Conc_Brick: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_brick";
-	descriptionShort = "$STR_ITEM_DESC_equip_brick";
+	displayName = "$STR_DZE_ITEM_CONC_BRICK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CONC_BRICK_DESC";
 	model = "\z\addons\dayz_communityassets\models\brick.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_brick.paa";
 	count = 1;
@@ -170,8 +170,8 @@ class DZE_Item_Conc_Brick: CA_Magazine {
 
 class DZE_Item_Conc_CementBag: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_CEMENT_BAG";
-	descriptionShort = "$STR_ITEM_DESC_CEMENT_BAG";
+	displayName = "$STR_DZE_ITEM_CONC_CEMENTBAG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CONC_CEMENTBAG_DESC";
 	picture = "\dayz_epoch_c\icons\equipment\ItemCementBag.paa";
 	model = "\z\addons\dayz_epoch_w\items\cement_bag.p3d";
 	count = 1;

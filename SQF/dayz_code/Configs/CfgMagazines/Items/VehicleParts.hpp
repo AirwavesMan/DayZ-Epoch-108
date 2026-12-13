@@ -1,7 +1,7 @@
-class DZE_Item_Parts_Fueltank: CA_Magazine {
+class DZE_Item_Parts_FuelTank: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_FUELTANK";
-	descriptionShort = "$STR_EQUIP_DESC_FUELTANK";
+	displayName = "$STR_DZE_ITEM_PARTS_FUELTANK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_FUELTANK_DESC";
 	model = "\dayz_equip\models\fueltank.p3d";
 	picture = "\dayz_equip\textures\equip_fueltank_ca.paa";
 	count = 1;
@@ -14,15 +14,15 @@ class DZE_Item_Parts_Fueltank: CA_Magazine {
 			neednearby[] = {"workshop"};
 			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_Crowbar"};
 			output[] = {{"DZE_Item_Metal_Parts",1}};
-			input[] = {{"DZE_Item_Parts_Fueltank",1}};
+			input[] = {{"DZE_Item_Parts_FuelTank",1}};
 		};
 	};
 };
 
 class DZE_Item_Parts_Wheel: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_CAR_WHEEL";
-	descriptionShort = "$STR_EQUIP_DESC_CAR_WHEEL";
+	displayName = "$STR_DZE_ITEM_PARTS_WHEEL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_WHEEL_DESC";
 	model = "\dayz_equip\models\wheel.p3d";
 	picture = "\dayz_equip\textures\equip_wheel_ca.paa";
 	count = 1;
@@ -31,8 +31,8 @@ class DZE_Item_Parts_Wheel: CA_Magazine {
 
 class DZE_Item_Parts_Engine: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_ENGINE";
-	descriptionShort = "$STR_EQUIP_DESC_ENGINE";
+	displayName = "$STR_DZE_ITEM_PARTS_ENGINE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_ENGINE_DESC";
 	model = "\dayz_equip\models\engine.p3d";
 	picture = "\dayz_equip\textures\equip_engine_ca.paa";
 	count = 1;
@@ -52,8 +52,8 @@ class DZE_Item_Parts_Engine: CA_Magazine {
 
 class DZE_Item_Parts_VRotor: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_MAIN_ROTOR";
-	descriptionShort = "$STR_EQUIP_DESC_MAIN_ROTOR";
+	displayName = "$STR_DZE_ITEM_PARTS_VROTOR_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_VROTOR_DESC";
 	model = "\dayz_equip\models\vrotor.p3d";
 	picture = "\dayz_equip\textures\equip_vrotor_ca.paa";
 	count = 1;
@@ -73,8 +73,8 @@ class DZE_Item_Parts_VRotor: CA_Magazine {
 
 class DZE_Item_Parts_Glass: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_WINDSCREEN_GLASS";
-	descriptionShort = "$STR_EQUIP_DESC_WINDSCREEN_GLASS";
+	displayName = "$STR_DZE_ITEM_PARTS_GLASS_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_GLASS_DESC";
 	model = "\dayz_equip\models\carglass.p3d";
 	picture = "\dayz_equip\textures\equip_carglass_ca.paa";
 	count = 1;
@@ -92,10 +92,10 @@ class DZE_Item_Parts_Glass: CA_Magazine {
 	};
 };
 
-class DZE_Item_Parts_FueltankBroken: CA_Magazine {
+class DZE_Item_Parts_FuelTankBroken: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_BROKEN_FUELTANK";
-	descriptionShort = "$STR_EPOCH_BROKEN_FUELTANK_DESC";
+	displayName = "$STR_DZE_ITEM_PARTS_FUELTANKBROKEN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_FUELTANKBROKEN_DESC";
 	model = "\dayz_equip\models\fueltank.p3d";
 	picture = "\dayz_epoch_c\icons\vehicleparts\equip_fueltank_broken_ca";
 	count = 1;
@@ -108,15 +108,15 @@ class DZE_Item_Parts_FueltankBroken: CA_Magazine {
 			neednearby[] = {"workshop"};
 			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_Crowbar"};
 			output[] = {{"DZE_Item_Metal_Parts",1}};
-			input[] = {{"DZE_Item_Parts_FueltankBroken",1}};
+			input[] = {{"DZE_Item_Parts_FuelTankBroken",1}};
 		};
 	};
 };
 
 class DZE_Item_Parts_WheelBroken: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_BROKEN_CARWHEEL";
-	descriptionShort = "$STR_EPOCH_BROKEN_CARWHEEL_DESC";
+	displayName = "$STR_DZE_ITEM_PARTS_WHEELBROKEN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_WHEELBROKEN_DESC";
 	model = "\dayz_equip\models\wheel.p3d";
 	picture = "\dayz_epoch_c\icons\vehicleparts\equip_wheel_broken_ca.paa";
 	count = 1;
@@ -125,8 +125,8 @@ class DZE_Item_Parts_WheelBroken: CA_Magazine {
 
 class DZE_Item_Parts_EngineBroken: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_BROKEN_ENGINEPARTS";
-	descriptionShort = "$STR_EPOCH_BROKEN_ENGINEPARTS_DESC";
+	displayName = "$STR_DZE_ITEM_PARTS_ENGINEBROKEN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_ENGINEBROKEN_DESC";
 	model = "\dayz_equip\models\engine.p3d";
 	picture = "\dayz_epoch_c\icons\vehicleparts\equip_engine_broken_ca.paa";
 	count = 1;
@@ -146,8 +146,8 @@ class DZE_Item_Parts_EngineBroken: CA_Magazine {
 
 class DZE_Item_Parts_VRotorBroken: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_BROKEN_ROTOR";
-	descriptionShort = "$STR_EPOCH_BROKEN_ROTOR_DESC";
+	displayName = "$STR_DZE_ITEM_PARTS_VROTORBROKEN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_VROTORBROKEN_DESC";
 	model = "\dayz_equip\models\vrotor.p3d";
 	picture = "\dayz_epoch_c\icons\vehicleparts\equip_vrotor_broken_ca.paa";
 	count = 1;
@@ -167,8 +167,8 @@ class DZE_Item_Parts_VRotorBroken: CA_Magazine {
 
 class DZE_Item_Parts_GlassBroken: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_BROKEN_GLASS";
-	descriptionShort = "$STR_EPOCH_BROKEN_GLASS_DESC";
+	displayName = "$STR_DZE_ITEM_PARTS_GLASSBROKEN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_PARTS_GLASSBROKEN_DESC";
 	model = "\dayz_equip\models\carglass.p3d";
 	picture = "\dayz_epoch_c\icons\vehicleparts\equip_carglass_broken_CA.paa";
 	count = 1;

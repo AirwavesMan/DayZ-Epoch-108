@@ -232,7 +232,7 @@ class DZE_Veh_ScrapAPC_3: DZE_Veh_ScrapAPC_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_ScrapAPC_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_ScrapAPC_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 

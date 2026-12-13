@@ -115,7 +115,7 @@ class DZE_Veh_UAZ_DShKM_TK_3: DZE_Veh_UAZ_DShKM_TK_2 {
 	transportMaxBackpacks = 9; // car 2, UAZ 7
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_TK_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_TK_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -239,7 +239,7 @@ class DZE_Veh_UAZ_DShKM_CDF_3: DZE_Veh_UAZ_DShKM_CDF_2 {
 	transportMaxBackpacks = 9; // car 2, UAZ 7
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_CDF_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_CDF_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -363,7 +363,7 @@ class DZE_Veh_UAZ_DShKM_INS_3: DZE_Veh_UAZ_DShKM_INS_2 {
 	transportMaxBackpacks = 9; // car 2, UAZ 7
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_INS_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_INS_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -482,7 +482,7 @@ class DZE_Veh_UAZ_DShKM_Rusty_3: DZE_Veh_UAZ_DShKM_Rusty_2 {
 	transportMaxBackpacks = 9; // car 2, UAZ 7
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_Rusty_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_Rusty_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -601,7 +601,7 @@ class DZE_Veh_UAZ_DShKM_Winter_3: DZE_Veh_UAZ_DShKM_Winter_2 {
 	transportMaxBackpacks = 9; // car 2, UAZ 7
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_Winter_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_UAZ_DShKM_Winter_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 

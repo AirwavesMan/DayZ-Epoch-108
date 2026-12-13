@@ -1,42 +1,42 @@
-class DZE_Item_Elec_Aa_Battery {
+class DZE_Item_Elec_AA_Battery {
 	weight = 0.01;
 };
 
 class DZE_Item_Elec_D_Battery {
 	weight = 0.02;
 };
-class DZE_Item_Elec_Aa_Battery_Empty {
+class DZE_Item_Elec_AA_Battery_Empty {
 	weight = 0.01;
 };
 class DZE_Item_Elec_D_Battery_Empty {
 	weight = 0.02;
 };
 
-class DZE_Item_Elec_Floppywire {
+class DZE_Item_Elec_FloppyWire {
 	weight = 0.01;
 };
-class DZE_Item_Elec_Satawire {
+class DZE_Item_Elec_SATAWire {
 	weight = 0.01;
 };
-class DZE_Item_Elec_Scrapelectronics {
+class DZE_Item_Elec_ScrapElectronics {
 	weight = 0.5;
 };
-class DZE_Item_Elec_Graphicscard {
+class DZE_Item_Elec_GraphicsCard {
 	weight = 0.6;
 };
-class DZE_Item_Elec_Graphicscard_Broken {
+class DZE_Item_Elec_GraphicsCard_Broken {
 	weight = 0.6;
 };
-class DZE_Item_Elec_Soundcard {
+class DZE_Item_Elec_SoundCard {
 	weight = 0.3;
 };
-class DZE_Item_Elec_Soundcard_Broken {
+class DZE_Item_Elec_SoundCard_Broken {
 	weight = 0.3;
 };
-class DZE_Item_Elec_Pcicard {
+class DZE_Item_Elec_PCICard {
 	weight = 0.35;
 };
-class DZE_Item_Elec_Pcicard_Broken {
+class DZE_Item_Elec_PCICard_Broken {
 	weight = 0.35;
 };
 class DZE_Item_Elec_LightBulb {
@@ -67,10 +67,10 @@ class DZE_Item_Elec_BigTV {
 class DZE_Item_Elec_BigTVBroken {
 	weight = 14;
 };
-class DZE_Item_Elec_SatelitePhone {
+class DZE_Item_Elec_SatellitePhone {
 	weight = 12;
 };
-class DZE_Item_Elec_SatelitePhoneBroken {
+class DZE_Item_Elec_SatellitePhoneBroken {
 	weight = 12;
 };
 class DZE_Item_Elec_PC {

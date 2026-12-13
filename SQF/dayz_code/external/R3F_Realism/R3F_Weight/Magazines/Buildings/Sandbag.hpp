@@ -40,7 +40,7 @@ class DZE_Item_Kit_SandbagHeavy
 {
 	weight = 15;
 };
-class DZE_Item_Kit_SandBagHeavyCorner
+class DZE_Item_Kit_SandbagHeavyCorner
 {
 	weight = 30;
 };

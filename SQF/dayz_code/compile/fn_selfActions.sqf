@@ -1085,7 +1085,7 @@ if (_canUseTargetActions) then {
 			DZE_REMOVE_ACTION(player,s_player_tamedog);
 		};
 		if (_isDog && _isAlive && _isOwner) then {
-			local _hasbottleitem = ({_x in ['DZE_Item_Waterbottle','DZE_Item_Waterbottle_Infected','DZE_Item_Waterbottle_Safe','DZE_Item_Waterbottle_Boiled','DZE_Item_Waterbottle_PET','DZE_Item_Waterbottle_PET_Infected','DZE_Item_Waterbottle_PET_Safe','DZE_Item_Waterbottle_PET_Boiled']} count _magazinesPlayer) > 0;
+			local _hasbottleitem = ({_x in ['DZE_Item_WaterBottle','DZE_Item_WaterBottle_Infected','DZE_Item_WaterBottle_Safe','DZE_Item_WaterBottle_Boiled','DZE_Item_WaterBottle_PET','DZE_Item_WaterBottle_PET_Infected','DZE_Item_WaterBottle_PET_Safe','DZE_Item_WaterBottle_PET_Boiled']} count _magazinesPlayer) > 0;
 
 			if (_hasRawMeat) then {
 				if (s_player_feeddog < 0) then {

@@ -1,7 +1,7 @@
 class DZE_Item_Kit_Static_M2_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_M2_MG";
-	descriptionShort = "$STR_DN_M2_MG";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_M2_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_M2_MG_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -17,10 +17,10 @@ class DZE_Item_Kit_Static_M2_MG: CA_Magazine {
 	};
 };
 
-class DZE_Item_Kit_Static_M2_TriPod_MG: CA_Magazine {
+class DZE_Item_Kit_Static_M2_Tripod_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_M2HD_MINITRIPOD";
-	descriptionShort = "$STR_DN_M2HD_MINITRIPOD";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_M2_TRIPOD_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_M2_TRIPOD_MG_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -38,8 +38,8 @@ class DZE_Item_Kit_Static_M2_TriPod_MG: CA_Magazine {
 
 class DZE_Item_Kit_Static_DSHKM_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_DSHKM";
-	descriptionShort = "$STR_DN_DSHKM";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_DSHKM_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_DSHKM_MG_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -55,10 +55,10 @@ class DZE_Item_Kit_Static_DSHKM_MG: CA_Magazine {
 	};
 };
 
-class DZE_Item_Kit_Static_DSHKM_TriPod_MG: CA_Magazine {
+class DZE_Item_Kit_Static_DSHKM_Tripod_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_DSHKM_MINITRIPOD";
-	descriptionShort = "$STR_DN_DSHKM_MINITRIPOD";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_DSHKM_TRIPOD_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_DSHKM_TRIPOD_MG_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -74,10 +74,10 @@ class DZE_Item_Kit_Static_DSHKM_TriPod_MG: CA_Magazine {
 	};
 };
 
-class DZE_Item_Kit_Static_KORD_TriPod_MG: CA_Magazine {
+class DZE_Item_Kit_Static_KORD_Tripod_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_KORD_LOW";
-	descriptionShort = "$STR_DN_KORD_LOW";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_KORD_TRIPOD_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_KORD_TRIPOD_MG_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -95,8 +95,8 @@ class DZE_Item_Kit_Static_KORD_TriPod_MG: CA_Magazine {
 
 class DZE_Item_Kit_Static_KORD_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_KORD";
-	descriptionShort = "$STR_DN_KORD";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_KORD_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_KORD_MG_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -114,8 +114,8 @@ class DZE_Item_Kit_Static_KORD_MG: CA_Magazine {
 
 class DZE_Item_Kit_Static_L2A1_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BAF_BAF_L2A1_TRIPOD_D0";
-	descriptionShort = "$STR_BAF_BAF_L2A1_TRIPOD_D0";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_L2A1_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_L2A1_MG_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -133,8 +133,8 @@ class DZE_Item_Kit_Static_L2A1_MG: CA_Magazine {
 
 class DZE_Item_Kit_Static_L2A1_Tripod_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BAF_BAF_L2A1_MINITRIPOD_D0";
-	descriptionShort = "$STR_BAF_BAF_L2A1_MINITRIPOD_D0";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_L2A1_TRIPOD_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_L2A1_TRIPOD_MG_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -152,8 +152,8 @@ class DZE_Item_Kit_Static_L2A1_Tripod_MG: CA_Magazine {
 
 class DZE_Item_Kit_Static_GMG_Tripod_GrenadeLauncher: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BAF_BAF_GMG_TRIPOD_D0";
-	descriptionShort = "$STR_BAF_BAF_GMG_TRIPOD_D0";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_GMG_TRIPOD_GRENADELAUNCHER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_GMG_TRIPOD_GRENADELAUNCHER_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -171,8 +171,8 @@ class DZE_Item_Kit_Static_GMG_Tripod_GrenadeLauncher: CA_Magazine {
 
 class DZE_Item_Kit_Static_AGS30_GrenadeLauncher: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_AGS30";
-	descriptionShort = "$STR_DN_AGS30";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_AGS30_GRENADELAUNCHER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_AGS30_GRENADELAUNCHER_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -188,10 +188,10 @@ class DZE_Item_Kit_Static_AGS30_GrenadeLauncher: CA_Magazine {
 	};
 };
 
-class DZE_Item_Kit_Static_MK19_TriPod_GrenadeLauncher: CA_Magazine {
+class DZE_Item_Kit_Static_MK19_Tripod_GrenadeLauncher: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_MK19_TRIPOD";
-	descriptionShort = "$STR_DN_MK19_TRIPOD";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_MK19_TRIPOD_GRENADELAUNCHER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_MK19_TRIPOD_GRENADELAUNCHER_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -207,10 +207,10 @@ class DZE_Item_Kit_Static_MK19_TriPod_GrenadeLauncher: CA_Magazine {
 	};
 };
 
-class DZE_Item_Kit_Static_GPMG_TriPod_MG: CA_Magazine {
+class DZE_Item_Kit_Static_GPMG_Tripod_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BAF_BAF_GPMG_MINITRIPOD_D0";
-	descriptionShort = "$STR_BAF_BAF_GPMG_MINITRIPOD_D0";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_GPMG_TRIPOD_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_GPMG_TRIPOD_MG_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -228,8 +228,8 @@ class DZE_Item_Kit_Static_GPMG_TriPod_MG: CA_Magazine {
 
 class DZE_Item_Kit_Static_M119_Artillery: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_M119";
-	descriptionShort = "$STR_DN_M119";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_M119_ARTILLERY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_M119_ARTILLERY_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -247,8 +247,8 @@ class DZE_Item_Kit_Static_M119_Artillery: CA_Magazine {
 
 class DZE_Item_Kit_Static_D30_Artillery: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_D30";
-	descriptionShort = "$STR_DN_D30";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_D30_ARTILLERY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_D30_ARTILLERY_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -266,8 +266,8 @@ class DZE_Item_Kit_Static_D30_Artillery: CA_Magazine {
 
 class DZE_Item_Kit_Static_SearchLight: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_SEARCHLIGHT";
-	descriptionShort = "$STR_DN_SEARCHLIGHT";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_SEARCHLIGHT_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_SEARCHLIGHT_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -285,8 +285,8 @@ class DZE_Item_Kit_Static_SearchLight: CA_Magazine {
 
 class DZE_Item_Kit_Static_M252_Mortar: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_M252";
-	descriptionShort = "$STR_DN_M252";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_M252_MORTAR_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_M252_MORTAR_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -304,8 +304,8 @@ class DZE_Item_Kit_Static_M252_Mortar: CA_Magazine {
 
 class DZE_Item_Kit_Static_2b14_82mm_Mortar: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_2B14";
-	descriptionShort = "$STR_DN_2B14";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_2B14_82MM_MORTAR_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_2B14_82MM_MORTAR_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -323,8 +323,8 @@ class DZE_Item_Kit_Static_2b14_82mm_Mortar: CA_Magazine {
 
 class DZE_Item_Kit_Static_Metis_Launcher: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_AT13";
-	descriptionShort = "$STR_DN_AT13";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_METIS_LAUNCHER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_METIS_LAUNCHER_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -342,8 +342,8 @@ class DZE_Item_Kit_Static_Metis_Launcher: CA_Magazine {
 
 class DZE_Item_Kit_Static_SPG9_Launcher: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_SPG9";
-	descriptionShort = "$STR_DN_SPG9";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_SPG9_LAUNCHER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_SPG9_LAUNCHER_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -361,8 +361,8 @@ class DZE_Item_Kit_Static_SPG9_Launcher: CA_Magazine {
 
 class DZE_Item_Kit_Static_Stinger_Tripod_Launcher: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_STINGER_POD";
-	descriptionShort = "$STR_DN_STINGER_POD";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_STINGER_TRIPOD_LAUNCHER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_STINGER_TRIPOD_LAUNCHER_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -380,8 +380,8 @@ class DZE_Item_Kit_Static_Stinger_Tripod_Launcher: CA_Magazine {
 
 class DZE_Item_Kit_Static_TOW_Tripod_Launcher: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_TOW_TRIPOD";
-	descriptionShort = "$STR_DN_TOW_TRIPOD";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_TOW_TRIPOD_LAUNCHER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_TOW_TRIPOD_LAUNCHER_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -399,8 +399,8 @@ class DZE_Item_Kit_Static_TOW_Tripod_Launcher: CA_Magazine {
 
 class DZE_Item_Kit_Static_Rbs70_Launcher: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ACR_DN_RBS70";
-	descriptionShort = "$STR_ACR_DN_RBS70";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_RBS70_LAUNCHER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_RBS70_LAUNCHER_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -418,8 +418,8 @@ class DZE_Item_Kit_Static_Rbs70_Launcher: CA_Magazine {
 
 class DZE_Item_Kit_Static_Igla_AntiAir_Launcher: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_IGLA_AA_POD_EAST";
-	descriptionShort = "$STR_DN_IGLA_AA_POD_EAST";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_IGLA_ANTIAIR_LAUNCHER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_IGLA_ANTIAIR_LAUNCHER_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -437,8 +437,8 @@ class DZE_Item_Kit_Static_Igla_AntiAir_Launcher: CA_Magazine {
 
 class DZE_Item_Kit_Static_ZU23_AntiAir: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_DN_ZU23";
-	descriptionShort = "$STR_DN_ZU23";
+	displayName = "$STR_DZE_ITEM_KIT_STATIC_ZU23_ANTIAIR_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_STATIC_ZU23_ANTIAIR_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;

@@ -129,7 +129,7 @@ class DZE_ElevatorStart: DZE_Modular_Base {
 	armor = 3000;
 	//GhostPreview = "DZE_MetalFloor_Preview";
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Elevatorstart";
+		DZE_refundKit = "DZE_Item_Kit_ElevatorStart";
 		DZE_refundArray[] = {};
 	};
 };
@@ -142,7 +142,7 @@ class DZE_ElevatorStop_Glass: DZE_Modular_Base {
 	armor = 2000;
 	//GhostPreview = "DZE_GlassFloor_Preview";
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Elevatorstop_Glass";
+		DZE_refundKit = "DZE_Item_Kit_ElevatorStop_Glass";
 		DZE_refundArray[] = {};
 	};
 };

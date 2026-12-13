@@ -1,7 +1,7 @@
 class DZE_Item_Metal_Parts: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_SCRAP_METAL";
-	descriptionShort = "$STR_EQUIP_DESC_SCRAP_METAL";
+	displayName = "$STR_DZE_ITEM_METAL_PARTS_NAME";
+	descriptionShort = "$STR_DZE_ITEM_METAL_PARTS_DESC";
 	model = "\dayz_equip\models\genericparts.p3d";
 	picture = "\dayz_equip\textures\equip_genericparts_ca.paa";
 	count = 1;
@@ -53,8 +53,8 @@ class DZE_Item_Metal_Parts: CA_Magazine {
 
 class DZE_Item_Metal_Pole: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_METALPOLE";
-	descriptionShort = "$STR_EPOCH_METALPOLE_DESC";
+	displayName = "$STR_DZE_ITEM_METAL_POLE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_METAL_POLE_DESC";
 	model = "\z\addons\dayz_epoch\models\pipe.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_pipe_CA.paa";
 	count = 1;
@@ -122,8 +122,8 @@ class DZE_Item_Metal_Pole: CA_Magazine {
 
 class DZE_Item_Metal_Corrugated_Sheet: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BLD_name_ItemMetalSheet"; //"Corrugated Sheet"
-	descriptionShort = "$STR_BLD_desc_ItemMetalSheet"; //"Metal Sheeting"
+	displayName = "$STR_DZE_ITEM_METAL_CORRUGATED_SHEET_NAME"; //"Corrugated Sheet"
+	descriptionShort = "$STR_DZE_ITEM_METAL_CORRUGATED_SHEET_DESC"; //"Metal Sheeting"
 	picture = "\z\addons\dayz_buildings\equip\item_sheetmetal.paa";
 	model = "z\addons\dayz_buildings\models\sheet_metal.p3d";
 	count = 1;
@@ -143,8 +143,8 @@ class DZE_Item_Metal_Corrugated_Sheet: CA_Magazine {
 
 class DZE_Item_Metal_Sheet: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_metal_sheet";
-	descriptionShort = "$STR_ITEM_DESC_equip_metal_sheet";
+	displayName = "$STR_DZE_ITEM_METAL_SHEET_NAME";
+	descriptionShort = "$STR_DZE_ITEM_METAL_SHEET_DESC";
 	model = "\z\addons\dayz_communityassets\models\metal_sheet_clean.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_metal_sheet.paa";
 	count = 1;
@@ -172,8 +172,8 @@ class DZE_Item_Metal_Sheet: CA_Magazine {
 
 class DZE_Item_Metal_Sheet_Rusted: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_metal_sheet_rusted";
-	descriptionShort = "$STR_ITEM_DESC_equip_metal_sheet_rusted";
+	displayName = "$STR_DZE_ITEM_METAL_SHEET_RUSTED_NAME";
+	descriptionShort = "$STR_DZE_ITEM_METAL_SHEET_RUSTED_DESC";
 	model = "\z\addons\dayz_communityassets\models\metal_sheet_rusted.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_metal_sheet_rusted.paa";
 	count = 1;
@@ -193,8 +193,8 @@ class DZE_Item_Metal_Sheet_Rusted: CA_Magazine {
 
 class DZE_Item_Metal_Steel_Beam: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BLD_name_ItemRSJ"; //"Steel Beam"
-	descriptionShort = "$STR_BLD_desc_ItemRSJ"; //"Steel RSJ Support Beam"
+	displayName = "$STR_DZE_ITEM_METAL_STEEL_BEAM_NAME"; //"Steel Beam"
+	descriptionShort = "$STR_DZE_ITEM_METAL_STEEL_BEAM_DESC"; //"Steel RSJ Support Beam"
 	picture = "\z\addons\dayz_buildings\equip\item_rsj.paa";
 	model = "z\addons\dayz_buildings\models\rsj.p3d";
 	count = 1;
@@ -222,8 +222,8 @@ class DZE_Item_Metal_Steel_Beam: CA_Magazine {
 
 class DZE_Item_Metal_1Inch_Pipe: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_1inch_metal_pipe";
-	descriptionShort = "$STR_ITEM_DESC_equip_1inch_metal_pipe";
+	displayName = "$STR_DZE_ITEM_METAL_1INCH_PIPE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_METAL_1INCH_PIPE_DESC";
 	model = "\z\addons\dayz_communityassets\models\1in_pipe.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_1inch_metal_pipe_ca.paa";
 	count = 1;
@@ -243,8 +243,8 @@ class DZE_Item_Metal_1Inch_Pipe: CA_Magazine {
 
 class DZE_Item_Metal_2Inch_Pipe: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_2inch_metal_pipe";
-	descriptionShort = "$STR_ITEM_DESC_equip_2inch_metal_pipe";
+	displayName = "$STR_DZE_ITEM_METAL_2INCH_PIPE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_METAL_2INCH_PIPE_DESC";
 	model = "\z\addons\dayz_communityassets\models\2in_pipe.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_2inch_metal_pipe.paa";
 	count = 1;
@@ -264,8 +264,8 @@ class DZE_Item_Metal_2Inch_Pipe: CA_Magazine {
 
 class DZE_Item_Metal_Tent_Poles: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_tent_poles";
-	descriptionShort = "$STR_ITEM_DESC_equip_tent_poles";
+	displayName = "$STR_DZE_ITEM_METAL_TENT_POLES_NAME";
+	descriptionShort = "$STR_DZE_ITEM_METAL_TENT_POLES_DESC";
 	model = "z\addons\dayz_communityassets\models\1m_pole_6.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_1m_pole_6_ca.paa";
 	count = 1;
@@ -317,8 +317,8 @@ class DZE_Item_Metal_Tent_Poles: CA_Magazine {
 
 class DZE_Item_Metal_Nails: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_nails";
-	descriptionShort = "$STR_ITEM_DESC_equip_nails";
+	displayName = "$STR_DZE_ITEM_METAL_NAILS_NAME";
+	descriptionShort = "$STR_DZE_ITEM_METAL_NAILS_DESC";
 	model = "\z\addons\dayz_communityassets\models\nails.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_nails_ca.paa";
 	count = 1;
@@ -327,8 +327,8 @@ class DZE_Item_Metal_Nails: CA_Magazine {
 
 class DZE_Item_Metal_Screws: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BLD_name_ItemScrews";//"Box of screws for metal"
-	descriptionShort = "$STR_BLD_desc_ItemScrews";//"Box of screws"
+	displayName = "$STR_DZE_ITEM_METAL_SCREWS_NAME";//"Box of screws for metal"
+	descriptionShort = "$STR_DZE_ITEM_METAL_SCREWS_DESC";//"Box of screws"
 	picture = "\z\addons\dayz_epoch_w\magazine\ui\m_screws_ca.paa";
 	model = "\z\addons\dayz_epoch_w\magazine\dze_screwtray.p3d";
 	count = 1;

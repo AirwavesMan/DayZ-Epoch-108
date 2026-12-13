@@ -7,11 +7,10 @@ player removeAction s_player_thaw;
 a_player_boil		= true;
 //s_player_boil		= -1;
 
-local _bottleText	= getText (configFile >> "CfgMagazines" >> 'DZE_Item_Waterbottle' >> "displayName");
-local _waterbottles	= ['DZE_Item_Waterbottle_Infected','DZE_Item_Waterbottle','DZE_Item_Waterbottle_Safe','DZE_Item_Waterbottle_1oz','DZE_Item_Waterbottle_2oz','DZE_Item_Waterbottle_3oz','DZE_Item_Waterbottle_4oz','DZE_Item_Waterbottle_5oz','DZE_Item_Waterbottle_6oz','DZE_Item_Waterbottle_7oz','DZE_Item_Waterbottle_8oz','DZE_Item_Waterbottle_9oz','DZE_Item_Waterbottle_PET','DZE_Item_Waterbottle_PET_Infected','DZE_Item_Waterbottle_PET_Safe','DZE_Item_Waterbottle_PET_1oz','DZE_Item_Waterbottle_PET_2oz','DZE_Item_Waterbottle_PET_3oz','DZE_Item_Waterbottle_PET_4oz','DZE_Item_Waterbottle_PET_5oz','DZE_Item_Waterbottle_PET_6oz','DZE_Item_Waterbottle_PET_7oz','DZE_Item_Waterbottle_PET_8oz','DZE_Item_Waterbottle_PET_9oz'];
-local _plasticBottles	= ['DZE_Item_Waterbottle_PET','DZE_Item_Waterbottle_PET_Infected','DZE_Item_Waterbottle_PET_Safe','DZE_Item_Waterbottle_PET_1oz','DZE_Item_Waterbottle_PET_2oz','DZE_Item_Waterbottle_PET_3oz','DZE_Item_Waterbottle_PET_4oz','DZE_Item_Waterbottle_PET_5oz','DZE_Item_Waterbottle_PET_6oz','DZE_Item_Waterbottle_PET_7oz','DZE_Item_Waterbottle_PET_8oz','DZE_Item_Waterbottle_PET_9oz'];
+local _bottleText	= getText (configFile >> "CfgMagazines" >> 'DZE_Item_WaterBottle' >> "displayName");
+local _plasticBottles	= ['DZE_Item_WaterBottle_PET','DZE_Item_WaterBottle_PET_Infected','DZE_Item_WaterBottle_PET_Safe','DZE_Item_WaterBottle_PET_1oz','DZE_Item_WaterBottle_PET_2oz','DZE_Item_WaterBottle_PET_3oz','DZE_Item_WaterBottle_PET_4oz','DZE_Item_WaterBottle_PET_5oz','DZE_Item_WaterBottle_PET_6oz','DZE_Item_WaterBottle_PET_7oz','DZE_Item_WaterBottle_PET_8oz','DZE_Item_WaterBottle_PET_9oz'];
 local _magsPlayer	= magazines player;
-local _qty		= {_x in _waterbottles} count _magsPlayer;
+local _qty		= {_x in DZE_unboiledWater} count _magsPlayer;
 local _hasTinItem	= true;
 local _wasStanding	= ["perc", animationState player] call fnc_inString;
 local _finished		= false;
@@ -37,7 +36,7 @@ if (_qty > 0) then {
 	// Double check player did not drop item
 	local _bottles = [];
 	{
-		if (_x in _waterbottles) then {
+		if (_x in DZE_unboiledWater) then {
 			_bottles set [count _bottles, _x];
 		};
 	} count magazines player;
@@ -56,21 +55,21 @@ if (_qty > 0) then {
 
 		if (dayz_waterBottleBreaking && {[DZE_bottleBreakChance] call fn_chance}) then {
 			if (_bottle in _plasticBottles) then {
-				player addMagazine 'DZE_Item_Waterbottle_PET_Dmg';
+				player addMagazine 'DZE_Item_WaterBottle_PET_Dmg';
 			} else {
-				player addMagazine 'DZE_Item_Waterbottle_Dmg';
+				player addMagazine 'DZE_Item_WaterBottle_Dmg';
 			};
 			localize "str_waterbottle_broke" call DZE_fnc_rollingMessages;
 		} else {
 			if (_bottle in _plasticBottles) then {
-				if (_bottle in ['DZE_Item_Waterbottle_PET','DZE_Item_Waterbottle_PET_Infected','DZE_Item_Waterbottle_PET_Safe']) then {
-					player addMagazine 'DZE_Item_Waterbottle_PET_Boiled';
+				if (_bottle in ['DZE_Item_WaterBottle_PET','DZE_Item_WaterBottle_PET_Infected','DZE_Item_WaterBottle_PET_Safe']) then {
+					player addMagazine 'DZE_Item_WaterBottle_PET_Boiled';
 				} else {
 					player addMagazine (_bottle + "Boiled");
 				};
 			} else {
-				if (_bottle in ['DZE_Item_Waterbottle','DZE_Item_Waterbottle_Infected','DZE_Item_Waterbottle_Safe']) then {
-					player addMagazine 'DZE_Item_Waterbottle_Boiled';
+				if (_bottle in ['DZE_Item_WaterBottle','DZE_Item_WaterBottle_Infected','DZE_Item_WaterBottle_Safe']) then {
+					player addMagazine 'DZE_Item_WaterBottle_Boiled';
 				} else {
 					player addMagazine (_bottle + "Boiled");
 				};

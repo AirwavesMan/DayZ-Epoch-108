@@ -19,7 +19,7 @@ class DZE_MetalFence_1_foundation: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_1_frame",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Steel_Beam",1}}};
 	armor = 1000;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_Foundation";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_Foundation";
 		DZE_refundArray[] = {{{"DZE_Item_Conc_Stone",8},{"DZE_Item_Conc_MortarBucket",1},{"DZE_Item_Metal_Steel_Beam",1}}};
 	};
 };
@@ -31,7 +31,7 @@ class DZE_MetalFence_1_frame: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_halfpanel",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Metal_Corrugated_Sheet",3},{"DZE_Item_Metal_Screws",1}}};
 	armor = 1500;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_Frame";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_Frame";
 		DZE_refundArray[] = {{{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Steel_Beam",1}}};
 	};
 };
@@ -43,7 +43,7 @@ class DZE_MetalFence_halfpanel: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_thirdpanel",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Metal_Corrugated_Sheet",3},{"DZE_Item_Metal_Screws",1}}};
 	armor = 2000;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_Halfpanel";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_HalfPanel";
 		DZE_refundArray[] = {{{"DZE_Item_Metal_Corrugated_Sheet",3},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
@@ -55,7 +55,7 @@ class DZE_MetalFence_thirdpanel: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_1",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Metal_Corrugated_Sheet",3},{"DZE_Item_Metal_Screws",1}}};
 	armor = 2500;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_Thirdpanel";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_ThirdPanel";
 		DZE_refundArray[] = {{{"DZE_Item_Metal_Corrugated_Sheet",3},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
@@ -67,7 +67,7 @@ class DZE_MetalFence_1: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_2",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Metal_Corrugated_Sheet",4},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Steel_Beam",2}}};
 	armor = 3000;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_1";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_1";
 		DZE_refundArray[] = {{{"DZE_Item_Metal_Corrugated_Sheet",3},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
@@ -79,7 +79,7 @@ class DZE_MetalFence_2: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_3",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Metal_Corrugated_Sheet",4},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Steel_Beam",2}}};
 	armor = 3500;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_2";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_2";
 		DZE_refundArray[] = {{{"DZE_Item_Metal_Corrugated_Sheet",4},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Steel_Beam",2}}};
 	};
 };
@@ -91,7 +91,7 @@ class DZE_MetalFence_3: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_4",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Steel_Beam",4}}};
 	armor = 4000;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_3";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_3";
 		DZE_refundArray[] = {{{"DZE_Item_Metal_Corrugated_Sheet",4},{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Steel_Beam",2}}};
 	};
 };
@@ -103,7 +103,7 @@ class DZE_MetalFence_4: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_5",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Steel_Beam",2}}};
 	armor = 4500;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_4";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_4";
 		DZE_refundArray[] = {{{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Steel_Beam",4}}};
 	};
 };
@@ -115,7 +115,7 @@ class DZE_MetalFence_5: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_6",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Pole",4},{"DZE_Item_Metal_Sheet",4}}};
 	armor = 5000;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_5";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_5";
 		DZE_refundArray[] = {{{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Steel_Beam",2}}};
 	};
 };
@@ -127,7 +127,7 @@ class DZE_MetalFence_6: DZE_Fence_Base {
 	DZE_upgradeBuilding[] = {"DZE_MetalFence_7",{"DZE_Tool_Toolbox","DZE_Tool_Sledge"},{{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Pole",6},{"DZE_Item_Metal_Parts",2}}};
 	armor = 5500;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_6";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_6";
 		DZE_refundArray[] = {{{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Pole",4},{"DZE_Item_Metal_Sheet",4}}};
 	};
 };
@@ -141,7 +141,7 @@ class DZE_MetalFence_7: DZE_Fence_Base {
 	//GhostPreview = "DZE_MetalFence_7_Preview";
 	DZE_upgradeBuilding[] = {};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Metalfence_7";
+		DZE_refundKit = "DZE_Item_Kit_MetalFence_7";
 		DZE_refundArray[] = {{{"DZE_Item_Metal_Screws",1},{"DZE_Item_Metal_Pole",6},{"DZE_Item_Metal_Parts",2}}};
 	};
 };

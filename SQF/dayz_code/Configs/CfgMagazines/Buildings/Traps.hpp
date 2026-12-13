@@ -1,7 +1,7 @@
 class DZE_Item_Kit_Trap_BearTrap: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_BEARTRAP";
-	descriptionShort = "$STR_EQUIP_DESC_BEARTRAP";
+	displayName = "$STR_DZE_ITEM_KIT_TRAP_BEARTRAP_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_TRAP_BEARTRAP_DESC";
 	model = "\dayz_equip\models\bear_trap_gear.p3d";
 	picture = "\dayz_equip\textures\equip_bear_trap_ca.paa";
 	count = 1;
@@ -35,8 +35,8 @@ class DZE_Item_Kit_Trap_BearTrap: CA_Magazine {
 };
 
 class DZE_Item_Kit_Trap_BearTrapFlare: DZE_Item_Kit_Trap_BearTrap {
-	displayName = "$STR_ITEM_NAME_BEAR_TRAP_FLARE";
-	descriptionShort = "$STR_ITEM_DESC_BEAR_TRAP_FLARE";
+	displayName = "$STR_DZE_ITEM_KIT_TRAP_BEARTRAPFLARE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_TRAP_BEARTRAPFLARE_DESC";
 	model = "z\addons\dayz_communityassets\models\trap_beartrap_dropped_flare.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_trap_beartrap_dropped_flare.paa";
 
@@ -49,8 +49,8 @@ class DZE_Item_Kit_Trap_BearTrapFlare: DZE_Item_Kit_Trap_BearTrap {
 };
 
 class DZE_Item_Kit_Trap_BearTrapSmoke: DZE_Item_Kit_Trap_BearTrap {
-	displayName = "$STR_ITEM_NAME_BEAR_TRAP_SMOKE";
-	descriptionShort = "$STR_ITEM_DESC_BEAR_TRAP_SMOKE";
+	displayName = "$STR_DZE_ITEM_KIT_TRAP_BEARTRAPSMOKE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_TRAP_BEARTRAPSMOKE_DESC";
 	model = "z\addons\dayz_communityassets\models\trap_beartrap_dropped_smoke.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_trap_beartrap_dropped_smoke.paa";
 
@@ -64,8 +64,8 @@ class DZE_Item_Kit_Trap_BearTrapSmoke: DZE_Item_Kit_Trap_BearTrap {
 
 class DZE_Item_Kit_Trap_TripwireCans: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_TRIPWIRE_CANS";
-	descriptionShort = "$STR_ITEM_DESC_TRIPWIRE_CANS";
+	displayName = "$STR_DZE_ITEM_KIT_TRAP_TRIPWIRECANS_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_TRAP_TRIPWIRECANS_DESC";
 	model = "z\addons\dayz_communityassets\models\trap_tripwire_dropped_can.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_trap_tripwire_can.paa";
 	count = 1;
@@ -83,8 +83,8 @@ class DZE_Item_Kit_Trap_TripwireCans: CA_Magazine {
 };
 
 class DZE_Item_Kit_Trap_TripwireFlare: DZE_Item_Kit_Trap_TripwireCans {
-	displayName = "$STR_ITEM_NAME_TRIPWIRE_FLARE";
-	descriptionShort = "$STR_ITEM_DESC_TRIPWIRE_FLARE";
+	displayName = "$STR_DZE_ITEM_KIT_TRAP_TRIPWIREFLARE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_TRAP_TRIPWIREFLARE_DESC";
 	model = "z\addons\dayz_communityassets\models\trap_tripwire_dropped_flare.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_trap_tripwire_flare.paa";
 
@@ -97,8 +97,8 @@ class DZE_Item_Kit_Trap_TripwireFlare: DZE_Item_Kit_Trap_TripwireCans {
 };
 
 class DZE_Item_Kit_Trap_TripwireGrenade: DZE_Item_Kit_Trap_TripwireCans {
-	displayName = "$STR_ITEM_NAME_TRIPWIRE_GRENADE";
-	descriptionShort = "$STR_ITEM_DESC_TRIPWIRE_GRENADE";
+	displayName = "$STR_DZE_ITEM_KIT_TRAP_TRIPWIREGRENADE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_TRAP_TRIPWIREGRENADE_DESC";
 	model = "z\addons\dayz_communityassets\models\trap_tripwire_dropped_grenade.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_trap_tripwire_grenade.paa";
 
@@ -111,8 +111,8 @@ class DZE_Item_Kit_Trap_TripwireGrenade: DZE_Item_Kit_Trap_TripwireCans {
 };
 
 class DZE_Item_Kit_Trap_TripwireSmoke: DZE_Item_Kit_Trap_TripwireCans {
-	displayName = "$STR_ITEM_NAME_TRIPWIRE_SMOKE";
-	descriptionShort = "$STR_ITEM_DESC_TRIPWIRE_SMOKE";
+	displayName = "$STR_DZE_ITEM_KIT_TRAP_TRIPWIRESMOKE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_TRAP_TRIPWIRESMOKE_DESC";
 	model = "z\addons\dayz_communityassets\models\trap_tripwire_dropped_smoke.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_trap_tripwire_smoke.paa";
 

@@ -21,7 +21,7 @@ class DZE_Tool_Smartphone_Broken : ItemCore {
 			requiretools[] = {"DZE_Tool_SolderingIron"};
 			output[] = {};
 			outputweapons[] = {"DZE_Tool_Smartphone"};
-			input[] = {{"DZE_Item_Elec_Floppywire",1},{"DZE_Item_Elec_Scrapelectronics",1}};
+			input[] = {{"DZE_Item_Elec_FloppyWire",1},{"DZE_Item_Elec_ScrapElectronics",1}};
 			inputweapons[] = {"DZE_Tool_Smartphone_Broken"};
 		};		
 	};	

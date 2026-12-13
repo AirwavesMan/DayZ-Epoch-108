@@ -44,7 +44,7 @@ class DZE_Veh_Ural_INS_3: DZE_Veh_Ural_INS_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_INS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_INS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -101,7 +101,7 @@ class DZE_Veh_Ural_Rusty_3: DZE_Veh_Ural_Rusty_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Rusty_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Rusty_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -158,7 +158,7 @@ class DZE_Veh_Ural_CDF_3: DZE_Veh_Ural_CDF_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_CDF_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_CDF_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -215,7 +215,7 @@ class DZE_Veh_Ural_Open_CDF_3: DZE_Veh_Ural_Open_CDF_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Open_CDF_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Open_CDF_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -272,7 +272,7 @@ class DZE_Veh_Ural_TK_3: DZE_Veh_Ural_TK_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_TK_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_TK_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -329,7 +329,7 @@ class DZE_Veh_Ural_UN_3: DZE_Veh_Ural_UN_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_UN_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_UN_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -386,7 +386,7 @@ class DZE_Veh_Ural_Civil_3: DZE_Veh_Ural_Civil_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Civil_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Civil_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -444,7 +444,7 @@ class DZE_Veh_Ural_Open_Civil_3: DZE_Veh_Ural_Open_Civil_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Open_Civil_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Open_Civil_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -501,7 +501,7 @@ class DZE_Veh_Ural_Supply_TK_3: DZE_Veh_Ural_Supply_TK_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Supply_TK_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Supply_TK_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -560,7 +560,7 @@ class DZE_Veh_Ural_Fuel_Woodland_3: DZE_Veh_Ural_Fuel_Woodland_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Fuel_Woodland_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",6}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Fuel_Woodland_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",6}}};
 	};
 };
 class DZE_Veh_Ural_Fuel_Woodland_4: DZE_Veh_Ural_Fuel_Woodland_3 {
@@ -618,7 +618,7 @@ class DZE_Veh_Ural_Fuel_CDF_3: DZE_Veh_Ural_Fuel_CDF_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Fuel_CDF_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",6}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Fuel_CDF_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",6}}};
 	};
 };
 class DZE_Veh_Ural_Fuel_CDF_4: DZE_Veh_Ural_Fuel_CDF_3 {
@@ -678,7 +678,7 @@ class DZE_Veh_Ural_WeaponTransport_Woodland_3: DZE_Veh_Ural_WeaponTransport_Wood
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_WeaponTransport_Woodland_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_WeaponTransport_Woodland_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -739,7 +739,7 @@ class DZE_Veh_Ural_MaterialTransport_Woodland_3: DZE_Veh_Ural_MaterialTransport_
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_MaterialTransport_Woodland_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_MaterialTransport_Woodland_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -798,7 +798,7 @@ class DZE_Veh_Ural_Fuel_INS_3: DZE_Veh_Ural_Fuel_INS_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Fuel_INS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",6}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Fuel_INS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",6}}};
 	};
 };
 class DZE_Veh_Ural_Fuel_INS_4: DZE_Veh_Ural_Fuel_INS_3 {
@@ -858,7 +858,7 @@ class DZE_Veh_Ural_WeaponTransport_INS_3: DZE_Veh_Ural_WeaponTransport_INS_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_WeaponTransport_INS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_WeaponTransport_INS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -919,7 +919,7 @@ class DZE_Veh_Ural_MaterialTransport_INS_3: DZE_Veh_Ural_MaterialTransport_INS_2
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_MaterialTransport_INS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_MaterialTransport_INS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -969,7 +969,7 @@ class DZE_Veh_Ural_Winter_3: DZE_Veh_Ural_Winter_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -1019,7 +1019,7 @@ class DZE_Veh_Ural_Open_Winter_3: DZE_Veh_Ural_Open_Winter_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Open_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Open_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -1066,7 +1066,7 @@ class DZE_Veh_Ural_Fuel_Winter_3: DZE_Veh_Ural_Fuel_Winter_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Fuel_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",6}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_Fuel_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",6}}};
 	};
 };
 class DZE_Veh_Ural_Fuel_Winter_4: DZE_Veh_Ural_Fuel_Winter_3 {
@@ -1115,7 +1115,7 @@ class DZE_Veh_Ural_WeaponTransport_Winter_3: DZE_Veh_Ural_WeaponTransport_Winter
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_WeaponTransport_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_WeaponTransport_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -1165,7 +1165,7 @@ class DZE_Veh_Ural_MaterialTransport_Winter_3: DZE_Veh_Ural_MaterialTransport_Wi
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_MaterialTransport_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Ural_MaterialTransport_Winter_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 

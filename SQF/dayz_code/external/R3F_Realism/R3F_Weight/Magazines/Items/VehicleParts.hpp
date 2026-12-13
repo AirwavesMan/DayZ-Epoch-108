@@ -1,7 +1,7 @@
 class DZE_Item_Parts_Wheel {
 	weight = 10;
 };
-class DZE_Item_Parts_Fueltank {
+class DZE_Item_Parts_FuelTank {
 	weight = 10;
 };
 class DZE_Item_Parts_Glass {
@@ -13,7 +13,7 @@ class DZE_Item_Parts_Engine {
 class DZE_Item_Parts_VRotor {
 	weight = 50;
 };
-class DZE_Item_Parts_FueltankBroken {
+class DZE_Item_Parts_FuelTankBroken {
 	weight = 10;
 };
 class DZE_Item_Parts_WheelBroken {

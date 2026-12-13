@@ -84,7 +84,7 @@ class DZE_Veh_LAV25_3: DZE_Veh_LAV25_2 {
 	transportmaxbackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_LAV25_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_LAV25_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 
@@ -176,7 +176,7 @@ class DZE_Veh_LAV25_HQ_3: DZE_Veh_LAV25_HQ_2 {
 	transportmaxbackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_LAV25_HQ_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_LAV25_HQ_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 

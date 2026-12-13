@@ -143,7 +143,7 @@ class DZE_Item_Kit_Helipad_Parkborder
 {
 	weight = 1;
 };
-class DZE_Item_Kit_Cctv
+class DZE_Item_Kit_CCTV
 {
 	weight = 1;
 };
@@ -223,15 +223,15 @@ class DZE_Item_Kit_Satellite_Dish
 {
 	weight = 3;
 };
-class DZE_Item_Kit_Fueltank
+class DZE_Item_Kit_FuelTank
 {
 	weight = 250;
 };
-class DZE_Item_Kit_Watertank
+class DZE_Item_Kit_WaterTank
 {
 	weight = 250;
 };
-class DZE_Item_Kit_Watertower
+class DZE_Item_Kit_WaterTower
 {
 	weight = 350;
 };

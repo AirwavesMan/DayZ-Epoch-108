@@ -12,7 +12,7 @@ class RepairParts: AllVehicles {
 		part = "DZE_Item_Metal_Parts";
 	};
 	class HitFuel {
-		part = "DZE_Item_Parts_Fueltank";
+		part = "DZE_Item_Parts_FuelTank";
 	};
 	class HitLFWheel {
 		part = "DZE_Item_Parts_Wheel";

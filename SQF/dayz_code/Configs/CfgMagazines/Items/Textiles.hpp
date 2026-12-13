@@ -1,7 +1,7 @@
 class DZE_Item_Tex_Canvas: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_CANVAS";
-	descriptionShort = "$STR_EPOCH_CANVAS_DESC";
+	displayName = "$STR_DZE_ITEM_TEX_CANVAS_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TEX_CANVAS_DESC";
 	model = "\z\addons\dayz_epoch\models\canvas.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_canvas_ca.paa";
 	count = 1;
@@ -37,8 +37,8 @@ class DZE_Item_Tex_Canvas: CA_Magazine {
 
 class DZE_Item_Tex_Burlap: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_BURLAP";
-	descriptionShort = "$STR_EPOCH_BURLAP_DESC";
+	displayName = "$STR_DZE_ITEM_TEX_BURLAP_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TEX_BURLAP_DESC";
 	model = "\z\addons\dayz_epoch\models\burlap.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_burlap_ca.paa";
 	count = 1;
@@ -58,8 +58,8 @@ class DZE_Item_Tex_Burlap: CA_Magazine {
 
 class DZE_Item_Tex_Rag: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_rag";
-	descriptionShort = "$STR_ITEM_DESC_equip_rag";
+	displayName = "$STR_DZE_ITEM_TEX_RAG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TEX_RAG_DESC";
 	model = "\z\addons\dayz_communityassets\models\rag_clean.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_rag_clean_ca.paa";
 	count = 1;
@@ -80,8 +80,8 @@ class DZE_Item_Tex_Rag: CA_Magazine {
 
 class DZE_Item_Tex_String: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_string";
-	descriptionShort = "$STR_ITEM_DESC_equip_string";
+	displayName = "$STR_DZE_ITEM_TEX_STRING_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TEX_STRING_DESC";
 	model = "\z\addons\dayz_communityassets\models\string.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_string_ca.paa";
 	count = 1;
@@ -134,8 +134,8 @@ class DZE_Item_Tex_String: CA_Magazine {
 
 class DZE_Item_Tex_Rope: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_rope";
-	descriptionShort = "$STR_ITEM_DESC_equip_rope";
+	displayName = "$STR_DZE_ITEM_TEX_ROPE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TEX_ROPE_DESC";
 	model = "\z\addons\dayz_communityassets\models\rope.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_rope_ca.paa";
 	count = 1;

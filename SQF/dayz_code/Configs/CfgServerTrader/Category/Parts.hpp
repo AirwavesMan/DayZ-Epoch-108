@@ -58,8 +58,8 @@ class Category_35 {
 	class DZE_Item_Tool_Lever { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_SilverBar"}; sell[] = {3,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_Metal_Nails { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_Metal_Screws { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Item_Elec_Scrapelectronics { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Item_Elec_Floppywire { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Item_Elec_ScrapElectronics { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
+	class DZE_Item_Elec_FloppyWire { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_GoldBar"}; sell[] = {2,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Item_Metal_Sheet { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_SilverBar10oz"}; sell[] = {1,"DZE_Item_Cur_SilverBar10oz"}; };
 	class DZE_Item_Metal_1Inch_Pipe { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_SilverBar"}; sell[] = {3,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_Metal_2Inch_Pipe { type = "trade_items"; buy[] = {8,"DZE_Item_Cur_SilverBar"}; sell[] = {4,"DZE_Item_Cur_SilverBar"}; };
@@ -87,7 +87,7 @@ class Category_36 {
 	class DZE_Item_Parts_Glass { type = "trade_items"; buy[] = {1,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_Parts_Engine { type = "trade_items"; buy[] = {5,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar10oz"}; };
 	class DZE_Item_Parts_VRotor { type = "trade_items"; buy[] = {5,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar10oz"}; };
-	class DZE_Item_Parts_Fueltank { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_Parts_FuelTank { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_GoldBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_Can_Fuel { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_Can_Empty { type = "trade_items"; buy[] = {1,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_JerryCan_Fuel { type = "trade_items"; buy[] = {4,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };

@@ -1,7 +1,7 @@
 class DZE_Item_Wood_Log: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BLD_name_ItemLog"; //"Wooden Log"
-	descriptionShort = "$STR_BLD_desc_ItemLog"; //"Rough Wooden Log"
+	displayName = "$STR_DZE_ITEM_WOOD_LOG_NAME"; //"Wooden Log"
+	descriptionShort = "$STR_DZE_ITEM_WOOD_LOG_DESC"; //"Rough Wooden Log"
 	picture = "\z\addons\dayz_buildings\equip\item_log.paa";
 	model = "z\addons\dayz_buildings\models\logs.p3d";
 	count = 1;
@@ -53,7 +53,7 @@ class DZE_Item_Wood_Log: CA_Magazine {
 			script = ";['Crafting4','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {"workshop"};
 			requiretools[] = {"DZE_Tool_Toolbox","DZE_Tool_Handsaw"};
-			output[] = {{"DZE_Item_Kit_Woodfence_Gate_Foundation",1}};
+			output[] = {{"DZE_Item_Kit_WoodFence_Gate_Foundation",1}};
 			input[] = {{"DZE_Item_Wood_Log",6}};
 		};
 	};
@@ -61,8 +61,8 @@ class DZE_Item_Wood_Log: CA_Magazine {
 
 class DZE_Item_Wood_Plank: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_BLD_name_ItemPlank"; //"Sawn Planks"
-	descriptionShort = "$STR_BLD_desc_ItemPlank"; //"Saw Planks"
+	displayName = "$STR_DZE_ITEM_WOOD_PLANK_NAME"; //"Sawn Planks"
+	descriptionShort = "$STR_DZE_ITEM_WOOD_PLANK_DESC"; //"Saw Planks"
 	picture = "\z\addons\dayz_buildings\equip\item_plank.paa";
 	model = "z\addons\dayz_buildings\models\planks.p3d";
 	count = 1;
@@ -148,8 +148,8 @@ class DZE_Item_Wood_Plank: CA_Magazine {
 
 class DZE_Item_Wood_Pile: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_WOOD_PILE";
-	descriptionShort = "$STR_EQUIP_DESC_WOOD_PILE";
+	displayName = "$STR_DZE_ITEM_WOOD_PILE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WOOD_PILE_DESC";
 	model = "\dayz_equip\models\woodPile.p3d";
 	picture = "\dayz_equip\textures\equip_woodPile_ca.paa";
 	count = 1;
@@ -201,8 +201,8 @@ class DZE_Item_Wood_Pile: CA_Magazine {
 
 class DZE_Item_Wood_Lumber: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_LUMBER";
-	descriptionShort = "$STR_EPOCH_LUMBER_DESC";
+	displayName = "$STR_DZE_ITEM_WOOD_LUMBER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WOOD_LUMBER_DESC";
 	model = "\z\addons\dayz_epoch\models\planks.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wood_planks_CA.paa";
 	count = 1;
@@ -288,8 +288,8 @@ class DZE_Item_Wood_Lumber: CA_Magazine {
 
 class DZE_Item_Wood_Plywood: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_PLYWOOD";
-	descriptionShort = "$STR_EPOCH_PLYWOOD_DESC";
+	displayName = "$STR_DZE_ITEM_WOOD_PLYWOOD_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WOOD_PLYWOOD_DESC";
 	model = "\z\addons\dayz_epoch\models\plywood.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_plywood_CA.paa";
 	count = 1;
@@ -351,8 +351,8 @@ class DZE_Item_Wood_Plywood: CA_Magazine {
 
 class DZE_Item_Wood_PlankPack: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_LUMBERPACK";
-	descriptionShort = "$STR_EPOCH_LUMBERPACK_DESC";
+	displayName = "$STR_DZE_ITEM_WOOD_PLANKPACK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WOOD_PLANKPACK_DESC";
 	model = "\z\addons\dayz_epoch\models\plank_pack.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_lumber_pack_CA.paa";
 	count = 1;
@@ -372,8 +372,8 @@ class DZE_Item_Wood_PlankPack: CA_Magazine {
 
 class DZE_Item_Wood_PlywoodPack: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_PLYWOODPACK";
-	descriptionShort = "$STR_EPOCH_PLYWOODPACK_DESC";
+	displayName = "$STR_DZE_ITEM_WOOD_PLYWOODPACK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WOOD_PLYWOODPACK_DESC";
 	model = "\z\addons\dayz_epoch\models\plywood_pack.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_plywood_pack_CA.paa";
 	count = 1;
@@ -393,8 +393,8 @@ class DZE_Item_Wood_PlywoodPack: CA_Magazine {
 
 class DZE_Item_Wood_Pallet: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_wood_pallet";
-	descriptionShort = "$STR_ITEM_DESC_equip_wood_pallet";
+	displayName = "$STR_DZE_ITEM_WOOD_PALLET_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WOOD_PALLET_DESC";
 	model = "\z\addons\dayz_communityassets\models\wooden_pallet.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_wpallet_ca.paa";
 	count = 1;
@@ -415,8 +415,8 @@ class DZE_Item_Wood_Pallet: CA_Magazine {
 
 class DZE_Item_Wood_Crate: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_crate";
-	descriptionShort = "$STR_ITEM_DESC_equip_crate";
+	displayName = "$STR_DZE_ITEM_WOOD_CRATE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WOOD_CRATE_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_crate.paa";
 	count = 1;

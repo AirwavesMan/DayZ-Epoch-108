@@ -1,7 +1,7 @@
 class DZE_Item_Cur_AluminumBar: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_ALUMINUM";
-	descriptionShort = "$STR_EPOCH_ALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_CA.paa";
 	count = 1;
@@ -85,8 +85,8 @@ class DZE_Item_Cur_AluminumBar: CA_Magazine {
 
 class DZE_Item_Cur_AluminumBar2oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_2OZALUMINUM";
-	descriptionShort = "$STR_EPOCH_2OZALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR2OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR2OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_CA.paa";
 	count = 1;
@@ -105,8 +105,8 @@ class DZE_Item_Cur_AluminumBar2oz: CA_Magazine {
 
 class DZE_Item_Cur_AluminumBar3oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_3OZALUMINUM";
-	descriptionShort = "$STR_EPOCH_3OZALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR3OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR3OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_CA.paa";
 	count = 1;
@@ -125,8 +125,8 @@ class DZE_Item_Cur_AluminumBar3oz: CA_Magazine {
 
 class DZE_Item_Cur_AluminumBar4oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_4OZALUMINUM";
-	descriptionShort = "$STR_EPOCH_4OZALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR4OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR4OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_CA.paa";
 	count = 1;
@@ -145,8 +145,8 @@ class DZE_Item_Cur_AluminumBar4oz: CA_Magazine {
 
 class DZE_Item_Cur_AluminumBar5oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_5OZALUMINUM";
-	descriptionShort = "$STR_EPOCH_5OZALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR5OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR5OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_CA.paa";
 	count = 1;
@@ -165,8 +165,8 @@ class DZE_Item_Cur_AluminumBar5oz: CA_Magazine {
 
 class DZE_Item_Cur_AluminumBar6oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_6OZALUMINUM";
-	descriptionShort = "$STR_EPOCH_6OZALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR6OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR6OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_CA.paa";
 	count = 1;
@@ -185,8 +185,8 @@ class DZE_Item_Cur_AluminumBar6oz: CA_Magazine {
 
 class DZE_Item_Cur_AluminumBar7oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_7OZALUMINUM";
-	descriptionShort = "$STR_EPOCH_7OZALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR7OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR7OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_CA.paa";
 	count = 1;
@@ -205,8 +205,8 @@ class DZE_Item_Cur_AluminumBar7oz: CA_Magazine {
 
 class DZE_Item_Cur_AluminumBar8oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_8OZALUMINUM";
-	descriptionShort = "$STR_EPOCH_8OZALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR8OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR8OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_CA.paa";
 	count = 1;
@@ -225,8 +225,8 @@ class DZE_Item_Cur_AluminumBar8oz: CA_Magazine {
 
 class DZE_Item_Cur_AluminumBar9oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_9OZALUMINUM";
-	descriptionShort = "$STR_EPOCH_9OZALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR9OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR9OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_CA.paa";
 	count = 1;
@@ -245,8 +245,8 @@ class DZE_Item_Cur_AluminumBar9oz: CA_Magazine {
 
 class DZE_Item_Cur_AluminumBar10oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_10OZALUMINUM";
-	descriptionShort = "$STR_EPOCH_10OZALUMINUM_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_ALUMINUMBAR10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_ALUMINUMBAR10OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\aluminum_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_alum_bar_10oz_CA.paa";
 	count = 1;

@@ -64,7 +64,7 @@ class DZE_CCTV: DZE_Furniture_Base {
 	DZE_buildingSteps = 2;
 	DZE_offset[] = {0,4,0};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Cctv";
+		DZE_refundKit = "DZE_Item_Kit_CCTV";
 		DZE_refundArray[] = {};
 	};
 };

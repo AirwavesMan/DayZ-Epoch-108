@@ -92,7 +92,7 @@ class DZE_Veh_Jackal_L2A1_Desert_3: DZE_Veh_Jackal_L2A1_Desert_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Jackal_L2A1_Desert_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Jackal_L2A1_Desert_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 
@@ -152,7 +152,7 @@ class DZE_Veh_Jackal_L2A1_Woodland_3: DZE_Veh_Jackal_L2A1_Woodland_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Jackal_L2A1_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Jackal_L2A1_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 
@@ -254,7 +254,7 @@ class DZE_Veh_Jackal_MK19_Desert_3: DZE_Veh_Jackal_MK19_Desert_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Jackal_MK19_Desert_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Jackal_MK19_Desert_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 
@@ -314,7 +314,7 @@ class DZE_Veh_Jackal_MK19_Woodland_3: DZE_Veh_Jackal_MK19_Woodland_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Jackal_MK19_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Jackal_MK19_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 

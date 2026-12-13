@@ -4,8 +4,8 @@
 
 class DZE_Item_Medi_AntibacterialWipe: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_WIPES";
-	descriptionShort = "$STR_ITEM_DESC_WIPES";
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBACTERIALWIPE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBACTERIALWIPE_DESC";
 	model = "\z\addons\dayz_communityassets\models\antiseptic.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_antiseptic_ca.paa";
 	count = 1;
@@ -21,8 +21,8 @@ class DZE_Item_Medi_AntibacterialWipe: CA_Magazine {
 
 class DZE_Item_Medi_Bandage: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_BANDAGE";
-	descriptionShort = "$STR_EQUIP_DESC_BANDAGE";
+	displayName = "$STR_DZE_ITEM_MEDI_BANDAGE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_BANDAGE_DESC";
 	model = "\dayz_equip\models\fad.p3d";
 	picture = "\dayz_equip\textures\equip_fad_ca.paa";
 	count = 1;
@@ -40,15 +40,15 @@ class DZE_Item_Medi_Bandage: CA_Magazine {
 			requiretools[] = {};
 			output[] = {{"DZE_Item_Medi_BandageSepsis",1}};
 			outputweapons[] = {};
-			input[] = {{"DZE_Item_Medi_Bandage",1},{"DZE_Item_Farm_Comfreyleafs",1}};
+			input[] = {{"DZE_Item_Medi_Bandage",1},{"DZE_Item_Farm_ComfreyLeaves",1}};
 		};
 	};
 };
 
 class DZE_Item_Medi_BandageSepsis: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_SEPSISBANDAGE";
-	descriptionShort = "$STR_EQUIP_DESC_SEPSISBANDAGE";
+	displayName = "$STR_DZE_ITEM_MEDI_BANDAGESEPSIS_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_BANDAGESEPSIS_DESC";
 	model = "\dayz_equip\models\fad.p3d";
 	picture = "\dayz_equip\textures\equip_fad_ca.paa";
 	count = 1;
@@ -64,8 +64,8 @@ class DZE_Item_Medi_BandageSepsis: CA_Magazine {
 
 class DZE_Item_Medi_Epinephrine: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_EPI_PEN";
-	descriptionShort = "$STR_EQUIP_DESC_EPI_PEN";
+	displayName = "$STR_DZE_ITEM_MEDI_EPINEPHRINE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_EPINEPHRINE_DESC";
 	model = "\dayz_equip\models\epi.p3d";
 	picture = "\dayz_equip\textures\equip_epi_ca.paa";
 	count = 1;
@@ -74,8 +74,8 @@ class DZE_Item_Medi_Epinephrine: CA_Magazine {
 
 class DZE_Item_Medi_Morphine: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_MORPHINE";
-	descriptionShort = "$STR_EQUIP_DESC_MORPHINE";
+	displayName = "$STR_DZE_ITEM_MEDI_MORPHINE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_MORPHINE_DESC";
 	model = "\dayz_equip\models\morphine.p3d";
 	picture = "\dayz_equip\textures\equip_morphine_ca.paa";
 	count = 1;
@@ -91,8 +91,8 @@ class DZE_Item_Medi_Morphine: CA_Magazine {
 
 class DZE_Item_Medi_HeatPack: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_HEAT_PACK";
-	descriptionShort = "$STR_EQUIP_DESC_HEAT_PACK";
+	displayName = "$STR_DZE_ITEM_MEDI_HEATPACK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_HEATPACK_DESC";
 	model = "\dayz_equip\models\Heat_pack.p3d";
 	picture = "\dayz_equip\textures\equip_heat_pack_ca.paa";
 	count = 1;
@@ -108,8 +108,8 @@ class DZE_Item_Medi_HeatPack: CA_Magazine {
 
 class DZE_Item_Medi_Woodensplint: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_WOODENSPLINT";
-	descriptionShort = "$STR_ITEM_DESC_WOODENSPLINT";
+	displayName = "$STR_DZE_ITEM_MEDI_WOODENSPLINT_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_WOODENSPLINT_DESC";
 	model = "\z\addons\dayz_communityassets\models\woodensplint.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_woodensplint_ca.paa";
 	count = 1;
@@ -125,8 +125,8 @@ class DZE_Item_Medi_Woodensplint: CA_Magazine {
 
 class DZE_Item_Medi_Gauze: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_gauze";
-	descriptionShort = "$STR_ITEM_DESC_equip_gauze";
+	displayName = "$STR_DZE_ITEM_MEDI_GAUZE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_GAUZE_DESC";
 	model = "\z\addons\dayz_communityassets\models\gauze.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_gauze_ca.paa";
 	count = 1;
@@ -147,8 +147,8 @@ class DZE_Item_Medi_Gauze: CA_Magazine {
 
 class DZE_Item_Medi_Gauzepackaged: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_gauzepackaged";
-	descriptionShort = "$STR_ITEM_DESC_equip_gauzepackaged";
+	displayName = "$STR_DZE_ITEM_MEDI_GAUZEPACKAGED_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_GAUZEPACKAGED_DESC";
 	model = "\z\addons\dayz_communityassets\models\gauze_package.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_gauze_package_ca.paa";
 	count = 1;
@@ -169,8 +169,8 @@ class DZE_Item_Medi_Gauzepackaged: CA_Magazine {
 
 class DZE_Item_Medi_Herb_Box: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_HERBBOX";
-	descriptionShort = "$STR_EQUIP_DESC_HERBBOX";
+	displayName = "$STR_DZE_ITEM_MEDI_HERB_BOX_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_HERB_BOX_DESC";
 	model = "\z\addons\dayz_communityassets\models\herb_box.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_herb_box_ca.paa";
 	count = 1;

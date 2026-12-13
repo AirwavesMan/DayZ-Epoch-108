@@ -21,7 +21,7 @@ class Dayz_Plant3: Plant_Base {
 	transportMaxMagazines = 1;
 	class TransportMagazines {
 		class _xx_leaf {
-			magazine = "DZE_Item_Farm_Comfreyleafs";
+			magazine = "DZE_Item_Farm_ComfreyLeaves";
 			count = 1;
 		};
 	};
@@ -33,7 +33,7 @@ class Dayz_Plant2: Plant_Base {
 	transportMaxMagazines = 2;
 	class TransportMagazines {
 		class _xx_leaf {
-			magazine = "DZE_Item_Farm_Comfreyleafs";
+			magazine = "DZE_Item_Farm_ComfreyLeaves";
 			count = 2;
 		};
 	};
@@ -45,7 +45,7 @@ class Dayz_Plant1: Plant_Base {
 	transportMaxMagazines = 3;
 	class TransportMagazines {
 		class _xx_leaf {
-			magazine = "DZE_Item_Farm_Comfreyleafs";
+			magazine = "DZE_Item_Farm_ComfreyLeaves";
 			count = 3;
 		};
 	};

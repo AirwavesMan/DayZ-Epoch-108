@@ -58,8 +58,8 @@ class Category_35 {
 	class DZE_Item_Tool_Lever { type = "trade_items"; buy[] = {6,"worth"}; sell[] = {3,"worth"}; };
 	class DZE_Item_Metal_Nails { type = "trade_items"; buy[] = {2,"worth"}; sell[] = {1,"worth"}; };
 	class DZE_Item_Metal_Screws { type = "trade_items"; buy[] = {400,"worth"}; sell[] = {200,"worth"}; };
-	class DZE_Item_Elec_Scrapelectronics { type = "trade_items"; buy[] = {400,"worth"}; sell[] = {200,"worth"}; };
-	class DZE_Item_Elec_Floppywire { type = "trade_items"; buy[] = {400,"worth"}; sell[] = {200,"worth"}; };
+	class DZE_Item_Elec_ScrapElectronics { type = "trade_items"; buy[] = {400,"worth"}; sell[] = {200,"worth"}; };
+	class DZE_Item_Elec_FloppyWire { type = "trade_items"; buy[] = {400,"worth"}; sell[] = {200,"worth"}; };
 	class DZE_Item_Metal_Sheet { type = "trade_items"; buy[] = {20,"worth"}; sell[] = {10,"worth"}; };
 	class DZE_Item_Metal_1Inch_Pipe { type = "trade_items"; buy[] = {6,"worth"}; sell[] = {3,"worth"}; };
 	class DZE_Item_Metal_2Inch_Pipe { type = "trade_items"; buy[] = {8,"worth"}; sell[] = {4,"worth"}; };
@@ -87,7 +87,7 @@ class Category_36 {
 	class DZE_Item_Parts_Glass { type = "trade_items"; buy[] = {100,"worth"}; sell[] = {1,"worth"}; };
 	class DZE_Item_Parts_Engine { type = "trade_items"; buy[] = {500,"worth"}; sell[] = {10,"worth"}; };
 	class DZE_Item_Parts_VRotor { type = "trade_items"; buy[] = {500,"worth"}; sell[] = {10,"worth"}; };
-	class DZE_Item_Parts_Fueltank { type = "trade_items"; buy[] = {200,"worth"}; sell[] = {5,"worth"}; };
+	class DZE_Item_Parts_FuelTank { type = "trade_items"; buy[] = {200,"worth"}; sell[] = {5,"worth"}; };
 	class DZE_Item_Can_Fuel { type = "trade_items"; buy[] = {2,"worth"}; sell[] = {1,"worth"}; };
 	class DZE_Item_Can_Empty { type = "trade_items"; buy[] = {1,"worth"}; sell[] = {1,"worth"}; };
 	class DZE_Item_JerryCan_Fuel { type = "trade_items"; buy[] = {4,"worth"}; sell[] = {2,"worth"}; };

@@ -7,7 +7,7 @@ Hunting[] =
 
 	//Tools
 	{Loot_GROUP,		5,		ToolsSurvival},
-	{Loot_MAGAZINE,		2,		DZE_Item_Waterbottle_Unfilled},
+	{Loot_MAGAZINE,		2,		DZE_Item_WaterBottle_Unfilled},
 	{Loot_MAGAZINE,		2,		DZE_Item_Medi_HeatPack},
 	{Loot_MAGAZINE,		2,		DZE_Item_Food_MRE},
 	{Loot_MAGAZINE,		2,		DZE_Item_Food_Nutmix},

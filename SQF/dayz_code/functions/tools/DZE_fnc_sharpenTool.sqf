@@ -33,7 +33,7 @@ local _output = _this select 1; // Item to be returned.
 call gear_ui_init;
 closeDialog 1;
 
-local _waterBottles = ['DZE_Item_Waterbottle','DZE_Item_Waterbottle_Infected','DZE_Item_Waterbottle_Safe','DZE_Item_Waterbottle_Boiled','DZE_Item_Waterbottle_Herbal','DZE_Item_Waterbottle_PET','DZE_Item_Waterbottle_PET_Infected','DZE_Item_Waterbottle_PET_Safe','DZE_Item_Waterbottle_PET_Boiled','DZE_Item_Waterbottle_PET_Herbal'];
+local _waterBottles = ['DZE_Item_WaterBottle','DZE_Item_WaterBottle_Infected','DZE_Item_WaterBottle_Safe','DZE_Item_WaterBottle_Boiled','DZE_Item_WaterBottle_Herbal','DZE_Item_WaterBottle_PET','DZE_Item_WaterBottle_PET_Infected','DZE_Item_WaterBottle_PET_Safe','DZE_Item_WaterBottle_PET_Boiled','DZE_Item_WaterBottle_PET_Herbal'];
 local _magazines = magazines player;
 local _waterUsed = '';
 {

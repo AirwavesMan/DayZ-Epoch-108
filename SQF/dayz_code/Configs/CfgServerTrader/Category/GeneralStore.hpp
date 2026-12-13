@@ -58,8 +58,8 @@ class Category_28 {
 
 //Drinks
 class Category_29 {
-	class DZE_Item_Waterbottle_Unfilled { type = "trade_items"; buy[] = {3,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Item_Waterbottle_PET_Unfilled { type = "trade_items"; buy[] = {3,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_Unfilled { type = "trade_items"; buy[] = {3,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_PET_Unfilled { type = "trade_items"; buy[] = {3,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_Drink_Coke { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_Drink_SodaPepsi { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_SilverBar"}; sell[] = {1,"DZE_Item_Cur_SilverBar"}; };
 	class DZE_Item_Drink_SodaMdew { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
@@ -81,16 +81,16 @@ class Category_29 {
 	class DZE_Item_Drink_Sherbet { type = "trade_items"; buy[] = {2,"DZE_Item_Cur_GoldBar"}; sell[] = {1,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Item_Drink_SodaRbull { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
 	class DZE_Item_Drink_SodaOrangeSherbet { type = "trade_items"; buy[] = {6,"DZE_Item_Cur_GoldBar"}; sell[] = {3,"DZE_Item_Cur_GoldBar"}; };
-	class DZE_Item_Waterbottle { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Item_Waterbottle_Infected { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Item_Waterbottle_Safe { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Item_Waterbottle_Boiled { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {3,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Item_Waterbottle_Herbal { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
-	class DZE_Item_Waterbottle_PET { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Item_Waterbottle_PET_Infected { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Item_Waterbottle_PET_Safe { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Item_Waterbottle_PET_Boiled { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {3,"DZE_Item_Cur_SilverBar"}; };
-	class DZE_Item_Waterbottle_PET_Herbal { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
+	class DZE_Item_WaterBottle { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_Infected { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_Safe { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_Boiled { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {3,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_Herbal { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
+	class DZE_Item_WaterBottle_PET { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_PET_Infected { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_PET_Safe { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {2,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_PET_Boiled { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {3,"DZE_Item_Cur_SilverBar"}; };
+	class DZE_Item_WaterBottle_PET_Herbal { type = "trade_items"; buy[] = {-3,"DZE_Item_Cur_SilverBar"}; sell[] = {5,"DZE_Item_Cur_SilverBar10oz"}; };
 };
 
 //Clothes

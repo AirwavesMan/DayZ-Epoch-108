@@ -1,7 +1,7 @@
 class DZE_Item_Cur_TinBar: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_TIN";
-	descriptionShort = "$STR_EPOCH_TIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_CA.paa";
 	count = 1;
@@ -84,8 +84,8 @@ class DZE_Item_Cur_TinBar: CA_Magazine {
 
 class DZE_Item_Cur_TinBar2oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_2OZTIN";
-	descriptionShort = "$STR_EPOCH_2OZTIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR2OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR2OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_CA.paa";
 	count = 1;
@@ -105,8 +105,8 @@ class DZE_Item_Cur_TinBar2oz: CA_Magazine {
 
 class DZE_Item_Cur_TinBar3oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_3OZTIN";
-	descriptionShort = "$STR_EPOCH_3OZTIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR3OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR3OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_CA.paa";
 	count = 1;
@@ -126,8 +126,8 @@ class DZE_Item_Cur_TinBar3oz: CA_Magazine {
 
 class DZE_Item_Cur_TinBar4oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_4OZTIN";
-	descriptionShort = "$STR_EPOCH_4OZTIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR4OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR4OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_CA.paa";
 	count = 1;
@@ -147,8 +147,8 @@ class DZE_Item_Cur_TinBar4oz: CA_Magazine {
 
 class DZE_Item_Cur_TinBar5oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_5OZTIN";
-	descriptionShort = "$STR_EPOCH_5OZTIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR5OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR5OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_CA.paa";
 	count = 1;
@@ -168,8 +168,8 @@ class DZE_Item_Cur_TinBar5oz: CA_Magazine {
 
 class DZE_Item_Cur_TinBar6oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_6OZTIN";
-	descriptionShort = "$STR_EPOCH_6OZTIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR6OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR6OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_CA.paa";
 	count = 1;
@@ -189,8 +189,8 @@ class DZE_Item_Cur_TinBar6oz: CA_Magazine {
 
 class DZE_Item_Cur_TinBar7oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_7OZTIN";
-	descriptionShort = "$STR_EPOCH_7OZTIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR7OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR7OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_CA.paa";
 	count = 1;
@@ -210,8 +210,8 @@ class DZE_Item_Cur_TinBar7oz: CA_Magazine {
 
 class DZE_Item_Cur_TinBar8oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_8OZTIN";
-	descriptionShort = "$STR_EPOCH_8OZTIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR8OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR8OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_CA.paa";
 	count = 1;
@@ -231,8 +231,8 @@ class DZE_Item_Cur_TinBar8oz: CA_Magazine {
 
 class DZE_Item_Cur_TinBar9oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_9OZTIN";
-	descriptionShort = "$STR_EPOCH_9OZTIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR9OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR9OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_CA.paa";
 	count = 1;
@@ -252,8 +252,8 @@ class DZE_Item_Cur_TinBar9oz: CA_Magazine {
 
 class DZE_Item_Cur_TinBar10oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_10OZTIN";
-	descriptionShort = "$STR_EPOCH_10OZTIN_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_TINBAR10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_TINBAR10OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\tin_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_tin_bar_10oz_CA.paa";
 	count = 1;

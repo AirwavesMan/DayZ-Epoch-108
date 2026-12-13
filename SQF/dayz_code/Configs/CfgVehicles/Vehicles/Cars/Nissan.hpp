@@ -289,7 +289,7 @@ class DZE_Veh_Nissan350Z_Orange_3: DZE_Veh_Nissan350Z_Orange_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Orange_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Orange_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -374,7 +374,7 @@ class DZE_Veh_Nissan350Z_Blue_3: DZE_Veh_Nissan350Z_Blue_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Blue_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Blue_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -459,7 +459,7 @@ class DZE_Veh_Nissan350Z_Mod_3: DZE_Veh_Nissan350Z_Mod_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Mod_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Mod_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -544,7 +544,7 @@ class DZE_Veh_Nissan350Z_Gold_3: DZE_Veh_Nissan350Z_Gold_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Gold_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Gold_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -629,7 +629,7 @@ class DZE_Veh_Nissan350Z_Green_3: DZE_Veh_Nissan350Z_Green_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Green_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Green_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -714,7 +714,7 @@ class DZE_Veh_Nissan350Z_Black_3: DZE_Veh_Nissan350Z_Black_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Black_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Black_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -799,7 +799,7 @@ class DZE_Veh_Nissan350Z_Pink_3: DZE_Veh_Nissan350Z_Pink_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Pink_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Pink_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -884,7 +884,7 @@ class DZE_Veh_Nissan350Z_Red_3: DZE_Veh_Nissan350Z_Red_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Red_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Red_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -969,7 +969,7 @@ class DZE_Veh_Nissan350Z_Ruben_3: DZE_Veh_Nissan350Z_Ruben_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Ruben_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Ruben_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -1054,7 +1054,7 @@ class DZE_Veh_Nissan350Z_V_3: DZE_Veh_Nissan350Z_V_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_V_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_V_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -1139,7 +1139,7 @@ class DZE_Veh_Nissan350Z_Yellow_3: DZE_Veh_Nissan350Z_Yellow_2 {
     transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Yellow_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Nissan350Z_Yellow_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_JerryCan_Fuel",4},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 

@@ -10,7 +10,7 @@ VanillaSurvival[] =
 	{Loot_MAGAZINE,		1,		DZE_Item_Tex_Rag}, // Used to craft bandages
 	{Loot_MAGAZINE,		1,		DZE_Item_Tex_String}, // Used in multiple crafting recipes
 	{Loot_MAGAZINE,		1,		DZE_Item_Plastic_Duct_Tape}, // Repair broken stuff - craft a sling
-	{Loot_MAGAZINE,		1,		DZE_Item_Medi_Herb_Box}, // Combine with DZE_Item_Waterbottle to make Herbal Tea
+	{Loot_MAGAZINE,		1,		DZE_Item_Medi_Herb_Box}, // Combine with DZE_Item_WaterBottle to make Herbal Tea
 	{Loot_MAGAZINE,		1,		DZE_Item_Metal_Nails}, // Combine with baseball bat, upgrade storage buildings
 	{Loot_MAGAZINE,		1,		DZE_Item_Plastic_Hose} // Need this to siphon gas with fuel container - very useful
 };
@@ -24,8 +24,8 @@ VanillaConstruction[] =
 //	{Loot_WEAPON,		1,		ItemDIY_wood}, // Vanilla base building
 //	{Loot_WEAPON,		1,		ItemDIY_Gate} // Vanilla base building
 //	{Loot_MAGAZINE,		9,		DZE_Item_Metal_Sheet_Rusted}, // Unused
-	{Loot_MAGAZINE,		1,		DZE_Item_Elec_Scrapelectronics}, // Vehicle upgrade
-	{Loot_MAGAZINE,		1,		DZE_Item_Elec_Floppywire}, // Vehicle upgrade
+	{Loot_MAGAZINE,		1,		DZE_Item_Elec_ScrapElectronics}, // Vehicle upgrade
+	{Loot_MAGAZINE,		1,		DZE_Item_Elec_FloppyWire}, // Vehicle upgrade
 	{Loot_VEHICLE,		4,		WeaponHolder_ItemPickaxe}, // Get DZE_Item_Conc_Stone from rocks on the map for fence foundations.
 	{Loot_MAGAZINE,		9,		DZE_Item_Metal_Corrugated_Sheet}, //Used for upgrade storage buildings and metal fences, vehicle upgrade
 	{Loot_MAGAZINE,		9,		DZE_Item_Metal_Sheet}, //Used for upgrade storage buildings

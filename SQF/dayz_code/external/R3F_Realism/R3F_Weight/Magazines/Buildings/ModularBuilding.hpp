@@ -165,11 +165,11 @@ class DZE_Item_Kit_Half_Cinder_Wall_Gap
 {
 	weight = 325;
 };
-class DZE_Item_Kit_Cinderwall_Window
+class DZE_Item_Kit_CinderWall_Window
 {
 	weight = 325;
 };
-class DZE_Item_Kit_Cinderwall_Window_Locked
+class DZE_Item_Kit_CinderWall_Window_Locked
 {
 	weight = 325;
 };
@@ -285,15 +285,15 @@ class DZE_Item_Kit_Door_Locked
 {
 	weight = 25;
 };
-class DZE_Item_Kit_Elevatorstart
+class DZE_Item_Kit_ElevatorStart
 {
 	weight = 325;
 };
-class DZE_Item_Kit_Elevatorstop_Glass
+class DZE_Item_Kit_ElevatorStop_Glass
 {
 	weight = 200;
 };
-class DZE_Item_Kit_Elevatorstop_Transparent
+class DZE_Item_Kit_ElevatorStop_Transparent
 {
 	weight = 25;
 };

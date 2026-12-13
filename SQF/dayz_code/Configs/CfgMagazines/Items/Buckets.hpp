@@ -1,7 +1,7 @@
 class DZE_Item_Bucket_Empty: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_METAL_BUCKET";
-	descriptionShort = "$STR_EPOCH_DESC_METAL_BUCKET";
+	displayName = "$STR_DZE_ITEM_BUCKET_EMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BUCKET_EMPTY_DESC";
 	model = "\CA\Structures\Furniture\Decoration\bucket\bucket.p3d";
 	picture = "\dayz_epoch_c\icons\equipment\Bucket.paa";
 	count = 1;
@@ -10,8 +10,8 @@ class DZE_Item_Bucket_Empty: CA_Magazine {
 
 class DZE_Item_Bucket_Water: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_METAL_BUCKET_WATER";
-	descriptionShort = "$STR_EPOCH_DESC_METAL_BUCKET_WATER";
+	displayName = "$STR_DZE_ITEM_BUCKET_WATER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BUCKET_WATER_DESC";
 	model = "\CA\Structures\Furniture\Decoration\bucket\bucket.p3d";
 	picture = "\dayz_epoch_c\icons\equipment\Bucket.paa";
 	count = 1;
@@ -20,8 +20,8 @@ class DZE_Item_Bucket_Water: CA_Magazine {
 
 class DZE_Item_Bucket_Fuel: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_METAL_BUCKET_FUEL";
-	descriptionShort = "$STR_EPOCH_DESC_METAL_BUCKET_FUEL";
+	displayName = "$STR_DZE_ITEM_BUCKET_FUEL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BUCKET_FUEL_DESC";
 	model = "\CA\Structures\Furniture\Decoration\bucket\bucket.p3d";
 	picture = "\dayz_epoch_c\icons\equipment\Bucket.paa";
 	count = 1;
@@ -30,8 +30,8 @@ class DZE_Item_Bucket_Fuel: CA_Magazine {
 
 class DZE_Item_Bucket_Milk: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_METAL_BUCKET_MILK";
-	descriptionShort = "$STR_EPOCH_DESC_METAL_BUCKET_MILK";
+	displayName = "$STR_DZE_ITEM_BUCKET_MILK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BUCKET_MILK_DESC";
 	model = "\CA\Structures\Furniture\Decoration\bucket\bucket.p3d";
 	picture = "\dayz_epoch_c\icons\equipment\Bucket.paa";
 	count = 1;

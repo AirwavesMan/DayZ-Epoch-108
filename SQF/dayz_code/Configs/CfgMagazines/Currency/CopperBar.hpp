@@ -1,7 +1,7 @@
 class DZE_Item_Cur_CopperBar: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_COPPER";
-	descriptionShort = "$STR_EPOCH_COPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_CA.paa";
 	count = 1;
@@ -83,8 +83,8 @@ class DZE_Item_Cur_CopperBar: CA_Magazine {
 };
 class DZE_Item_Cur_CopperBar2oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_2OZCOPPER";
-	descriptionShort = "$STR_EPOCH_2OZCOPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR2OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR2OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_CA.paa";
 	count = 1;
@@ -104,8 +104,8 @@ class DZE_Item_Cur_CopperBar2oz: CA_Magazine {
 
 class DZE_Item_Cur_CopperBar3oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_3OZCOPPER";
-	descriptionShort = "$STR_EPOCH_3OZCOPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR3OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR3OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_CA.paa";
 	count = 1;
@@ -125,8 +125,8 @@ class DZE_Item_Cur_CopperBar3oz: CA_Magazine {
 
 class DZE_Item_Cur_CopperBar4oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_4OZCOPPER";
-	descriptionShort = "$STR_EPOCH_4OZCOPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR4OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR4OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_CA.paa";
 	count = 1;
@@ -146,8 +146,8 @@ class DZE_Item_Cur_CopperBar4oz: CA_Magazine {
 
 class DZE_Item_Cur_CopperBar5oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_5OZCOPPER";
-	descriptionShort = "$STR_EPOCH_5OZCOPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR5OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR5OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_CA.paa";
 	count = 1;
@@ -167,8 +167,8 @@ class DZE_Item_Cur_CopperBar5oz: CA_Magazine {
 
 class DZE_Item_Cur_CopperBar6oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_6OZCOPPER";
-	descriptionShort = "$STR_EPOCH_6OZCOPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR6OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR6OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_CA.paa";
 	count = 1;
@@ -188,8 +188,8 @@ class DZE_Item_Cur_CopperBar6oz: CA_Magazine {
 
 class DZE_Item_Cur_CopperBar7oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_7OZCOPPER";
-	descriptionShort = "$STR_EPOCH_7OZCOPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR7OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR7OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_CA.paa";
 	count = 1;
@@ -209,8 +209,8 @@ class DZE_Item_Cur_CopperBar7oz: CA_Magazine {
 
 class DZE_Item_Cur_CopperBar8oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_8OZCOPPER";
-	descriptionShort = "$STR_EPOCH_8OZCOPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR8OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR8OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_CA.paa";
 	count = 1;
@@ -230,8 +230,8 @@ class DZE_Item_Cur_CopperBar8oz: CA_Magazine {
 
 class DZE_Item_Cur_CopperBar9oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_9OZCOPPER";
-	descriptionShort = "$STR_EPOCH_9OZCOPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR9OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR9OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_CA.paa";
 	count = 1;
@@ -251,8 +251,8 @@ class DZE_Item_Cur_CopperBar9oz: CA_Magazine {
 
 class DZE_Item_Cur_CopperBar10oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_10OZCOPPER";
-	descriptionShort = "$STR_EPOCH_10OZCOPPER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_COPPERBAR10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_COPPERBAR10OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\copper_bar_10oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_copper_bar_10oz_CA.paa";
 	count = 1;

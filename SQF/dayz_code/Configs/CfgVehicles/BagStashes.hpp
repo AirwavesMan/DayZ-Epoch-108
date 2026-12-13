@@ -998,7 +998,7 @@ class DZE_BagStash_Coyote_Des_1 : DZE_BagStashes_Base {
 	transportMaxMagazines = 65;
 	transportMaxWeapons = 14;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Bag_Coyote_Des_1";
+		DZE_refundKit = "DZE_Item_Bag_Coyote_DES_1";
 	};
 };
 class DZE_BagStash_Coyote_Des_2 : DZE_BagStashes_Base {
@@ -1010,7 +1010,7 @@ class DZE_BagStash_Coyote_Des_2 : DZE_BagStashes_Base {
 	transportMaxMagazines = 80;
 	transportMaxWeapons = 16;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Bag_Coyote_Des_2";
+		DZE_refundKit = "DZE_Item_Bag_Coyote_DES_2";
 	};
 };
 class DZE_BagStash_Coyote_Wdl_1 : DZE_BagStashes_Base {
@@ -1022,7 +1022,7 @@ class DZE_BagStash_Coyote_Wdl_1 : DZE_BagStashes_Base {
 	transportMaxMagazines = 65;
 	transportMaxWeapons = 14;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Bag_Coyote_Wdl_1";
+		DZE_refundKit = "DZE_Item_Bag_Coyote_WDL_1";
 	};
 };
 class DZE_BagStash_Coyote_Wdl_2 : DZE_BagStashes_Base {
@@ -1034,7 +1034,7 @@ class DZE_BagStash_Coyote_Wdl_2 : DZE_BagStashes_Base {
 	transportMaxMagazines = 80;
 	transportMaxWeapons = 16;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Bag_Coyote_Wdl_2";
+		DZE_refundKit = "DZE_Item_Bag_Coyote_WDL_2";
 	};
 };
 class DZE_BagStash_Coyote_Camping_1 : DZE_BagStashes_Base {

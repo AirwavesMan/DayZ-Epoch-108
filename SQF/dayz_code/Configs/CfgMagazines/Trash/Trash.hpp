@@ -1,7 +1,7 @@
-class DZE_Item_Trash_Soda : HandGrenade {
+class DZE_Item_Trash_Soda: HandGrenade {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_EMPTY_SODA_CAN";
-	descriptionShort = "$STR_EQUIP_DESC_EMPTY_SODA_CAN";
+	displayName = "$STR_DZE_ITEM_TRASH_SODA_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TRASH_SODA_DESC";
 	model = "\dayz_equip\models\soda_coke_e.p3d";
 	picture = "\dayz_equip\textures\equip_soda_empty_ca.paa";
 	ammo = "SodaCan";
@@ -22,10 +22,10 @@ class DZE_Item_Trash_Soda : HandGrenade {
 	};
 };
 
-class DZE_Item_Trash_TinCan : HandGrenade {
+class DZE_Item_Trash_TinCan: HandGrenade {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_EMPTY_TIN_CAN";
-	descriptionShort = "$STR_EQUIP_DESC_EMPTY_TIN_CAN";
+	displayName = "$STR_DZE_ITEM_TRASH_TINCAN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TRASH_TINCAN_DESC";
 	model = "\dayz_equip\models\trash_tincan.p3d";
 	picture = "\dayz_equip\textures\equip_tincan_ca.paa";
 	ammo = "TinCan";

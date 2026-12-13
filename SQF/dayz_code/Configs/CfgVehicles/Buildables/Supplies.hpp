@@ -90,7 +90,7 @@ class DZE_Fueltank: DZE_SupplyObject_Base {
 	DZE_buildingSteps = 3;
 	//GhostPreview = "DZE_Fueltank_Preview";
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Fueltank";
+		DZE_refundKit = "DZE_Item_Kit_FuelTank";
 		DZE_refundArray[] = {};
 	};
 };
@@ -106,7 +106,7 @@ class DZE_Watertank: DZE_SupplyObject_Base {
 	DZE_buildingSteps = 3;
 	//GhostPreview = "DZE_Watertank_Preview";
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Watertank";
+		DZE_refundKit = "DZE_Item_Kit_WaterTank";
 		DZE_refundArray[] = {};
 	};
 };
@@ -123,7 +123,7 @@ class DZE_Watertower: DZE_SupplyObject_Base {
 	DZE_buildingSteps = 3;
 	//GhostPreview = "DZE_Watertower_Preview";
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Watertower";
+		DZE_refundKit = "DZE_Item_Kit_WaterTower";
 		DZE_refundArray[] = {};
 	};
 };

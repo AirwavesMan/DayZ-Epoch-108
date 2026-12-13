@@ -1,28 +1,4 @@
-///////////////////////////////////////////////////////////////////////////////////////////////////
-//
-//	player_craftItem
-//
-//	Description:	Crafts configured magazine and weapon recipes.
-//	Groups:		Actions, Inventory
-//
-//	Syntax:		[actionClass,configClass,itemClass] spawn player_craftItem
-//
-//	Parameters:	actionClass: String - Cfg ItemActions recipe class
-//			configClass: String - CfgMagazines or CfgWeapons
-//			itemClass: String - Item containing the recipe
-//
-//	Return Value:	Nothing
-//
-//	Called by:	Client
-//
-///////////////////////////////////////////////////////////////////////////////////////////////////
-//#define DEBUG_PLAYER_CRAFT_ITEM
-
 #include "\z\addons\dayz_code\functions\include\defines.hpp"
-
-#ifdef DEBUG_PLAYER_CRAFT_ITEM
-	diag_log format ['[Client Debug]: [player_craftItem]: Function called with argumentes: %1',_this];
-#endif
 
 /*
 	DayZ Epoch Crafting 0.3
@@ -49,7 +25,7 @@ class ItemActions
 if (dayz_actionInProgress) exitWith {localize "str_player_actionslimit" call DZE_fnc_rollingMessages;};
 dayz_actionInProgress = true;
 
-private ["_plasticWaterBottles","_boiledWaterBottles","_tradeComplete","_onLadder","_canDo","_selectedRecipeOutput","_boiled","_proceed","_itemIn","_countIn","_missing","_missingQty","_qty","_itemOut","_countOut","_finished","_removed","_tobe_removed_total","_textCreate","_textMissing","_selectedRecipeInput","_selectedRecipeInputStrict","_num_removed","_removed_total","_temp_removed_array","_abort","_waterLevel","_waterLevel_lowest","_reason","_isNear","_selectedRecipeTools","_distance","_crafting","_needNear","_item","_baseClass","_num_removed_weapons","_outputWeapons","_inputWeapons","_randomOutput","_craft_doLoop","_selectedWeapon","_selectedMag","_sfx","_configParent","_pPos","_text"];
+private ["_plasticWaterBottles","_boiledWaterBottles","_tradeComplete","_onLadder","_canDo","_selectedRecipeOutput","_proceed","_itemIn","_countIn","_missing","_missingQty","_qty","_itemOut","_countOut","_finished","_removed","_tobe_removed_total","_textCreate","_textMissing","_selectedRecipeInput","_selectedRecipeInputStrict","_num_removed","_removed_total","_temp_removed_array","_abort","_waterLevel","_waterLevel_lowest","_reason","_isNear","_selectedRecipeTools","_distance","_crafting","_needNear","_item","_baseClass","_num_removed_weapons","_outputWeapons","_inputWeapons","_randomOutput","_craft_doLoop","_selectedWeapon","_selectedMag","_sfx","_configParent","_pPos","_text"];
 
 // This is used to find correct recipe based what itemaction was click allows multiple recipes per item.
 _crafting = _this select 0;
@@ -64,9 +40,9 @@ _outputWeapons = [];
 _selectedRecipeOutput = [];
 _onLadder =	(getNumber (configFile >> "CfgMovesMaleSdr" >> "States" >> (animationState player) >> "onLadder")) == 1;
 _canDo = (!r_player_unconscious && {!r_drag_sqf} && {!_onLadder});
-_boiled = false;
-_boiledWaterBottles = ['DZE_Item_Waterbottle_PET_Safe','DZE_Item_Waterbottle_Safe','DZE_Item_Waterbottle_PET_Herbal','DZE_Item_Waterbottle_Herbal','DZE_Item_Waterbottle_9ozBoiled','DZE_Item_Waterbottle_8ozBoiled','DZE_Item_Waterbottle_7ozBoiled','DZE_Item_Waterbottle_6ozBoiled','DZE_Item_Waterbottle_5ozBoiled','DZE_Item_Waterbottle_4ozBoiled','DZE_Item_Waterbottle_3ozBoiled','DZE_Item_Waterbottle_2ozBoiled','DZE_Item_Waterbottle_1ozBoiled','DZE_Item_Waterbottle_Boiled','DZE_Item_Waterbottle_PET_9ozBoiled','DZE_Item_Waterbottle_PET_8ozBoiled','DZE_Item_Waterbottle_PET_7ozBoiled','DZE_Item_Waterbottle_PET_6ozBoiled','DZE_Item_Waterbottle_PET_5ozBoiled','DZE_Item_Waterbottle_PET_4ozBoiled','DZE_Item_Waterbottle_PET_3ozBoiled','DZE_Item_Waterbottle_PET_2ozBoiled','DZE_Item_Waterbottle_PET_1ozBoiled','DZE_Item_Waterbottle_PET_Boiled'];
-_plasticWaterBottles = ['DZE_Item_Waterbottle_PET','DZE_Item_Waterbottle_PET_Infected','DZE_Item_Waterbottle_PET_Safe','DZE_Item_Waterbottle_PET_Herbal','DZE_Item_Waterbottle_PET_Boiled','DZE_Item_Waterbottle_PET_1oz','DZE_Item_Waterbottle_PET_2oz','DZE_Item_Waterbottle_PET_3oz','DZE_Item_Waterbottle_PET_4oz','DZE_Item_Waterbottle_PET_5oz','DZE_Item_Waterbottle_PET_6oz','DZE_Item_Waterbottle_PET_7oz','DZE_Item_Waterbottle_PET_8oz','DZE_Item_Waterbottle_PET_9oz','DZE_Item_Waterbottle_PET_1ozBoiled','DZE_Item_Waterbottle_PET_2ozBoiled','DZE_Item_Waterbottle_PET_3ozBoiled','DZE_Item_Waterbottle_PET_4ozBoiled','DZE_Item_Waterbottle_PET_5ozBoiled','DZE_Item_Waterbottle_PET_6ozBoiled','DZE_Item_Waterbottle_PET_7ozBoiled','DZE_Item_Waterbottle_PET_8ozBoiled','DZE_Item_Waterbottle_PET_9ozBoiled'];
+local _waterOutput = '';
+_boiledWaterBottles = ['DZE_Item_WaterBottle_PET_Safe','DZE_Item_WaterBottle_Safe','DZE_Item_WaterBottle_PET_Herbal','DZE_Item_WaterBottle_Herbal','DZE_Item_WaterBottle_9ozBoiled','DZE_Item_WaterBottle_8ozBoiled','DZE_Item_WaterBottle_7ozBoiled','DZE_Item_WaterBottle_6ozBoiled','DZE_Item_WaterBottle_5ozBoiled','DZE_Item_WaterBottle_4ozBoiled','DZE_Item_WaterBottle_3ozBoiled','DZE_Item_WaterBottle_2ozBoiled','DZE_Item_WaterBottle_1ozBoiled','DZE_Item_WaterBottle_Boiled','DZE_Item_WaterBottle_PET_9ozBoiled','DZE_Item_WaterBottle_PET_8ozBoiled','DZE_Item_WaterBottle_PET_7ozBoiled','DZE_Item_WaterBottle_PET_6ozBoiled','DZE_Item_WaterBottle_PET_5ozBoiled','DZE_Item_WaterBottle_PET_4ozBoiled','DZE_Item_WaterBottle_PET_3ozBoiled','DZE_Item_WaterBottle_PET_2ozBoiled','DZE_Item_WaterBottle_PET_1ozBoiled','DZE_Item_WaterBottle_PET_Boiled'];
+_plasticWaterBottles = ['DZE_Item_WaterBottle_PET','DZE_Item_WaterBottle_PET_Infected','DZE_Item_WaterBottle_PET_Safe','DZE_Item_WaterBottle_PET_Herbal','DZE_Item_WaterBottle_PET_Boiled','DZE_Item_WaterBottle_PET_1oz','DZE_Item_WaterBottle_PET_2oz','DZE_Item_WaterBottle_PET_3oz','DZE_Item_WaterBottle_PET_4oz','DZE_Item_WaterBottle_PET_5oz','DZE_Item_WaterBottle_PET_6oz','DZE_Item_WaterBottle_PET_7oz','DZE_Item_WaterBottle_PET_8oz','DZE_Item_WaterBottle_PET_9oz','DZE_Item_WaterBottle_PET_1ozBoiled','DZE_Item_WaterBottle_PET_2ozBoiled','DZE_Item_WaterBottle_PET_3ozBoiled','DZE_Item_WaterBottle_PET_4ozBoiled','DZE_Item_WaterBottle_PET_5ozBoiled','DZE_Item_WaterBottle_PET_6ozBoiled','DZE_Item_WaterBottle_PET_7ozBoiled','DZE_Item_WaterBottle_PET_8ozBoiled','DZE_Item_WaterBottle_PET_9ozBoiled'];
 
 // Need Near Requirements
 _needNear = getArray (configFile >> _baseClass >> _item >> "ItemActions" >> _crafting >> "neednearby");
@@ -113,6 +89,7 @@ if (_canDo) then {
 
 	while {_craft_doLoop} do {
 		_temp_removed_array = [];
+		_waterOutput = 'DZE_Item_WaterBottle_Unfilled';
 		if ([_item,_selectedRecipeTools,'none'] call DZE_fnc_requiredItemsCheck) then {
 			// Dry run to see if all parts are available.
 			_proceed = true;
@@ -163,7 +140,6 @@ if (_canDo) then {
 						_removed = 0;
 						_itemIn = _x select 0;
 						_countIn = _x select 1;
-						//diag_log format["Recipe Finish: %1 %2", _itemIn,_countIn];
 						_tobe_removed_total = _tobe_removed_total + _countIn;
 
 						// Preselect the item
@@ -171,7 +147,7 @@ if (_canDo) then {
 							_configParent = configName(inheritsFrom(configFile >> "cfgMagazines" >> _x));
 							if ((_x == _itemIn) || (!_selectedRecipeInputStrict && {_configParent == _itemIn})) then {
 								// Get lowest waterlevel
-								if ((_x == 'DZE_Item_Waterbottle') || (_configParent == 'DZE_Item_Waterbottle')) then {
+								if ((_x == 'DZE_Item_WaterBottle') || (_configParent == 'DZE_Item_WaterBottle')) then {
 									_waterLevel = getNumber(configFile >> "CfgMagazines" >> _x >> "wateroz");
 									if (_waterLevel_lowest == 0 || _waterLevel < _waterLevel_lowest) then {
 										_waterLevel_lowest = _waterLevel;
@@ -183,7 +159,7 @@ if (_canDo) then {
 						{
 							_configParent = configName(inheritsFrom(configFile >> "cfgMagazines" >> _x));
 							if ((_removed < _countIn) && {(_x == _itemIn) || (!_selectedRecipeInputStrict && {_configParent == _itemIn})}) then {
-								if (((_x != 'DZE_Item_Waterbottle') && (_configParent != 'DZE_Item_Waterbottle')) || {(_waterLevel_lowest == 0) || ((_waterLevel_lowest > 0) && {getNumber(configFile >> "CfgMagazines" >> _x >> "wateroz") == _waterLevel_lowest})}) then {
+								if (((_x != 'DZE_Item_WaterBottle') && (_configParent != 'DZE_Item_WaterBottle')) || {(_waterLevel_lowest == 0) || ((_waterLevel_lowest > 0) && {getNumber(configFile >> "CfgMagazines" >> _x >> "wateroz") == _waterLevel_lowest})}) then {
 									_num_removed = ([player,_x] call BIS_fnc_invRemove);
 								} else {
 									_num_removed = 0;
@@ -191,11 +167,16 @@ if (_canDo) then {
 								_removed = _removed + _num_removed;
 								_removed_total = _removed_total + _num_removed;
 								if (_num_removed >= 1) then {
-									//diag_log format["debug remove: %1 of: %2", _configParent, _x];
-									if ((_x == 'DZE_Item_Waterbottle') || (_configParent == 'DZE_Item_Waterbottle')) then {
-										_waterLevel = floor((getNumber(configFile >> "CfgMagazines" >> _x >> "wateroz")) - 1);
-										if (_x in _boiledWaterBottles) then {
-											_boiled = true;
+									if ((_x == 'DZE_Item_WaterBottle') || (_configParent == 'DZE_Item_WaterBottle')) then {
+										_waterLevel = floor (getNumber (configFile >> 'CfgMagazines' >> _x >> 'wateroz') - 1);
+										_waterOutput = ['DZE_Item_WaterBottle_', 'DZE_Item_WaterBottle_PET_'] select (_x in _plasticWaterBottles);
+										if (_waterLevel > 0) then {
+											_waterOutput = _waterOutput + format ['%1oz',_waterLevel];
+											if (_x in _boiledWaterBottles) then {
+												_waterOutput = _waterOutput + 'Boiled';
+											};
+										} else {
+											_waterOutput = _waterOutput + 'Unfilled';
 										};
 									};
 									_temp_removed_array set [count _temp_removed_array,_x];
@@ -204,7 +185,6 @@ if (_canDo) then {
 						} count (magazines player);
 					} foreach _selectedRecipeInput;
 
-					//diag_log format["removed: %1 of: %2", _removed, _tobe_removed_total];
 
 					// Only proceed if all parts were removed successfully
 					if (_removed_total == _tobe_removed_total) then {
@@ -241,30 +221,10 @@ if (_canDo) then {
 							{
 								_itemOut = _x select 0;
 								_countOut = _x select 1;
-								if (_itemOut == 'DZE_Item_Waterbottle_Unfilled') then {
-									{
-										if (_x in _plasticWaterBottles) then {
-											_itemOut = 'DZE_Item_Waterbottle_PET_Unfilled';
-											if (_waterLevel > 0) then {
-												if (_boiled) then {
-													_itemOut = format["DZE_Item_Waterbottle_PET%1ozBoiled",_waterLevel];
-												} else {
-													_itemOut = format["DZE_Item_Waterbottle_PET%1oz",_waterLevel];
-												};
-											};
-										} else {
-											if (_waterLevel > 0) then {
-												if (_boiled) then {
-													_itemOut = format['DZE_Item_Waterbottle%1ozBoiled',_waterLevel];
-												} else {
-													_itemOut = format['DZE_Item_Waterbottle%1oz',_waterLevel];
-												};
-											};
-										};
-									} count _temp_removed_array;
+								if (_itemOut == 'DZE_Item_WaterBottle_Unfilled') then {
+									_itemOut = _waterOutput;
 								};
 
-								// diag_log format["Checking for water level: %1", _waterLevel];
 								for "_x" from 1 to _countOut do {
 									player addMagazine _itemOut;
 								};

@@ -1,7 +1,7 @@
 class DZE_Item_BagUpgrade_1: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_ItemBackpackUpgrade_1";
-	descriptionShort = "$STR_ITEM_DESC_ItemBackpackUpgrade_1";
+	displayName = "$STR_DZE_ITEM_BAGUPGRADE_1_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BAGUPGRADE_1_DESC";
 	model = "\ca\weapons\mag_univ.p3d";
 	picture = "\dayz_epoch_c\icons\equipment\ItemBackpackUpgrade.paa";
 	count = 1;
@@ -10,8 +10,8 @@ class DZE_Item_BagUpgrade_1: CA_Magazine {
 
 class DZE_Item_BagUpgrade_2: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_ItemBackpackUpgrade_2";
-	descriptionShort = "$STR_ITEM_DESC_ItemBackpackUpgrade_2";
+	displayName = "$STR_DZE_ITEM_BAGUPGRADE_2_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BAGUPGRADE_2_DESC";
 	model = "\ca\weapons\mag_univ.p3d";
 	picture = "\dayz_epoch_c\icons\equipment\ItemBackpackUpgrade.paa";
 	count = 1;
@@ -20,8 +20,8 @@ class DZE_Item_BagUpgrade_2: CA_Magazine {
 
 class DZE_Item_BagUpgrade_3: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_ItemBackpackUpgrade_3";
-	descriptionShort = "$STR_ITEM_DESC_ItemBackpackUpgrade_3";
+	displayName = "$STR_DZE_ITEM_BAGUPGRADE_3_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BAGUPGRADE_3_DESC";
 	model = "\ca\weapons\mag_univ.p3d";
 	picture = "\dayz_epoch_c\icons\equipment\ItemBackpackUpgrade.paa";
 	count = 1;

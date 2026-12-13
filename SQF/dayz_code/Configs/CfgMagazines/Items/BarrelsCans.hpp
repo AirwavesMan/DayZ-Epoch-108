@@ -1,7 +1,7 @@
 class DZE_Item_JerryCan_Empty: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_JERRYCAN_EMPTY";
-	descriptionShort = "$STR_ITEM_DESC_JERRYCAN_EMPTY";
+	displayName = "$STR_DZE_ITEM_JERRYCAN_EMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_JERRYCAN_EMPTY_DESC";
 	model = "\dayz_equip\models\jerrycan.p3d";
 	picture = "\dayz_equip\textures\equip_jerrycan_e_ca.paa";
 	fullcan = "DZE_Item_JerryCan_Fuel";
@@ -11,8 +11,8 @@ class DZE_Item_JerryCan_Empty: CA_Magazine {
 };
 
 class DZE_Item_JerryCan_Fuel: DZE_Item_JerryCan_Empty {
-	displayName = "$STR_ITEM_NAME_JERRYCAN";
-	descriptionShort = "$STR_ITEM_DESC_JERRYCAN";
+	displayName = "$STR_DZE_ITEM_JERRYCAN_FUEL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_JERRYCAN_FUEL_DESC";
 	picture = "\dayz_equip\textures\equip_jerrycan_ca.paa";
 	containerEmpty = "DZE_Item_JerryCan_Empty";
 	DZE_fuelQuantity = 20;
@@ -30,8 +30,8 @@ class DZE_Item_JerryCan_Fuel: DZE_Item_JerryCan_Empty {
 };
 
 class DZE_Item_JerryCan_Water: DZE_Item_JerryCan_Empty {
-	displayName = "$STR_ITEM_NAME_JERRYCAN_WATER";
-	descriptionShort = "$STR_ITEM_DESC_JERRYCAN_WATER";
+	displayName = "$STR_DZE_ITEM_JERRYCAN_WATER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_JERRYCAN_WATER_DESC";
 	picture = "\dayz_equip\textures\equip_jerrycan_ca.paa";
 	containerEmpty = "DZE_Item_JerryCan_Empty";
 
@@ -44,8 +44,8 @@ class DZE_Item_JerryCan_Water: DZE_Item_JerryCan_Empty {
 };
 
 class DZE_Item_JerryCan_Milk: DZE_Item_JerryCan_Empty {
-	displayName = "$STR_ITEM_NAME_JERRYCAN_MILK";
-	descriptionShort = "$STR_ITEM_DESC_JERRYCAN_MILK";
+	displayName = "$STR_DZE_ITEM_JERRYCAN_MILK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_JERRYCAN_MILK_DESC";
 	picture = "\dayz_equip\textures\equip_jerrycan_ca.paa";
 	containerEmpty = "DZE_Item_JerryCan_Empty";
 
@@ -58,8 +58,8 @@ class DZE_Item_JerryCan_Milk: DZE_Item_JerryCan_Empty {
 };
 
 class DZE_Item_Can_Empty: DZE_Item_JerryCan_Empty {
-	displayName = "$STR_ITEM_NAME_FUELCAN_EMPTY";
-	descriptionShort = "$STR_ITEM_DESC_FUELCAN_EMPTY";
+	displayName = "$STR_DZE_ITEM_CAN_EMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CAN_EMPTY_DESC";
 	model = "z\addons\dayz_communityassets\models\fuelcan.p3d";
 	picture = "\dayz_epoch_c\icons\equipment\ItemFuelcanEmpty.paa";
 	fullcan = "DZE_Item_Can_Fuel";
@@ -68,8 +68,8 @@ class DZE_Item_Can_Empty: DZE_Item_JerryCan_Empty {
 };
 
 class DZE_Item_Can_Fuel: DZE_Item_Can_Empty {
-	displayName = "$STR_ITEM_NAME_FUELCAN";
-	descriptionShort = "$STR_ITEM_DESC_FUELCAN";
+	displayName = "$STR_DZE_ITEM_CAN_FUEL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CAN_FUEL_DESC";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_fuelcan_CA.paa";
 	containerEmpty = "DZE_Item_Can_Empty";
 	DZE_fuelQuantity = 5;
@@ -87,8 +87,8 @@ class DZE_Item_Can_Fuel: DZE_Item_Can_Empty {
 };
 
 class DZE_Item_Can_Water: DZE_Item_Can_Empty {
-	displayName = "$STR_ITEM_NAME_FUELCAN_WATER";
-	descriptionShort = "$STR_ITEM_DESC_FUELCAN_WATER";
+	displayName = "$STR_DZE_ITEM_CAN_WATER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CAN_WATER_DESC";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_fuelcan_CA.paa";
 	containerEmpty = "DZE_Item_Can_Empty";
 	class ItemActions {
@@ -100,8 +100,8 @@ class DZE_Item_Can_Water: DZE_Item_Can_Empty {
 };
 
 class DZE_Item_Can_Milk: DZE_Item_Can_Empty {
-	displayName = "$STR_ITEM_NAME_FUELCAN_MILK";
-	descriptionShort = "$STR_ITEM_DESC_FUELCAN_MILK";
+	displayName = "$STR_DZE_ITEM_CAN_MILK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CAN_MILK_DESC";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_fuelcan_CA.paa";
 	containerEmpty = "DZE_Item_Can_Empty";
 	class ItemActions {
@@ -114,8 +114,8 @@ class DZE_Item_Can_Milk: DZE_Item_Can_Empty {
 
 class DZE_Item_Barrel_Fuel: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_FUELBARREL";
-	descriptionShort = "$STR_EPOCH_FUELBARREL_DESC";
+	displayName = "$STR_DZE_ITEM_BARREL_FUEL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BARREL_FUEL_DESC";
 	model = "\z\addons\dayz_epoch\models\oil_drum_model.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_oil_drum_model_ca.paa";
 	containerEmpty = "DZE_Item_Barrel_Empty";
@@ -136,8 +136,8 @@ class DZE_Item_Barrel_Fuel: CA_Magazine {
 
 class DZE_Item_Barrel_Water: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_FUELBARREL_WATER";
-	descriptionShort = "$STR_EPOCH_FUELBARREL_DESC_WATER";
+	displayName = "$STR_DZE_ITEM_BARREL_WATER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BARREL_WATER_DESC";
 	model = "\z\addons\dayz_epoch\models\oil_drum_model.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_oil_drum_model_ca.paa";
 	containerEmpty = "DZE_Item_Barrel_Empty";
@@ -154,8 +154,8 @@ class DZE_Item_Barrel_Water: CA_Magazine {
 
 class DZE_Item_Barrel_Milk: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_FUELBARREL_MILK";
-	descriptionShort = "$STR_EPOCH_FUELBARREL_DESC_MILK";
+	displayName = "$STR_DZE_ITEM_BARREL_MILK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BARREL_MILK_DESC";
 	model = "\z\addons\dayz_epoch\models\oil_drum_model.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_oil_drum_model_ca.paa";
 	containerEmpty = "DZE_Item_Barrel_Empty";
@@ -172,8 +172,8 @@ class DZE_Item_Barrel_Milk: CA_Magazine {
 
 class DZE_Item_Barrel_Empty: DZE_Item_Barrel_Fuel {
 	scope = 2;
-	displayName = "$STR_EPOCH_EMPTYFUELBARREL";
-	descriptionShort = "$STR_EPOCH_EMPTYFUELBARREL_DESC";
+	displayName = "$STR_DZE_ITEM_BARREL_EMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BARREL_EMPTY_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_oildrum_e_CA.paa";
 	fullcan = "DZE_Item_Barrel_Fuel";
 	count = 1;
@@ -196,8 +196,8 @@ class DZE_Item_Barrel_Empty: DZE_Item_Barrel_Fuel {
 
 class DZE_Item_Barrel_Oil: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_OILBARREL";
-	descriptionShort = "$STR_EPOCH_OILBARREL_DESC";
+	displayName = "$STR_DZE_ITEM_BARREL_OIL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BARREL_OIL_DESC";
 	model = "\z\addons\dayz_epoch\models\oil_drum_model.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_oil_drum_model_ca.paa";
 	containerEmpty = "DZE_Item_Barrel_OilEmpty";
@@ -214,8 +214,8 @@ class DZE_Item_Barrel_Oil: CA_Magazine {
 
 class DZE_Item_Barrel_OilEmpty: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_EMPTYOILBARREL";
-	descriptionShort = "$STR_EPOCH_EMPTYOILBARREL_DESC";
+	displayName = "$STR_DZE_ITEM_BARREL_OILEMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BARREL_OILEMPTY_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_oildrum_e_CA.paa";
 	model = "\z\addons\dayz_epoch\models\oil_drum_model.p3d";
 	count = 1;
@@ -235,8 +235,8 @@ class DZE_Item_Barrel_OilEmpty: CA_Magazine {
 
 class DZE_Item_Barrel_MethylaminEmpty: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_EMPTYMETHYLAMINEBARREL";
-	descriptionShort = "$STR_EPOCH_EMPTYMETHYLAMINEBARREL_DESC";
+	displayName = "$STR_DZE_ITEM_BARREL_METHYLAMINEMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BARREL_METHYLAMINEMPTY_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_oildrum_e_CA.paa";
 	model = "\z\addons\dayz_epoch\models\oil_drum_model.p3d";
 	count = 1;
@@ -256,8 +256,8 @@ class DZE_Item_Barrel_MethylaminEmpty: CA_Magazine {
 
 class DZE_Item_Barrel_Methylamin: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_METHYLAMINEBARREL";
-	descriptionShort = "$STR_EPOCH_METHYLAMINEBARREL_DESC";
+	displayName = "$STR_DZE_ITEM_BARREL_METHYLAMIN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BARREL_METHYLAMIN_DESC";
 	model = "\z\addons\dayz_epoch\models\oil_drum_model.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_oil_drum_model_ca.paa";
 	containerEmpty = "DZE_Item_Barrel_MethylaminEmpty";

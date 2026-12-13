@@ -85,7 +85,7 @@ class DZE_Veh_Volha_Black_3: DZE_Veh_Volha_Black_2 {
     transportMaxBackpacks = 4; // car 2
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Volha_Black_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Volha_Black_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -183,7 +183,7 @@ class DZE_Veh_Volha_Blue_3: DZE_Veh_Volha_Blue_2 {
     transportMaxBackpacks = 4; // car 2
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Volha_Blue_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Volha_Blue_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 
@@ -281,7 +281,7 @@ class DZE_Veh_Volha_Grey_3: DZE_Veh_Volha_Grey_2 {
     transportMaxBackpacks = 4; // car 2
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Volha_Grey_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_Volha_Grey_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",2},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_JerryCan_Fuel",2},{"DZE_Item_Metal_Screws",1}}};
 	};
 };
 

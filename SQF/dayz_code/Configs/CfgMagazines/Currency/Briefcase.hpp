@@ -1,6 +1,7 @@
 class DZE_Item_Cur_Briefcase_Base: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_BRIEFCASE";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASE_BASE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASE_BASE_DESC";
 	model = "\z\addons\dayz_epoch\models\briefcase.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_E_CA.paa";
 	count = 1;
@@ -9,13 +10,15 @@ class DZE_Item_Cur_Briefcase_Base: CA_Magazine {
 
 
 class DZE_Item_Cur_BriefcaseEmpty: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_EMPTY";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEEMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEEMPTY_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_E_CA.paa";
 };
 
 // Gold
 class DZE_Item_Cur_BriefcaseG_10oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_1X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_10OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_10oz_CA.paa";
 	worth = 1000;
 	class ItemActions {
@@ -46,7 +49,8 @@ class DZE_Item_Cur_BriefcaseG_10oz: DZE_Item_Cur_Briefcase_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseG_20oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_2X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_20OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_20OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_20oz_CA.paa";
 	worth = 2000;
 	class ItemActions {
@@ -85,7 +89,8 @@ class DZE_Item_Cur_BriefcaseG_20oz: DZE_Item_Cur_Briefcase_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseG_30oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_3X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_30OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_30OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_30oz_CA.paa";
 	worth = 3000;
 	class ItemActions {
@@ -124,7 +129,8 @@ class DZE_Item_Cur_BriefcaseG_30oz: DZE_Item_Cur_Briefcase_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseG_40oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_4X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_40OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_40OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_40oz_CA.paa";
 	worth = 4000;
 	class ItemActions {
@@ -163,7 +169,8 @@ class DZE_Item_Cur_BriefcaseG_40oz: DZE_Item_Cur_Briefcase_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseG_50oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_5X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_50OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_50OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_50oz_CA.paa";
 	worth = 5000;
 	class ItemActions {
@@ -202,7 +209,8 @@ class DZE_Item_Cur_BriefcaseG_50oz: DZE_Item_Cur_Briefcase_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseG_60oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_6X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_60OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_60OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_60oz_CA.paa";
 	worth = 6000;
 	class ItemActions {
@@ -241,7 +249,8 @@ class DZE_Item_Cur_BriefcaseG_60oz: DZE_Item_Cur_Briefcase_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseG_70oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_7X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_70OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_70OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_70oz_CA.paa";
 	worth = 7000;
 	class ItemActions {
@@ -280,7 +289,8 @@ class DZE_Item_Cur_BriefcaseG_70oz: DZE_Item_Cur_Briefcase_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseG_80oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_8X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_80OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_80OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_80oz_CA.paa";
 	worth = 8000;
 	class ItemActions {
@@ -319,7 +329,8 @@ class DZE_Item_Cur_BriefcaseG_80oz: DZE_Item_Cur_Briefcase_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseG_90oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_9X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_90OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_90OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_90oz_CA.paa";
 	worth = 9000;
 	class ItemActions {
@@ -350,7 +361,8 @@ class DZE_Item_Cur_BriefcaseG_90oz: DZE_Item_Cur_Briefcase_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseG_100oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_10X10OZGOLD";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEG_100OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEG_100OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_100oz_CA.paa";
 	worth = 10000;
 	class ItemActions {
@@ -374,11 +386,14 @@ class DZE_Item_Cur_BriefcaseG_100oz: DZE_Item_Cur_Briefcase_Base {
 };
 // Silver
 class DZE_Item_Cur_BriefcaseS_Base: DZE_Item_Cur_Briefcase_Base {
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_BASE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_BASE_DESC";
 	model = "\z\addons\dayz_epoch\models\silvercase.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_E_CA.paa";
 };
 class DZE_Item_Cur_BriefcaseS_10oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_1X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_10OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_10oz_CA.paa";
 	worth = 10;
 	class ItemActions {
@@ -409,7 +424,8 @@ class DZE_Item_Cur_BriefcaseS_10oz: DZE_Item_Cur_BriefcaseS_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseS_20oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_2X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_20OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_20OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_20oz_CA.paa";
 	worth = 20;
 	class ItemActions {
@@ -448,7 +464,8 @@ class DZE_Item_Cur_BriefcaseS_20oz: DZE_Item_Cur_BriefcaseS_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseS_30oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_3X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_30OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_30OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_30oz_CA.paa";
 	worth = 30;
 	class ItemActions {
@@ -487,7 +504,8 @@ class DZE_Item_Cur_BriefcaseS_30oz: DZE_Item_Cur_BriefcaseS_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseS_40oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_4X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_40OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_40OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_40oz_CA.paa";
 	worth = 40;
 	class ItemActions {
@@ -526,7 +544,8 @@ class DZE_Item_Cur_BriefcaseS_40oz: DZE_Item_Cur_BriefcaseS_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseS_50oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_5X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_50OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_50OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_50oz_CA.paa";
 	worth = 50;
 	class ItemActions {
@@ -565,7 +584,8 @@ class DZE_Item_Cur_BriefcaseS_50oz: DZE_Item_Cur_BriefcaseS_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseS_60oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_6X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_60OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_60OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_60oz_CA.paa";
 	worth = 60;
 	class ItemActions {
@@ -604,7 +624,8 @@ class DZE_Item_Cur_BriefcaseS_60oz: DZE_Item_Cur_BriefcaseS_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseS_70oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_7X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_70OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_70OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_70oz_CA.paa";
 	worth = 70;
 	class ItemActions {
@@ -643,7 +664,8 @@ class DZE_Item_Cur_BriefcaseS_70oz: DZE_Item_Cur_BriefcaseS_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseS_80oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_8X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_80OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_80OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_80oz_CA.paa";
 	worth = 80;
 	class ItemActions {
@@ -682,7 +704,8 @@ class DZE_Item_Cur_BriefcaseS_80oz: DZE_Item_Cur_BriefcaseS_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseS_90oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_9X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_90OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_90OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_90oz_CA.paa";
 	worth = 90;
 	class ItemActions {
@@ -713,7 +736,8 @@ class DZE_Item_Cur_BriefcaseS_90oz: DZE_Item_Cur_BriefcaseS_Base {
 	};
 };
 class DZE_Item_Cur_BriefcaseS_100oz: DZE_Item_Cur_BriefcaseS_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_10X10OZSILVER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASES_100OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASES_100OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silvercase_100oz_CA.paa";
 	worth = 100;
 	class ItemActions {
@@ -738,7 +762,8 @@ class DZE_Item_Cur_BriefcaseS_100oz: DZE_Item_Cur_BriefcaseS_Base {
 
 // Aluminum
 class DZE_Item_Cur_BriefcaseA_10oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_1X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_10OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_10oz_CA.paa";
 
 	class ItemActions {
@@ -762,7 +787,8 @@ class DZE_Item_Cur_BriefcaseA_10oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseA_20oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_2X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_20OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_20OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_20oz_CA.paa";
 
 	class ItemActions {
@@ -786,7 +812,8 @@ class DZE_Item_Cur_BriefcaseA_20oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseA_30oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_3X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_30OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_30OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_30oz_CA.paa";
 
 	class ItemActions {
@@ -810,7 +837,8 @@ class DZE_Item_Cur_BriefcaseA_30oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseA_40oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_4X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_40OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_40OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_40oz_CA.paa";
 
 	class ItemActions {
@@ -834,7 +862,8 @@ class DZE_Item_Cur_BriefcaseA_40oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseA_50oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_5X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_50OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_50OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_50oz_CA.paa";
 
 	class ItemActions {
@@ -858,7 +887,8 @@ class DZE_Item_Cur_BriefcaseA_50oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseA_60oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_6X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_60OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_60OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_60oz_CA.paa";
 
 	class ItemActions {
@@ -882,7 +912,8 @@ class DZE_Item_Cur_BriefcaseA_60oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseA_70oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_7X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_70OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_70OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_70oz_CA.paa";
 
 	class ItemActions {
@@ -906,7 +937,8 @@ class DZE_Item_Cur_BriefcaseA_70oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseA_80oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_8X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_80OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_80OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_80oz_CA.paa";
 
 	class ItemActions {
@@ -930,7 +962,8 @@ class DZE_Item_Cur_BriefcaseA_80oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseA_90oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_9X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_90OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_90OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_90oz_CA.paa";
 
 	class ItemActions {
@@ -954,7 +987,8 @@ class DZE_Item_Cur_BriefcaseA_90oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseA_100oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_10X10OZALUMINUM";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEA_100OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEA_100OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_100oz_CA.paa";
 
 	class ItemActions {
@@ -972,7 +1006,8 @@ class DZE_Item_Cur_BriefcaseA_100oz: DZE_Item_Cur_Briefcase_Base {
 
 // Copper
 class DZE_Item_Cur_BriefcaseC_10oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_1X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_10OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_10oz_CA.paa";
 
 	class ItemActions {
@@ -996,7 +1031,8 @@ class DZE_Item_Cur_BriefcaseC_10oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseC_20oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_2X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_20OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_20OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_20oz_CA.paa";
 
 	class ItemActions {
@@ -1020,7 +1056,8 @@ class DZE_Item_Cur_BriefcaseC_20oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseC_30oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_3X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_30OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_30OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_30oz_CA.paa";
 
 	class ItemActions {
@@ -1044,7 +1081,8 @@ class DZE_Item_Cur_BriefcaseC_30oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseC_40oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_4X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_40OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_40OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_40oz_CA.paa";
 
 	class ItemActions {
@@ -1068,7 +1106,8 @@ class DZE_Item_Cur_BriefcaseC_40oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseC_50oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_5X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_50OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_50OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_50oz_CA.paa";
 
 	class ItemActions {
@@ -1092,7 +1131,8 @@ class DZE_Item_Cur_BriefcaseC_50oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseC_60oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_6X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_60OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_60OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_60oz_CA.paa";
 
 	class ItemActions {
@@ -1116,7 +1156,8 @@ class DZE_Item_Cur_BriefcaseC_60oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseC_70oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_7X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_70OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_70OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_70oz_CA.paa";
 
 	class ItemActions {
@@ -1140,7 +1181,8 @@ class DZE_Item_Cur_BriefcaseC_70oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseC_80oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_8X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_80OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_80OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_80oz_CA.paa";
 
 	class ItemActions {
@@ -1164,7 +1206,8 @@ class DZE_Item_Cur_BriefcaseC_80oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseC_90oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_9X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_90OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_90OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_90oz_CA.paa";
 
 	class ItemActions {
@@ -1188,7 +1231,8 @@ class DZE_Item_Cur_BriefcaseC_90oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseC_100oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_10X10OZCOPPER";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASEC_100OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASEC_100OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_100oz_CA.paa";
 
 	class ItemActions {
@@ -1206,7 +1250,8 @@ class DZE_Item_Cur_BriefcaseC_100oz: DZE_Item_Cur_Briefcase_Base {
 
 // Tin
 class DZE_Item_Cur_BriefcaseT_10oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_1X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_10OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_10oz_CA.paa";
 
 	class ItemActions {
@@ -1230,7 +1275,8 @@ class DZE_Item_Cur_BriefcaseT_10oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseT_20oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_2X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_20OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_20OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_20oz_CA.paa";
 
 	class ItemActions {
@@ -1254,7 +1300,8 @@ class DZE_Item_Cur_BriefcaseT_20oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseT_30oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_3X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_30OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_30OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_30oz_CA.paa";
 
 	class ItemActions {
@@ -1278,7 +1325,8 @@ class DZE_Item_Cur_BriefcaseT_30oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseT_40oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_4X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_40OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_40OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_40oz_CA.paa";
 
 	class ItemActions {
@@ -1302,7 +1350,8 @@ class DZE_Item_Cur_BriefcaseT_40oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseT_50oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_5X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_50OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_50OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_50oz_CA.paa";
 
 	class ItemActions {
@@ -1326,7 +1375,8 @@ class DZE_Item_Cur_BriefcaseT_50oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseT_60oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_6X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_60OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_60OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_60oz_CA.paa";
 
 	class ItemActions {
@@ -1350,7 +1400,8 @@ class DZE_Item_Cur_BriefcaseT_60oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseT_70oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_7X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_70OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_70OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_70oz_CA.paa";
 
 	class ItemActions {
@@ -1374,7 +1425,8 @@ class DZE_Item_Cur_BriefcaseT_70oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseT_80oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_8X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_80OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_80OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_80oz_CA.paa";
 
 	class ItemActions {
@@ -1398,7 +1450,8 @@ class DZE_Item_Cur_BriefcaseT_80oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseT_90oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_9X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_90OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_90OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_90oz_CA.paa";
 
 	class ItemActions {
@@ -1422,7 +1475,8 @@ class DZE_Item_Cur_BriefcaseT_90oz: DZE_Item_Cur_Briefcase_Base {
 };
 
 class DZE_Item_Cur_BriefcaseT_100oz: DZE_Item_Cur_Briefcase_Base {
-	descriptionShort = "$STR_EPOCH_BRIEFCASE_10X10OZTIN";
+	displayName = "$STR_DZE_ITEM_CUR_BRIEFCASET_100OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_BRIEFCASET_100OZ_DESC";
 	picture = "\z\addons\dayz_epoch\pictures\equip_briefcase_100oz_CA.paa";
 
 	class ItemActions {

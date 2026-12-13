@@ -191,7 +191,7 @@ class DZE_Static_M2_TriPod_MG: M2HD_mini_TriPod {
 		};
 	};
 	class RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Static_M2_TriPod_MG";
+		DZE_refundKit = "DZE_Item_Kit_Static_M2_Tripod_MG";
 		DZE_refundArray[] = {};
 	};
 };
@@ -282,7 +282,7 @@ class DZE_Static_DSHKM_TriPod_MG: DSHkM_Mini_TriPod {
 		};
 	};
 	class RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Static_DSHKM_TriPod_MG";
+		DZE_refundKit = "DZE_Item_Kit_Static_DSHKM_Tripod_MG";
 		DZE_refundArray[] = {};
 	};
 };
@@ -329,7 +329,7 @@ class DZE_Static_KORD_Tripod_MG: KORD {
 		};
 	};
 	class RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Static_KORD_TriPod_MG";
+		DZE_refundKit = "DZE_Item_Kit_Static_KORD_Tripod_MG";
 		DZE_refundArray[] = {};
 	};
 };
@@ -588,7 +588,7 @@ class DZE_Static_MK19_TriPod_GrenadeLauncher: MK19_TriPod {
 		};
 	};
 	class RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Static_MK19_TriPod_GrenadeLauncher";
+		DZE_refundKit = "DZE_Item_Kit_Static_MK19_Tripod_GrenadeLauncher";
 		DZE_refundArray[] = {};
 	};
 };
@@ -636,7 +636,7 @@ class DZE_Static_GPMG_TriPod_GrenadeLauncher: BAF_GPMG_Minitripod_D {
 		};
 	};
 	class RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Static_GPMG_TriPod_MG";
+		DZE_refundKit = "DZE_Item_Kit_Static_GPMG_Tripod_MG";
 		DZE_refundArray[] = {};
 	};
 };

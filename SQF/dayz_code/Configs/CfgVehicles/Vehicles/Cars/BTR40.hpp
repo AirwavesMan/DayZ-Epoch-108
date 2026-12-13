@@ -98,7 +98,7 @@ class DZE_Veh_BTR40_DShKM_Green_3: DZE_Veh_BTR40_DShKM_Green_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_BTR40_DShKM_Green_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_BTR40_DShKM_Green_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 
@@ -172,7 +172,7 @@ class DZE_Veh_BTR40_DShKM_Woodland_3: DZE_Veh_BTR40_DShKM_Woodland_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_BTR40_DShKM_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_BTR40_DShKM_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 
@@ -338,7 +338,7 @@ class DZE_Veh_BTR40_Green_3: DZE_Veh_BTR40_Green_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_BTR40_Green_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_BTR40_Green_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 
@@ -405,7 +405,7 @@ class DZE_Veh_BTR40_Woodland_3: DZE_Veh_BTR40_Woodland_2 {
 	transportMaxBackpacks = 10;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_BTR40_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",1},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_BTR40_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",1},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 

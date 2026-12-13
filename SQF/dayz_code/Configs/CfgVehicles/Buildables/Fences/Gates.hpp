@@ -56,7 +56,7 @@ class DZE_WoodenGate_foundation: DZE_Modular_Base {
 	DZE_upgradeBuilding[] = {"DZE_WoodenGate_1",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",1},{"DZE_Item_Locks_ComboLock",1}}};
 
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Gate_Foundation";
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_Gate_Foundation";
 		DZE_refundArray[] = {{{"DZE_Item_Wood_Log",6}}};
 	};
 };
@@ -92,8 +92,8 @@ class DZE_WoodenGate_1: DZE_Building_Base {
 
 
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Gate_1";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_Gate_Foundation",1},{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",1},{"DZE_Item_Locks_ComboLock",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_Gate_1";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_Gate_Foundation",1},{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",1},{"DZE_Item_Locks_ComboLock",1}}};
 	};
 };
 
@@ -124,8 +124,8 @@ class DZE_WoodenGate_2: DZE_WoodenGate_1 {
 
 
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Gate_2";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_Gate_1",1},{"DZE_Item_Wood_Plank",10},{"DZE_Item_Metal_Nails",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_Gate_2";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_Gate_1",1},{"DZE_Item_Wood_Plank",10},{"DZE_Item_Metal_Nails",1}}};
 	};
 };
 
@@ -156,8 +156,8 @@ class DZE_WoodenGate_3: DZE_WoodenGate_2 {
 
 
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Gate_3";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_Gate_2",1},{"DZE_Item_Wood_Plank",10},{"DZE_Item_Metal_Nails",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_Gate_3";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_Gate_2",1},{"DZE_Item_Wood_Plank",10},{"DZE_Item_Metal_Nails",1}}};
 	};
 };
 
@@ -187,7 +187,7 @@ class DZE_WoodenGate_4: DZE_WoodenGate_3 {
 
 
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Gate_4";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_Gate_3",1},{"DZE_Item_Wood_Plank",10},{"DZE_Item_Metal_Nails",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_Gate_4";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_Gate_3",1},{"DZE_Item_Wood_Plank",10},{"DZE_Item_Metal_Nails",1}}};
 	};
 };

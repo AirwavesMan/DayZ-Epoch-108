@@ -72,7 +72,7 @@ class DZE_CinderWallWindow: DZE_ModularDoor_Base {
 
 
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Cinderwall_Window";
+		DZE_refundKit = "DZE_Item_Kit_CinderWall_Window";
 		DZE_refundArray[] = {{{"DZE_Item_Conc_CinderBlocks",5},{"DZE_Item_Conc_MortarBucket",1},{"DZE_Item_Kit_TankTrap",1},{"DZE_Item_Metal_Pole",1}}};
 	};
 };
@@ -111,7 +111,7 @@ class DZE_CinderWallWindowLocked: DZE_CinderWallDoorLocked_Base {
 	};
 
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Cinderwall_Window_Locked";
+		DZE_refundKit = "DZE_Item_Kit_CinderWall_Window_Locked";
 		DZE_refundArray[] = {};
 	};
 };

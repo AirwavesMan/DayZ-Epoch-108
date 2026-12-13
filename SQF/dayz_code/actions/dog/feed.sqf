@@ -31,13 +31,13 @@ switch (_type) do {
 
 	};
 	case 1: {
-		_bottles = ['DZE_Item_Waterbottle','DZE_Item_Waterbottle_Infected','DZE_Item_Waterbottle_Safe','DZE_Item_Waterbottle_Boiled','DZE_Item_Waterbottle_PET','DZE_Item_Waterbottle_PET_Infected','DZE_Item_Waterbottle_PET_Safe','DZE_Item_Waterbottle_PET_Boiled'];
+		_bottles = ['DZE_Item_WaterBottle','DZE_Item_WaterBottle_Infected','DZE_Item_WaterBottle_Safe','DZE_Item_WaterBottle_Boiled','DZE_Item_WaterBottle_PET','DZE_Item_WaterBottle_PET_Infected','DZE_Item_WaterBottle_PET_Safe','DZE_Item_WaterBottle_PET_Boiled'];
 		{
 			if (_x in _bottles) exitwith {
-				if (_x in ['DZE_Item_Waterbottle','DZE_Item_Waterbottle_Infected','DZE_Item_Waterbottle_Safe','DZE_Item_Waterbottle_Boiled']) then {
-					player addMagazine 'DZE_Item_Waterbottle_Unfilled';
+				if (_x in ['DZE_Item_WaterBottle','DZE_Item_WaterBottle_Infected','DZE_Item_WaterBottle_Safe','DZE_Item_WaterBottle_Boiled']) then {
+					player addMagazine 'DZE_Item_WaterBottle_Unfilled';
 				} else {
-					player addMagazine 'DZE_Item_Waterbottle_PET_Unfilled';
+					player addMagazine 'DZE_Item_WaterBottle_PET_Unfilled';
 				};
 				player removeMagazine _x;
 			};

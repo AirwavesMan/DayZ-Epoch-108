@@ -1,4 +1,4 @@
-class DZE_Item_Food_SteakWithPotatos {
+class DZE_Item_Food_SteakWithPotatoes {
 	weight = 0.4;
 };
 class DZE_Item_Food_Sushi {

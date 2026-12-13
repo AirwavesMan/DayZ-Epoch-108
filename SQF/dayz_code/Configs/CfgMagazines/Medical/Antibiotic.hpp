@@ -1,15 +1,17 @@
-class DZE_Item_Medi_Antibiotic_Base : CA_Magazine {
+class DZE_Item_Medi_Antibiotic_Base: CA_Magazine {
 	scope = 0;
-	displayName = "$STR_EQUIP_NAME_ANTIBIOTICS";
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC_BASE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC_BASE_DESC";
 	model = "\dayz_equip\models\med_antibiotic_gear.p3d";
 	picture = "\dayz_equip\textures\equip_antibiotics_ca.paa";
 	count = 1;
 	type = 256;
 };
 
-class DZE_Item_Medi_Antibiotic : DZE_Item_Medi_Antibiotic_Base {
+class DZE_Item_Medi_Antibiotic: DZE_Item_Medi_Antibiotic_Base {
 	scope = 2;
-	descriptionShort = "$STR_EQUIP_DESC_ANTIBIOTICS";
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Antibiotic6";
@@ -29,9 +31,9 @@ class DZE_Item_Medi_Antibiotic : DZE_Item_Medi_Antibiotic_Base {
 	};
 };
 
-class DZE_Item_Medi_Antibiotic6 : DZE_Item_Medi_Antibiotic {
-	displayName = "$STR_EQUIP_NAME_ANTIBIOTICS_6";
-	descriptionShort = "$STR_EQUIP_DESC_ANTIBIOTICS_6";
+class DZE_Item_Medi_Antibiotic6: DZE_Item_Medi_Antibiotic {
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC6_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC6_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Antibiotic5";
@@ -39,9 +41,9 @@ class DZE_Item_Medi_Antibiotic6 : DZE_Item_Medi_Antibiotic {
 	};
 };
 
-class DZE_Item_Medi_Antibiotic5 : DZE_Item_Medi_Antibiotic {
-	displayName = "$STR_EQUIP_NAME_ANTIBIOTICS_5";
-	descriptionShort = "$STR_EQUIP_DESC_ANTIBIOTICS_5";
+class DZE_Item_Medi_Antibiotic5: DZE_Item_Medi_Antibiotic {
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC5_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC5_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Antibiotic4";
@@ -49,9 +51,9 @@ class DZE_Item_Medi_Antibiotic5 : DZE_Item_Medi_Antibiotic {
 	};
 };
 
-class DZE_Item_Medi_Antibiotic4 : DZE_Item_Medi_Antibiotic {
-	displayName = "$STR_EQUIP_NAME_ANTIBIOTICS_4";
-	descriptionShort = "$STR_EQUIP_DESC_ANTIBIOTICS_4";
+class DZE_Item_Medi_Antibiotic4: DZE_Item_Medi_Antibiotic {
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC4_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC4_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Antibiotic3";
@@ -59,9 +61,9 @@ class DZE_Item_Medi_Antibiotic4 : DZE_Item_Medi_Antibiotic {
 	};
 };
 
-class DZE_Item_Medi_Antibiotic3 : DZE_Item_Medi_Antibiotic {
-	displayName = "$STR_EQUIP_NAME_ANTIBIOTICS_3";
-	descriptionShort = "$STR_EQUIP_DESC_ANTIBIOTICS_3";
+class DZE_Item_Medi_Antibiotic3: DZE_Item_Medi_Antibiotic {
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC3_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC3_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Antibiotic2";
@@ -69,9 +71,9 @@ class DZE_Item_Medi_Antibiotic3 : DZE_Item_Medi_Antibiotic {
 	};
 };
 
-class DZE_Item_Medi_Antibiotic2 : DZE_Item_Medi_Antibiotic {
-	displayName = "$STR_EQUIP_NAME_ANTIBIOTICS_2";
-	descriptionShort = "$STR_EQUIP_DESC_ANTIBIOTICS_2";
+class DZE_Item_Medi_Antibiotic2: DZE_Item_Medi_Antibiotic {
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC2_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC2_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Antibiotic1";
@@ -79,9 +81,9 @@ class DZE_Item_Medi_Antibiotic2 : DZE_Item_Medi_Antibiotic {
 	};
 };
 
-class DZE_Item_Medi_Antibiotic1 : DZE_Item_Medi_Antibiotic {
-	displayName = "$STR_EQUIP_NAME_ANTIBIOTICS_1";
-	descriptionShort = "$STR_EQUIP_DESC_ANTIBIOTICS_1";
+class DZE_Item_Medi_Antibiotic1: DZE_Item_Medi_Antibiotic {
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC1_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBIOTIC1_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_AntibioticEmpty";
@@ -89,9 +91,9 @@ class DZE_Item_Medi_Antibiotic1 : DZE_Item_Medi_Antibiotic {
 	};
 };
 
-class DZE_Item_Medi_AntibioticEmpty : DZE_Item_Medi_Antibiotic_Base {
+class DZE_Item_Medi_AntibioticEmpty: DZE_Item_Medi_Antibiotic_Base {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_ANTIBIOTICS_EMPTY";
-	descriptionShort = "$STR_EQUIP_DESC_ANTIBIOTICS_EMPTY";
+	displayName = "$STR_DZE_ITEM_MEDI_ANTIBIOTICEMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_ANTIBIOTICEMPTY_DESC";
 	picture = "\dayz_epoch_c\icons\equipment\ItemAntibioticsEmpty.paa";
 };

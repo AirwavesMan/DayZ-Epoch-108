@@ -7,7 +7,7 @@ class DZE_Item_Kit_Static_M2_MG
 {
 	weight = 38;
 };
-class DZE_Item_Kit_Static_M2_TriPod_MG
+class DZE_Item_Kit_Static_M2_Tripod_MG
 {
 	weight = 40;
 };
@@ -15,11 +15,11 @@ class DZE_Item_Kit_Static_DSHKM_MG
 {
 	weight = 33.5;
 };
-class DZE_Item_Kit_Static_DSHKM_TriPod_MG
+class DZE_Item_Kit_Static_DSHKM_Tripod_MG
 {
 	weight = 35;
 };
-class DZE_Item_Kit_Static_KORD_TriPod_MG
+class DZE_Item_Kit_Static_KORD_Tripod_MG
 {
 	weight = 25.5;
 };
@@ -43,11 +43,11 @@ class DZE_Item_Kit_Static_AGS30_GrenadeLauncher
 {
 	weight = 16;
 };
-class DZE_Item_Kit_Static_MK19_TriPod_GrenadeLauncher
+class DZE_Item_Kit_Static_MK19_Tripod_GrenadeLauncher
 {
 	weight = 35.3;
 };
-class DZE_Item_Kit_Static_GPMG_TriPod_MG
+class DZE_Item_Kit_Static_GPMG_Tripod_MG
 {
 	weight = 25.7;
 };

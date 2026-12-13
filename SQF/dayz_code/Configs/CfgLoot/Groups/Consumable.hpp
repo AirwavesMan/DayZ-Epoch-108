@@ -1,8 +1,8 @@
 Consumable[] =
 {
-	{Loot_MAGAZINE,		1,		DZE_Item_Waterbottle_Unfilled}, //TODO: replace with canteen to better fit Epoch lootPosSmall
-	{Loot_MAGAZINE,		1,		DZE_Item_Waterbottle_Safe},
-	{Loot_MAGAZINE,		1,		DZE_Item_Waterbottle},
+	{Loot_MAGAZINE,		1,		DZE_Item_WaterBottle_Unfilled}, //TODO: replace with canteen to better fit Epoch lootPosSmall
+	{Loot_MAGAZINE,		1,		DZE_Item_WaterBottle_Safe},
+	{Loot_MAGAZINE,		1,		DZE_Item_WaterBottle},
 	{Loot_MAGAZINE,		1,		DZE_Item_Medi_HeatPack},
 	{Loot_MAGAZINE,		1,		DZE_Item_Drink_Coke},
 	{Loot_MAGAZINE,		1,		DZE_Item_Drink_SodaPepsi},

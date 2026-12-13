@@ -193,7 +193,7 @@ class DZE_SandNestLarge: DZE_DefenseObject_Base {
 	DZE_buildingSteps = 7;
 	class RemoveObject: RemoveObject {
 		DZE_refundKit = "DZE_Item_Kit_Sandbag_Nest_Large";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_SandBagHeavyCorner",4},{"DZE_Item_Kit_Sandbag_Nest",4}}};
+		DZE_refundArray[] = {{{"DZE_Item_Kit_SandbagHeavyCorner",4},{"DZE_Item_Kit_Sandbag_Nest",4}}};
 	};
 };
 
@@ -226,7 +226,7 @@ class DZE_HeavyBagFenceCorner: DZE_SandBag_Base {
 	DZE_offset[] = {0,3,0};
 	DZE_buildingSteps = 4;
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_SandBagHeavyCorner";
+		DZE_refundKit = "DZE_Item_Kit_SandbagHeavyCorner";
 		DZE_refundArray[] = {{{"DZE_Item_Kit_SandbagHeavy",2}}};
 	};
 };

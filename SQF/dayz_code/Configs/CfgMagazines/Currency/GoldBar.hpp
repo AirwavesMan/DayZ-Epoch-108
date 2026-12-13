@@ -1,7 +1,7 @@
 class DZE_Item_Cur_GoldBar: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_GOLD";
-	descriptionShort = "$STR_EPOCH_GOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar1oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_CA.paa";
 	count = 1;
@@ -29,8 +29,8 @@ class DZE_Item_Cur_GoldBar: CA_Magazine {
 };
 class DZE_Item_Cur_GoldBar2oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_2OZGOLD";
-	descriptionShort = "$STR_EPOCH_2OZGOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR2OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR2OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar2oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_CA.paa";
 	count = 1;
@@ -67,8 +67,8 @@ class DZE_Item_Cur_GoldBar2oz: CA_Magazine {
 };
 class DZE_Item_Cur_GoldBar3oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_3OZGOLD";
-	descriptionShort = "$STR_EPOCH_3OZGOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR3OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR3OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar3oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_CA.paa";
 	count = 1;
@@ -113,8 +113,8 @@ class DZE_Item_Cur_GoldBar3oz: CA_Magazine {
 };
 class DZE_Item_Cur_GoldBar4oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_4OZGOLD";
-	descriptionShort = "$STR_EPOCH_4OZGOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR4OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR4OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar4oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_CA.paa";
 	count = 1;
@@ -159,8 +159,8 @@ class DZE_Item_Cur_GoldBar4oz: CA_Magazine {
 };
 class DZE_Item_Cur_GoldBar5oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_5OZGOLD";
-	descriptionShort = "$STR_EPOCH_5OZGOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR5OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR5OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar5oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_CA.paa";
 	count = 1;
@@ -205,8 +205,8 @@ class DZE_Item_Cur_GoldBar5oz: CA_Magazine {
 };
 class DZE_Item_Cur_GoldBar6oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_6OZGOLD";
-	descriptionShort = "$STR_EPOCH_6OZGOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR6OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR6OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar6oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_CA.paa";
 	count = 1;
@@ -251,8 +251,8 @@ class DZE_Item_Cur_GoldBar6oz: CA_Magazine {
 };
 class DZE_Item_Cur_GoldBar7oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_7OZGOLD";
-	descriptionShort = "$STR_EPOCH_7OZGOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR7OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR7OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar7oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_CA.paa";
 	count = 1;
@@ -297,8 +297,8 @@ class DZE_Item_Cur_GoldBar7oz: CA_Magazine {
 };
 class DZE_Item_Cur_GoldBar8oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_8OZGOLD";
-	descriptionShort = "$STR_EPOCH_8OZGOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR8OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR8OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar8oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_CA.paa";
 	count = 1;
@@ -343,8 +343,8 @@ class DZE_Item_Cur_GoldBar8oz: CA_Magazine {
 };
 class DZE_Item_Cur_GoldBar9oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_9OZGOLD";
-	descriptionShort = "$STR_EPOCH_9OZGOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR9OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR9OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar9oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_CA.paa";
 	count = 1;
@@ -381,8 +381,8 @@ class DZE_Item_Cur_GoldBar9oz: CA_Magazine {
 };
 class DZE_Item_Cur_GoldBar10oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_10OZGOLD";
-	descriptionShort = "$STR_EPOCH_10OZGOLD_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_GOLDBAR10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_GOLDBAR10OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemGoldBar10oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_gold_bar_10oz_CA.paa";
 	count = 1;

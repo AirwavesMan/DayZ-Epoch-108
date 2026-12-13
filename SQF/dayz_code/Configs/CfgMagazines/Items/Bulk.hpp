@@ -1,7 +1,7 @@
 class DZE_Item_Bulk_Base: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_BULK_NAME";
-	descriptionShort = "$STR_EPOCH_BULK_DESC";
+	displayName = "$STR_DZE_ITEM_BULK_BASE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_BASE_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_crate.paa";
 	count = 1;
@@ -9,8 +9,8 @@ class DZE_Item_Bulk_Base: CA_Magazine {
 };
 
 class DZE_Item_Bulk_Empty: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_EMPTY";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_EMPTY";
+	displayName = "$STR_DZE_ITEM_BULK_EMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_EMPTY_DESC";
 
 	class ItemActions {
 		class Crafting {
@@ -74,8 +74,8 @@ class DZE_Item_Bulk_Empty: DZE_Item_Bulk_Base {
 
 //Edibles
 class DZE_Item_Bulk_SodaCoke: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_SODACOKE_HALF";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_SODACOKE_HALF";
+	displayName = "$STR_DZE_ITEM_BULK_SODACOKE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SODACOKE_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -94,8 +94,8 @@ class DZE_Item_Bulk_SodaCoke: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_SodaCokeFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_SODACOKE_FULL";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_SODACOKE_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_SODACOKEFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SODACOKEFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -106,8 +106,8 @@ class DZE_Item_Bulk_SodaCokeFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_SodaPepsi: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_SODAPEPSI_HALF";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_SODAPEPSI_HALF";
+	displayName = "$STR_DZE_ITEM_BULK_SODAPEPSI_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SODAPEPSI_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -126,8 +126,8 @@ class DZE_Item_Bulk_SodaPepsi: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_SodaPepsiFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_SODAPEPSI_FULL";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_SODAPEPSI_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_SODAPEPSIFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SODAPEPSIFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -138,8 +138,8 @@ class DZE_Item_Bulk_SodaPepsiFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_BaconCooked: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_BACON_HALF";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_BACON_HALF";
+	displayName = "$STR_DZE_ITEM_BULK_BACONCOOKED_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_BACONCOOKED_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -158,8 +158,8 @@ class DZE_Item_Bulk_BaconCooked: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_BaconCookedFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_BACON_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_BACON_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_BACONCOOKEDFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_BACONCOOKEDFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -170,8 +170,8 @@ class DZE_Item_Bulk_BaconCookedFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_Garlic_BulbFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_garlic_bulb_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_garlic_bulb_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_GARLIC_BULBFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_GARLIC_BULBFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -182,8 +182,8 @@ class DZE_Item_Bulk_Garlic_BulbFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_FishCookedSeaBassFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FishCookedSeaBass_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FishCookedSeaBass_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_FISHCOOKEDSEABASSFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_FISHCOOKEDSEABASSFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -194,8 +194,8 @@ class DZE_Item_Bulk_FishCookedSeaBassFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_FishCookedTroutFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FishCookedTrout_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FishCookedTrout_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_FISHCOOKEDTROUTFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_FISHCOOKEDTROUTFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -206,8 +206,8 @@ class DZE_Item_Bulk_FishCookedTroutFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_FishCookedTunaFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FishCookedTuna_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FishCookedTuna_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_FISHCOOKEDTUNAFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_FISHCOOKEDTUNAFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -218,8 +218,8 @@ class DZE_Item_Bulk_FishCookedTunaFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_BeefCookedFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FoodBeefCooked_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FoodBeefCooked_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_BEEFCOOKEDFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_BEEFCOOKEDFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -230,8 +230,8 @@ class DZE_Item_Bulk_BeefCookedFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_CarrotFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FoodCarrot_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FoodCarrot_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_CARROTFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_CARROTFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -242,8 +242,8 @@ class DZE_Item_Bulk_CarrotFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_ChickenCookedFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FoodChickenCooked_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FoodChickenCooked_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_CHICKENCOOKEDFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_CHICKENCOOKEDFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -254,8 +254,8 @@ class DZE_Item_Bulk_ChickenCookedFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_DogCookedFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FoodDogCooked_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FoodDogCooked_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_DOGCOOKEDFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_DOGCOOKEDFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -266,8 +266,8 @@ class DZE_Item_Bulk_DogCookedFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_GoatCookedFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FoodGoatCooked_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FoodGoatCooked_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_GOATCOOKEDFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_GOATCOOKEDFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -278,8 +278,8 @@ class DZE_Item_Bulk_GoatCookedFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_MuttonCookedFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FoodMuttonCooked_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FoodMuttonCooked_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_MUTTONCOOKEDFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_MUTTONCOOKEDFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -290,8 +290,8 @@ class DZE_Item_Bulk_MuttonCookedFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_PotatoRawFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FoodPotatoRaw_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FoodPotatoRaw_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_POTATORAWFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_POTATORAWFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -302,8 +302,8 @@ class DZE_Item_Bulk_PotatoRawFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_PumpkinFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FoodPumpkin_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FoodPumpkin_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_PUMPKINFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_PUMPKINFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -314,8 +314,8 @@ class DZE_Item_Bulk_PumpkinFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_RabbitCookedFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_FoodRabbitCooked_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_FoodRabbitCooked_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_RABBITCOOKEDFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_RABBITCOOKEDFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -328,8 +328,8 @@ class DZE_Item_Bulk_RabbitCookedFull: DZE_Item_Bulk_Base {
 
 //Building items
 class DZE_Item_Bulk_SandbagHalf: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_SANDBAG_HALF";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_SANDBAG_HALF";
+	displayName = "$STR_DZE_ITEM_BULK_SANDBAGHALF_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SANDBAGHALF_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -348,8 +348,8 @@ class DZE_Item_Bulk_SandbagHalf: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_Sandbag: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_SANDBAG";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_SANDBAG";
+	displayName = "$STR_DZE_ITEM_BULK_SANDBAG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SANDBAG_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -360,8 +360,8 @@ class DZE_Item_Bulk_Sandbag: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_TankTrapHalf: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_TANKTRAP_HALF";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_TANKTRAP_HALF";
+	displayName = "$STR_DZE_ITEM_BULK_TANKTRAPHALF_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_TANKTRAPHALF_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -380,8 +380,8 @@ class DZE_Item_Bulk_TankTrapHalf: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_TankTrap: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_TANKTRAP_FULL";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_TANKTRAP_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_TANKTRAP_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_TANKTRAP_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -392,8 +392,8 @@ class DZE_Item_Bulk_TankTrap: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_WireHalf: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_WIREKIT_HALF";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_WIREKIT_HALF";
+	displayName = "$STR_DZE_ITEM_BULK_WIREHALF_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_WIREHALF_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -412,8 +412,8 @@ class DZE_Item_Bulk_WireHalf: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_Wire: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_WIREKIT_FULL";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_WIREKIT_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_WIRE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_WIRE_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -424,8 +424,8 @@ class DZE_Item_Bulk_Wire: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_GenericHalf: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_GENERIC_HALF";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_GENERIC_HALF";
+	displayName = "$STR_DZE_ITEM_BULK_GENERICHALF_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_GENERICHALF_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -444,8 +444,8 @@ class DZE_Item_Bulk_GenericHalf: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_Metal_Parts: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_GENERIC_FULL";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_GENERIC_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_METAL_PARTS_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_METAL_PARTS_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -456,8 +456,8 @@ class DZE_Item_Bulk_Metal_Parts: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_ComboLockFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemComboLock_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemComboLock_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_COMBOLOCKFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_COMBOLOCKFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -470,20 +470,20 @@ class DZE_Item_Bulk_ComboLockFull: DZE_Item_Bulk_Base {
 
 //Misc
 class DZE_Item_Bulk_AA_BatteryFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_aa_battery_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_aa_battery_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_AA_BATTERYFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_AA_BATTERYFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
 			text = "$STR_EPOCH_ACTIONS_OPEN";
 			script = "spawn player_loadCrate;";
-			output[] = {"DZE_Item_Elec_Aa_Battery",12,"magazine"};
+			output[] = {"DZE_Item_Elec_AA_Battery",12,"magazine"};
 		};
 	};
 };
 class DZE_Item_Bulk_D_BatteryFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_d_battery_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_d_battery_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_D_BATTERYFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_D_BATTERYFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -494,8 +494,8 @@ class DZE_Item_Bulk_D_BatteryFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_Duct_TapeFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_duct_tape_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_duct_tape_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_DUCT_TAPEFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_DUCT_TAPEFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -506,8 +506,8 @@ class DZE_Item_Bulk_Duct_TapeFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_FeathersFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_feathers_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_feathers_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_FEATHERSFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_FEATHERSFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -517,21 +517,21 @@ class DZE_Item_Bulk_FeathersFull: DZE_Item_Bulk_Base {
 		};
 	};
 };
-class DZE_Item_Bulk_FloppywireFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_floppywire_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_floppywire_FULL";
+class DZE_Item_Bulk_FloppyWireFull: DZE_Item_Bulk_Base {
+	displayName = "$STR_DZE_ITEM_BULK_FLOPPYWIREFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_FLOPPYWIREFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
 			text = "$STR_EPOCH_ACTIONS_OPEN";
 			script = "spawn player_loadCrate;";
-			output[] = {"DZE_Item_Elec_Floppywire",12,"magazine"};
+			output[] = {"DZE_Item_Elec_FloppyWire",12,"magazine"};
 		};
 	};
 };
 class DZE_Item_Bulk_NailsFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_nails_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_nails_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_NAILSFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_NAILSFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -541,9 +541,9 @@ class DZE_Item_Bulk_NailsFull: DZE_Item_Bulk_Base {
 		};
 	};
 };
-class DZE_Item_Bulk_Pvc_BoxFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_pvc_box_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_pvc_box_FULL";
+class DZE_Item_Bulk_PVC_BoxFull: DZE_Item_Bulk_Base {
+	displayName = "$STR_DZE_ITEM_BULK_PVC_BOXFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_PVC_BOXFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -554,8 +554,8 @@ class DZE_Item_Bulk_Pvc_BoxFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_RagFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_rag_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_rag_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_RAGFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_RAGFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -566,8 +566,8 @@ class DZE_Item_Bulk_RagFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_RopeFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_rope_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_rope_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_ROPEFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_ROPEFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -577,21 +577,21 @@ class DZE_Item_Bulk_RopeFull: DZE_Item_Bulk_Base {
 		};
 	};
 };
-class DZE_Item_Bulk_ScrapelectronicsFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_scrapelectronics_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_scrapelectronics_FULL";
+class DZE_Item_Bulk_ScrapElectronicsFull: DZE_Item_Bulk_Base {
+	displayName = "$STR_DZE_ITEM_BULK_SCRAPELECTRONICSFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SCRAPELECTRONICSFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
 			text = "$STR_EPOCH_ACTIONS_OPEN";
 			script = "spawn player_loadCrate;";
-			output[] = {"DZE_Item_Elec_Scrapelectronics",12,"magazine"};
+			output[] = {"DZE_Item_Elec_ScrapElectronics",12,"magazine"};
 		};
 	};
 };
 class DZE_Item_Bulk_StringFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_equip_string_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_equip_string_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_STRINGFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_STRINGFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -602,8 +602,8 @@ class DZE_Item_Bulk_StringFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_ChemBlueFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_HandChemBlue_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_HandChemBlue_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_CHEMBLUEFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_CHEMBLUEFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -614,8 +614,8 @@ class DZE_Item_Bulk_ChemBlueFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_ChemGreenFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_HandChemGreen_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_HandChemGreen_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_CHEMGREENFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_CHEMGREENFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -626,8 +626,8 @@ class DZE_Item_Bulk_ChemGreenFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_ChemRedFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_HandChemRed_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_HandChemRed_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_CHEMREDFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_CHEMREDFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -638,8 +638,8 @@ class DZE_Item_Bulk_ChemRedFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_RoadFlareFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_HandRoadFlare_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_HandRoadFlare_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_ROADFLAREFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_ROADFLAREFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -650,8 +650,8 @@ class DZE_Item_Bulk_RoadFlareFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_C4ChargeFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemC4Charge_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemC4Charge_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_C4CHARGEFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_C4CHARGEFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -662,8 +662,8 @@ class DZE_Item_Bulk_C4ChargeFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_DogTagFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemDogTag_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemDogTag_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_DOGTAGFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_DOGTAGFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -674,8 +674,8 @@ class DZE_Item_Bulk_DogTagFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_HotwireKitFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemHotwireKit_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemHotwireKit_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_HOTWIREKITFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_HOTWIREKITFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -686,8 +686,8 @@ class DZE_Item_Bulk_HotwireKitFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_KosmosSmokesFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemKosmosSmokes_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemKosmosSmokes_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_KOSMOSSMOKESFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_KOSMOSSMOKESFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -698,8 +698,8 @@ class DZE_Item_Bulk_KosmosSmokesFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_LightBulbFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemLightBulb_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemLightBulb_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_LIGHTBULBFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_LIGHTBULBFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -710,8 +710,8 @@ class DZE_Item_Bulk_LightBulbFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_MixOilFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemMixOil_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemMixOil_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_MIXOILFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_MIXOILFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -722,8 +722,8 @@ class DZE_Item_Bulk_MixOilFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_ScrewsFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemScrews_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemScrews_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_SCREWSFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SCREWSFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -734,8 +734,8 @@ class DZE_Item_Bulk_ScrewsFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_GlassFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_PartGlass_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_PartGlass_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_GLASSFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_GLASSFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -746,8 +746,8 @@ class DZE_Item_Bulk_GlassFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_WheelFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_PartWheel_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_PartWheel_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_WHEELFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_WHEELFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -758,8 +758,8 @@ class DZE_Item_Bulk_WheelFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_PipeBombFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_PipeBomb_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_PipeBomb_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_PIPEBOMBFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_PIPEBOMBFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -772,8 +772,8 @@ class DZE_Item_Bulk_PipeBombFull: DZE_Item_Bulk_Base {
 
 //Planting
 class DZE_Item_Bulk_FertilizerFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemFertilizer_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemFertilizer_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_FERTILIZERFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_FERTILIZERFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -784,8 +784,8 @@ class DZE_Item_Bulk_FertilizerFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_KiloBlackTeaFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemKiloBlackTea_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemKiloBlackTea_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_KILOBLACKTEAFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_KILOBLACKTEAFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -796,8 +796,8 @@ class DZE_Item_Bulk_KiloBlackTeaFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_KiloHempFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemKiloHemp_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemKiloHemp_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_KILOHEMPFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_KILOHEMPFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -808,8 +808,8 @@ class DZE_Item_Bulk_KiloHempFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_KiloTobaccoFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemKiloTobacco_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemKiloTobacco_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_KILOTOBACCOFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_KILOTOBACCOFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -822,8 +822,8 @@ class DZE_Item_Bulk_KiloTobaccoFull: DZE_Item_Bulk_Base {
 
 //Animal Craftables
 class DZE_Item_Bulk_AnimalSkinFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemAnimalSkin_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemAnimalSkin_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_ANIMALSKINFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_ANIMALSKINFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -834,8 +834,8 @@ class DZE_Item_Bulk_AnimalSkinFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_SkinRabbitFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemSkinRabbit_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemSkinRabbit_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_SKINRABBITFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SKINRABBITFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -846,8 +846,8 @@ class DZE_Item_Bulk_SkinRabbitFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_SkinCowFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemSkinCow_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemSkinCow_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_SKINCOWFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SKINCOWFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -858,8 +858,8 @@ class DZE_Item_Bulk_SkinCowFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_SkinGoatFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemSkinGoat_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemSkinGoat_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_SKINGOATFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SKINGOATFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -870,8 +870,8 @@ class DZE_Item_Bulk_SkinGoatFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_SkinBoarFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemSkinBoar_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemSkinBoar_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_SKINBOARFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SKINBOARFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -882,8 +882,8 @@ class DZE_Item_Bulk_SkinBoarFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_SkinDogFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemSkinDog_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemSkinDog_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_SKINDOGFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SKINDOGFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -894,8 +894,8 @@ class DZE_Item_Bulk_SkinDogFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_SkinSheepFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemSkinSheep_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemSkinSheep_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_SKINSHEEPFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_SKINSHEEPFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -906,8 +906,8 @@ class DZE_Item_Bulk_SkinSheepFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_WoolFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemWool_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemWool_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_WOOLFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_WOOLFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -918,8 +918,8 @@ class DZE_Item_Bulk_WoolFull: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_LeatherFull: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_ItemLeather_FULL";
-	descriptionshort = "$STR_EPOCH_BULK_DESC_ItemLeather_FULL";
+	displayName = "$STR_DZE_ITEM_BULK_LEATHERFULL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_LEATHERFULL_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -932,8 +932,8 @@ class DZE_Item_Bulk_LeatherFull: DZE_Item_Bulk_Base {
 
 // Ammo
 class DZE_Item_Bulk_17Rnd_9x19_Glock17: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_G17";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_G17";
+	displayName = "$STR_DZE_ITEM_BULK_17RND_9X19_GLOCK17_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_17RND_9X19_GLOCK17_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -944,8 +944,8 @@ class DZE_Item_Bulk_17Rnd_9x19_Glock17: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_15Rnd_9x19_M9SD: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_M9SD";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_M9SD";
+	displayName = "$STR_DZE_ITEM_BULK_15RND_9X19_M9SD_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_15RND_9X19_M9SD_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -956,8 +956,8 @@ class DZE_Item_Bulk_15Rnd_9x19_M9SD: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_30Rnd_9x19_MP5SD: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_MP5SD";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_MP5SD";
+	displayName = "$STR_DZE_ITEM_BULK_30RND_9X19_MP5SD_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_30RND_9X19_MP5SD_DESC";
 
 	class ItemActions {
 		class CreateMags {
@@ -968,8 +968,8 @@ class DZE_Item_Bulk_30Rnd_9x19_MP5SD: DZE_Item_Bulk_Base {
 	};
 };
 class DZE_Item_Bulk_30Rnd_556x45_StanagSD: DZE_Item_Bulk_Base {
-	displayName = "$STR_EPOCH_BULK_DISP_STANAGSD";
-	descriptionShort = "$STR_EPOCH_BULK_DESC_STANAGSD";
+	displayName = "$STR_DZE_ITEM_BULK_30RND_556X45_STANAGSD_NAME";
+	descriptionShort = "$STR_DZE_ITEM_BULK_30RND_556X45_STANAGSD_DESC";
 
 	class ItemActions {
 		class CreateMags {

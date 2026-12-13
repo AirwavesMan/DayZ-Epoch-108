@@ -93,7 +93,7 @@ class DZE_Veh_HMMWV_Ambulance_Woodland_3: DZE_Veh_HMMWV_Ambulance_Woodland_2 {
 	transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_HMMWV_Ambulance_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_HMMWV_Ambulance_Woodland_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 
@@ -178,7 +178,7 @@ class DZE_Veh_HMMWV_Ambulance_Desert_3: DZE_Veh_HMMWV_Ambulance_Desert_2 {
 	transportMaxBackpacks = 8;
 
 	class Upgrades {
-		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_HMMWV_Ambulance_Desert_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",2},{"DZE_Item_Barrel_Fuel",1}}};
+		DZE_Item_Upgrade_CarTNK[] = {"DZE_Veh_HMMWV_Ambulance_Desert_4",{"DZE_Tool_Toolbox"},{},{{"DZE_Item_Upgrade_CarTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",2},{"DZE_Item_Barrel_Fuel",1}}};
 	};
 };
 

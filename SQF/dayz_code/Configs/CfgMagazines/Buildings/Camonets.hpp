@@ -1,7 +1,7 @@
 class DZE_Item_Kit_Net_Desert_Large: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_LARGEDESERTCAMONET";
-	descriptionShort = "$STR_EPOCH_LARGECAMONET_DESC";
+	displayName = "$STR_DZE_ITEM_KIT_NET_DESERT_LARGE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_NET_DESERT_LARGE_DESC";
 	model = "\z\addons\dayz_communityassets\models\packed_net_green.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_packed_net_green_ca.paa";
 	count = 1;
@@ -18,8 +18,8 @@ class DZE_Item_Kit_Net_Desert_Large: CA_Magazine {
 };
 class DZE_Item_Kit_Net_Forest_Large: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_LARGEFORESTCAMONET";
-	descriptionShort = "$STR_EPOCH_LARGECAMONET_DESC";
+	displayName = "$STR_DZE_ITEM_KIT_NET_FOREST_LARGE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_NET_FOREST_LARGE_DESC";
 	model = "\z\addons\dayz_communityassets\models\packed_net_green.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_packed_net_green_ca.paa";
 	count = 1;
@@ -36,8 +36,8 @@ class DZE_Item_Kit_Net_Forest_Large: CA_Magazine {
 };
 class DZE_Item_Kit_Net_Desert: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_DESERTCAMONET";
-	descriptionShort = "$STR_EPOCH_CAMONET_DESC";
+	displayName = "$STR_DZE_ITEM_KIT_NET_DESERT_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_NET_DESERT_DESC";
 	model = "\z\addons\dayz_communityassets\models\packed_net_green.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_packed_net_green_ca.paa";
 	count = 1;
@@ -62,8 +62,8 @@ class DZE_Item_Kit_Net_Desert: CA_Magazine {
 };
 class DZE_Item_Kit_Net_Forest: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_FORESTCAMONET";
-	descriptionShort = "$STR_EPOCH_CAMONET_DESC";
+	displayName = "$STR_DZE_ITEM_KIT_NET_FOREST_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_NET_FOREST_DESC";
 	model = "\z\addons\dayz_communityassets\models\packed_net_green.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_packed_net_green_ca.paa";
 	count = 1;
@@ -89,8 +89,8 @@ class DZE_Item_Kit_Net_Forest: CA_Magazine {
 
 class DZE_Item_Kit_Net_Winter: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WINTERCAMONET";
-	descriptionShort = "$STR_EPOCH_CAMONET_DESC";
+	displayName = "$STR_DZE_ITEM_KIT_NET_WINTER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_NET_WINTER_DESC";
 	model = "\z\addons\dayz_communityassets\models\packed_net_green.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_packed_net_green_ca.paa";
 	count = 1;
@@ -115,8 +115,8 @@ class DZE_Item_Kit_Net_Winter: CA_Magazine {
 };
 class DZE_Item_Kit_Net_Winter_Large: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_LARGEWINTERCAMONET";
-	descriptionShort = "$STR_EPOCH_LARGECAMONET_DESC";
+	displayName = "$STR_DZE_ITEM_KIT_NET_WINTER_LARGE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_NET_WINTER_LARGE_DESC";
 	model = "\z\addons\dayz_communityassets\models\packed_net_green.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_packed_net_green_ca.paa";
 	count = 1;

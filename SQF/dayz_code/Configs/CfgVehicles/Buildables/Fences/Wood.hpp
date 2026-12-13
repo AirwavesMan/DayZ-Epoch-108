@@ -20,7 +20,7 @@ class DZE_WoodenFence_1_foundation: DZE_Fence_Base {
 	DZE_allowRotation = 0;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_1_frame",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Foundation";
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_Foundation";
 		DZE_refundArray[] = {{{"DZE_Item_Conc_Stone",8},{"DZE_Item_Conc_MortarBucket",1},{"DZE_Item_Wood_Plank",1}}};
 	};
 };
@@ -32,8 +32,8 @@ class DZE_WoodenFence_1_frame: DZE_Fence_Base {
 	armor = 1200;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_quaterpanel",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Frame";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_Foundation",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_Frame";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_Foundation",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	};
 };
 
@@ -44,8 +44,8 @@ class DZE_WoodenFence_quaterpanel: DZE_Fence_Base {
 	armor = 1400;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_halfpanel",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Quaterpanel";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_Frame",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_QuarterPanel";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_Frame",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	};
 };
 
@@ -56,8 +56,8 @@ class DZE_WoodenFence_halfpanel: DZE_Fence_Base {
 	armor = 1600;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_thirdpanel",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Halfpanel";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_Quaterpanel",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_HalfPanel";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_QuarterPanel",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	};
 };
 
@@ -68,8 +68,8 @@ class DZE_WoodenFence_thirdpanel: DZE_Fence_Base {
 	armor = 1800;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_1",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_Thirdpanel";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_Halfpanel",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_ThirdPanel";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_HalfPanel",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	};
 };
 
@@ -80,8 +80,8 @@ class DZE_WoodenFence_1: DZE_Fence_Base {
 	armor = 2000;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_2",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",2}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_1";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_Thirdpanel",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_1";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_ThirdPanel",1},{"DZE_Item_Wood_Plank",4},{"DZE_Item_Metal_Nails",1}}};
 	};
 };
 
@@ -92,8 +92,8 @@ class DZE_WoodenFence_2: DZE_Fence_Base {
 	armor = 2200;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_3",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",2}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_2";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_1",1},{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",2}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_2";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_1",1},{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",2}}};
 	};
 };
 
@@ -104,8 +104,8 @@ class DZE_WoodenFence_3: DZE_Fence_Base {
 	armor = 2400;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_4",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",2}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_3";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_2",1},{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",2}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_3";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_2",1},{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",2}}};
 	};
 };
 
@@ -116,8 +116,8 @@ class DZE_WoodenFence_4: DZE_Fence_Base {
 	armor = 2600;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_5",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Log",5},{"DZE_Item_Metal_Nails",2}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_4";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_3",1},{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",2}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_4";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_3",1},{"DZE_Item_Wood_Plank",8},{"DZE_Item_Metal_Nails",2}}};
 	};
 };
 
@@ -128,8 +128,8 @@ class DZE_WoodenFence_5: DZE_Fence_Base {
 	armor = 2800;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_6",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Wood_Plywood",4},{"DZE_Item_Wood_Plank",2},{"DZE_Item_Metal_Nails",2}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_5";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_4",1},{"DZE_Item_Wood_Log",5},{"DZE_Item_Metal_Nails",2}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_5";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_4",1},{"DZE_Item_Wood_Log",5},{"DZE_Item_Metal_Nails",2}}};
 	};
 };
 
@@ -140,8 +140,8 @@ class DZE_WoodenFence_6: DZE_Fence_Base {
 	armor = 3000;
 	DZE_upgradeBuilding[] = {"DZE_WoodenFence_7",{"DZE_Tool_Toolbox","DZE_Tool_Handsaw","DZE_Tool_Hammer"},{{"DZE_Item_Kit_WoodLadder",1},{"DZE_Item_Metal_Nails",1}}};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_6";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_5",1},{"DZE_Item_Wood_Plywood",4},{"DZE_Item_Wood_Plank",2},{"DZE_Item_Metal_Nails",2}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_6";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_5",1},{"DZE_Item_Wood_Plywood",4},{"DZE_Item_Wood_Plank",2},{"DZE_Item_Metal_Nails",2}}};
 	};
 };
 
@@ -154,7 +154,7 @@ class DZE_WoodenFence_7: DZE_Fence_Base {
 	//GhostPreview = "DZE_WoodenFence_7_Preview";
 	DZE_upgradeBuilding[] = {};
 	class RemoveObject: RemoveObject {
-		DZE_refundKit = "DZE_Item_Kit_Woodfence_7";
-		DZE_refundArray[] = {{{"DZE_Item_Kit_Woodfence_6",1},{"DZE_Item_Kit_WoodLadder",1},{"DZE_Item_Metal_Nails",1}}};
+		DZE_refundKit = "DZE_Item_Kit_WoodFence_7";
+		DZE_refundArray[] = {{{"DZE_Item_Kit_WoodFence_6",1},{"DZE_Item_Kit_WoodLadder",1},{"DZE_Item_Metal_Nails",1}}};
 	};
 };

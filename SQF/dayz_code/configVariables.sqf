@@ -200,7 +200,7 @@ if (!isDedicated) then {
 	dayz_temperature_override = false; // Set to true to disable all temperature changes.
 	dayz_nutritionValuesSystem = true; //true, Enables nutrition system, false, disables nutrition system.
 	DZE_DisableVehicleUpgrade = []; // List of vehicles that cannot be upgraded with manuals E.g.: ['DZE_Veh_SUV_Armored_M134','DZE_Veh_LandRover_Desert']
-	DZE_debrisRefundParts = ['DZE_Item_Parts_Engine','DZE_Item_Metal_Parts','DZE_Item_Parts_Fueltank','DZE_Item_Parts_Wheel','DZE_Item_Parts_Glass','DZE_Item_JerryCan_Fuel']; // Dynamic debris wrecks refund
+	DZE_debrisRefundParts = ['DZE_Item_Parts_Engine','DZE_Item_Metal_Parts','DZE_Item_Parts_FuelTank','DZE_Item_Parts_Wheel','DZE_Item_Parts_Glass','DZE_Item_JerryCan_Fuel']; // Dynamic debris wrecks refund
 
 	// Build restrictions
 	DZE_NoBuildNear = []; //Array of object class names that are blacklisted to build near. i.e ["Land_Mil_ControlTower","Land_SS_hangar"] etc.

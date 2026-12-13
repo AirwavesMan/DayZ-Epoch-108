@@ -452,7 +452,7 @@ class DZE_Veh_Bus_Blue_3: DZE_Veh_Bus_Blue_2 {
 	transportMaxBackpacks = 4;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Bus_Blue_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Bus_Blue_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -491,7 +491,7 @@ class DZE_Veh_Bus_Red_3: DZE_Veh_Bus_Red_2 {
 	transportMaxBackpacks = 4;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Bus_Red_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Bus_Red_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -530,7 +530,7 @@ class DZE_Veh_Bus_White_3: DZE_Veh_Bus_White_2 {
 	transportMaxBackpacks = 4;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Bus_White_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Bus_White_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 
@@ -568,7 +568,7 @@ class DZE_Veh_Bus_Armored_3: DZE_Veh_Bus_Armored_2 {
 	transportMaxBackpacks = 20;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Bus_Armored_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_Bus_Armored_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 

@@ -1,7 +1,7 @@
 class DZE_Item_Skin_Base: CA_Magazine {
 	scope = 0;
-	displayName = "$STR_EQUIP_NAME_CLOTHES"; // Used in Epoch player_craftItem for canvas
-	descriptionShort = "$STR_EQUIP_DESC_CLOTHES";
+	displayName = "$STR_DZE_ITEM_SKIN_BASE_NAME"; // Used in Epoch player_craftItem for canvas
+	descriptionShort = "$STR_DZE_ITEM_SKIN_BASE_DESC";
 	DZE_gender = "male";
 	DZE_playerModel = "DZE_Man_Survivor2";
 	model = "\dayz_equip\models\cloth_parcel.p3d";

@@ -1,7 +1,7 @@
 class DZE_Item_Tool_Lever: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_LEVER";
-	descriptionShort = "$STR_EQUIP_DESC_LEVER";
+	displayName = "$STR_DZE_ITEM_TOOL_LEVER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TOOL_LEVER_DESC";
 	picture = "\dayz_equip\textures\equip_lever.paa";
 	model = "\z\addons\dayz_epoch_w\magazine\dze_handle.p3d";
 	count = 1;
@@ -10,8 +10,8 @@ class DZE_Item_Tool_Lever: CA_Magazine {
 
 class DZE_Item_Tool_SledgeHead: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_SLEDGEHEAD";
-	descriptionShort = "$STR_EPOCH_SLEDGEHEAD_DESC";
+	displayName = "$STR_DZE_ITEM_TOOL_SLEDGEHEAD_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TOOL_SLEDGEHEAD_DESC";
 	model = "\z\addons\dayz_epoch\models\sledge_head.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_sledge_head_ca.paa";
 	count = 1;
@@ -32,8 +32,8 @@ class DZE_Item_Tool_SledgeHead: CA_Magazine {
 
 class DZE_Item_Tool_SledgeHandle: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_SLEDGEHANDLE";
-	descriptionShort = "$STR_EPOCH_SLEDGEHANDLE_DESC";
+	displayName = "$STR_DZE_ITEM_TOOL_SLEDGEHANDLE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TOOL_SLEDGEHANDLE_DESC";
 	model = "\z\addons\dayz_epoch\models\sledge_handle.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_sledge_handle_ca.paa";
 	count = 1;
@@ -54,8 +54,8 @@ class DZE_Item_Tool_SledgeHandle: CA_Magazine {
 
 class DZE_Item_Tool_Crossbow_Kit: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_CROSSBOW_KIT";
-	descriptionShort = "$STR_ITEM_DESC_CROSSBOW_KIT";
+	displayName = "$STR_DZE_ITEM_TOOL_CROSSBOW_KIT_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TOOL_CROSSBOW_KIT_DESC";
 	model = "\z\addons\community_crossbow\models\Crossbow_kit.p3d";
 	picture = "\z\addons\community_crossbow\textures\Crossbow_kit.paa";
 	count = 1;
@@ -76,8 +76,8 @@ class DZE_Item_Tool_Crossbow_Kit: CA_Magazine {
 
 class DZE_Item_Tool_Crossbow_Stock: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_CROSSBOW_STOCK";
-	descriptionShort = "$STR_ITEM_DESC_CROSSBOW_STOCK";
+	displayName = "$STR_DZE_ITEM_TOOL_CROSSBOW_STOCK_NAME";
+	descriptionShort = "$STR_DZE_ITEM_TOOL_CROSSBOW_STOCK_DESC";
 	model = "z\addons\community_crossbow\models\crossbow_stock.p3d";
 	picture = "\z\addons\community_crossbow\icons\crossbow_stock.paa";
 	count = 1;

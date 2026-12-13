@@ -1,17 +1,17 @@
-class DZE_Item_Food_Garlic_Bulb : DZE_Food_Edible_Base {
+class DZE_Item_Food_Garlic_Bulb: DZE_Food_Edible_Base {
 	scope = 2;
-	displayName = "$STR_ITEM_NAME_equip_garlic_bulb";
-	descriptionShort = "$STR_ITEM_DESC_equip_garlic_bulb";
+	displayName = "$STR_DZE_ITEM_FOOD_GARLIC_BULB_NAME";
+	descriptionShort = "$STR_DZE_ITEM_FOOD_GARLIC_BULB_DESC";
 	model = "\z\addons\dayz_communityassets\models\herb_garlic_bulb.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_garlic_bulb_ca.paa";
 	count = 1;
 	bloodRegen = 80;
 };
 
-class DZE_Item_Food_Pumpkin : DZE_Food_Edible_Base {
+class DZE_Item_Food_Pumpkin: DZE_Food_Edible_Base {
 	scope = 2;
-	displayName = "$STR_FOOD_NAME_PUMPKIN";
-	descriptionShort = "$STR_FOOD_NAME_PUMPKIN";
+	displayName = "$STR_DZE_ITEM_FOOD_PUMPKIN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_FOOD_PUMPKIN_DESC";
 	model = "\z\addons\dayz_epoch_w\items\veges\pumpkin.p3d";
 	picture = "\dayz_epoch_c\icons\plants\pumpkin.paa";
 	count = 1;
@@ -33,10 +33,10 @@ class DZE_Item_Food_Pumpkin : DZE_Food_Edible_Base {
 	};
 };
 
-class DZE_Item_Food_PotatoBaked : DZE_Food_Cooked_Base {
+class DZE_Item_Food_PotatoBaked: DZE_Food_Cooked_Base {
 	scope = 2;
-	displayName = "$STR_FOOD_NAME_POTATO_BAKED";
-	descriptionShort = "$STR_FOOD_NAME_POTATO_BAKED";
+	displayName = "$STR_DZE_ITEM_FOOD_POTATOBAKED_NAME";
+	descriptionShort = "$STR_DZE_ITEM_FOOD_POTATOBAKED_DESC";
 	model = "\z\addons\dayz_epoch_w\items\veges\dze_potato_baked.p3d";
 	picture = "\dayz_epoch_c\icons\plants\potatobaked.paa";
 	count = 1;
@@ -44,10 +44,10 @@ class DZE_Item_Food_PotatoBaked : DZE_Food_Cooked_Base {
 	Nutrition[] = {250,0,0,0};
 };
 
-class DZE_Item_Food_Carrot : DZE_Food_Cooked_Base {
+class DZE_Item_Food_Carrot: DZE_Food_Cooked_Base {
 	scope = 2;
-	displayName = "$STR_FOOD_NAME_CARROT";
-	descriptionShort = "$STR_FOOD_NAME_CARROT";
+	displayName = "$STR_DZE_ITEM_FOOD_CARROT_NAME";
+	descriptionShort = "$STR_DZE_ITEM_FOOD_CARROT_DESC";
 	model = "\z\addons\dayz_epoch_w\items\veges\dze_carrot.p3d";
 	picture = "\dayz_epoch_c\icons\plants\carrot.paa";
 	count = 1;

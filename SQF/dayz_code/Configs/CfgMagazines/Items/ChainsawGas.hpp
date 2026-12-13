@@ -1,8 +1,8 @@
 // For Chainsaw
 class DZE_Item_ChainGas_MixOil: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_CHAINSAW_OIL";
-	descriptionShort = "$STR_EPOCH_CHAINSAW_OIL";
+	displayName = "$STR_DZE_ITEM_CHAINGAS_MIXOIL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CHAINGAS_MIXOIL_DESC";
 	model = "\z\addons\dayz_epoch\models\oilmix.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_oilmix_CA.paa";
 	sfx = "refuel";
@@ -66,8 +66,8 @@ class DZE_Mag_CSGAS: CA_Magazine {
 
 class DZE_Item_ChainGas_JerryMixed: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_CHAINSAW_MIXEDGAS20L_CAN";
-	descriptionShort = "$STR_EPOCH_CHAINSAW_MIXEDGAS20L_CAN_DESC";
+	displayName = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED_DESC";
 	model = "\dayz_equip\models\jerrycan.p3d";
 	picture = "\dayz_equip\textures\equip_jerrycan_ca.paa";
 	sfx = "refuel";
@@ -93,8 +93,8 @@ class DZE_Item_ChainGas_JerryMixed: CA_Magazine {
 
 class DZE_Item_ChainGas_JerryMixed4: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_CHAINSAW_MIXEDGAS16L_CAN";
-	descriptionShort = "$STR_EPOCH_CHAINSAW_MIXEDGAS16L_CAN_DESC";
+	displayName = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED4_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED4_DESC";
 	model = "\dayz_equip\models\jerrycan.p3d";
 	picture = "\dayz_equip\textures\equip_jerrycan_ca.paa";
 	sfx = "refuel";
@@ -120,8 +120,8 @@ class DZE_Item_ChainGas_JerryMixed4: CA_Magazine {
 
 class DZE_Item_ChainGas_JerryMixed3: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_CHAINSAW_MIXEDGAS12L_CAN";
-	descriptionShort = "$STR_EPOCH_CHAINSAW_MIXEDGAS12L_CAN_DESC";
+	displayName = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED3_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED3_DESC";
 	model = "\dayz_equip\models\jerrycan.p3d";
 	picture = "\dayz_equip\textures\equip_jerrycan_ca.paa";
 	sfx = "refuel";
@@ -147,8 +147,8 @@ class DZE_Item_ChainGas_JerryMixed3: CA_Magazine {
 
 class DZE_Item_ChainGas_JerryMixed2: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_CHAINSAW_MIXEDGAS8L_CAN";
-	descriptionShort = "$STR_EPOCH_CHAINSAW_MIXEDGAS8L_CAN_DESC";
+	displayName = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED2_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED2_DESC";
 	model = "\dayz_equip\models\jerrycan.p3d";
 	picture = "\dayz_equip\textures\equip_jerrycan_ca.paa";
 	sfx = "refuel";
@@ -174,8 +174,8 @@ class DZE_Item_ChainGas_JerryMixed2: CA_Magazine {
 
 class DZE_Item_ChainGas_JerryMixed1: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_CHAINSAW_MIXEDGAS4L_CAN";
-	descriptionShort = "$STR_EPOCH_CHAINSAW_MIXEDGAS4L_CAN";
+	displayName = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED1_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CHAINGAS_JERRYMIXED1_DESC";
 	model = "\dayz_equip\models\jerrycan.p3d";
 	picture = "\dayz_equip\textures\equip_jerrycan_ca.paa";
 	sfx = "refuel";

@@ -182,7 +182,7 @@ class DZE_Item_Bulk_FeathersFull {
 	weight = 5.12;
 };
 
-class DZE_Item_Bulk_FloppywireFull {
+class DZE_Item_Bulk_FloppyWireFull {
 	weight = 5.12;
 };
 
@@ -190,7 +190,7 @@ class DZE_Item_Bulk_NailsFull {
 	weight = 5.12;
 };
 
-class DZE_Item_Bulk_Pvc_BoxFull {
+class DZE_Item_Bulk_PVC_BoxFull {
 	weight = 5.24;
 };
 
@@ -202,7 +202,7 @@ class DZE_Item_Bulk_RopeFull {
 	weight = 6.2;
 };
 
-class DZE_Item_Bulk_ScrapelectronicsFull {
+class DZE_Item_Bulk_ScrapElectronicsFull {
 	weight = 11;
 };
 

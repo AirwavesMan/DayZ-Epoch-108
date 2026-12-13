@@ -57,14 +57,13 @@ if ( (isClass(_config >> _itemNew)) ) then {
 		_currentSex = getText (_config >> _itemNew >> 'DZE_gender');
 		// Sex of new skin
 		_newSex = getText (_config >> _item >> 'DZE_gender');
-		//diag_log ("Debug Clothes: sex In: " + str(_currentSex) + " Out: " + str(_newSex));
 
 		if(_currentSex == _newSex) then {
 			// Get model name from config
 			_model = getText (_config >> _item >> 'DZE_playerModel');
 			if (_model != _myModel) then {
 				if(([player,_item] call BIS_fnc_invRemove) == 1) then {
-					player addMagazine _itemNew;
+					player addMagazine (configName (_config >> _itemNew));
 					_morphHandle = [dayz_playerUID,dayz_characterID,_model] spawn player_humanityMorph;
 				};
 			} else {

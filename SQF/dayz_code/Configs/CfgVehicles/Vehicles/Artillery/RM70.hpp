@@ -80,7 +80,7 @@ class DZE_Veh_RM70_3: DZE_Veh_RM70_2 {
 	transportMaxBackpacks = 16;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_RM70_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_Fueltank",3},{"DZE_Item_Barrel_Fuel",2}}};
+		DZE_Item_Upgrade_TruckTNK[] = {"DZE_Veh_RM70_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TruckTNK",1},{"DZE_Item_Metal_Parts",4},{"DZE_Item_Parts_FuelTank",3},{"DZE_Item_Barrel_Fuel",2}}};
 	};
 };
 

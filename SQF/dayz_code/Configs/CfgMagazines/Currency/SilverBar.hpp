@@ -1,7 +1,7 @@
 class DZE_Item_Cur_SilverBar: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_SILVER";
-	descriptionShort = "$STR_EPOCH_SILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar1oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silver_bar_CA.paa";
 	count = 1;
@@ -29,8 +29,8 @@ class DZE_Item_Cur_SilverBar: CA_Magazine {
 };
 class DZE_Item_Cur_SilverBar2oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_2OZSILVER";
-	descriptionShort = "$STR_EPOCH_2OZSILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR2OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR2OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar2oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silver_bar_CA.paa";
 	count = 1;
@@ -67,8 +67,8 @@ class DZE_Item_Cur_SilverBar2oz: CA_Magazine {
 };
 class DZE_Item_Cur_SilverBar3oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_3OZSILVER";
-	descriptionShort = "$STR_EPOCH_3OZSILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR3OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR3OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar3oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silver_bar_CA.paa";
 	count = 1;
@@ -113,8 +113,8 @@ class DZE_Item_Cur_SilverBar3oz: CA_Magazine {
 };
 class DZE_Item_Cur_SilverBar4oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_4OZSILVER";
-	descriptionShort = "$STR_EPOCH_4OZSILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR4OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR4OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar4oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silver_bar_CA.paa";
 	count = 1;
@@ -159,8 +159,8 @@ class DZE_Item_Cur_SilverBar4oz: CA_Magazine {
 };
 class DZE_Item_Cur_SilverBar5oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_5OZSILVER";
-	descriptionShort = "$STR_EPOCH_5OZSILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR5OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR5OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar5oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silver_bar_CA.paa";
 	count = 1;
@@ -205,8 +205,8 @@ class DZE_Item_Cur_SilverBar5oz: CA_Magazine {
 };
 class DZE_Item_Cur_SilverBar6oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_6OZSILVER";
-	descriptionShort = "$STR_EPOCH_6OZSILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR6OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR6OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar6oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silver_bar_CA.paa";
 	count = 1;
@@ -251,8 +251,8 @@ class DZE_Item_Cur_SilverBar6oz: CA_Magazine {
 };
 class DZE_Item_Cur_SilverBar7oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_7OZSILVER";
-	descriptionShort = "$STR_EPOCH_7OZSILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR7OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR7OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar7oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silver_bar_CA.paa";
 	count = 1;
@@ -297,8 +297,8 @@ class DZE_Item_Cur_SilverBar7oz: CA_Magazine {
 };
 class DZE_Item_Cur_SilverBar8oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_8OZSILVER";
-	descriptionShort = "$STR_EPOCH_8OZSILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR8OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR8OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar8oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silver_bar_CA.paa";
 	count = 1;
@@ -343,8 +343,8 @@ class DZE_Item_Cur_SilverBar8oz: CA_Magazine {
 };
 class DZE_Item_Cur_SilverBar9oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_9OZSILVER";
-	descriptionShort = "$STR_EPOCH_9OZSILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR9OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR9OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar9oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_silver_bar_CA.paa";
 	count = 1;
@@ -381,8 +381,8 @@ class DZE_Item_Cur_SilverBar9oz: CA_Magazine {
 };
 class DZE_Item_Cur_SilverBar10oz: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_10OZSILVER";
-	descriptionShort = "$STR_EPOCH_10OZSILVER_DESC";
+	displayName = "$STR_DZE_ITEM_CUR_SILVERBAR10OZ_NAME";
+	descriptionShort = "$STR_DZE_ITEM_CUR_SILVERBAR10OZ_DESC";
 	model = "\z\addons\dayz_epoch\models\ItemSilverBar10oz.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_Silver_bar_10oz_CA.paa";
 	count = 1;

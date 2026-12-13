@@ -32,7 +32,7 @@ if (!_okSkin || _skin in DZE_Disable_Take_Clothes) exitWith {dayz_actionInProgre
 _finished = ["Medic",1] call fn_loopAction;
 if (_finished) then {
 	_itemNewName = getText (configFile >> "CfgMagazines" >> _itemNew >> "displayName");
-	_result = [player,_itemNew] call BIS_fnc_invAdd;
+	_result = [player,configName (configFile >> 'CfgMagazines' >> _itemNew)] call BIS_fnc_invAdd;
 	if (_result) then {
 		_body setVariable["clothesTaken",true,true];
 		format[localize "STR_CL_TC_ADD_OK",_itemNewName] call DZE_fnc_rollingMessages;

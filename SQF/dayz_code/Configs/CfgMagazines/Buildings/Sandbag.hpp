@@ -1,7 +1,7 @@
 class DZE_Item_Kit_Sandbag: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_SANDBAGS";
-	descriptionShort = "$STR_EQUIP_DESC_SANDBAGS";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAG_DESC";
 	model = "\dayz_equip\models\sandbags.p3d";
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -54,8 +54,8 @@ class DZE_Item_Kit_Sandbag: CA_Magazine {
 
 class DZE_Item_Kit_BagFenceRound: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_SANDBAGS_ROUND";
-	descriptionShort = "$STR_EQUIP_DESC_SANDBAGS_ROUND";
+	displayName = "$STR_DZE_ITEM_KIT_BAGFENCEROUND_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_BAGFENCEROUND_DESC";
 	model = "\dayz_equip\models\sandbags.p3d";
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -81,8 +81,8 @@ class DZE_Item_Kit_BagFenceRound: CA_Magazine {
 
 class DZE_Item_Kit_SandbagLarge: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_21_HBARRIER";
-	descriptionShort = "$STR_EQUIP_DESC_21_HBARRIER";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAGLARGE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAGLARGE_DESC";
 	model = "\dayz_equip\models\sandbags.p3d"; // TODO model
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -116,8 +116,8 @@ class DZE_Item_Kit_SandbagLarge: CA_Magazine {
 
 class DZE_Item_Kit_SandbagExLarge: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_21_3XHBARRIER";
-	descriptionShort = "$STR_EQUIP_DESC_21_HBARRIER";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAGEXLARGE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAGEXLARGE_DESC";
 	model = "\dayz_equip\models\sandbags.p3d"; // TODO model
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -143,8 +143,8 @@ class DZE_Item_Kit_SandbagExLarge: CA_Magazine {
 
 class DZE_Item_Kit_SandbagExLarge5x: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_21_5XHBARRIER";
-	descriptionShort = "$STR_EQUIP_DESC_21_HBARRIER";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAGEXLARGE5X_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAGEXLARGE5X_DESC";
 	model = "\dayz_equip\models\sandbags.p3d"; // TODO model
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -170,8 +170,8 @@ class DZE_Item_Kit_SandbagExLarge5x: CA_Magazine {
 
 class DZE_Item_Kit_SandbagExLarge5xCurved: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_HBARRIER5CURVED";
-	descriptionShort = "$STR_EQUIP_DESC_HBARRIER5CURVED";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAGEXLARGE5XCURVED_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAGEXLARGE5XCURVED_DESC";
 	model = "\dayz_equip\models\sandbags.p3d";
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -197,8 +197,8 @@ class DZE_Item_Kit_SandbagExLarge5xCurved: CA_Magazine {
 
 class DZE_Item_Kit_Sandbag_Nest: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_21_NEST";
-	descriptionShort = "$STR_EQUIP_DESC_21_NEST";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAG_NEST_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAG_NEST_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -217,15 +217,15 @@ class DZE_Item_Kit_Sandbag_Nest: CA_Magazine {
 			neednearby[] = {};
 			requiretools[] = {"DZE_Tool_Etool","DZE_Tool_Toolbox"};
 			output[] = {{"DZE_Item_Kit_Sandbag_Nest_Large",1}};
-			input[] = {{"DZE_Item_Kit_Sandbag_Nest",4},{"DZE_Item_Kit_SandBagHeavyCorner",4}};
+			input[] = {{"DZE_Item_Kit_Sandbag_Nest",4},{"DZE_Item_Kit_SandbagHeavyCorner",4}};
 		};
 	};
 };
 
 class DZE_Item_Kit_Sandbag_Nest_Large: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_LARGENEST";
-	descriptionShort = "$STR_EQUIP_DESC_LARGENEST";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAG_NEST_LARGE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAG_NEST_LARGE_DESC";
 	model = "\z\addons\dayz_epoch\models\supply_crate.p3d";
 	picture = "\z\addons\dayz_epoch\pictures\equip_wooden_crate_ca.paa";
 	count = 1;
@@ -243,8 +243,8 @@ class DZE_Item_Kit_Sandbag_Nest_Large: CA_Magazine {
 
 class DZE_Item_Kit_SandbagHeavy: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_HBF"; // "Heavy Bag Fence"
-	descriptionShort = "$STR_EQUIP_DESC_HBF";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAGHEAVY_NAME"; // "Heavy Bag Fence"
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAGHEAVY_DESC";
 	model = "\dayz_equip\models\sandbags.p3d";
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -262,7 +262,7 @@ class DZE_Item_Kit_SandbagHeavy: CA_Magazine {
 			script = ";['Crafting','CfgMagazines', _id] spawn player_craftItem;";
 			neednearby[] = {};
 			requiretools[] = {"DZE_Tool_Etool","DZE_Tool_Toolbox"};
-			output[] = {{"DZE_Item_Kit_SandBagHeavyCorner",1}};
+			output[] = {{"DZE_Item_Kit_SandbagHeavyCorner",1}};
 			input[] = {{"DZE_Item_Kit_SandbagHeavy",2}};
 		};
 		class Crafting1 {
@@ -276,10 +276,10 @@ class DZE_Item_Kit_SandbagHeavy: CA_Magazine {
 	};
 };
 
-class DZE_Item_Kit_SandBagHeavyCorner: CA_Magazine {
+class DZE_Item_Kit_SandbagHeavyCorner: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_HBF_CORNER"; // "Heavy Bag Fence (Corner)"
-	descriptionShort = "$STR_EQUIP_DESC_HBF_CORNER";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAGHEAVYCORNER_NAME"; // "Heavy Bag Fence (Corner)"
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAGHEAVYCORNER_DESC";
 	model = "\dayz_equip\models\sandbags.p3d";
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -298,15 +298,15 @@ class DZE_Item_Kit_SandBagHeavyCorner: CA_Magazine {
 			neednearby[] = {};
 			requiretools[] = {"DZE_Tool_Etool","DZE_Tool_Toolbox"};
 			output[] = {{"DZE_Item_Kit_Sandbag_Nest_Large",1}};
-			input[] = {{"DZE_Item_Kit_Sandbag_Nest",4},{"DZE_Item_Kit_SandBagHeavyCorner",4}};
+			input[] = {{"DZE_Item_Kit_Sandbag_Nest",4},{"DZE_Item_Kit_SandbagHeavyCorner",4}};
 		};
 	};
 };
 
 class DZE_Item_Kit_SandbagHeavyRound: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_HBF_ROUND"; // "Heavy Bag Fence (Round)"
-	descriptionShort = "$STR_EQUIP_DESC_HBF_ROUND";
+	displayName = "$STR_DZE_ITEM_KIT_SANDBAGHEAVYROUND_NAME"; // "Heavy Bag Fence (Round)"
+	descriptionShort = "$STR_DZE_ITEM_KIT_SANDBAGHEAVYROUND_DESC";
 	model = "\dayz_equip\models\sandbags.p3d";
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -324,8 +324,8 @@ class DZE_Item_Kit_SandbagHeavyRound: CA_Magazine {
 
 class DZE_Item_Kit_WarfareBarrier5x: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_WBARRIER5";
-	descriptionShort = "$STR_EQUIP_DESC_WBARRIER5";
+	displayName = "$STR_DZE_ITEM_KIT_WARFAREBARRIER5X_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_WARFAREBARRIER5X_DESC";
 	model = "\dayz_equip\models\sandbags.p3d";
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -351,8 +351,8 @@ class DZE_Item_Kit_WarfareBarrier5x: CA_Magazine {
 
 class DZE_Item_Kit_WarfareBarrier10x: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_WBARRIER10";
-	descriptionShort = "$STR_EQUIP_DESC_WBARRIER10";
+	displayName = "$STR_DZE_ITEM_KIT_WARFAREBARRIER10X_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_WARFAREBARRIER10X_DESC";
 	model = "\dayz_equip\models\sandbags.p3d";
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;
@@ -378,8 +378,8 @@ class DZE_Item_Kit_WarfareBarrier10x: CA_Magazine {
 
 class DZE_Item_Kit_WarfareBarrier10xTall: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_WBARRIER10TALL";
-	descriptionShort = "$STR_EQUIP_DESC_WBARRIER10TALL";
+	displayName = "$STR_DZE_ITEM_KIT_WARFAREBARRIER10XTALL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_KIT_WARFAREBARRIER10XTALL_DESC";
 	model = "\dayz_equip\models\sandbags.p3d";
 	picture = "\dayz_equip\textures\equip_sandbag_ca.paa";
 	count = 1;

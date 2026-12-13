@@ -1,7 +1,7 @@
-class DZE_Item_Medi_Painkiller : CA_Magazine {
+class DZE_Item_Medi_Painkiller: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_PAINKILLER";
-	descriptionShort = "$STR_EQUIP_DESC_PAINKILLER";
+	displayName = "$STR_DZE_ITEM_MEDI_PAINKILLER_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_PAINKILLER_DESC";
 	model = "\dayz_equip\models\med_painkiller_gear.p3d";
 	picture = "\dayz_equip\textures\equip_painkiller_ca.paa";
 	count = 1;
@@ -25,9 +25,9 @@ class DZE_Item_Medi_Painkiller : CA_Magazine {
 	};
 };
 
-class DZE_Item_Medi_Painkiller6 : DZE_Item_Medi_Painkiller {
-	displayName = "$STR_EQUIP_NAME_PAINKILLER_6";
-	descriptionShort = "$STR_EQUIP_DESC_PAINKILLER_6";
+class DZE_Item_Medi_Painkiller6: DZE_Item_Medi_Painkiller {
+	displayName = "$STR_DZE_ITEM_MEDI_PAINKILLER6_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_PAINKILLER6_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Painkiller5";
@@ -35,9 +35,9 @@ class DZE_Item_Medi_Painkiller6 : DZE_Item_Medi_Painkiller {
 	};
 };
 
-class DZE_Item_Medi_Painkiller5 : DZE_Item_Medi_Painkiller {
-	displayName = "$STR_EQUIP_NAME_PAINKILLER_5";
-	descriptionShort = "$STR_EQUIP_DESC_PAINKILLER_5";
+class DZE_Item_Medi_Painkiller5: DZE_Item_Medi_Painkiller {
+	displayName = "$STR_DZE_ITEM_MEDI_PAINKILLER5_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_PAINKILLER5_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Painkiller4";
@@ -45,9 +45,9 @@ class DZE_Item_Medi_Painkiller5 : DZE_Item_Medi_Painkiller {
 	};
 };
 
-class DZE_Item_Medi_Painkiller4 : DZE_Item_Medi_Painkiller {
-	displayName = "$STR_EQUIP_NAME_PAINKILLER_4";
-	descriptionShort = "$STR_EQUIP_DESC_PAINKILLER_4";
+class DZE_Item_Medi_Painkiller4: DZE_Item_Medi_Painkiller {
+	displayName = "$STR_DZE_ITEM_MEDI_PAINKILLER4_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_PAINKILLER4_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Painkiller3";
@@ -55,9 +55,9 @@ class DZE_Item_Medi_Painkiller4 : DZE_Item_Medi_Painkiller {
 	};
 };
 
-class DZE_Item_Medi_Painkiller3 : DZE_Item_Medi_Painkiller {
-	displayName = "$STR_EQUIP_NAME_PAINKILLER_3";
-	descriptionShort = "$STR_EQUIP_DESC_PAINKILLER_3";
+class DZE_Item_Medi_Painkiller3: DZE_Item_Medi_Painkiller {
+	displayName = "$STR_DZE_ITEM_MEDI_PAINKILLER3_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_PAINKILLER3_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Painkiller2";
@@ -65,9 +65,9 @@ class DZE_Item_Medi_Painkiller3 : DZE_Item_Medi_Painkiller {
 	};
 };
 
-class DZE_Item_Medi_Painkiller2 : DZE_Item_Medi_Painkiller {
-	displayName = "$STR_EQUIP_NAME_PAINKILLER_2";
-	descriptionShort = "$STR_EQUIP_DESC_PAINKILLER_2";
+class DZE_Item_Medi_Painkiller2: DZE_Item_Medi_Painkiller {
+	displayName = "$STR_DZE_ITEM_MEDI_PAINKILLER2_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_PAINKILLER2_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_Painkiller1";
@@ -75,9 +75,9 @@ class DZE_Item_Medi_Painkiller2 : DZE_Item_Medi_Painkiller {
 	};
 };
 
-class DZE_Item_Medi_Painkiller1 : DZE_Item_Medi_Painkiller {
-	displayName = "$STR_EQUIP_NAME_PAINKILLER_1";
-	descriptionShort = "$STR_EQUIP_DESC_PAINKILLER_1";
+class DZE_Item_Medi_Painkiller1: DZE_Item_Medi_Painkiller {
+	displayName = "$STR_DZE_ITEM_MEDI_PAINKILLER1_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_PAINKILLER1_DESC";
 
 	class medical {
 		qtyRemaining = "DZE_Item_Medi_PainkillerEmpty";
@@ -85,10 +85,10 @@ class DZE_Item_Medi_Painkiller1 : DZE_Item_Medi_Painkiller {
 	};
 };
 
-class DZE_Item_Medi_PainkillerEmpty : CA_Magazine {
+class DZE_Item_Medi_PainkillerEmpty: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EQUIP_NAME_PAINKILLER_EMPTY";
-	descriptionShort = "$STR_EQUIP_DESC_PAINKILLER_EMPTY";
+	displayName = "$STR_DZE_ITEM_MEDI_PAINKILLEREMPTY_NAME";
+	descriptionShort = "$STR_DZE_ITEM_MEDI_PAINKILLEREMPTY_DESC";
 	model = "\dayz_equip\models\med_painkiller_gear.p3d";
 	picture = "\dayz_epoch_c\icons\equipment\ItemPainkillerEmpty.paa";
 	count = 1;

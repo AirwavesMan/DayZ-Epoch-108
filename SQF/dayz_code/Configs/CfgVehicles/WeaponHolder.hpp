@@ -218,7 +218,7 @@ class WeaponHolder_ItemWaterbottle: WeaponHolderBase {
 	destrType = "DestructNo";
 
 	class eventHandlers {
-		init = "[(_this select 0),'cfgMagazines','DZE_Item_Waterbottle_Unfilled'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
+		init = "[(_this select 0),'cfgMagazines','DZE_Item_WaterBottle_Unfilled'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
 	};
 };
 
@@ -251,7 +251,7 @@ class WeaponHolder_PartFueltank: WeaponHolderBase {
 	destrType = "DestructNo";
 
 	class eventHandlers {
-		init = "[(_this select 0),'cfgMagazines','DZE_Item_Parts_Fueltank'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
+		init = "[(_this select 0),'cfgMagazines','DZE_Item_Parts_FuelTank'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
 	};
 };
 
@@ -383,7 +383,7 @@ class WeaponHolder_ItemSatelitePhone: WeaponHolderBase {
 	destrType = "DestructNo";
 
 	class eventHandlers {
-		init = "[(_this select 0),'cfgMagazines','DZE_Item_Elec_SatelitePhone'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
+		init = "[(_this select 0),'cfgMagazines','DZE_Item_Elec_SatellitePhone'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
 	};
 };
 
@@ -394,7 +394,7 @@ class WeaponHolder_ItemSatelitePhoneBroken: WeaponHolderBase {
 	destrType = "DestructNo";
 
 	class eventHandlers {
-		init = "[(_this select 0),'cfgMagazines','DZE_Item_Elec_SatelitePhoneBroken'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
+		init = "[(_this select 0),'cfgMagazines','DZE_Item_Elec_SatellitePhoneBroken'] execVM '\z\addons\dayz_code\actions\pickupActions\object_pickupAction.sqf';";
 	};
 };
 

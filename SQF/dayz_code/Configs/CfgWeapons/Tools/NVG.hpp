@@ -22,7 +22,7 @@ class DZE_Tool_NVG_Broken : Default {
 			requiretools[] = {"DZE_Tool_SolderingIron"};
 			output[] = {};
 			outputweapons[] = {"DZE_Tool_NVG"};
-			input[] = {{"DZE_Item_Elec_Floppywire",1},{"DZE_Item_Elec_Scrapelectronics",1}};
+			input[] = {{"DZE_Item_Elec_FloppyWire",1},{"DZE_Item_Elec_ScrapElectronics",1}};
 			inputweapons[] = {"DZE_Tool_NVG_Broken"};
 		};		
 	};	
@@ -51,7 +51,7 @@ class DZE_Tool_NVG_FullScreen_Broken : Default {
 			requiretools[] = {"DZE_Tool_SolderingIron"};
 			output[] = {};
 			outputweapons[] = {"DZE_Tool_NVG_FullScreen"};
-			input[] = {{"DZE_Item_Elec_Floppywire",1},{"DZE_Item_Elec_Scrapelectronics",1}};
+			input[] = {{"DZE_Item_Elec_FloppyWire",1},{"DZE_Item_Elec_ScrapElectronics",1}};
 			inputweapons[] = {"DZE_Tool_NVG_FullScreen_Broken"};
 		};		
 	};	

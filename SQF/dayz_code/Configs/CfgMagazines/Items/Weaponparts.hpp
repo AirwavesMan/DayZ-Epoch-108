@@ -1,7 +1,7 @@
 class DZE_Item_WepParts_Pistol: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_PISTOL";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_PISTOL_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_PISTOL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_PISTOL_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -10,8 +10,8 @@ class DZE_Item_WepParts_Pistol: CA_Magazine {
 
 class DZE_Item_WepParts_SMG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_SMG";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_SMG_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_SMG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_SMG_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -20,8 +20,8 @@ class DZE_Item_WepParts_SMG: CA_Magazine {
 
 class DZE_Item_WepParts_Shotgun: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_SHOTGUN";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_SHOTGUN_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_SHOTGUN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_SHOTGUN_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -30,8 +30,8 @@ class DZE_Item_WepParts_Shotgun: CA_Magazine {
 
 class DZE_Item_WepParts_Rifle: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_RIFLE";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_RIFLE_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_RIFLE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_RIFLE_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -40,8 +40,8 @@ class DZE_Item_WepParts_Rifle: CA_Magazine {
 
 class DZE_Item_WepParts_SniperRifle: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_SNIPERRIFLE";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_SNIPERRIFLE_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_SNIPERRIFLE_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_SNIPERRIFLE_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -50,8 +50,8 @@ class DZE_Item_WepParts_SniperRifle: CA_Magazine {
 
 class DZE_Item_WepParts_MG: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_MG";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_MG_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_MG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_MG_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -60,8 +60,8 @@ class DZE_Item_WepParts_MG: CA_Magazine {
 
 class DZE_Item_WepParts_Unknown: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_UNKNOWN";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_UNKNOWN_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_UNKNOWN_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_UNKNOWN_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -70,8 +70,8 @@ class DZE_Item_WepParts_Unknown: CA_Magazine {
 
 class DZE_Item_WepParts_Bad: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_BAD";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_BAD_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_BAD_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_BAD_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -80,8 +80,8 @@ class DZE_Item_WepParts_Bad: CA_Magazine {
 
 class DZE_Item_WepParts_Normal: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_NORMAL";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_NORMAL_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_NORMAL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_NORMAL_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -90,8 +90,8 @@ class DZE_Item_WepParts_Normal: CA_Magazine {
 
 class DZE_Item_WepParts_Good: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_GOOD";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_GOOD_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_GOOD_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_GOOD_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -100,8 +100,8 @@ class DZE_Item_WepParts_Good: CA_Magazine {
 
 class DZE_Item_WepParts_Excellent: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_WEAPON_PARTS_EXCELLENT";
-	descriptionShort = "$STR_EPOCH_WEAPON_PARTS_EXCELLENT_DESC";
+	displayName = "$STR_DZE_ITEM_WEPPARTS_EXCELLENT_NAME";
+	descriptionShort = "$STR_DZE_ITEM_WEPPARTS_EXCELLENT_DESC";
 	model = "\z\addons\dayz_communityassets\models\crate.p3d";
 	picture = "\z\addons\dayz_communityassets\CraftingPlaceholders\equip_part_somegeneric.paa";
 	count = 1;
@@ -110,8 +110,8 @@ class DZE_Item_WepParts_Excellent: CA_Magazine {
 
 class DZE_Item_GunPowder_Small: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_GUN_POWDER_SMALL";
-	descriptionShort = "$STR_EPOCH_GUN_POWDER_SMALL_DESC";
+	displayName = "$STR_DZE_ITEM_GUNPOWDER_SMALL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_GUNPOWDER_SMALL_DESC";
 	model = "\z\addons\dayz_communityassets\models\tin_powder.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_tin_powder_co.paa";
 	count = 1;
@@ -120,8 +120,8 @@ class DZE_Item_GunPowder_Small: CA_Magazine {
 
 class DZE_Item_GunPowder_Normal: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_GUN_POWDER";
-	descriptionShort = "$STR_EPOCH_GUN_POWDER_DESC";
+	displayName = "$STR_DZE_ITEM_GUNPOWDER_NORMAL_NAME";
+	descriptionShort = "$STR_DZE_ITEM_GUNPOWDER_NORMAL_DESC";
 	model = "\z\addons\dayz_communityassets\models\tin_powder.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_tin_powder_co.paa";
 	count = 1;
@@ -130,8 +130,8 @@ class DZE_Item_GunPowder_Normal: CA_Magazine {
 
 class DZE_Item_GunPowder_Big: CA_Magazine {
 	scope = 2;
-	displayName = "$STR_EPOCH_GUN_POWDER_BIG";
-	descriptionShort = "$STR_EPOCH_GUN_POWDER_BIG_DESC";
+	displayName = "$STR_DZE_ITEM_GUNPOWDER_BIG_NAME";
+	descriptionShort = "$STR_DZE_ITEM_GUNPOWDER_BIG_DESC";
 	model = "\z\addons\dayz_communityassets\models\tin_powder.p3d";
 	picture = "\z\addons\dayz_communityassets\pictures\equip_tin_powder_co.paa";
 	count = 1;

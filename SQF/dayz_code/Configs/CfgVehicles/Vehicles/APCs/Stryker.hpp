@@ -83,7 +83,7 @@ class DZE_Veh_M1126_ICV_M2_3: DZE_Veh_M1126_ICV_M2_2 {
 	transportMaxBackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1126_ICV_M2_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1126_ICV_M2_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 
@@ -173,7 +173,7 @@ class DZE_Veh_M1126_ICV_MK19_3: DZE_Veh_M1126_ICV_MK19_2 {
 	transportMaxBackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1126_ICV_MK19_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1126_ICV_MK19_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 
@@ -267,7 +267,7 @@ class DZE_Veh_M1128_MGS_3: DZE_Veh_M1128_MGS_2 {
 	transportMaxBackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1128_MGS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1128_MGS_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 
@@ -362,7 +362,7 @@ class DZE_Veh_M1129_MC_3: DZE_Veh_M1129_MC_2 {
 	transportMaxBackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1129_MC_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1129_MC_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 
@@ -452,7 +452,7 @@ class DZE_Veh_M1130_CV_3: DZE_Veh_M1130_CV_2 {
 	transportMaxBackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1130_CV_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1130_CV_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 
@@ -518,7 +518,7 @@ class DZE_Veh_M1133_MEV_3: DZE_Veh_M1133_MEV_2 {
 	transportMaxBackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1133_MEV_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1133_MEV_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 
@@ -593,7 +593,7 @@ class DZE_Veh_M1135_ATGMV_3: DZE_Veh_M1135_ATGMV_2 {
 	transportMaxBackpacks = 12;
 
 	class Upgrades {
-		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1135_ATGMV_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_Fueltank",6},{"DZE_Item_Barrel_Fuel",4}}};
+		DZE_Item_Upgrade_TankTNK[] = {"DZE_Veh_M1135_ATGMV_4",{"DZE_Tool_Toolbox","DZE_Tool_Crowbar"},{},{{"DZE_Item_Upgrade_TankTNK",1},{"DZE_Item_Parts_FuelTank",6},{"DZE_Item_Barrel_Fuel",4}}};
 	};
 };
 

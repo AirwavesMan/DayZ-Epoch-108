@@ -216,6 +216,6 @@ class DZE_Item_Frozen_Drink_Soda2 {
 class DZE_Item_Farm_Dung {
 	weight = 2.5;
 };
-class DZE_Item_Farm_SunFlowerOil {
+class DZE_Item_Farm_SunflowerOil {
 	weight = 0.6;
 };
